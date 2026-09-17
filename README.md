@@ -1,0 +1,80 @@
+# chessbestmove.app
+
+Static website for Chess Best Move, the iOS and iPadOS app by Motomatic LLC that reads a chess position from a screenshot and shows Stockfish 19's best move. GitHub Pages serves it from this repository (`ciscoriordan/chessbestmove.app`) at https://ciscoriordan.github.io/chessbestmove.app/.
+
+The site is plain HTML and one stylesheet. It has no build step, no JavaScript except a few lines in `404.html`, no cookies, no analytics, and it requests nothing from other servers.
+
+## Layout
+
+```
+.
+├── index.html            # landing page, with the example diagram
+├── support.html          # questions and answers, fair-play note, contact
+├── privacy.html          # privacy policy
+├── terms.html            # Terms of Use (End User License Agreement), GPLv3-compatible
+├── source.html           # GPLv3 notice, source repository, Stockfish, network and font credits
+├── 404.html              # served by GitHub Pages for any missing address
+├── site.css              # the only stylesheet (fonts, color tokens, layout)
+├── _config.yml           # keeps README.md and scripts/ out of the published site
+├── fonts/
+│   ├── BricolageGrotesque-Variable-Latin.woff2   # subset to the Latin characters the site uses
+│   ├── IBMPlexMono-{Regular,Medium,SemiBold}.woff2   # compressed only, otherwise unchanged
+│   ├── NotoSansSymbols2-Chess.woff2              # subset to the chess pieces U+2654 to U+265F
+│   └── *-OFL.txt                                 # SIL Open Font License texts, linked from source.html
+├── images/
+│   └── icon-*.png, icon-dark-*.png   # favicon, Apple touch icon and header mark, from the app icon
+└── scripts/
+    ├── import_assets.py  # converts the app's fonts and icon into fonts/ and images/
+    └── draw_diagram.py   # draws the chess diagram in index.html as inline SVG
+```
+
+The design follows the app's design document ("blue pencil on a scoresheet"): warm paper and ink colors with a light and a dark palette chosen by `prefers-color-scheme`, hairline rules instead of cards, Bricolage Grotesque for text, IBM Plex Mono for notation and data, and cobalt used only for the best-move arrow, the first move of the engine line and keyboard focus. The color tokens at the top of `site.css` are the app's tokens, including its Increase Contrast variants, which apply when the browser reports `prefers-contrast: more`. Titles and headings use sentence case, as the app's copy rules require; the Terms of Use keep their name as a document title.
+
+Links between pages are relative, so the site works unchanged under the github.io project path or on a custom domain. The only absolute URLs are the `<link rel="canonical">` tags and links to other sites.
+
+## Updating
+
+1. Edit the HTML directly. The header and footer are repeated in every page, so change all six files when you change them. Mark the current page in the header with `aria-current="page"`.
+2. To change the example position or its arrow, edit the constants at the top of `scripts/draw_diagram.py` and run it. It rewrites the SVG between `<!-- diagram:start -->` and `<!-- diagram:end -->` in `index.html`. Check a new position with Stockfish first; the readout text under the diagram (move, spoken move, evaluation and line) is plain HTML next to the markers and must be updated to match. The notation there is hidden from screen readers (`aria-hidden`), and the evaluation and the line each carry a spoken form in a `visually-hidden` span, so update those too and keep the move read only once, from the spoken move line.
+3. When the app's fonts or icon change, run `python3 scripts/import_assets.py <path to the app's source checkout>`. It needs fontTools with brotli and Pillow (`python3 -m pip install fonttools brotli pillow`). The script checks that the IBM Plex Mono WOFF2 files contain the same font data as the app's files: "Plex" is a Reserved Font Name, so those fonts must not be subset or renamed.
+4. Preview locally with `python3 -m http.server 8000` from the repository folder and open http://localhost:8000/.
+5. Commit and push. GitHub Pages publishes the `main` branch.
+
+Keep these rules when editing text:
+
+- The app is presented as a tool for analyzing positions, reviewing games and puzzles, never as help in a game being played, and the fair-play note ("Most chess sites do not allow engine help in games you are playing.") stays on the home page and the support page.
+- Never name or show another chess site, its logo, board or piece art. Diagrams are drawn with the Noto Sans Symbols 2 pieces, never taken from screenshots.
+- Follow the app's copy rules for positioning: never "your game", "in your chess app", "from a chess app", "without switching apps", "in seconds" or "the best move on your board". Say what to screenshot, not where the user is playing.
+- Use the App Store display names of the purchases: Pro Weekly, Pro Yearly, Pro Lifetime and 15 Analyses. 15 Analyses is offered only when the purchase screen is closed after the free analyses run out, so do not present it as an ordinary option.
+- Do not hard-code prices. The App Store shows them in each user's currency.
+- Every statement in `privacy.html` describes verified app behavior. When the app changes how it handles data (for example new stored values, network use or a price experiment that stores something), update the policy and its "Last updated" date. Update the effective date in `terms.html` when the terms change.
+
+## Pending before release
+
+- **Developer mailing address and telephone number.** Apple's minimum terms for a custom license agreement require the developer's name and address and a telephone number and email address for questions, complaints and claims. Section 17 of `terms.html` has two visible placeholders: `<span id="developer-address" class="placeholder">Mailing address to be added before release</span>` and `<span id="developer-phone" class="placeholder">Telephone number to be added before release</span>`. Replace each text with Motomatic LLC's mailing address and telephone number, and remove the `placeholder` class (it draws the dashed caution border).
+- **Source repository.** `https://github.com/ciscoriordan/chess-best-move` is linked from `terms.html` and `source.html` but does not exist yet. `source.html` promises:
+  - One tag per App Store version, named `v` followed by the version number (`CFBundleShortVersionString`, without the build number), for example `v1.0`. Tag every App Store build with that name. Never delete or move a release tag: GPLv3 section 6(d) requires the source to stay available for as long as needed.
+  - A documented Stockfish modification.
+  - The contents listed under "What the repository contains": the app's Swift code, the Swift packages, `project.yml`, the build scripts, the Core ML model package (`PieceClassifier.mlpackage`) and the compiled model, and the Stockfish network file, but not the program and images used to train the recognition model. If the legal review below says the training program is required, publish the training scripts without the third-party images and update that section of `source.html`.
+  - The additional term in section 4 of the terms (no trademark rights to the name or the icon, GPLv3 section 7(e)) should also be stated in that repository, because GPLv3 section 7 asks for a notice in the source files or a pointer to where the additional terms are.
+- **App Store description.** GPLv3 section 6(d) needs directions to the source next to the download. Add this line to the App Store description of every version, and keep it in every later version: "Chess Best Move is free software under the GNU General Public License version 3. Source code: https://ciscoriordan.github.io/chessbestmove.app/source.html". `source.html` says that the App Store description links to it.
+- **App links and notices.** These are changes to the app, not to this site:
+  - The app still points its privacy policy link at a placeholder and its Terms of use link at Apple's standard license agreement, which conflicts with GPLv3. Point them at `https://ciscoriordan.github.io/chessbestmove.app/privacy.html` and `https://ciscoriordan.github.io/chessbestmove.app/terms.html` (or the custom domain), and set the same two URLs, plus the custom license agreement text, in App Store Connect. The app's release placeholder check flags the privacy policy placeholder but not Apple's standard license agreement address, so check the Terms of use link by hand.
+  - Point the app's "Source code of the version in this app" link (Settings > About > Chess engine) at the tag of the running version, built from the version number, for example `https://github.com/ciscoriordan/chess-best-move/tree/v<CFBundleShortVersionString>`. It is still a placeholder, and `source.html` says the app links to the source of its own version.
+  - The app's Licenses screen (or Chess engine screen) should also show "Chess Best Move, Copyright (C) 2026 Motomatic LLC. Chess Best Move is free software under the GNU General Public License version 3 and comes without any warranty", with a link to the full license text it already bundles (GPLv3 section 5(d), "Appropriate Legal Notices"). Today the app presents GPLv3 only as Stockfish's license, while the site says the whole app is under GPLv3.
+- **Support email handling.** `privacy.html` ("This website and email") says support emails are used only to answer the sender, are not shared with anyone apart from the email service that hosts the mailbox, and are deleted on request. Confirm that this matches how the support mailbox is handled, or change the text.
+- **Legal review.** The terms reconcile Apple's minimum terms with GPLv3 as described, but they have not been reviewed by a lawyer. The terms name no governing law. Ask specifically:
+  - Whether the two-grant structure in section 5 of the terms (the App Store license granted "in addition to" GPLv3) satisfies Apple's wording that the license "must be limited to" a non-transferable license.
+  - Whether publishing the piece recognition model as its Core ML model package, without the training program and images, meets GPLv3's definition of source code ("the preferred form of the work for making modifications to it"). Stockfish itself publishes its network as a binary file and only credits the training data. `terms.html` promises the Corresponding Source "as section 1 of GPLv3 defines it" and `source.html` says the source is public "as GPLv3 requires", so the repository has to match the answer.
+- **Hosting plan.** Serving GitHub Pages from a private repository needs a paid GitHub plan.
+
+## Adding a custom domain later
+
+1. Create a file named `CNAME` in the repository root containing only the domain, for example `chessbestmove.app`.
+2. At the DNS provider, point the domain at GitHub Pages: for an apex domain, `A` records to `185.199.108.153`, `185.199.109.153`, `185.199.110.153` and `185.199.111.153`; for `www`, a `CNAME` record to `ciscoriordan.github.io`. Check GitHub's "Managing a custom domain for your GitHub Pages site" page for the current addresses, including the `AAAA` records.
+3. In the repository's Settings > Pages, enter the domain, wait for the certificate, and turn on Enforce HTTPS.
+4. Update the canonical URLs, the only absolute URLs to this site in the pages:
+   `sed -i '' 's#https://ciscoriordan.github.io/chessbestmove.app/#https://chessbestmove.app/#g' *.html`
+5. Update the privacy policy and terms of use URLs in the app and in App Store Connect, and the source code URL in the App Store description. GitHub redirects the old github.io addresses to the custom domain, but the app should use the final ones.
+
+Nothing else needs to change: the relative links work at the new root, and the script in `404.html` uses the first path segment as the site root only on `github.io` addresses and `/` everywhere else.

@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Source code · Chess Best Move</title>
+<meta name="description" content="Chess Best Move is free software under the GNU General Public License version 3. Where to get the source code of each App Store version, and credits for Stockfish, its neural network and the fonts.">
+<link rel="canonical" href="https://ciscoriordan.github.io/chessbestmove.app/source.html">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#f3f0e8" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#12110e" media="(prefers-color-scheme: dark)">
+<link rel="icon" type="image/png" sizes="32x32" href="images/icon-32.png">
+<link rel="icon" type="image/png" sizes="32x32" href="images/icon-dark-32.png" media="(prefers-color-scheme: dark)">
+<link rel="apple-touch-icon" href="images/icon-180.png">
+<link rel="preload" href="fonts/BricolageGrotesque-Variable-Latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="./">
+      <span class="brand-mark" aria-hidden="true"></span>
+      Chess Best Move
+    </a>
+    <nav class="site-nav" aria-label="Site">
+      <ul>
+        <li><a href="support.html">Support</a></li>
+        <li><a href="privacy.html">Privacy</a></li>
+        <li><a href="terms.html">Terms</a></li>
+        <li><a href="source.html" aria-current="page">Source code</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main" class="wrap">
+  <div class="doc-head">
+    <p class="label">Free software</p>
+    <h1>Source code</h1>
+    <p class="intro">Chess Best Move is distributed under the GNU General Public License version&nbsp;3 (GPLv3), and the source code of every App Store version is public, as GPLv3 requires.</p>
+  </div>
+
+  <div class="doc-layout">
+    <nav class="toc" aria-labelledby="toc-title">
+      <span class="label" id="toc-title">On this page</span>
+      <ol>
+        <li><a href="#license">The license</a></li>
+        <li><a href="#repository">Where to get the source</a></li>
+        <li><a href="#contents">What the repository contains</a></li>
+        <li><a href="#stockfish">Stockfish</a></li>
+        <li><a href="#network">The neural network</a></li>
+        <li><a href="#fonts">Fonts</a></li>
+      </ol>
+    </nav>
+
+    <article class="doc">
+      <section id="license" aria-labelledby="license-title">
+        <h2 id="license-title">The license</h2>
+        <p>Chess Best Move is free software. You may run it, study how it works, change it and share it, changed or unchanged, under the terms of the <a href="https://www.gnu.org/licenses/gpl-3.0.html">GNU General Public License version 3</a>. It comes without any warranty, to the extent permitted by law.</p>
+        <p>The app includes the Stockfish chess engine, which is licensed under GPLv3, and is distributed as a whole under the same license. The <a href="terms.html">Terms of Use</a> explain how the App Store license and GPLv3 fit together: nothing in them restricts your rights under GPLv3.</p>
+        <p>One additional term applies, as GPLv3 section 7(e) permits: Motomatic LLC does not grant rights under trademark law to use the name “Chess Best Move” or the app icon. See section 4 of the <a href="terms.html#additional-terms">Terms of Use</a>.</p>
+      </section>
+
+      <section id="repository" aria-labelledby="repository-title">
+        <h2 id="repository-title">Where to get the source</h2>
+        <p class="contact-line"><a href="https://github.com/ciscoriordan/chess-best-move">github.com/ciscoriordan/chess-best-move</a></p>
+        <p>Each App Store version of Chess Best Move has its own tag in the repository, so you can get the exact source of the version on your device. A tag is named <code>v</code> followed by the version number shown in the app under Settings &gt; About &gt; Version, without the build number in parentheses: for example, <code>v1.0</code> for “1.0 (3)”. Tags are never removed, so the source of older versions stays available.</p>
+        <p>In the app, Settings &gt; About &gt; Chess engine links to the source code of the version in the app. The App Store description links to this page.</p>
+      </section>
+
+      <section id="contents" aria-labelledby="contents-title">
+        <h2 id="contents-title">What the repository contains</h2>
+        <p>The repository holds the source needed to build the app: the app’s Swift code, its Swift packages for chess rules, the engine (with the Stockfish&nbsp;19 source) and board recognition, the XcodeGen file (<code>project.yml</code>) that generates the Xcode project, and the build scripts. The piece recognition model is included as its Core ML model package (<code>PieceClassifier.mlpackage</code>) and the compiled model the app loads, and Stockfish’s network as the file <code>nn-1a298aa575a0.nnue</code>. The README lists the tools and the steps to build the app with Xcode on a Mac.</p>
+        <p>Development material that is not needed to build the app is left out, including the program and the images used to train the recognition model. The README describes exactly what the repository contains.</p>
+      </section>
+
+      <section id="stockfish" aria-labelledby="stockfish-title">
+        <h2 id="stockfish-title">Stockfish</h2>
+        <p>Chess Best Move analyzes positions with Stockfish&nbsp;19 (release tag <code>sf_19</code>), a free and open-source chess engine by the Stockfish developers.</p>
+        <div class="notice">
+          <p>Copyright (C) 2004-2026 The Stockfish developers (see the list of authors).</p>
+          <p>Stockfish is free software: you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation, either version 3 of the License, or (at your option) any later version.</p>
+          <p>Stockfish is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the GNU General Public License for more details.</p>
+        </div>
+        <ul>
+          <li><a href="https://stockfishchess.org/">The Stockfish project</a></li>
+          <li><a href="https://github.com/official-stockfish/Stockfish/tree/sf_19">Stockfish source code at tag sf_19</a></li>
+          <li><a href="https://github.com/official-stockfish/Stockfish/blob/sf_19/AUTHORS">List of Stockfish authors</a></li>
+        </ul>
+
+        <h3 id="modification">Modification</h3>
+        <p>Chess Best Move includes a small modification of Stockfish&nbsp;19. On September 13, 2026, <code>src/shm.h</code> was changed so that an app embedding Stockfish can turn off its cross-process shared-memory store for the neural network. That store creates files in <code>/tmp</code>, a socket server thread and an exit handler. With the store turned off, the network is kept in ordinary app memory, which is Stockfish’s existing fallback. Without the switch, the source behaves exactly like the release. The change is documented in the <a href="https://github.com/ciscoriordan/chess-best-move">repository</a>.</p>
+      </section>
+
+      <section id="network" aria-labelledby="network-title">
+        <h2 id="network-title">The neural network</h2>
+        <p>Stockfish’s neural network (<code>nn-1a298aa575a0.nnue</code>) is trained on data provided by the Leela Chess Zero project, which is made available under the Open Database License (ODbL).</p>
+        <ul>
+          <li><a href="https://storage.lczero.org/files/training_data">Leela Chess Zero training data</a></li>
+          <li><a href="https://opendatacommons.org/licenses/odbl/odbl-10.txt">Open Database License 1.0</a></li>
+        </ul>
+      </section>
+
+      <section id="fonts" aria-labelledby="fonts-title">
+        <h2 id="fonts-title">Fonts</h2>
+        <p>The app and this website use three typefaces licensed under the SIL Open Font License 1.1.</p>
+        <dl class="pairs">
+          <div>
+            <dt>Bricolage Grotesque</dt>
+            <dd>Copyright 2022 The Bricolage Grotesque Project Authors. <a href="fonts/BricolageGrotesque-OFL.txt">License text</a></dd>
+          </div>
+          <div>
+            <dt>IBM Plex Mono</dt>
+            <dd>Copyright 2017 IBM Corp., with Reserved Font Name “Plex”. <a href="fonts/IBMPlexMono-OFL.txt">License text</a></dd>
+          </div>
+          <div>
+            <dt>Noto Sans Symbols 2</dt>
+            <dd>Copyright 2022 The Noto Project Authors. Used for the chess pieces. <a href="fonts/NotoSansSymbols2-OFL.txt">License text</a></dd>
+          </div>
+        </dl>
+        <p>The app includes the font files unmodified. This website uses WOFF2 copies: IBM Plex Mono is only compressed, and Bricolage Grotesque and Noto Sans Symbols 2, which have no Reserved Font Name, are reduced to the characters the site uses. The pieces in the diagram on the home page are drawn from the Noto Sans Symbols 2 chess glyphs.</p>
+      </section>
+    </article>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-meta">
+      <p>© 2026 Motomatic LLC</p>
+      <p>Chess Best Move is free software under the GNU General Public License version&nbsp;3.</p>
+      <p><a href="mailto:support@motomatic.com">support@motomatic.com</a></p>
+    </div>
+    <nav aria-label="Footer">
+      <ul>
+        <li><a href="support.html">Support</a></li>
+        <li><a href="privacy.html">Privacy policy</a></li>
+        <li><a href="terms.html">Terms of use</a></li>
+        <li><a href="source.html">Source code</a></li>
+      </ul>
+    </nav>
+  </div>
+</footer>
+</body>
+</html>

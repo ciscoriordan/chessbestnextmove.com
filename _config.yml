@@ -1,0 +1,5 @@
+# GitHub Pages builds this site with Jekyll. The pages are plain HTML without front matter,
+# so Jekyll copies them unchanged; these entries keep the repository notes and tools off the site.
+exclude:
+  - README.md
+  - scripts/
