@@ -190,14 +190,15 @@
           <li>Finding the board, including “No board found” and images that cannot be read.</li>
           <li>Running a board you already analyzed again: another think time, Think longer, Run again, swapping the side to move, flipping the board, or turning off a castling right.</li>
           <li>Importing the same screenshot again, when its pieces match one of the last 20 boards you analyzed, as shown or flipped.</li>
-          <li>Fixing up to 3 misread squares on a board you already analyzed, as long as legal moves from that board could not produce the new board.</li>
+          <li>Fixing up to 3 squares the app got wrong on a board you already analyzed. A square is free to change when the app marked it as uncertain, or when you had already corrected what the app read there. Taking one piece off, or moving one piece to a square that was empty without changing its color or kind, counts as a fix even when the same change could have happened in the game.</li>
         </ul>
         <p>These use one analysis:</p>
         <ul>
           <li>The first analysis of any new board, even after you fixed pieces on Check position or in the editor. This includes a board set up by hand and a board sent by the shortcut.</li>
-          <li>An edit that 1 to 3 legal moves from the analyzed board would explain. Stepping through a game you are reviewing, one move at a time, therefore uses one analysis per move.</li>
+          <li>Changing a square the app read and you left alone. Playing the game on is such a change, so stepping through a game you are reviewing, one move at a time, uses one analysis per move, captures included.</li>
           <li>Any other change that makes a different position.</li>
         </ul>
+        <p>On a board you set up by hand there is nothing the app can have got wrong, so every change to it makes a new board.</p>
         <p>Boards analyzed while Pro was active are remembered too, so running them again stays free after Pro ends.</p>
       </section>
 
