@@ -97,7 +97,7 @@
           <li>Nothing covering the board, such as a banner, menu, pop-up or keyboard.</li>
           <li>A board that is not tiny. Squares of only 10 to 20 pixels are hard to read.</li>
         </ul>
-        <p>The app handles many layouts, including full-width phone boards, a board beside an evaluation bar or at the side of an iPad screen, black bars around the image, dimmed pop-ups, drawn arrows, move dots and last-move highlights in any color. Textured board themes, boards whose top-left square is dark, and unusual piece sets, such as special event pieces, may not be recognized yet. Images smaller than 64 pixels on a side cannot be used.</p>
+        <p>The app handles many layouts, including full-width phone boards, a board beside an evaluation bar or at the side of an iPad screen, black bars around the image, dimmed pop-ups, drawn arrows, move dots and last-move highlights in any color. Textured board themes, boards whose top-left square is dark, and unusual piece sets, such as special event pieces, are harder to read. When a board’s colors are unlike any the app was trained on, it says so and asks you to check the pieces rather than guessing. Images smaller than 64 pixels on a side cannot be used.</p>
 
         <h3 id="no-board">The app says “No board found”</h3>
         <p>That didn’t use a free analysis. Check the tips above, then tap Choose another image, or tap Set up the position by hand to place the pieces yourself.</p>
@@ -107,7 +107,7 @@
         <h2 id="fixing-title">Fixing the position</h2>
 
         <h3 id="marked-squares">Some squares are marked with a question mark</h3>
-        <p>When recognition is unsure, the app opens Check position instead of starting the analysis, and nothing is used until you tap Analyze. Uncertain squares have a dashed outline and a “?” badge. Tap a marked square to open the editor with that square selected, or analyze the board as recognized. Press and hold the board to compare it with your screenshot. A square that is less than 55% inside the screenshot is always marked.</p>
+        <p>When recognition is unsure, the app opens Check position instead of starting the analysis, and nothing is used until you tap Analyze. Uncertain squares have a dashed outline and a “?” badge. Tap a marked square to open the editor with that square selected, or analyze the board as recognized. Press and hold the board to compare it with your screenshot. A square that is less than 55% inside the screenshot is always marked. Under the marked squares the screen also says what is wrong with the board as a whole, when it can: part of it outside the screenshot, something covering it, more than one board, squares too small to read, or a board style unlike any the app was trained on.</p>
 
         <h3 id="fix-piece">How do I fix a piece that was read wrong?</h3>
         <p>Tap Edit to open the position editor, then:</p>
@@ -120,8 +120,9 @@
         <p>A list under the board explains problems such as “Black has no king.” or “White has more than 8 pawns.”, and Analyze stays unavailable until the problems that block analysis are fixed.</p>
 
         <h3 id="side-to-move">The wrong side is to move</h3>
-        <p>The app decides whose move it is in this order: if the screenshot shows a highlighted last move, the other side is to move. Without a usable highlight, White moves first in the starting position. Otherwise the app checks the player clocks shown next to the board, if the screenshot includes them, for the one marked as active, and without one it assumes the player at the bottom of the board is to move. Last, if the side that was not chosen is in check, it must be that side’s move, so the app switches sides.</p>
-        <p>The caption under the side-to-move, Flip and Edit buttons on the result names the source: “from last-move highlight”, “from the clock”, “from check”, or “assumed: you are at the bottom”. When it says assumed, the side-to-move button gets a dashed border: check it. The most common mistake is a screenshot without a last-move highlight where the player at the top is to move.</p>
+        <p>The app decides whose move it is in this order: if the screenshot shows a highlighted last move, the other side is to move. Without a usable highlight, White moves first in the starting position. Otherwise the app checks the player clocks shown next to the board, if the screenshot includes them, for the one marked as active. Last, if the side that was not chosen is in check, it must be that side’s move, so the app switches sides.</p>
+        <p>When the screenshot shows neither a highlighted last move nor a clock, nothing in it says whose turn it is. The app then offers the player at the bottom of the board, but it does not analyze straight away: it opens Check position with the side-to-move button marked for attention, so you confirm it first. Nothing is used until you tap Analyze.</p>
+        <p>The caption under the side-to-move, Flip and Edit buttons on the result names the source: “from last-move highlight”, “from the clock”, “from check”, “the game has not started”, or “assumed: you are at the bottom”. When it says assumed, the side-to-move button gets a dashed border: check it. The most common mistake is a screenshot without a last-move highlight where the player at the top is to move.</p>
         <p>To fix it, tap the side-to-move button. The sides swap and the board is analyzed again without using another analysis. The same button is on the Check position screen, and the editor has the side to move too.</p>
 
         <h3 id="orientation">The board is upside down</h3>
