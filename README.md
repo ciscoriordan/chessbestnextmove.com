@@ -51,7 +51,7 @@ Keep these rules when editing text:
 
 ## Pending before release
 
-- **Developer telephone number.** Apple's minimum terms for a custom license agreement require the developer's name and address and a telephone number and email address for questions, complaints and claims. The mailing address is filled in. Section 17 of `terms.html` still has one visible placeholder: `<span id="developer-phone" class="placeholder">Telephone number to be added before release</span>`. Replace its text with Motomatic LLC's telephone number and remove the `placeholder` class (it draws the dashed caution border).
+- **Developer name, address and telephone number.** Apple's minimum terms for a custom license agreement require all three plus an email address. Section 17 of `terms.html` now carries the full set: Motomatic LLC, 701 Tillery St Ste 12 B109, Austin, TX 78702, United States, +1 650-353-8618, support@motomatic.com. No placeholder remains.
 - **Source repository.** `https://github.com/ciscoriordan/chess-best-move` is linked from `terms.html` and `source.html` but does not exist yet. `source.html` promises:
   - One tag per App Store version, named `v` followed by the version number (`CFBundleShortVersionString`, without the build number), for example `v1.0`. Tag every App Store build with that name. Never delete or move a release tag: GPLv3 section 6(d) requires the source to stay available for as long as needed.
   - A documented Stockfish modification.
