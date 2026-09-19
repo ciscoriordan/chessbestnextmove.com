@@ -1332,3 +1332,9 @@ main {
     scroll-behavior: smooth;
   }
 }
+
+/* Sample position pictures, four to a page on a wide screen and one on a phone. */
+.samples { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--space-5);
+  grid-template-columns: repeat(auto-fit, minmax(13rem, 1fr)); }
+.samples img { width: 100%; height: auto; border: 1px solid var(--rule); background: var(--sunken); }
+.samples p { margin: var(--space-2) 0 0; color: var(--ink-2); font-size: 0.9375rem; }
