@@ -6,15 +6,14 @@
 <title>Chess Best Move: analyze chess positions from screenshots</title>
 <meta name="description" content="Chess Best Move is an iPhone and iPad app that reads a chess position from a screenshot on your device and shows Stockfish 19's best move, for reviewing games, checking puzzles and studying positions.">
 <link rel="canonical" href="https://ciscoriordan.github.io/chessbestmove.app/">
-<meta name="color-scheme" content="light dark">
-<meta name="theme-color" content="#f3f0e8" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#12110e" media="(prefers-color-scheme: dark)">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#0f172b">
 <link rel="icon" type="image/svg+xml" sizes="any" href="images/favicon.svg">
 <link rel="icon" type="image/png" sizes="48x48" href="images/favicon-48.png">
 <link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32.png">
 <link rel="icon" type="image/png" sizes="16x16" href="images/favicon-16.png">
 <link rel="apple-touch-icon" href="images/apple-touch-icon-180.png">
-<link rel="preload" href="fonts/BricolageGrotesque-Variable-Latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/GFSDidot-Regular.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="site.css">
 <!-- The header menu on narrow screens. The links in the header work without it; see menu.js. -->
 <script src="menu.js"></script>
@@ -46,195 +45,102 @@
 <main id="main">
 
   <div class="wrap opening">
-    <div class="opening-text">
-      <p class="label">For iPhone and iPad</p>
-      <h1 class="display">Chess Best Move</h1>
-      <p class="lede">Import a screenshot of a chess position and see Stockfish&nbsp;19’s best move drawn over it, for reviewing games, checking puzzles and studying positions.</p>
-    </div>
+    <img class="app-icon" src="images/icon-384.png" alt="" width="116" height="116">
+    <h1 class="display">Chess Best Move</h1>
+    <p class="lede">Import a screenshot of a chess position and see Stockfish&nbsp;19’s best move drawn over it, for reviewing games, checking puzzles and studying positions.</p>
 
-    <figure class="result" aria-labelledby="result-caption">
-      <div class="board-row">
-        <div class="eval-bar" aria-hidden="true"><span class="eval-black-share"></span><span class="eval-white-share full"></span></div>
-        <div class="board">
-<!-- diagram:start -->
-<svg class="diagram" viewBox="0 0 800 800" role="img" aria-labelledby="diagram-title diagram-desc" xmlns="http://www.w3.org/2000/svg">
-<title id="diagram-title">Example position, White to move</title>
-<desc id="diagram-desc">White: king g1, queen c4, rooks d1 e1, knight g5, pawns a2 b2 c3 f2 g2 h2. Black: king h8, queen d6, rooks a8 e8, bishop f5, pawns a6 b7 c6 g7 h7. A blue arrow shows the best move: knight from g5 to f7.</desc>
-<defs>
-<path id="pc-outline-k" d="M0 32.27Q-3.77 32.27 -6.81 31.9Q-9.84 31.53 -12.05 30.96Q-16.48 29.73 -16.48 27.51L-15.33 10.87Q-24.35 1.35 -24.35 -6.27Q-24.35 -11.44 -21.69 -14.47Q-19.02 -17.51 -14.35 -17.51Q-8.94 -17.51 -5 -13.57L-5.33 -18.98Q-5.58 -22.02 -1.39 -22.67V-27.26H-4.76V-29.23H-1.39V-32.27H1.39V-29.23H4.76V-27.26H1.39V-22.67Q5.58 -22.02 5.33 -18.82L5 -13.57Q8.86 -17.51 14.35 -17.51Q19.02 -17.51 21.69 -14.47Q24.35 -11.44 24.35 -6.27Q24.35 -2.75 22.35 1.39Q20.34 5.54 15.33 10.87L16.48 27.51Q16.48 29.81 12.05 31.04Q7.54 32.27 0 32.27ZM0 -5.12Q0.98 -8.16 2.3 -10.13V-17.92Q2.3 -20.62 0 -20.62Q-2.3 -20.62 -2.3 -17.92V-10.13Q-1.23 -8.4 0 -5.12ZM-12.55 9.23Q-6.4 8 -1.72 8V5.37Q-1.72 1.76 -2.66 -1.68Q-3.61 -5.12 -5.33 -7.91Q-7.05 -10.7 -9.31 -12.38Q-11.56 -14.06 -14.19 -14.06Q-17.22 -14.06 -18.94 -11.89Q-20.66 -9.72 -20.66 -5.86Q-20.66 -2.75 -18.37 1.44Q-16.07 5.62 -12.55 9.23ZM12.55 9.23Q16.15 5.45 18.41 1.35Q20.66 -2.75 20.66 -5.86Q20.66 -9.55 19.02 -11.81Q17.38 -14.06 14.19 -14.06Q11.56 -14.06 9.27 -12.38Q6.97 -10.7 5.29 -7.91Q3.61 -5.12 2.67 -1.72Q1.72 1.68 1.72 5.04V8Q3.69 8 6.81 8.36Q9.92 8.73 12.55 9.23ZM-12.05 16.77Q-11.23 16.44 -9.31 16.11Q-7.38 15.79 -4.88 15.58Q-2.38 15.38 0 15.38Q2.3 15.38 4.71 15.58Q7.13 15.79 9.14 16.11Q11.15 16.44 12.05 16.77L11.64 12.01Q8.94 11.36 6.03 10.99Q3.12 10.62 0 10.62Q-3.2 10.62 -6.11 10.99Q-9.02 11.36 -11.64 12.01ZM-12.46 23.9Q-8.12 22.43 0 22.43Q8.04 22.43 12.46 23.9L12.22 19.39Q6.4 17.75 0 17.75Q-3.28 17.75 -6.6 18.25Q-9.92 18.74 -12.22 19.39ZM0 29.89Q12.96 29.89 12.96 27.35Q12.96 26.12 9.59 25.46Q7.87 25.13 5.49 24.97Q3.12 24.81 0 24.81Q-3.03 24.81 -5.41 24.93Q-7.79 25.05 -9.51 25.46Q-12.96 26.2 -12.96 27.35Q-12.96 29.89 0 29.89Z"/>
-<path id="pc-solid-k" d="M0 32.27Q-3.77 32.27 -6.81 31.9Q-9.84 31.53 -12.05 30.96Q-16.48 29.73 -16.48 27.51L-15.33 10.87Q-24.35 1.35 -24.35 -6.27Q-24.35 -11.44 -21.69 -14.47Q-19.02 -17.51 -14.35 -17.51Q-8.94 -17.51 -5 -13.57L-5.33 -18.98Q-5.58 -22.02 -1.39 -22.67V-27.26H-4.76V-29.23H-1.39V-32.27H1.39V-29.23H4.76V-27.26H1.39V-22.67Q5.58 -22.02 5.33 -18.98L5 -13.57Q8.94 -17.51 14.35 -17.51Q19.02 -17.51 21.69 -14.47Q24.35 -11.44 24.35 -6.27Q24.35 1.35 15.33 10.87L16.48 27.51Q16.48 29.73 12.05 30.96Q9.84 31.53 6.85 31.9Q3.85 32.27 0 32.27ZM0 -5.12Q1.23 -8.4 2.3 -10.13V-17.92Q2.3 -20.62 0 -20.62Q-2.3 -20.62 -2.3 -17.92V-10.13Q-1.23 -8.4 0 -5.12ZM0 -7.26Q-0.16 -8 -0.45 -8.98Q-0.74 -9.96 -1.07 -10.78V-16.61Q-1.07 -17.26 -0.9 -17.88Q-0.74 -18.49 0 -18.49Q0.74 -18.49 0.9 -17.88Q1.07 -17.26 1.07 -16.61V-10.78Q0.74 -9.96 0.45 -8.98Q0.16 -8 0 -7.26ZM-12.55 9.23Q-6.4 8 -1.72 8V5.37Q-1.72 1.76 -2.66 -1.68Q-3.61 -5.12 -5.33 -7.91Q-7.05 -10.7 -9.31 -12.38Q-11.56 -14.06 -14.19 -14.06Q-17.22 -14.06 -18.94 -11.89Q-20.66 -9.72 -20.66 -5.86Q-20.66 -2.75 -18.37 1.44Q-16.07 5.62 -12.55 9.23ZM12.55 9.23Q16.07 5.62 18.37 1.44Q20.66 -2.75 20.66 -5.86Q20.66 -9.72 18.98 -11.89Q17.3 -14.06 14.19 -14.06Q11.56 -14.06 9.31 -12.38Q7.05 -10.7 5.33 -7.91Q3.61 -5.12 2.67 -1.68Q1.72 1.76 1.72 5.37V8Q6.4 8 12.55 9.23ZM-12.22 6.6Q-18.12 -0.29 -18.12 -5.12Q-18.12 -8 -16.93 -9.72Q-15.74 -11.44 -13.37 -11.44Q-10.66 -11.44 -8.49 -8.94Q-6.31 -6.44 -5.04 -2.62Q-3.77 1.19 -3.77 5.29V5.7Q-5.25 5.7 -7.34 5.95Q-9.43 6.19 -12.22 6.6ZM12.22 6.6Q9.43 6.19 7.34 5.95Q5.25 5.7 3.77 5.7V5.29Q3.77 1.19 5.04 -2.62Q6.31 -6.44 8.53 -8.94Q10.74 -11.44 13.37 -11.44Q15.74 -11.44 16.93 -9.72Q18.12 -8 18.12 -5.12Q18.12 -0.29 12.22 6.6ZM-12.05 17.26Q-11.23 16.93 -9.31 16.61Q-7.38 16.28 -4.88 16.07Q-2.38 15.87 0 15.87Q2.46 15.87 4.92 16.07Q7.38 16.28 9.31 16.61Q11.23 16.93 12.05 17.26L11.89 14.97Q9.27 14.31 6.31 13.94Q3.36 13.57 0 13.57Q-3.28 13.57 -6.27 13.94Q-9.27 14.31 -11.89 14.97ZM-12.63 23.58Q-8.28 22.1 0 22.1Q8.36 22.1 12.63 23.58L12.46 21.44Q10.17 20.79 6.72 20.3Q3.28 19.8 0 19.8Q-3.28 19.8 -6.72 20.3Q-10.17 20.79 -12.46 21.44Z"/>
-<path id="pc-outline-q" d="M0 32.84Q-3.77 32.84 -6.81 32.47Q-9.84 32.1 -12.05 31.53Q-16.48 30.3 -16.48 28.09L-16.24 10.7L-23.78 -12.42Q-24.03 -12.34 -24.39 -12.3Q-24.76 -12.26 -25.26 -12.26Q-27.55 -12.26 -29.15 -13.86Q-30.75 -15.46 -30.75 -18Q-30.75 -20.29 -29.11 -21.85Q-27.47 -23.41 -25.17 -23.41Q-22.8 -23.41 -21.2 -21.81Q-19.6 -20.21 -19.6 -17.84Q-19.6 -16.52 -20.25 -15.17Q-20.91 -13.82 -22.06 -13.16L-11.97 3.16L-13.69 -18.98H-13.86Q-15.99 -18.98 -17.67 -20.62Q-19.35 -22.26 -19.35 -24.56Q-19.35 -26.86 -17.75 -28.54Q-16.15 -30.22 -13.86 -30.22Q-11.56 -30.22 -9.88 -28.62Q-8.2 -27.02 -8.2 -24.64Q-8.2 -22.84 -9.14 -21.44Q-10.09 -20.05 -11.81 -19.39L-4.43 1.43L-0.98 -21.77Q-2.87 -22.1 -4.22 -23.62Q-5.58 -25.13 -5.58 -27.27Q-5.58 -29.64 -3.94 -31.24Q-2.3 -32.84 0 -32.84Q2.3 -32.84 3.94 -31.24Q5.58 -29.64 5.58 -27.27Q5.58 -25.13 4.22 -23.62Q2.87 -22.1 0.98 -21.77L4.43 1.43L11.81 -19.39Q10.09 -20.05 9.14 -21.44Q8.2 -22.84 8.2 -24.64Q8.2 -27.02 9.88 -28.62Q11.56 -30.22 13.86 -30.22Q16.24 -30.22 17.79 -28.54Q19.35 -26.86 19.35 -24.56Q19.35 -22.26 17.67 -20.62Q15.99 -18.98 13.86 -18.98H13.69L11.97 3.16L22.06 -13.16Q20.99 -13.82 20.3 -15.17Q19.6 -16.52 19.6 -17.84Q19.6 -20.21 21.2 -21.81Q22.8 -23.41 25.17 -23.41Q27.55 -23.41 29.15 -21.85Q30.75 -20.29 30.75 -18Q30.75 -15.46 29.15 -13.86Q27.55 -12.26 25.26 -12.26Q24.76 -12.26 24.39 -12.3Q24.03 -12.34 23.78 -12.42L16.24 10.7L16.48 28.09Q16.48 30.38 12.05 31.61Q7.63 32.84 0 32.84ZM0.08 -24.23Q1.23 -24.23 2.09 -25.13Q2.95 -26.04 2.95 -27.35Q2.95 -28.58 2.09 -29.4Q1.23 -30.22 -0.08 -30.22Q-1.23 -30.22 -2.09 -29.4Q-2.95 -28.58 -2.95 -27.35Q-2.95 -26.04 -2.09 -25.13Q-1.23 -24.23 0.08 -24.23ZM13.69 -21.53Q15.09 -21.53 15.91 -22.43Q16.73 -23.33 16.73 -24.64Q16.73 -25.87 15.87 -26.69Q15.01 -27.51 13.86 -27.51Q12.3 -27.51 11.52 -26.65Q10.74 -25.79 10.74 -24.48Q10.74 -23.25 11.56 -22.39Q12.38 -21.53 13.69 -21.53ZM-13.69 -21.53Q-12.38 -21.53 -11.56 -22.39Q-10.74 -23.25 -10.74 -24.48Q-10.74 -25.79 -11.56 -26.65Q-12.38 -27.51 -13.86 -27.51Q-15.01 -27.51 -15.87 -26.69Q-16.73 -25.87 -16.73 -24.64Q-16.73 -23.33 -15.87 -22.43Q-15.01 -21.53 -13.69 -21.53ZM25.17 -14.8Q26.57 -14.8 27.39 -15.7Q28.21 -16.61 28.21 -17.92Q28.21 -19.15 27.35 -19.97Q26.49 -20.79 25.34 -20.79Q23.86 -20.79 23.04 -19.93Q22.22 -19.07 22.22 -17.75Q22.22 -16.52 23.04 -15.66Q23.86 -14.8 25.17 -14.8ZM-25.17 -14.8Q-23.86 -14.8 -23.04 -15.66Q-22.22 -16.52 -22.22 -17.75Q-22.22 -19.07 -23.04 -19.93Q-23.86 -20.79 -25.34 -20.79Q-26.49 -20.79 -27.35 -19.97Q-28.21 -19.15 -28.21 -17.92Q-28.21 -16.61 -27.35 -15.7Q-26.49 -14.8 -25.17 -14.8ZM-2.71 8.24Q-2.05 8.16 -1.35 8.16Q-0.66 8.16 0 8.16Q0.66 8.16 1.35 8.16Q2.05 8.16 2.71 8.24L0 -14.88ZM-8.77 8.82Q-7.95 8.65 -7.09 8.57Q-6.23 8.49 -5.25 8.41L-10.99 -10.54ZM8.77 8.82 10.99 -10.54 5.25 8.41Q6.23 8.49 7.09 8.57Q7.95 8.65 8.77 8.82ZM-14.1 9.96 -11.15 9.23 -19.02 -4.47ZM14.1 9.96 19.02 -4.47 11.15 9.23ZM-12.46 14.8Q-7.54 13.16 0 13.16Q7.54 13.16 12.46 14.8V12.09Q10.5 11.44 6.93 10.95Q3.36 10.45 0 10.45Q-3.28 10.45 -6.93 10.95Q-10.58 11.44 -12.46 12.09ZM-12.55 19.72Q-10.09 18.9 -6.97 18.49Q-3.85 18.08 0 18.08Q7.63 18.08 12.55 19.72V17.02Q10.5 16.36 6.85 15.87Q3.2 15.38 0 15.38Q-3.28 15.38 -6.85 15.87Q-10.41 16.36 -12.55 17.02ZM-12.63 24.48Q-8.2 23 0 23Q8.2 23 12.63 24.48V21.94Q10.58 21.28 7.05 20.79Q3.53 20.3 0 20.3Q-3.36 20.3 -6.97 20.79Q-10.58 21.28 -12.63 21.94ZM0 30.46Q12.79 30.46 12.79 27.92Q12.79 26.69 9.43 26.04Q7.71 25.71 5.37 25.54Q3.03 25.38 0 25.38Q-3.03 25.38 -5.37 25.5Q-7.71 25.62 -9.35 26.04Q-12.79 26.77 -12.79 27.92Q-12.79 30.46 0 30.46Z"/>
-<path id="pc-solid-q" d="M0 32.84Q-3.77 32.84 -6.81 32.47Q-9.84 32.1 -12.05 31.53Q-16.48 30.3 -16.48 28.09L-16.24 10.45L-23.78 -12.42Q-24.03 -12.34 -24.39 -12.3Q-24.76 -12.26 -25.26 -12.26Q-27.55 -12.26 -29.15 -13.86Q-30.75 -15.46 -30.75 -18Q-30.75 -20.29 -29.11 -21.85Q-27.47 -23.41 -25.17 -23.41Q-22.8 -23.41 -21.2 -21.81Q-19.6 -20.21 -19.6 -17.84Q-19.6 -16.52 -20.25 -15.17Q-20.91 -13.82 -22.06 -13.16L-11.32 4.96L-13.69 -18.98H-13.86Q-15.99 -18.98 -17.67 -20.62Q-19.35 -22.26 -19.35 -24.56Q-19.35 -26.86 -17.75 -28.54Q-16.15 -30.22 -13.86 -30.22Q-11.56 -30.22 -9.88 -28.62Q-8.2 -27.02 -8.2 -24.64Q-8.2 -22.84 -9.14 -21.44Q-10.09 -20.05 -11.81 -19.39L-4.1 3.98L-0.98 -21.77Q-2.87 -22.1 -4.22 -23.62Q-5.58 -25.13 -5.58 -27.27Q-5.58 -29.64 -3.94 -31.24Q-2.3 -32.84 0 -32.84Q2.3 -32.84 3.94 -31.24Q5.58 -29.64 5.58 -27.27Q5.58 -25.13 4.22 -23.62Q2.87 -22.1 0.98 -21.77L4.1 3.98L11.81 -19.39Q10.09 -20.05 9.14 -21.44Q8.2 -22.84 8.2 -24.64Q8.2 -27.02 9.88 -28.62Q11.56 -30.22 13.86 -30.22Q16.24 -30.22 17.79 -28.54Q19.35 -26.86 19.35 -24.56Q19.35 -22.26 17.67 -20.62Q15.99 -18.98 13.86 -18.98H13.69L11.32 4.96L22.06 -13.16Q20.99 -13.82 20.3 -15.17Q19.6 -16.52 19.6 -17.84Q19.6 -20.21 21.2 -21.81Q22.8 -23.41 25.17 -23.41Q27.55 -23.41 29.15 -21.85Q30.75 -20.29 30.75 -18Q30.75 -15.46 29.15 -13.86Q27.55 -12.26 25.26 -12.26Q24.76 -12.26 24.39 -12.3Q24.03 -12.34 23.78 -12.42L16.24 10.45L16.48 28.09Q16.48 30.38 12.05 31.61Q7.63 32.84 0 32.84ZM-1.48 -25.79Q-0.57 -25.79 0 -26.4Q0.57 -27.02 0.57 -27.84Q0.57 -28.74 0 -29.32Q-0.57 -29.89 -1.48 -29.89Q-2.3 -29.89 -2.91 -29.32Q-3.53 -28.74 -3.53 -27.84Q-3.53 -27.02 -2.91 -26.4Q-2.3 -25.79 -1.48 -25.79ZM12.3 -23.17Q13.2 -23.17 13.78 -23.78Q14.35 -24.39 14.35 -25.21Q14.35 -26.12 13.78 -26.69Q13.2 -27.27 12.3 -27.27Q11.48 -27.27 10.87 -26.69Q10.25 -26.12 10.25 -25.21Q10.25 -24.39 10.87 -23.78Q11.48 -23.17 12.3 -23.17ZM-15.17 -23.17Q-14.27 -23.17 -13.69 -23.78Q-13.12 -24.39 -13.12 -25.21Q-13.12 -26.12 -13.69 -26.69Q-14.27 -27.27 -15.17 -27.27Q-15.99 -27.27 -16.6 -26.69Q-17.22 -26.12 -17.22 -25.21Q-17.22 -24.39 -16.6 -23.78Q-15.99 -23.17 -15.17 -23.17ZM23.7 -16.52Q24.6 -16.52 25.17 -17.14Q25.75 -17.75 25.75 -18.57Q25.75 -19.47 25.17 -20.05Q24.6 -20.62 23.7 -20.62Q22.88 -20.62 22.26 -20.05Q21.65 -19.47 21.65 -18.57Q21.65 -17.75 22.26 -17.14Q22.88 -16.52 23.7 -16.52ZM-26.65 -16.52Q-25.75 -16.52 -25.17 -17.14Q-24.6 -17.75 -24.6 -18.57Q-24.6 -19.47 -25.17 -20.05Q-25.75 -20.62 -26.65 -20.62Q-27.47 -20.62 -28.09 -20.05Q-28.7 -19.47 -28.7 -18.57Q-28.7 -17.75 -28.09 -17.14Q-27.47 -16.52 -26.65 -16.52ZM-13.61 15.79Q-8.45 14.14 0 14.14Q3.61 14.14 7.38 14.51Q11.15 14.88 13.69 15.79V14.31Q12.71 13.9 10.29 13.53Q7.87 13.16 5.04 12.92Q2.21 12.67 0 12.67Q-2.3 12.67 -5.12 12.92Q-7.95 13.16 -10.29 13.53Q-12.63 13.9 -13.61 14.31ZM-13.69 20.7Q-8.53 19.06 0 19.06Q3.44 19.06 7.3 19.47Q11.15 19.88 13.78 20.7V19.23Q12.87 18.82 10.46 18.45Q8.04 18.08 5.17 17.84Q2.3 17.59 0 17.59Q-2.21 17.59 -5.04 17.84Q-7.87 18.08 -10.29 18.45Q-12.71 18.82 -13.69 19.23ZM-13.78 25.46Q-11.56 24.72 -7.79 24.35Q-4.02 23.98 0 23.98Q3.94 23.98 7.83 24.35Q11.73 24.72 13.86 25.46V24.15Q12.87 23.74 10.5 23.37Q8.12 23 5.25 22.76Q2.38 22.51 0 22.51Q-2.3 22.51 -5.12 22.76Q-7.95 23 -10.37 23.37Q-12.79 23.74 -13.78 24.15Z"/>
-<path id="pc-outline-r" d="M-26.61 29.48V22.02H-21.69V16.44H-18.25L-15.13 10.87V-14.06L-18.25 -19.64H-21.69V-29.48H-11.52V-27.1H-6.6V-29.15H6.6V-27.1H11.52V-29.48H21.69V-19.64H18.16L15.13 -14.06V10.87L18.16 16.44H21.69V22.02H26.61V29.48ZM-18.16 -21.93H18.16V-26.77H13.65V-24.39H4.47V-26.44H-4.47V-24.39H-13.65V-26.77H-18.16ZM-12.75 -16.36H12.91L14.47 -19.23H-14.47ZM-11.6 10.46H11.6V-13.65H-11.6ZM-14.47 16.03H14.47L12.83 13.16H-12.92ZM-18.16 21.61H18.16V18.74H-18.16ZM-23.08 27.18H23.08V24.31H-23.08Z"/>
-<path id="pc-solid-r" d="M-26.61 29.48V22.02H-21.69V16.44H-18.25L-15.13 10.87V-14.06L-18.25 -19.64H-21.69V-29.48H-11.52V-27.1H-6.6V-29.15H6.6V-27.1H11.52V-29.48H21.69V-19.64H18.16L15.13 -14.06V10.87L18.16 16.44H21.69V22.02H26.61V29.48ZM-19.23 -21.53H19.23V-23.25H-19.23ZM-14.31 -16.77H14.31L15.29 -18.49H-15.29ZM-15.54 15.62H15.54L14.55 13.9H-14.56ZM-19.23 21.2H19.23V19.48H-19.23ZM-24.15 26.77H24.15V25.05H-24.15Z"/>
-<path id="pc-outline-b" d="M-28.45 32.39V24.44Q-27.14 23.29 -24.76 22.51Q-22.39 21.73 -19.52 21.73H-7.71Q-5.82 21.73 -4.84 21.44Q-3.85 21.16 -3.85 19.84Q-13.28 19.27 -13.28 15.83Q-13.28 15.33 -13.04 14.84L-10.17 7.46Q-13.04 5.66 -14.72 2.25Q-16.4 -1.15 -16.4 -5Q-16.4 -10.33 -12.63 -15.21Q-8.86 -20.09 -2.3 -23.78Q-4.59 -25.09 -4.59 -27.8Q-4.59 -29.68 -3.24 -31.04Q-1.89 -32.39 0 -32.39Q1.89 -32.39 3.24 -31.04Q4.59 -29.68 4.59 -27.8Q4.59 -25.09 2.3 -23.78Q8.86 -20.09 12.63 -15.21Q16.4 -10.33 16.4 -5Q16.4 -1.15 14.72 2.25Q13.04 5.66 10.17 7.46L13.04 14.84Q13.28 15.33 13.28 15.83Q13.28 19.27 3.85 19.84Q3.85 21.16 4.84 21.44Q5.82 21.73 7.71 21.73H19.52Q22.39 21.73 24.76 22.51Q27.14 23.29 28.45 24.44V32.39H26.4Q25.83 28.86 20.17 28.86H4.84Q1.23 28.86 0 26.65Q-1.23 28.86 -4.84 28.86H-20.17Q-25.83 28.86 -26.4 32.39ZM0 -25.42Q0.98 -25.42 1.68 -26.12Q2.38 -26.81 2.38 -27.8Q2.38 -28.7 1.68 -29.4Q0.98 -30.09 0 -30.09Q-0.98 -30.09 -1.68 -29.4Q-2.38 -28.7 -2.38 -27.8Q-2.38 -26.81 -1.68 -26.12Q-0.98 -25.42 0 -25.42ZM0 6.72Q5.82 6.72 9.27 3.57Q12.71 0.41 12.71 -5.08Q12.71 -10.17 9.14 -14.84Q5.58 -19.52 0 -22.3Q-5.49 -19.52 -9.1 -14.84Q-12.71 -10.17 -12.71 -5.08Q-12.71 0.41 -9.22 3.57Q-5.74 6.72 0 6.72ZM-1.39 4.43V-10.17H-7.95V-12.79H-1.39V-19.35H1.39V-12.79H7.95V-10.17H1.39V4.43ZM-9.02 12.55Q-7.13 11.97 -4.92 11.68Q-2.71 11.4 0 11.4Q2.71 11.4 4.96 11.68Q7.22 11.97 9.02 12.55L7.38 8.53Q5.9 8.86 4.22 9.02Q2.54 9.18 0 9.18Q-2.54 9.18 -4.22 9.02Q-5.9 8.86 -7.38 8.53ZM0 17.88Q2.13 17.88 3.94 17.75Q5.74 17.63 7.05 17.3Q9.92 16.65 9.92 15.83Q9.92 14.92 7.13 14.35Q5.82 14.02 4.02 13.9Q2.21 13.78 0 13.78Q-2.21 13.78 -3.98 13.9Q-5.74 14.02 -7.13 14.35Q-9.92 14.92 -9.92 15.83Q-9.92 16.65 -7.05 17.3Q-5.66 17.63 -3.89 17.75Q-2.13 17.88 0 17.88ZM-26.32 28.7Q-25.42 27.55 -23.58 27.02Q-21.73 26.49 -19.19 26.49H-4.84Q-1.89 26.49 -1.31 24.85Q-0.74 23.21 -0.74 19.93H-2.13Q-2.13 24.11 -6.81 24.11H-19.27Q-24.68 24.11 -26.16 26.08ZM26.32 28.7 26.16 26.08Q24.68 24.11 19.27 24.11H6.81Q2.13 24.11 2.13 19.93H0.74Q0.74 23.21 1.31 24.85Q1.89 26.49 4.84 26.49H19.19Q21.73 26.49 23.62 27.02Q25.5 27.55 26.32 28.7Z"/>
-<path id="pc-solid-b" d="M-28.45 32.39V24.44Q-27.14 23.29 -24.76 22.51Q-22.39 21.73 -19.52 21.73H-7.71Q-5.82 21.73 -4.84 21.44Q-3.85 21.16 -3.85 19.84Q-13.28 19.27 -13.28 15.83Q-13.28 15.33 -13.04 14.84L-10.17 7.46Q-13.04 5.66 -14.72 2.25Q-16.4 -1.15 -16.4 -5Q-16.4 -10.33 -12.63 -15.21Q-8.86 -20.09 -2.3 -23.78Q-4.59 -25.09 -4.59 -27.8Q-4.59 -29.68 -3.24 -31.04Q-1.89 -32.39 0 -32.39Q1.89 -32.39 3.24 -31.04Q4.59 -29.68 4.59 -27.8Q4.59 -25.09 2.3 -23.78Q8.86 -20.09 12.63 -15.21Q16.4 -10.33 16.4 -5Q16.4 -1.15 14.72 2.25Q13.04 5.66 10.17 7.46L13.04 14.84Q13.28 15.33 13.28 15.83Q13.28 19.27 3.85 19.84Q3.85 21.16 4.84 21.44Q5.82 21.73 7.71 21.73H19.52Q22.39 21.73 24.76 22.51Q27.14 23.29 28.45 24.44V32.39H26.4Q25.83 28.86 20.17 28.86H4.84Q1.23 28.86 0 26.65Q-1.23 28.86 -4.84 28.86H-20.17Q-25.83 28.86 -26.4 32.39ZM-1.39 4.43H1.39V-10.17H7.95V-12.79H1.39V-19.35H-1.39V-12.79H-7.95V-10.17H-1.39ZM-7.95 12.55Q-5.58 11.73 0 11.73Q5.58 11.73 7.95 12.55L6.72 9.51Q4.92 9.84 3.32 10Q1.72 10.17 0 10.17Q-1.72 10.17 -3.32 10Q-4.92 9.84 -6.72 9.51ZM0 17.22Q2.3 17.22 3.89 17.1Q5.49 16.97 6.56 16.81Q8.69 16.4 8.69 15.83Q8.69 15.25 6.4 14.76Q5.25 14.51 3.65 14.43Q2.05 14.35 0 14.35Q-2.05 14.35 -3.65 14.43Q-5.25 14.51 -6.4 14.76Q-8.69 15.25 -8.69 15.83Q-8.69 16.4 -6.56 16.81Q-5.49 16.97 -3.89 17.1Q-2.3 17.22 0 17.22Z"/>
-<path id="pc-outline-n" d="M-13.45 31.45Q-13.45 27.43 -12.46 24.07Q-11.48 20.71 -10.25 18.98Q-9.59 18.08 -8.24 16.56Q-6.89 15.05 -4.67 12.83Q-2.05 10.21 -0.94 8.53Q0.16 6.85 0.16 5.12Q0.16 4.31 0 3.65H-0.33Q-0.41 4.31 -1.52 5.54Q-2.62 6.77 -4.26 7.26Q-5.08 7.5 -6.44 7.71Q-7.79 7.91 -9.68 8.08Q-10.66 8.73 -11.77 9.88Q-12.87 11.03 -14.1 12.67Q-16.56 15.87 -18.53 15.87Q-20.66 15.87 -22.02 15.38Q-23.37 14.88 -24.19 13.57L-27.88 7.75Q-27.31 6.68 -26.69 5.04Q-26.08 3.4 -25.34 1.35Q-24.6 -0.78 -23.82 -2.3Q-23.04 -3.81 -22.39 -4.63Q-20.99 -6.44 -20.01 -9.96Q-19.35 -12.34 -18.74 -13.86Q-18.12 -15.38 -16.97 -16.52Q-15.83 -17.67 -13.53 -18.9Q-12.79 -21.28 -12.79 -23.9Q-12.79 -25.21 -12.96 -26.49Q-13.12 -27.76 -13.45 -29.07H-11.48Q-7.13 -27.43 -6.23 -23.33H-5.74Q-5.41 -24.07 -5.25 -25.79Q-5.08 -27.51 -5.08 -28.66Q-5.08 -29.4 -5.12 -30.13Q-5.17 -30.87 -5.25 -31.45H-2.38Q0.08 -30.13 1.56 -27.43Q3.03 -24.72 3.03 -21.61Q8.12 -20.21 12.67 -16.44Q17.22 -12.67 20.62 -6.85Q24.03 -1.02 25.58 6.52Q26.73 12.18 27.31 18.2Q27.88 24.23 27.88 30.71V31.45ZM-8.77 27.02H22.8V24.81Q22.8 13.98 20.87 6.07Q18.94 -1.84 15.66 -7.13Q12.38 -12.42 8.16 -15.54Q3.94 -18.66 -0.74 -19.97Q-0.49 -21.61 -0.49 -22.84Q-0.49 -26.2 -2.95 -28.66Q-2.87 -28.25 -2.87 -27.84Q-2.87 -27.43 -2.87 -27.02Q-2.87 -24.97 -3.4 -22.92Q-3.94 -20.87 -4.67 -19.97H-8.45V-20.79Q-8.45 -22.76 -8.9 -23.82Q-9.35 -24.89 -10.66 -25.95Q-10.33 -24.72 -10.33 -22.84Q-10.33 -20.46 -10.82 -18.57Q-11.32 -16.69 -11.89 -16.28Q-12.14 -16.11 -12.67 -15.7Q-13.2 -15.29 -13.94 -14.64Q-15.17 -13.57 -15.87 -11.93Q-16.56 -10.29 -17.63 -7.01Q-18.2 -5.21 -19.35 -3.89Q-19.84 -3.32 -20.54 -1.97Q-21.24 -0.62 -21.98 1.44Q-22.71 3.49 -23.33 4.96Q-23.94 6.44 -24.35 7.18L-23.62 8.57Q-22.55 10.54 -21.98 11.36Q-21.4 12.18 -20.66 12.38Q-19.93 12.59 -18.53 12.59Q-17.71 12.59 -16.89 12.14Q-16.07 11.69 -15.01 10.05Q-14.27 8.98 -12.91 7.59Q-11.56 6.19 -10.74 5.45Q-10.5 5.45 -9.22 5.21Q-7.95 4.96 -6.48 4.59Q-5 4.22 -4.26 3.98Q-3.12 3.57 -2.38 2.62Q-1.64 1.68 -1.56 1.11H2.3L3.53 5.54Q3.44 7.09 2.99 8.45Q2.54 9.8 1.64 10.78L-1.72 14.47Q-5.33 18.41 -7.05 20.99Q-8.77 23.58 -8.77 26.69ZM15.25 25.95Q15.58 23.66 15.7 20.95Q15.83 18.25 15.83 15.21Q15.83 6.77 14.68 1.52Q13.53 -3.73 11.28 -7.18Q9.02 -10.62 5.58 -13.49L6.31 -13.98Q10.17 -11.6 13.86 -6.36Q17.55 -1.11 19.11 7.59Q19.93 11.93 20.3 16.52Q20.66 21.12 20.66 25.95ZM-11.64 -9.06Q-13.53 -9.06 -14.19 -9.55L-14.27 -9.88V-10.45Q-14.27 -11.36 -13.41 -11.85Q-12.55 -12.34 -11.23 -12.34Q-10.74 -12.34 -10.21 -12.26Q-9.68 -12.18 -9.18 -12.01L-6.89 -11.36V-10.62L-7.54 -10.7Q-8.61 -10.7 -9.59 -9.88Q-10.58 -9.06 -11.64 -9.06ZM-19.84 8.57Q-20.34 8.49 -21.03 7.95Q-21.73 7.42 -22.06 6.77Q-21.16 3.08 -16.48 2.83L-16.15 3.24Q-17.79 4.39 -18.7 5.9Q-19.6 7.42 -19.84 8.57Z"/>
-<path id="pc-solid-n" d="M-13.45 31.45Q-13.45 27.43 -12.46 24.07Q-11.48 20.71 -10.25 18.98Q-9.59 18.08 -8.24 16.56Q-6.89 15.05 -4.67 12.83Q-2.05 10.21 -0.94 8.53Q0.16 6.85 0.16 5.12Q0.16 4.31 0 3.65H-0.33Q-0.41 4.31 -1.52 5.54Q-2.62 6.77 -4.26 7.26Q-5.08 7.5 -6.44 7.71Q-7.79 7.91 -9.68 8.08Q-10.66 8.73 -11.77 9.88Q-12.87 11.03 -14.1 12.67Q-16.56 15.87 -18.53 15.87Q-20.66 15.87 -22.02 15.38Q-23.37 14.88 -24.19 13.57L-27.88 7.75Q-27.31 6.68 -26.69 5.04Q-26.08 3.4 -25.34 1.35Q-24.6 -0.78 -23.82 -2.3Q-23.04 -3.81 -22.39 -4.63Q-20.99 -6.44 -20.01 -9.96Q-19.35 -12.34 -18.74 -13.86Q-18.12 -15.38 -16.97 -16.52Q-15.83 -17.67 -13.53 -18.9Q-12.79 -21.28 -12.79 -23.9Q-12.79 -25.21 -12.96 -26.49Q-13.12 -27.76 -13.45 -29.07H-11.48Q-7.13 -27.43 -6.23 -23.33H-5.74Q-5.41 -24.07 -5.25 -25.79Q-5.08 -27.51 -5.08 -28.66Q-5.08 -29.4 -5.12 -30.13Q-5.17 -30.87 -5.25 -31.45H-2.38Q0.08 -30.13 1.56 -27.43Q3.03 -24.72 3.03 -21.61Q8.12 -20.21 12.67 -16.44Q17.22 -12.67 20.62 -6.85Q24.03 -1.02 25.58 6.52Q26.73 12.18 27.31 18.2Q27.88 24.23 27.88 30.71V31.45ZM16.89 25.95H22.3Q22.3 19.56 21.61 13.49Q20.91 7.42 19.43 2.34Q17.96 -2.75 15.5 -6.19Q13.69 -8.81 11.81 -10.78Q9.92 -12.75 7.95 -13.98L7.22 -13.49Q10.66 -10.62 12.92 -7.13Q15.17 -3.65 16.32 1.6Q17.47 6.85 17.47 15.21Q17.47 18.25 17.34 20.95Q17.22 23.66 16.89 25.95ZM-11.64 -9.06Q-10.58 -9.06 -9.59 -9.88Q-8.61 -10.7 -7.54 -10.7L-6.89 -10.62V-11.36L-9.18 -12.01Q-9.68 -12.18 -10.21 -12.26Q-10.74 -12.34 -11.23 -12.34Q-12.55 -12.34 -13.41 -11.85Q-14.27 -11.36 -14.27 -10.45V-9.88L-14.19 -9.55Q-13.53 -9.06 -11.64 -9.06ZM-19.84 8.57Q-19.6 7.42 -18.7 5.9Q-17.79 4.39 -16.15 3.24L-16.48 2.83Q-18.78 2.91 -20.21 4.02Q-21.65 5.12 -22.06 6.77Q-21.73 7.42 -21.03 7.95Q-20.34 8.49 -19.84 8.57Z"/>
-<path id="pc-outline-p" d="M-25.75 30.96V27.92Q-25.75 21.53 -23.74 16.15Q-21.73 10.78 -18.04 6.93Q-14.35 3.07 -9.35 1.44Q-14.92 -2.17 -14.92 -7.83Q-14.92 -12.18 -12.22 -15.38Q-9.51 -18.57 -4.51 -20.13Q-6.23 -20.79 -7.26 -22.18Q-8.28 -23.57 -8.28 -25.46Q-8.28 -28 -6.03 -29.48Q-3.77 -30.96 0 -30.96Q3.77 -30.96 6.03 -29.48Q8.28 -28 8.28 -25.46Q8.28 -23.57 7.22 -22.14Q6.15 -20.71 4.51 -20.13Q9.43 -18.57 12.18 -15.38Q14.92 -12.18 14.92 -7.83Q14.92 -2.17 9.35 1.44Q14.43 3.07 18.12 6.93Q21.81 10.78 23.78 16.15Q25.75 21.53 25.75 27.92V30.96ZM-20.83 26.45H20.83Q20.83 21.12 18.78 16.48Q16.73 11.85 13 8.36Q9.27 4.88 4.1 3.24V0.12Q10.58 -2.83 10.58 -8Q10.58 -15.54 1.23 -18.74V-21.28Q4.76 -22.75 4.76 -25.46Q4.76 -26.77 3.48 -27.72Q2.21 -28.66 0 -28.66Q-2.21 -28.66 -3.48 -27.72Q-4.76 -26.77 -4.76 -25.46Q-4.76 -22.75 -1.23 -21.28V-18.74Q-10.58 -15.54 -10.58 -8Q-10.58 -2.83 -4.1 0.12V3.24Q-9.18 4.88 -12.96 8.36Q-16.73 11.85 -18.78 16.48Q-20.83 21.12 -20.83 26.45Z"/>
-<path id="pc-solid-p" d="M-25.75 30.96V27.92Q-25.75 21.53 -23.74 16.15Q-21.73 10.78 -18.04 6.93Q-14.35 3.07 -9.35 1.44Q-14.92 -2.17 -14.92 -7.83Q-14.92 -12.18 -12.22 -15.38Q-9.51 -18.57 -4.51 -20.13Q-6.23 -20.79 -7.26 -22.18Q-8.28 -23.57 -8.28 -25.46Q-8.28 -28 -6.03 -29.48Q-3.77 -30.96 0 -30.96Q3.77 -30.96 6.03 -29.48Q8.28 -28 8.28 -25.46Q8.28 -23.57 7.22 -22.14Q6.15 -20.71 4.51 -20.13Q9.43 -18.57 12.18 -15.38Q14.92 -12.18 14.92 -7.83Q14.92 -2.17 9.35 1.44Q14.43 3.07 18.12 6.93Q21.81 10.78 23.78 16.15Q25.75 21.53 25.75 27.92V30.96ZM-4.51 -21.85Q-5.58 -22.67 -5.58 -25.13Q-5.58 -27.68 -3.2 -29.15Q-4.1 -29.15 -5.33 -27.96Q-6.56 -26.77 -6.56 -25.05Q-6.56 -23.9 -5.9 -22.96Q-5.25 -22.02 -4.51 -21.85ZM-7.71 -1.52Q-8.77 -3.07 -9.31 -4.55Q-9.84 -6.03 -9.84 -8.32Q-9.84 -13.98 -5 -17.01Q-6.4 -16.93 -8.04 -15.74Q-9.68 -14.56 -10.78 -12.59Q-11.89 -10.62 -11.89 -8.24Q-11.89 -5.94 -10.58 -4.02Q-9.27 -2.09 -7.71 -1.52ZM-21.48 25.87H-18.7V24.72Q-18.45 17.75 -16.36 13.45Q-14.27 9.14 -10.66 6.52Q-15.66 8.16 -18.57 12.92Q-21.48 17.67 -21.48 23.9Z"/>
-</defs>
-<g class="squares">
-<rect class="sq-light" x="0" y="0" width="100" height="100"/>
-<rect class="sq-dark" x="100" y="0" width="100" height="100"/>
-<rect class="sq-light" x="200" y="0" width="100" height="100"/>
-<rect class="sq-dark" x="300" y="0" width="100" height="100"/>
-<rect class="sq-light" x="400" y="0" width="100" height="100"/>
-<rect class="sq-dark" x="500" y="0" width="100" height="100"/>
-<rect class="sq-light" x="600" y="0" width="100" height="100"/>
-<rect class="sq-dark" x="700" y="0" width="100" height="100"/>
-<rect class="sq-dark" x="0" y="100" width="100" height="100"/>
-<rect class="sq-light" x="100" y="100" width="100" height="100"/>
-<rect class="sq-dark" x="200" y="100" width="100" height="100"/>
-<rect class="sq-light" x="300" y="100" width="100" height="100"/>
-<rect class="sq-dark" x="400" y="100" width="100" height="100"/>
-<rect class="sq-light" x="500" y="100" width="100" height="100"/>
-<rect class="sq-dark" x="600" y="100" width="100" height="100"/>
-<rect class="sq-light" x="700" y="100" width="100" height="100"/>
-<rect class="sq-light" x="0" y="200" width="100" height="100"/>
-<rect class="sq-dark" x="100" y="200" width="100" height="100"/>
-<rect class="sq-light" x="200" y="200" width="100" height="100"/>
-<rect class="sq-dark" x="300" y="200" width="100" height="100"/>
-<rect class="sq-light" x="400" y="200" width="100" height="100"/>
-<rect class="sq-dark" x="500" y="200" width="100" height="100"/>
-<rect class="sq-light" x="600" y="200" width="100" height="100"/>
-<rect class="sq-dark" x="700" y="200" width="100" height="100"/>
-<rect class="sq-dark" x="0" y="300" width="100" height="100"/>
-<rect class="sq-light" x="100" y="300" width="100" height="100"/>
-<rect class="sq-dark" x="200" y="300" width="100" height="100"/>
-<rect class="sq-light" x="300" y="300" width="100" height="100"/>
-<rect class="sq-dark" x="400" y="300" width="100" height="100"/>
-<rect class="sq-light" x="500" y="300" width="100" height="100"/>
-<rect class="sq-dark" x="600" y="300" width="100" height="100"/>
-<rect class="sq-light" x="700" y="300" width="100" height="100"/>
-<rect class="sq-light" x="0" y="400" width="100" height="100"/>
-<rect class="sq-dark" x="100" y="400" width="100" height="100"/>
-<rect class="sq-light" x="200" y="400" width="100" height="100"/>
-<rect class="sq-dark" x="300" y="400" width="100" height="100"/>
-<rect class="sq-light" x="400" y="400" width="100" height="100"/>
-<rect class="sq-dark" x="500" y="400" width="100" height="100"/>
-<rect class="sq-light" x="600" y="400" width="100" height="100"/>
-<rect class="sq-dark" x="700" y="400" width="100" height="100"/>
-<rect class="sq-dark" x="0" y="500" width="100" height="100"/>
-<rect class="sq-light" x="100" y="500" width="100" height="100"/>
-<rect class="sq-dark" x="200" y="500" width="100" height="100"/>
-<rect class="sq-light" x="300" y="500" width="100" height="100"/>
-<rect class="sq-dark" x="400" y="500" width="100" height="100"/>
-<rect class="sq-light" x="500" y="500" width="100" height="100"/>
-<rect class="sq-dark" x="600" y="500" width="100" height="100"/>
-<rect class="sq-light" x="700" y="500" width="100" height="100"/>
-<rect class="sq-light" x="0" y="600" width="100" height="100"/>
-<rect class="sq-dark" x="100" y="600" width="100" height="100"/>
-<rect class="sq-light" x="200" y="600" width="100" height="100"/>
-<rect class="sq-dark" x="300" y="600" width="100" height="100"/>
-<rect class="sq-light" x="400" y="600" width="100" height="100"/>
-<rect class="sq-dark" x="500" y="600" width="100" height="100"/>
-<rect class="sq-light" x="600" y="600" width="100" height="100"/>
-<rect class="sq-dark" x="700" y="600" width="100" height="100"/>
-<rect class="sq-dark" x="0" y="700" width="100" height="100"/>
-<rect class="sq-light" x="100" y="700" width="100" height="100"/>
-<rect class="sq-dark" x="200" y="700" width="100" height="100"/>
-<rect class="sq-light" x="300" y="700" width="100" height="100"/>
-<rect class="sq-dark" x="400" y="700" width="100" height="100"/>
-<rect class="sq-light" x="500" y="700" width="100" height="100"/>
-<rect class="sq-dark" x="600" y="700" width="100" height="100"/>
-<rect class="sq-light" x="700" y="700" width="100" height="100"/>
-</g>
-<g class="coords" aria-hidden="true">
-<text x="6" y="25">8</text>
-<text x="6" y="125">7</text>
-<text x="6" y="225">6</text>
-<text x="6" y="325">5</text>
-<text x="6" y="425">4</text>
-<text x="6" y="525">3</text>
-<text x="6" y="625">2</text>
-<text x="6" y="725">1</text>
-<text x="94" y="792" text-anchor="end">a</text>
-<text x="194" y="792" text-anchor="end">b</text>
-<text x="294" y="792" text-anchor="end">c</text>
-<text x="394" y="792" text-anchor="end">d</text>
-<text x="494" y="792" text-anchor="end">e</text>
-<text x="594" y="792" text-anchor="end">f</text>
-<text x="694" y="792" text-anchor="end">g</text>
-<text x="794" y="792" text-anchor="end">h</text>
-</g>
-<g class="pieces">
-<use href="#pc-solid-r" x="50" y="50" class="piece-ink"/>
-<use href="#pc-solid-r" x="450" y="50" class="piece-ink"/>
-<use href="#pc-solid-k" x="750" y="50" class="piece-ink"/>
-<use href="#pc-solid-p" x="150" y="150" class="piece-ink"/>
-<use href="#pc-solid-p" x="650" y="150" class="piece-ink"/>
-<use href="#pc-solid-p" x="750" y="150" class="piece-ink"/>
-<use href="#pc-solid-p" x="50" y="250" class="piece-ink"/>
-<use href="#pc-solid-p" x="250" y="250" class="piece-ink"/>
-<use href="#pc-solid-q" x="350" y="250" class="piece-ink"/>
-<use href="#pc-solid-b" x="550" y="350" class="piece-ink"/>
-<use href="#pc-solid-n" x="650" y="350" class="piece-paper"/>
-<use href="#pc-outline-n" x="650" y="350" class="piece-ink"/>
-<use href="#pc-solid-q" x="250" y="450" class="piece-paper"/>
-<use href="#pc-outline-q" x="250" y="450" class="piece-ink"/>
-<use href="#pc-solid-p" x="250" y="550" class="piece-paper"/>
-<use href="#pc-outline-p" x="250" y="550" class="piece-ink"/>
-<use href="#pc-solid-p" x="50" y="650" class="piece-paper"/>
-<use href="#pc-outline-p" x="50" y="650" class="piece-ink"/>
-<use href="#pc-solid-p" x="150" y="650" class="piece-paper"/>
-<use href="#pc-outline-p" x="150" y="650" class="piece-ink"/>
-<use href="#pc-solid-p" x="550" y="650" class="piece-paper"/>
-<use href="#pc-outline-p" x="550" y="650" class="piece-ink"/>
-<use href="#pc-solid-p" x="650" y="650" class="piece-paper"/>
-<use href="#pc-outline-p" x="650" y="650" class="piece-ink"/>
-<use href="#pc-solid-p" x="750" y="650" class="piece-paper"/>
-<use href="#pc-outline-p" x="750" y="650" class="piece-ink"/>
-<use href="#pc-solid-r" x="350" y="750" class="piece-paper"/>
-<use href="#pc-outline-r" x="350" y="750" class="piece-ink"/>
-<use href="#pc-solid-r" x="450" y="750" class="piece-paper"/>
-<use href="#pc-outline-r" x="450" y="750" class="piece-ink"/>
-<use href="#pc-solid-k" x="650" y="750" class="piece-paper"/>
-<use href="#pc-outline-k" x="650" y="750" class="piece-ink"/>
-</g>
-<g class="arrow"><g class="arrow-edge"><polyline points="650,327 650,150 604,150" fill="none" stroke-width="34" stroke-linejoin="round" stroke-linecap="butt"/><polygon points="604,122 560,150 604,178" stroke-width="14" stroke-linejoin="round"/></g><g class="arrow-halo"><polyline points="650,325 650,150 604,150" fill="none" stroke-width="30" stroke-linejoin="round" stroke-linecap="butt"/><polygon points="604,122 560,150 604,178" stroke-width="10" stroke-linejoin="round"/></g><g class="arrow-fill"><polyline points="650,320 650,150 604,150" fill="none" stroke-width="20" stroke-linejoin="round" stroke-linecap="butt"/><polygon points="604,122 560,150 604,178"/></g></g>
-</svg>
-<!-- diagram:end -->
-        </div>
-      </div>
+    <dl class="facts">
+      <div><dt>App Store</dt><dd>Coming soon</dd></div>
+      <div><dt>Requires</dt><dd>iOS 26 or iPadOS 26, or later</dd></div>
+      <div><dt>Runs</dt><dd>On your device, offline</dd></div>
+      <div><dt>Account</dt><dd>None</dd></div>
+    </dl>
 
-      <div class="readout">
-        <div class="readout-head">
-          <p class="label"><span class="legend" aria-hidden="true"></span>Best move</p>
-          <p class="eval"><span aria-hidden="true">M4</span><span class="visually-hidden">White mates in 4</span></p>
-        </div>
-        <p class="move" aria-hidden="true">Nf7+</p>
-        <p class="spoken">Knight to f7, check</p>
-        <div class="readout-row">
-          <p class="label">Line</p>
-          <p class="line"><span aria-hidden="true"><span class="first">1.&nbsp;Nf7+</span> Kg8 2.&nbsp;Nh6+ Kh8 3.&nbsp;Qg8+ Rxg8 4.&nbsp;Nf7#</span><span class="visually-hidden">Knight to f7, check; king to g8; knight to h6, check; king to h8; queen to g8, check; rook takes g8; knight to f7, checkmate.</span></p>
-        </div>
-        <div class="readout-row">
-          <p class="label">Think</p>
-          <ul class="think" aria-label="Think time">
-            <li>1&nbsp;s</li>
-            <li class="on">3&nbsp;s<span class="visually-hidden"> (selected)</span></li>
-            <li>5&nbsp;s</li>
-            <li>10&nbsp;s</li>
-            <li>30&nbsp;s</li>
-          </ul>
-        </div>
-      </div>
-
-      <figcaption id="result-caption">An example position drawn for this page, White to move. In the app, the arrow is drawn over your own screenshot.</figcaption>
-    </figure>
-
-    <div class="opening-facts">
-      <dl class="facts">
-        <div><dt>App Store</dt><dd>Coming soon</dd></div>
-        <div><dt>Requires</dt><dd>iOS 26 or iPadOS 26, or later</dd></div>
-        <div><dt>Runs</dt><dd>On your device, offline</dd></div>
-        <div><dt>Account</dt><dd>None</dd></div>
-      </dl>
-
-      <p class="fair-play"><strong>Fair play</strong>Most chess sites do not allow engine help in games you are playing.</p>
-    </div>
+    <p class="fair-play"><strong>Fair play</strong>Most chess sites do not allow engine help in games you are playing.</p>
   </div>
+
+  <!-- The pictures are the page. Each one carries its own caption, drawn into the picture by
+       the capture step, so the alt text has to say what the caption says as well as what the
+       screen shows. The link opens the full size picture and needs no script. -->
+  <section class="shots-section" aria-label="What the app looks like">
+    <div class="wrap">
+      <div class="shots">
+        <figure>
+          <a class="shot" href="images/screens/home.webp">
+            <img src="images/screens/home-thumb.webp" width="560" height="1217" loading="lazy" decoding="async"
+                 alt="Bring a position in with one tap: the newest screenshot, the Photos picker, paste or a drop. The home screen of the app, headed Best Move, with a counter reading 2 free. Below it a list of ways to bring a picture in: Use latest screenshot, showing a thumbnail of a board taken 5 minutes ago, then Choose from Photos, then Paste.">
+          </a>
+        </figure>
+
+        <figure>
+          <a class="shot" href="images/screens/check.webp">
+            <img src="images/screens/check-thumb.webp" width="560" height="1217" loading="lazy" decoding="async"
+                 alt="Squares it could not read get marked: nothing is analyzed until you say the position is right. The Check position screen, with the board the app read from the screenshot. Three squares on the a3 rank are outlined in dashes and carry a question mark. Under the board, buttons for White to move and Flip board, and a heading reading 3 squares need a look.">
+          </a>
+        </figure>
+
+        <figure>
+          <a class="shot" href="images/screens/editor.webp">
+            <img src="images/screens/editor-thumb.webp" width="560" height="1217" loading="lazy" decoding="async"
+                 alt="Fix a square, or set one up by hand: tap a square and pick the piece, and correcting a misread square is free. The Edit position screen, with the square a3 selected on the board and labeled empty, not sure. Below it a palette of the six white and six black pieces and an Empty button, then White to move, Black to move and the castling rights.">
+          </a>
+        </figure>
+
+        <figure>
+          <a class="shot" href="images/screens/result.webp">
+            <img src="images/screens/result-thumb.webp" width="560" height="1217" loading="lazy" decoding="async"
+                 alt="The best move on your own screenshot: Stockfish 19 runs on your device and nothing is uploaded. The Analysis screen, with a blue arrow drawn on the board from the knight to the square it should go to, which is shaded. Under the board the move reads Nf6+, spelled out as Knight to f6, check, beside a Best move tag and an evaluation of plus 8.81.">
+          </a>
+        </figure>
+
+        <figure>
+          <a class="shot" href="images/screens/readout.webp">
+            <img src="images/screens/readout-thumb.webp" width="560" height="1217" loading="lazy" decoding="async"
+                 alt="The line, the depth, the time it took: choose how long the engine thinks, and re-running is free. The lower half of the Analysis screen. The move Nf6+ with its evaluation of plus 8.97, then the line the engine expects, then a row of think times of 1, 3, 5, 10 and 30 seconds with 10 seconds chosen, and a last line reading depth 34, 10.0 seconds, 6.3 million nodes a second.">
+          </a>
+        </figure>
+
+        <figure>
+          <a class="shot" href="images/screens/mate.webp">
+            <img src="images/screens/mate-thumb.webp" width="560" height="1217" loading="lazy" decoding="async"
+                 alt="A forced mate is named, not guessed: the evaluation reads M2 when mate is two moves away. The Analysis screen for a position with a forced mate. A long blue arrow runs from the queen across the board to g8, and the move reads Qg8+, spelled out as Queen to g8, check, with M2 where the evaluation in pawns would be.">
+          </a>
+        </figure>
+
+        <figure>
+          <a class="shot" href="images/screens/settings.webp">
+            <img src="images/screens/settings-thumb.webp" width="560" height="1217" loading="lazy" decoding="async"
+                 alt="Set the default think time, plus the Shortcut setup, the engine’s license and the fair-play note. The Settings screen. An Analysis group holds the default think time, with 10 seconds chosen out of 1, 3, 5, 10 and 30 seconds, then two settings tagged Pro: keeping the search going after the answer, and switching to a better move automatically. A Purchases group below shows the plan as Free, 1 of 3 left.">
+          </a>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="on-ipad" aria-labelledby="ipad-title">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="ipad-title">On iPad</h2>
+        <p>The same app and the same engine. On a wide screen the board and the analysis sit side by side, and the picture below each caption is the iPad screen rather than the iPhone one.</p>
+      </div>
+
+      <div class="shots shots-wide">
+        <figure>
+          <a class="shot" href="images/screens/ipad-result.webp">
+            <img src="images/screens/ipad-result-thumb.webp" width="560" height="747" loading="lazy" decoding="async"
+                 alt="The best move on your own screenshot: Stockfish 19 runs on your device and nothing is uploaded. The same Analysis screen on an iPad. The board with the blue arrow fills the left of the screen, and the move Nf6+, the evaluation of plus 8.91, the line and the row of think times stand in a column on the right.">
+          </a>
+        </figure>
+
+        <figure>
+          <a class="shot" href="images/screens/ipad-editor.webp">
+            <img src="images/screens/ipad-editor-thumb.webp" width="560" height="747" loading="lazy" decoding="async"
+                 alt="Fix a square, or set one up by hand: tap a square and pick the piece, and correcting a misread square is free. The same Edit position screen on an iPad. A large board with the square a3 selected, and the piece palette, the side to move and the castling rights laid out in one row under it instead of stacked.">
+          </a>
+        </figure>
+      </div>
+    </div>
+  </section>
 
   <section class="section" id="how-it-works" aria-labelledby="how-title">
     <div class="wrap">

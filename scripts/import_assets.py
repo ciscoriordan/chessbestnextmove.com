@@ -1,29 +1,31 @@
 #!/usr/bin/env python3
-"""Copy the app's fonts into the site, and cut the site's icon images from the app icon.
+"""Import the site's typeface, and cut the site's icon images from the app icon.
 
 Usage:
     python3 scripts/import_assets.py <path to the app's source checkout>
-    python3 scripts/import_assets.py <path to the app's source checkout> <path to the text fonts>
+    python3 scripts/import_assets.py <path to the app's source checkout> <path to the typeface>
 
 The app checkout must contain App/Resources/Fonts and App/Resources/AppIcon.icon.
 The script writes:
 
-- fonts/NotoSansSymbols2-Chess.woff2 and its OFL text, from the app. The app
-  bundles this face for the chess piece characters and it is the only face the
-  app bundles; the site subsets it to the chess piece block (U+2654 to U+265F),
-  which the OFL allows because the font has no Reserved Font Name.
-- fonts/BricolageGrotesque-Variable-Latin.woff2, fonts/IBMPlexMono-*.woff2 and
-  their OFL texts, ONLY when a second argument names a folder holding their
-  released TrueType files. These two are the site's text faces, not the app's:
-  the app sets its text in SF Pro and SF Mono, so nothing in the app checkout can
-  rebuild them, and without that argument the committed WOFF2 files are left
-  alone. IBM Plex Mono is only compressed to WOFF2 (no subsetting, no renaming,
-  glyph and name data unchanged) because "Plex" is a Reserved Font Name and the
-  fonts must ship unmodified; the compression is checked table by table and
-  glyph by glyph. Bricolage Grotesque is subset to the Latin characters and
-  punctuation the site uses, with every variation axis and layout feature kept,
-  which the OFL allows because that font has no Reserved Font Name either.
-- images/icon-96.png, the mark in the site header, at three times its 32 px box.
+- fonts/NotoSansSymbols2-OFL.txt, from the app. Noto Sans Symbols 2 is the one
+  typeface the app bundles, for the chess piece characters that the system font
+  does not have, and the Source Code page links this license text for it. The
+  website itself does not load that font: it draws no chess characters.
+- fonts/GFSDidot-Regular.woff2 and fonts/GFSDidot-OFL.txt, ONLY when a second
+  argument names a folder holding GFSDidot-Regular.ttf and its OFL.txt. GFS Didot
+  is the website's display typeface and nothing in the app checkout can rebuild
+  it; without that argument the committed WOFF2 file is left alone. Its released
+  TrueType file and license are published by the Greek Font Society through the
+  Google Fonts repository, at ofl/gfsdidot/ in github.com/google/fonts.
+
+  The font is compressed to WOFF2 and nothing else: no subsetting and no
+  renaming. "GFS Didot" is a Reserved Font Name under the SIL Open Font License,
+  so a changed copy may not carry that name, and the compression is therefore
+  checked table by table and glyph by glyph. At 55 kB whole it is smaller than a
+  subset of most text faces, so nothing is lost by shipping all of it.
+- images/icon-96.png and images/icon-384.png, the mark in the site header and the larger
+  mark above the title of the home page, each at three times the box it is drawn in.
 - images/apple-touch-icon-180.png, the icon iOS and iPadOS use for a web clip.
 
 images/app-icon-1024.png IS NOT GENERATED HERE, AND IS NOT DERIVED FROM ANYTHING
@@ -35,6 +37,7 @@ on the arrow, the drop shadow under it, the edge lighting and the rounded mask.
 None of that can be reproduced by rendering the SVGs, so the export is a real
 input. Re-export it from Icon Composer and commit it whenever the app icon
 changes; do not delete it as a build product and do not try to regenerate it.
+The mark above the home page's title is cut from that export, like the other two.
 
 The app checkout is still needed for the icon: App/Resources/AppIcon.icon/Assets/board.svg
 gives the board color behind the rounded corners, which is what fills the corners
@@ -42,6 +45,8 @@ of the Apple touch icon.
 
 The favicon is a separate drawing, not a resized app icon, because a resized app
 icon does not survive 16 px. See scripts/draw_favicon.py.
+
+The screenshots on the home page come from scripts/import_screenshots.py.
 
 Requirements: fontTools with brotli, and Pillow (python3 -m pip install fonttools brotli pillow).
 """
@@ -52,23 +57,17 @@ import sys
 import xml.etree.ElementTree as ElementTree
 from pathlib import Path
 
-from fontTools import subset
 from fontTools.ttLib import TTFont
 from fontTools.ttLib import woff2
 from PIL import Image
 
 SITE = Path(__file__).resolve().parent.parent
 
-LATIN_UNICODES = (
-    "U+0020-007E,U+00A0-00FF,U+0131,U+0152-0153,U+02C6,U+02DA,U+02DC,"
-    "U+2002-2014,U+2018-201E,U+2022,U+2026,U+2032-2033,U+2039-203A,U+2044,"
-    "U+20AC,U+2122,U+2190-2193,U+2212,U+2215,U+25A0"
-)
-CHESS_UNICODES = "U+2654-265F"
-
-# The site header's mark is a 32 px box, so 96 px covers a three times display.
-# The Apple touch icon is the size iOS and iPadOS ask for.
+# The site header's mark is a 32 px box and the home page's mark is a 116 px box, so 96 px
+# and 384 px cover a three times display of each. The Apple touch icon is the size iOS and
+# iPadOS ask for.
 HEADER_MARK_SIZE = 96
+HERO_MARK_SIZE = 384
 TOUCH_ICON_SIZE = 180
 
 
@@ -102,22 +101,6 @@ def compress_unmodified(source: Path, target: Path) -> None:
     for name in original.getGlyphOrder():
         if glyphs_a[name].compile(glyphs_a) != glyphs_b[name].compile(glyphs_b):
             raise SystemExit(f"{target.name}: glyph {name} changed during WOFF2 compression")
-
-
-def subset_to_woff2(source: Path, target: Path, unicodes: str) -> None:
-    options = subset.Options()
-    options.flavor = "woff2"
-    options.layout_features = ["*"]
-    options.name_IDs = ["*"]
-    options.name_legacy = True
-    options.name_languages = ["*"]
-    options.notdef_outline = True
-    options.recalc_timestamp = False
-    font = subset.load_font(str(source), options)
-    subsetter = subset.Subsetter(options)
-    subsetter.populate(unicodes=subset.parse_unicodes(unicodes))
-    subsetter.subset(font)
-    subset.save_font(font, str(target), options)
 
 
 def board_corner_color(board_svg: Path) -> str:
@@ -169,9 +152,10 @@ def write_icons(export: Path, board_svg: Path, images_out: Path) -> None:
         # The header mark keeps the export's own rounded mask and its transparent
         # corners, and the stylesheet does not round it again: the image carries the
         # shape and the edge lighting that go with it.
-        icon.resize((HEADER_MARK_SIZE, HEADER_MARK_SIZE), Image.Resampling.LANCZOS).save(
-            images_out / f"icon-{HEADER_MARK_SIZE}.png", optimize=True
-        )
+        for size in (HEADER_MARK_SIZE, HERO_MARK_SIZE):
+            icon.resize((size, size), Image.Resampling.LANCZOS).save(
+                images_out / f"icon-{size}.png", optimize=True
+            )
 
         # The Apple touch icon must be an opaque square with square corners: iOS and
         # iPadOS round it themselves, and transparent corners come out as black ones.
@@ -184,32 +168,21 @@ def write_icons(export: Path, board_svg: Path, images_out: Path) -> None:
 
 
 def write_app_fonts(fonts_in: Path, fonts_out: Path) -> list:
-    """The one face the app bundles: Noto Sans Symbols 2, for the chess pieces."""
-    subset_to_woff2(
-        fonts_in / "NotoSansSymbols2-Regular.ttf",
-        fonts_out / "NotoSansSymbols2-Chess.woff2",
-        CHESS_UNICODES,
-    )
+    """The license text of the one face the app bundles: Noto Sans Symbols 2.
+
+    The app uses it for the chess piece characters. The website draws no chess
+    characters, so it does not load the font, but the Source Code page credits it
+    with the rest of the app's third-party components and links this text.
+    """
     shutil.copyfile(fonts_in / "NotoSansSymbols2-OFL.txt", fonts_out / "NotoSansSymbols2-OFL.txt")
-    return [fonts_out / "NotoSansSymbols2-Chess.woff2", fonts_out / "NotoSansSymbols2-OFL.txt"]
+    return [fonts_out / "NotoSansSymbols2-OFL.txt"]
 
 
 def write_text_fonts(sources: Path, fonts_out: Path) -> list:
-    """The site's own text faces, from a folder holding their released TrueType files."""
-    written = []
-    for weight in ("Regular", "Medium", "SemiBold"):
-        compress_unmodified(sources / f"IBMPlexMono-{weight}.ttf", fonts_out / f"IBMPlexMono-{weight}.woff2")
-        written.append(fonts_out / f"IBMPlexMono-{weight}.woff2")
-    subset_to_woff2(
-        sources / "BricolageGrotesque-Variable.ttf",
-        fonts_out / "BricolageGrotesque-Variable-Latin.woff2",
-        LATIN_UNICODES,
-    )
-    written.append(fonts_out / "BricolageGrotesque-Variable-Latin.woff2")
-    for name in ("BricolageGrotesque-OFL.txt", "IBMPlexMono-OFL.txt"):
-        shutil.copyfile(sources / name, fonts_out / name)
-        written.append(fonts_out / name)
-    return written
+    """The site's display typeface, from a folder holding its released TrueType file."""
+    compress_unmodified(sources / "GFSDidot-Regular.ttf", fonts_out / "GFSDidot-Regular.woff2")
+    shutil.copyfile(sources / "OFL.txt", fonts_out / "GFSDidot-OFL.txt")
+    return [fonts_out / "GFSDidot-Regular.woff2", fonts_out / "GFSDidot-OFL.txt"]
 
 
 def main() -> None:
@@ -222,7 +195,7 @@ def main() -> None:
     if not fonts_in.is_dir() or not icon_document.is_dir():
         raise SystemExit(f"Not an app checkout: {app}")
     if text_fonts is not None and not text_fonts.is_dir():
-        raise SystemExit(f"Not a folder of text font sources: {text_fonts}")
+        raise SystemExit(f"Not a folder holding GFSDidot-Regular.ttf and OFL.txt: {text_fonts}")
     export = SITE / "images/app-icon-1024.png"
     if not export.is_file():
         raise SystemExit(
@@ -241,6 +214,7 @@ def main() -> None:
     write_icons(export, icon_document / "Assets/board.svg", images_out)
     written += [
         images_out / f"icon-{HEADER_MARK_SIZE}.png",
+        images_out / f"icon-{HERO_MARK_SIZE}.png",
         images_out / f"apple-touch-icon-{TOUCH_ICON_SIZE}.png",
     ]
 
@@ -248,12 +222,12 @@ def main() -> None:
         digest = hashlib.sha256(path.read_bytes()).hexdigest()[:16]
         print(f"{path.relative_to(SITE)}  {path.stat().st_size:>8} bytes  sha256 {digest}")
     if text_fonts is None:
-        print("\nBricolage Grotesque and IBM Plex Mono were left alone: the app does not bundle "
-              "them, so their TrueType sources have to be named as a second argument to rebuild "
-              "the WOFF2 files in fonts/.")
+        print("\nGFS Didot was left alone: the app does not bundle it, so its TrueType source has "
+              "to be named as a second argument to rebuild fonts/GFSDidot-Regular.woff2.")
     print(f"\n{export.relative_to(SITE)} was read, not written. Re-export it from Icon Composer "
           "when the app icon changes.")
     print("The favicon is drawn separately: python3 scripts/draw_favicon.py")
+    print("The screenshots come from: python3 scripts/import_screenshots.py <captured screenshots>")
 
 
 if __name__ == "__main__":

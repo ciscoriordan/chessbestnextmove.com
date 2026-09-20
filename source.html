@@ -6,15 +6,14 @@
 <title>Source Code · Chess Best Move</title>
 <meta name="description" content="Chess Best Move is free software under the GNU General Public License version 3. Where to get the source code of each App Store version, and credits for Stockfish, its neural network and the fonts.">
 <link rel="canonical" href="https://ciscoriordan.github.io/chessbestmove.app/source.html">
-<meta name="color-scheme" content="light dark">
-<meta name="theme-color" content="#f3f0e8" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#12110e" media="(prefers-color-scheme: dark)">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#0f172b">
 <link rel="icon" type="image/svg+xml" sizes="any" href="images/favicon.svg">
 <link rel="icon" type="image/png" sizes="48x48" href="images/favicon-48.png">
 <link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32.png">
 <link rel="icon" type="image/png" sizes="16x16" href="images/favicon-16.png">
 <link rel="apple-touch-icon" href="images/apple-touch-icon-180.png">
-<link rel="preload" href="fonts/BricolageGrotesque-Variable-Latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/GFSDidot-Regular.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="site.css">
 <!-- The header menu on narrow screens. The links in the header work without it; see menu.js. -->
 <script src="menu.js"></script>
@@ -114,22 +113,18 @@
 
       <section id="fonts" aria-labelledby="fonts-title">
         <h2 id="fonts-title">Fonts</h2>
-        <p>The app and this website use three typefaces licensed under the SIL Open Font License 1.1.</p>
+        <p>The app and this website use two typefaces licensed under the SIL Open Font License 1.1.</p>
         <dl class="pairs">
           <div>
-            <dt>Bricolage Grotesque</dt>
-            <dd>Copyright 2022 The Bricolage Grotesque Project Authors. <a href="fonts/BricolageGrotesque-OFL.txt">License text</a></dd>
-          </div>
-          <div>
-            <dt>IBM Plex Mono</dt>
-            <dd>Copyright 2017 IBM Corp., with Reserved Font Name “Plex”. <a href="fonts/IBMPlexMono-OFL.txt">License text</a></dd>
-          </div>
-          <div>
             <dt>Noto Sans Symbols 2</dt>
-            <dd>Copyright 2022 The Noto Project Authors. Used for the chess pieces. <a href="fonts/NotoSansSymbols2-OFL.txt">License text</a></dd>
+            <dd>Copyright 2022 The Noto Project Authors. The one typeface the app bundles, for the chess piece characters. <a href="fonts/NotoSansSymbols2-OFL.txt">License text</a></dd>
+          </div>
+          <div>
+            <dt>GFS Didot</dt>
+            <dd>Copyright 2007 Greek Font Society, with Reserved Font Name “GFS Didot”. The headings on this website. <a href="fonts/GFSDidot-OFL.txt">License text</a></dd>
           </div>
         </dl>
-        <p>The app includes the font files unmodified. This website uses WOFF2 copies: IBM Plex Mono is only compressed, and Bricolage Grotesque and Noto Sans Symbols 2, which have no Reserved Font Name, are reduced to the characters the site uses. The pieces in the diagram on the home page are drawn from the Noto Sans Symbols 2 chess glyphs.</p>
+        <p>The app includes its font file unmodified and sets all of its text in the system typefaces. This website serves GFS Didot from this address rather than from a font network, so that visiting a page here sends nothing to anyone else, and the file it serves is the released font compressed to WOFF2 and changed in no other way: “GFS Didot” is a Reserved Font Name, which a changed copy may not carry. The rest of the text on this website is set in the reader’s own system typefaces, which is what the app does too.</p>
       </section>
     </article>
   </div>

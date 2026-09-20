@@ -1,124 +1,73 @@
 /*
   Chess Best Move website.
-  One stylesheet for every page. The look follows the app's design document ("blue pencil on
-  a scoresheet"): warm paper, dense ink, hairline rules, and one cobalt accent that is kept for
-  the best-move arrow, the first move of the engine line and keyboard focus.
+  One stylesheet for every page. The page is dark: a slate-to-black field with the App Store
+  screenshots laid on it, which is the house style of the other site by the same developer.
+  Display type is GFS Didot, an editorial serif; everything else is set in the system text
+  face, which is what the app itself uses, so the running text of the page and the text
+  inside the screenshots are the same shapes. Hairline rules instead of cards, and one cobalt
+  accent, the color of the best-move arrow, kept for focus and for the few marks that need it.
 */
 
-/* ---------- Fonts (SIL Open Font License 1.1, texts in fonts/) ---------- */
+/* ---------- Font (SIL Open Font License 1.1, text in fonts/) ---------- */
 
+/*
+  Served from this repository, not from a font network. The privacy policy says this site
+  loads nothing from other sites, and a stylesheet or font fetched from a content delivery
+  network would hand that network every visitor's address. The file is the released GFS Didot
+  compressed to WOFF2 and changed in no other way; see scripts/import_assets.py.
+*/
 @font-face {
-  font-family: "Bricolage Grotesque";
-  src: url("fonts/BricolageGrotesque-Variable-Latin.woff2") format("woff2");
-  font-weight: 200 800;
-  font-stretch: 75% 100%;
-  font-style: normal;
-  font-display: swap;
-}
-
-@font-face {
-  font-family: "IBM Plex Mono";
-  src: url("fonts/IBMPlexMono-Regular.woff2") format("woff2");
+  font-family: "GFS Didot";
+  src: url("fonts/GFSDidot-Regular.woff2") format("woff2");
   font-weight: 400;
   font-style: normal;
   font-display: swap;
 }
 
-@font-face {
-  font-family: "IBM Plex Mono";
-  src: url("fonts/IBMPlexMono-Medium.woff2") format("woff2");
-  font-weight: 500;
-  font-style: normal;
-  font-display: swap;
-}
-
-@font-face {
-  font-family: "IBM Plex Mono";
-  src: url("fonts/IBMPlexMono-SemiBold.woff2") format("woff2");
-  font-weight: 600;
-  font-style: normal;
-  font-display: swap;
-}
-
-@font-face {
-  font-family: "Noto Sans Symbols 2";
-  src: url("fonts/NotoSansSymbols2-Chess.woff2") format("woff2");
-  font-weight: 400;
-  font-style: normal;
-  font-display: block;
-  unicode-range: U+2654-265F;
-}
-
-/* ---------- Color tokens (the app's design document, section 3) ---------- */
+/* ---------- Color and type tokens ---------- */
 
 :root {
-  color-scheme: light dark;
+  color-scheme: dark;
 
-  --canvas: #f3f0e8;
-  --raised: #fbf9f4;
-  --sunken: #e7e3d8;
-  --ink: #17150f;
-  --ink2: #57524a;
-  --ink3: #8a8475;
-  --rule: #d9d3c5;
-  --rule2: #b3ab9a;
-  --accent: #2350e6;
-  --accent-subtle: #e2e7fa;
-  --caution: #94560a;
+  /* The page itself is a gradient from slate through deep navy to black; these are the stops. */
+  --page-top: #0f172b;
+  --page-mid: #0b1220;
+  --page-bottom: #000000;
 
-  --diagram-light: #efe9dc;
-  --diagram-dark: #c2b8a3;
-  --diagram-coord: #45413a;
-  --piece-ink: #17150f;
-  --piece-paper: #ffffff;
-  --eval-white: #f7f5ef;
-  --eval-black: #1b1915;
-  --arrow-fill: #2350e6;
+  --canvas: #0b1220;
+  --raised: rgba(255, 255, 255, 0.04);
+  --ink: #f1f3f8;
+  --ink2: #c3cbdb;
+  --ink3: #8b95aa;
+  --rule: rgba(255, 255, 255, 0.12);
+  --rule2: rgba(255, 255, 255, 0.28);
+  --accent: #93a8ff;
+  --accent-subtle: rgba(147, 168, 255, 0.22);
+  --caution: #f0b45a;
 
-  --sans: "Bricolage Grotesque", sans-serif;
-  --mono: "IBM Plex Mono", monospace;
-  --chess: "Noto Sans Symbols 2", sans-serif;
+  /* GFS Didot is published in one weight, so display type is never asked for a bold: a
+     browser would draw a slanted, smeared copy of the regular instead. Size carries the
+     hierarchy, as it does in a Didone. */
+  --serif: "GFS Didot", Didot, "Bodoni 72", Georgia, "Times New Roman", serif;
+  /* The text face of the device. On an iPhone, an iPad and a Mac that is SF Pro, which is
+     what the app sets its own text in. */
+  --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif;
+  /* Chess notation and file names only, where the characters have to line up in columns.
+     On Apple devices this is SF Mono, again the face the app uses for the same job. */
+  --mono: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace;
 
   --gutter: 16px;
   --measure: 44rem;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --canvas: #12110e;
-    --raised: #1c1a16;
-    --sunken: #0a0907;
-    --ink: #eeeae0;
-    --ink2: #a9a396;
-    --ink3: #6f6a5f;
-    --rule: #2d2a24;
-    --rule2: #4a463e;
-    --accent: #7c94ff;
-    --accent-subtle: #1b2244;
-    --caution: #e3a54a;
-
-    --diagram-light: #d6cfbf;
-    --diagram-dark: #a1977f;
-    --diagram-coord: #2e2b25;
-    --eval-white: #edeae2;
-    --eval-black: #050504;
-  }
-}
-
-/* Increase Contrast (the app's design document, section 3) */
+/* Increase Contrast: raise the quiet grays and the hairlines until they separate cleanly. */
 @media (prefers-contrast: more) {
   :root {
-    --ink2: #45413a;
-    --rule: #8f8878;
-    --rule2: #8f8878;
-  }
-}
-
-@media (prefers-contrast: more) and (prefers-color-scheme: dark) {
-  :root {
-    --ink2: #c9c3b6;
-    --rule: #6a655b;
-    --rule2: #6a655b;
+    --ink2: #e2e7f1;
+    --ink3: #b9c2d3;
+    --rule: rgba(255, 255, 255, 0.34);
+    --rule2: rgba(255, 255, 255, 0.55);
+    --accent: #b9c6ff;
   }
 }
 
@@ -145,21 +94,26 @@
 html {
   -webkit-text-size-adjust: 100%;
   text-size-adjust: 100%;
-  background: var(--canvas);
+  background: var(--page-bottom);
 }
 
+/* The gradient is attached to the viewport rather than to the length of the page, so a short
+   page shows the top of it instead of the whole run compressed into one screen, and a long
+   page does not repeat it. The plain color under it is what a browser without the gradient
+   shows, and what fills the area past the end of a very long page. */
 body {
   display: flex;
   flex-direction: column;
   min-height: 100vh;
   margin: 0;
-  background: var(--canvas);
+  background-color: var(--canvas);
+  background-image: linear-gradient(to bottom, var(--page-top), var(--page-mid) 46%, var(--page-bottom));
+  background-attachment: fixed;
+  background-repeat: no-repeat;
   color: var(--ink);
   font-family: var(--sans);
   font-size: 1.0625rem;
-  font-weight: 420;
   line-height: 1.5;
-  font-optical-sizing: auto;
   font-kerning: normal;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
@@ -168,7 +122,6 @@ body {
 
 ::selection {
   background: var(--accent-subtle);
-  color: var(--ink);
 }
 
 img,
@@ -196,6 +149,20 @@ h3 {
   text-wrap: balance;
 }
 
+/* The display voice: the page title, the section titles and the wordmark. Set in GFS Didot
+   at its one weight, and never in italic, which the family does not ship either. */
+.display,
+.section-head h2,
+.doc-head h1,
+.doc > h1,
+.doc h2,
+.not-found h1,
+.brand {
+  font-family: var(--serif);
+  font-weight: 400;
+  font-style: normal;
+}
+
 p,
 li,
 dd {
@@ -220,6 +187,8 @@ a:hover {
   border-radius: 2px;
 }
 
+/* The only monospace on the site: chess notation, evaluations and file names, where the
+   characters have to line up and where the app shows them in a monospace too. */
 code,
 .mono {
   font-family: var(--mono);
@@ -227,8 +196,17 @@ code,
   font-weight: 400;
 }
 
+/* Figures of the same width, for the numbers that sit in columns or in rules. */
+.facts dd,
+.doc-head .meta,
+.doc h2 .n,
+.steps .num,
+.not-found .code {
+  font-variant-numeric: tabular-nums;
+}
+
 strong {
-  font-weight: 650;
+  font-weight: 600;
 }
 
 .visually-hidden {
@@ -249,7 +227,7 @@ strong {
   left: var(--gutter);
   z-index: 10;
   padding: 10px 14px;
-  background: var(--raised);
+  background: var(--page-top);
   color: var(--ink);
   border: 1px solid var(--rule2);
   border-radius: 8px;
@@ -271,7 +249,7 @@ strong {
 /* Instrument label: short uppercase words, never sentences (design section 4, label). */
 .label {
   font-size: 0.8125rem;
-  font-weight: 650;
+  font-weight: 600;
   line-height: 1.25;
   letter-spacing: 0.06em;
   text-transform: uppercase;
@@ -300,9 +278,8 @@ strong {
   align-items: center;
   gap: 10px;
   min-height: 44px;
-  font-size: 1.125rem;
-  font-weight: 680;
-  letter-spacing: -0.005em;
+  font-size: 1.25rem;
+  letter-spacing: 0.005em;
   text-decoration: none;
   color: var(--ink);
 }
@@ -334,7 +311,7 @@ strong {
   align-items: center;
   min-height: 44px;
   font-size: 0.9375rem;
-  font-weight: 520;
+  font-weight: 500;
   color: var(--ink2);
   text-decoration: none;
 }
@@ -539,7 +516,7 @@ main {
 
 .footer-meta p:first-child {
   color: var(--ink);
-  font-weight: 560;
+  font-weight: 500;
 }
 
 @media (min-width: 768px) {
@@ -553,92 +530,74 @@ main {
   }
 }
 
-/* ---------- Landing page: opening ---------- */
+/* ---------- Home page: the opening ---------- */
 
+/* The opening is the one centered block on the site: the icon, the name and one sentence,
+   the way the developer's other site opens. Everything under it is set to the left. */
 .opening {
   display: grid;
-  grid-template-areas: "text" "figure" "facts";
-  gap: 36px;
-  padding-block: 36px 56px;
-}
-
-.opening-text { grid-area: text; }
-.opening .result { grid-area: figure; }
-
-/* Below the two-column layout, keep the board no taller than the screen, so the move below it is close. */
-@media (max-width: 959px) {
-  .opening .result { max-width: min(100%, 34rem, calc(100svh - 24px)); }
-}
-
-.opening-facts {
-  grid-area: facts;
-  display: grid;
-  align-content: start;
+  justify-items: center;
   gap: 24px;
+  padding-block: 32px 40px;
+  text-align: center;
 }
 
-.opening-text {
-  display: grid;
-  align-content: start;
-  gap: 20px;
+/* The app icon as exported from Icon Composer, which already carries its rounded mask and
+   its transparent corners, so nothing here rounds it again. */
+.app-icon {
+  width: 96px;
+  height: 96px;
 }
 
 .display {
-  font-size: clamp(2.75rem, 1.85rem + 3.6vw, 4.75rem);
-  font-weight: 760;
-  font-stretch: 95%;
-  line-height: 0.98;
-  letter-spacing: -0.02em;
-}
-
-@media (min-width: 960px) {
-  .display {
-    font-size: clamp(4.5rem, 1rem + 5.4vw, 6.5rem);
-    line-height: 0.92;
-    max-width: 8ch;
-  }
+  font-size: clamp(3rem, 2.1rem + 3.8vw, 5.25rem);
+  line-height: 1.02;
+  max-width: 14ch;
 }
 
 .lede {
   max-width: 34rem;
-  font-size: clamp(1.1875rem, 1.05rem + 0.55vw, 1.4375rem);
-  font-weight: 430;
-  line-height: 1.38;
-}
-
-.facts {
-  max-width: 34rem;
-  border-top: 1px solid var(--ink);
-}
-
-.facts div {
-  display: grid;
-  grid-template-columns: 7.5rem 1fr;
-  gap: 12px;
-  align-items: baseline;
-  padding-block: 11px;
-  border-bottom: 1px solid var(--rule);
-}
-
-.facts dt {
-  font-size: 0.8125rem;
-  font-weight: 650;
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
+  font-size: clamp(1.0625rem, 1rem + 0.35vw, 1.25rem);
+  line-height: 1.5;
   color: var(--ink2);
 }
 
+/* Four short facts, side by side under the sentence, each one a label over a value. */
+.facts {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 4px 0;
+  width: 100%;
+  max-width: 44rem;
+  margin-top: 4px;
+}
+
+.facts div {
+  flex: 1 1 10rem;
+  display: grid;
+  gap: 4px;
+  align-content: start;
+  padding: 14px 12px 16px;
+  border-top: 1px solid var(--rule);
+}
+
+.facts dt {
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+  color: var(--ink3);
+}
+
 .facts dd {
-  font-family: var(--mono);
   font-size: 0.9375rem;
-  font-weight: 500;
   line-height: 1.35;
+  color: var(--ink);
 }
 
 .fair-play {
   max-width: 34rem;
-  padding-left: 14px;
-  border-left: 2px solid var(--ink);
   font-size: 0.9375rem;
   line-height: 1.45;
   color: var(--ink2);
@@ -647,220 +606,107 @@ main {
 .fair-play strong {
   display: block;
   color: var(--ink);
-  font-weight: 620;
-}
-
-@media (min-width: 960px) {
-  .opening {
-    grid-template-areas: "text figure" "facts figure";
-    grid-template-columns: minmax(0, 1fr) minmax(0, 29rem);
-    grid-template-rows: auto 1fr;
-    column-gap: 72px;
-    row-gap: 36px;
-    padding-block: 64px 88px;
-  }
-
-  .opening-text {
-    gap: 24px;
-    padding-top: 8px;
-  }
-}
-
-@media (min-width: 1200px) {
-  .opening {
-    grid-template-columns: minmax(0, 1fr) minmax(0, 31rem);
-    column-gap: 104px;
-  }
-}
-
-/* ---------- The example result (a drawn diagram, not a screenshot) ---------- */
-
-.result {
-  display: grid;
-  gap: 18px;
-  align-content: start;
-}
-
-.board-row {
-  display: grid;
-  grid-template-columns: 10px minmax(0, 1fr);
-  gap: 6px;
-}
-
-.eval-bar {
-  display: flex;
-  flex-direction: column;
-  border: 1px solid var(--rule2);
-  background: var(--eval-black);
-}
-
-.eval-bar span {
-  display: block;
-  flex: 0 0 auto;
-}
-
-.eval-bar .eval-black-share {
-  background: var(--eval-black);
-}
-
-.eval-bar .eval-white-share {
-  background: var(--eval-white);
-}
-
-.eval-bar .full {
-  flex: 1 1 auto;
-}
-
-.board {
-  border: 1px solid var(--rule2);
-  border-radius: 4px;
-  overflow: hidden;
-  background: var(--diagram-light);
-}
-
-.diagram {
-  width: 100%;
-  height: auto;
-  aspect-ratio: 1;
-}
-
-.diagram .sq-light { fill: var(--diagram-light); }
-.diagram .sq-dark { fill: var(--diagram-dark); }
-.diagram .piece-ink { fill: var(--piece-ink); }
-.diagram .piece-paper { fill: var(--piece-paper); }
-
-.diagram .coords {
-  font-family: var(--mono);
-  font-size: 24px;
-  font-weight: 500;
-  fill: var(--diagram-coord);
-}
-
-.diagram .arrow { opacity: 0.92; }
-.diagram .arrow-edge { opacity: 0.28; }
-.diagram .arrow-edge polyline,
-.diagram .arrow-edge polygon { stroke: #000000; }
-.diagram .arrow-edge polygon { fill: #000000; }
-.diagram .arrow-halo { opacity: 0.92; }
-.diagram .arrow-halo polyline,
-.diagram .arrow-halo polygon { stroke: #ffffff; }
-.diagram .arrow-halo polygon { fill: #ffffff; }
-.diagram .arrow-fill polyline { stroke: var(--arrow-fill); }
-.diagram .arrow-fill polygon { fill: var(--arrow-fill); stroke: none; }
-
-.readout {
-  display: grid;
-  padding-left: 16px;
-}
-
-.readout-head {
-  display: flex;
-  align-items: baseline;
-  justify-content: space-between;
-  gap: 12px;
-}
-
-.readout-head .label {
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-}
-
-.legend {
-  display: inline-block;
-  width: 8px;
-  height: 8px;
-  background: var(--accent);
-}
-
-.eval {
-  font-family: var(--mono);
-  font-size: 1.375rem;
   font-weight: 600;
-  line-height: 1.2;
 }
 
-.move {
-  margin-top: 2px;
-  font-size: clamp(4.25rem, 3.4rem + 2.6vw, 5.5rem);
-  font-weight: 800;
-  font-stretch: 90%;
-  font-variation-settings: "opsz" 96;
-  line-height: 0.95;
-  letter-spacing: -0.01em;
+@media (min-width: 720px) {
+  .opening {
+    gap: 28px;
+    padding-block: 52px 48px;
+  }
+
+  .app-icon {
+    width: 116px;
+    height: 116px;
+  }
 }
 
-.spoken {
-  margin-top: 6px;
-  font-size: 1rem;
-  font-weight: 500;
-  color: var(--ink2);
+/* ---------- Home page: the screenshots ---------- */
+
+/*
+  The screenshots are the page, not an illustration beside it. Each one is a figure holding a
+  link to the full size picture, and the picture in the link is the small copy that
+  scripts/import_screenshots.py writes. A plain link, not a script: clicking a picture opens
+  it with JavaScript turned off as well.
+
+  Two across on a phone and three from 40rem, laid out with flex-wrap rather than a grid so
+  that the seventh picture centers itself under the six above it instead of hanging on the
+  left. The captions are drawn inside the pictures by the capture step, so there is no
+  figcaption here; the alt text of each picture carries the caption in words.
+*/
+.shots-section > .wrap {
+  max-width: calc(62rem + 2 * var(--gutter));
+  padding-block: 4px 16px;
 }
 
-.readout-row {
-  display: grid;
-  grid-template-columns: 4rem minmax(0, 1fr);
-  gap: 8px;
-  align-items: baseline;
-  margin-top: 16px;
-  padding-top: 12px;
-  border-top: 1px solid var(--rule);
-}
-
-.readout-row .label {
-  font-size: 0.75rem;
-}
-
-.line {
-  font-family: var(--mono);
-  font-size: 0.9375rem;
-  font-weight: 400;
-  line-height: 1.5;
-  word-spacing: -0.1em;
-}
-
-.line .first {
-  color: var(--accent);
-  font-weight: 500;
-}
-
-.think {
+.shots {
   display: flex;
   flex-wrap: wrap;
-  gap: 2px;
-  padding: 2px;
-  width: max-content;
-  max-width: 100%;
-  background: var(--sunken);
-  border-radius: 8px;
-  font-family: var(--mono);
-  font-size: 0.875rem;
-  font-weight: 500;
-  list-style: none;
+  justify-content: center;
+  gap: 24px 12px;
 }
 
-.think li {
-  padding: 4px 9px;
-  border-radius: 6px;
-  color: var(--ink2);
+.shots > figure {
+  flex: 0 0 calc((100% - 12px) / 2);
+  max-width: calc((100% - 12px) / 2);
 }
 
-.think li.on {
-  background: var(--ink);
-  color: var(--canvas);
+.shot {
+  display: block;
+  overflow: hidden;
+  border-radius: 16px;
+  background: var(--raised);
+  box-shadow: 0 18px 40px -20px rgba(0, 0, 0, 0.9);
+  cursor: zoom-in;
 }
 
-.result figcaption {
-  font-size: 0.875rem;
-  line-height: 1.45;
-  color: var(--ink2);
-  padding-left: 16px;
+.shot img {
+  display: block;
+  width: 100%;
+  height: auto;
 }
 
-@media (max-width: 419px) {
-  .readout,
-  .result figcaption {
-    padding-left: 0;
+.shot:hover {
+  box-shadow: 0 26px 52px -18px rgba(0, 0, 0, 0.95);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .shot {
+    transition: transform 160ms ease, box-shadow 160ms ease;
+  }
+
+  .shot:hover {
+    transform: translateY(-3px);
+  }
+}
+
+@media (min-width: 40rem) {
+  .shots {
+    gap: 36px 20px;
+  }
+
+  .shots > figure {
+    flex-basis: calc((100% - 2 * 20px) / 3);
+    max-width: calc((100% - 2 * 20px) / 3);
+  }
+
+  .shot {
+    border-radius: 20px;
+  }
+}
+
+/* The iPad pictures are wider than they are tall in the shape of their tile, so they take
+   the full column on a phone and two across from 40rem. */
+.shots-wide > figure,
+.shots-wide > figure:only-child {
+  flex-basis: 100%;
+  max-width: 30rem;
+}
+
+@media (min-width: 40rem) {
+  .shots-wide > figure {
+    flex-basis: calc((100% - 20px) / 2);
+    max-width: calc((100% - 20px) / 2);
   }
 }
 
@@ -883,10 +729,8 @@ main {
 }
 
 .section-head h2 {
-  font-size: clamp(1.75rem, 1.4rem + 1.3vw, 2.375rem);
-  font-weight: 720;
-  line-height: 1.08;
-  letter-spacing: -0.01em;
+  font-size: clamp(1.875rem, 1.45rem + 1.5vw, 2.625rem);
+  line-height: 1.1;
 }
 
 .section-head p {
@@ -913,7 +757,7 @@ main {
 .steps {
   padding: 0;
   list-style: none;
-  border-top: 1px solid var(--ink);
+  border-top: 1px solid var(--rule2);
 }
 
 .steps-head {
@@ -931,16 +775,15 @@ main {
 
 .steps .num {
   grid-row: span 2;
-  font-family: var(--mono);
   font-size: 0.9375rem;
   font-weight: 500;
   line-height: 1.75rem;
-  color: var(--ink2);
+  color: var(--ink3);
 }
 
 .steps h3 {
   font-size: 1.1875rem;
-  font-weight: 650;
+  font-weight: 600;
   line-height: 1.75rem;
 }
 
@@ -966,7 +809,7 @@ main {
   }
 
   .steps-wrap {
-    border-top: 1px solid var(--ink);
+    border-top: 1px solid var(--rule2);
   }
 
   .steps li {
@@ -996,7 +839,7 @@ main {
 
 .features dt {
   font-size: 1.1875rem;
-  font-weight: 650;
+  font-weight: 600;
   line-height: 1.3;
 }
 
@@ -1014,13 +857,13 @@ main {
   }
 
   .features div:nth-child(-n + 2) {
-    border-top-color: var(--ink);
+    border-top-color: var(--rule2);
   }
 }
 
 @media (max-width: 719px) {
   .features div:first-child {
-    border-top-color: var(--ink);
+    border-top-color: var(--rule2);
   }
 }
 
@@ -1028,7 +871,7 @@ main {
 .plans {
   width: 100%;
   border-collapse: collapse;
-  border-top: 1px solid var(--ink);
+  border-top: 1px solid var(--rule2);
   text-align: left;
 }
 
@@ -1042,7 +885,7 @@ main {
 .plans thead th {
   padding-block: 8px;
   font-size: 0.75rem;
-  font-weight: 650;
+  font-weight: 600;
   letter-spacing: 0.06em;
   text-transform: uppercase;
   color: var(--ink2);
@@ -1050,7 +893,7 @@ main {
 
 .plans tbody th {
   font-size: 1.125rem;
-  font-weight: 650;
+  font-weight: 600;
   white-space: nowrap;
 }
 
@@ -1118,13 +961,22 @@ main {
   padding-block: 40px 32px;
 }
 
-.doc-head h1 {
-  font-size: clamp(2.25rem, 1.7rem + 2.2vw, 3.5rem);
-  font-weight: 750;
-  font-stretch: 95%;
-  line-height: 1.02;
-  letter-spacing: -0.015em;
-  max-width: 18ch;
+.doc-head h1,
+.doc > h1 {
+  font-size: clamp(2.375rem, 1.75rem + 2.4vw, 3.75rem);
+  line-height: 1.04;
+  max-width: 20ch;
+}
+
+/* A page whose title stands in the article rather than in a doc-head still needs the space
+   under it that the doc-head would have given. */
+.doc > h1 {
+  padding-top: 32px;
+}
+
+.doc > h1 + *,
+.doc > p + p {
+  margin-top: 14px;
 }
 
 .doc-head .intro {
@@ -1134,15 +986,14 @@ main {
 }
 
 .doc-head .meta {
-  font-family: var(--mono);
   font-size: 0.875rem;
-  color: var(--ink2);
+  color: var(--ink3);
 }
 
 .doc-layout {
   display: grid;
   gap: 32px;
-  border-top: 1px solid var(--ink);
+  border-top: 1px solid var(--rule2);
   padding-top: 8px;
 }
 
@@ -1236,23 +1087,21 @@ main {
 
 .doc h2 {
   text-wrap: pretty;
-  font-size: 1.5rem;
-  font-weight: 700;
-  line-height: 1.2;
-  letter-spacing: -0.005em;
+  font-size: 1.625rem;
+  line-height: 1.22;
 }
 
 .doc h2 .n {
-  font-family: var(--mono);
-  font-size: 0.8em;
-  font-weight: 500;
-  color: var(--ink2);
-  margin-right: 0.5em;
+  font-family: var(--sans);
+  font-size: 0.6875em;
+  font-weight: 600;
+  color: var(--ink3);
+  margin-right: 0.6em;
 }
 
 .doc h3 {
   font-size: 1.1875rem;
-  font-weight: 650;
+  font-weight: 600;
   line-height: 1.3;
   scroll-margin-top: 16px;
 }
@@ -1292,9 +1141,8 @@ main {
 }
 
 .doc ol li::marker {
-  font-family: var(--mono);
   font-size: 0.9em;
-  color: var(--ink2);
+  color: var(--ink3);
 }
 
 .doc a {
@@ -1334,7 +1182,7 @@ main {
 }
 
 .doc dl.pairs dt {
-  font-weight: 620;
+  font-weight: 600;
 }
 
 .doc dl.pairs dd {
@@ -1358,13 +1206,13 @@ main {
   border: 2px dashed var(--caution);
   border-radius: 4px;
   color: var(--caution);
-  font-weight: 620;
+  font-weight: 600;
 }
 
 .fair-play-block {
   margin-top: 16px;
   padding: 16px 0 18px 18px;
-  border-left: 2px solid var(--ink);
+  border-left: 2px solid var(--rule2);
 }
 
 .fair-play-block p:first-child {
@@ -1399,15 +1247,12 @@ main {
 .not-found .code {
   font-family: var(--mono);
   font-size: 0.9375rem;
-  color: var(--ink2);
+  color: var(--ink3);
 }
 
 .not-found h1 {
-  font-size: clamp(2.5rem, 1.8rem + 3vw, 4rem);
-  font-weight: 760;
-  font-stretch: 95%;
-  line-height: 1;
-  letter-spacing: -0.02em;
+  font-size: clamp(2.625rem, 1.9rem + 3.2vw, 4.25rem);
+  line-height: 1.02;
 }
 
 .not-found p {
@@ -1423,7 +1268,7 @@ main {
   max-width: 34rem;
   padding: 0;
   list-style: none;
-  border-top: 1px solid var(--ink);
+  border-top: 1px solid var(--rule2);
 }
 
 .not-found li a {
@@ -1434,12 +1279,12 @@ main {
   align-items: center;
   border-bottom: 1px solid var(--rule);
   text-decoration: none;
-  font-weight: 560;
+  font-weight: 500;
 }
 
 .not-found li a span {
   color: var(--ink2);
-  font-weight: 420;
+  font-weight: 400;
   font-size: 0.9375rem;
 }
 
@@ -1463,7 +1308,35 @@ main {
 }
 
 /* Sample position pictures, four to a page on a wide screen and one on a phone. */
-.samples { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--space-5);
-  grid-template-columns: repeat(auto-fit, minmax(13rem, 1fr)); }
-.samples img { width: 100%; height: auto; border: 1px solid var(--rule); background: var(--sunken); }
-.samples p { margin: var(--space-2) 0 0; color: var(--ink-2); font-size: 0.9375rem; }
+.doc ul.samples,
+.samples {
+  display: grid;
+  gap: 24px;
+  grid-template-columns: repeat(auto-fit, minmax(13rem, 1fr));
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.samples li {
+  margin-top: 0;
+}
+
+.samples a {
+  display: block;
+  overflow: hidden;
+  border-radius: 10px;
+  background: var(--raised);
+  box-shadow: 0 14px 32px -18px rgba(0, 0, 0, 0.9);
+}
+
+.samples img {
+  width: 100%;
+  height: auto;
+}
+
+.samples p {
+  margin: 8px 0 0;
+  color: var(--ink2);
+  font-size: 0.9375rem;
+}
