@@ -351,6 +351,91 @@ strong {
   text-underline-offset: 0.45em;
 }
 
+/* The Menu button that collapses the four links on a narrow screen. It is hidden here and
+   shown only by the narrow-screen rules below, and only when menu.js has marked the page
+   with the js-menu class: display:none keeps it out of the page and out of the accessibility
+   tree everywhere else, so a wide screen, a browser without JavaScript and a browser that
+   never received menu.js all show the row of links instead. The icon is three rules drawn
+   from the element and its two pseudo-elements, so no image and no icon font are needed.
+   The negative right margin lets the 44 px target reach past the gutter while the rules
+   themselves stay in line with it. */
+.nav-toggle {
+  display: none;
+  flex: none;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  margin-right: -12px;
+  padding: 0;
+  border: 0;
+  border-radius: 8px;
+  background: none;
+  color: var(--ink2);
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.nav-toggle:hover {
+  color: var(--ink);
+}
+
+.nav-toggle[aria-expanded="true"] {
+  color: var(--ink);
+}
+
+.nav-toggle-icon {
+  position: relative;
+}
+
+.nav-toggle-icon,
+.nav-toggle-icon::before,
+.nav-toggle-icon::after {
+  display: block;
+  width: 20px;
+  height: 2px;
+  border-radius: 1px;
+  background: currentColor;
+}
+
+.nav-toggle-icon::before,
+.nav-toggle-icon::after {
+  content: "";
+  position: absolute;
+  left: 0;
+}
+
+.nav-toggle-icon::before {
+  top: -6px;
+}
+
+.nav-toggle-icon::after {
+  top: 6px;
+}
+
+/* Open, the three rules become a cross, so the button says what pressing it again does. */
+.nav-toggle[aria-expanded="true"] .nav-toggle-icon {
+  background: transparent;
+}
+
+.nav-toggle[aria-expanded="true"] .nav-toggle-icon::before {
+  top: 0;
+  transform: rotate(45deg);
+}
+
+.nav-toggle[aria-expanded="true"] .nav-toggle-icon::after {
+  top: 0;
+  transform: rotate(-45deg);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .nav-toggle-icon,
+  .nav-toggle-icon::before,
+  .nav-toggle-icon::after {
+    transition: top 120ms ease, transform 120ms ease, background-color 120ms ease;
+  }
+}
+
 @media (max-width: 559px) {
   .site-header .wrap {
     padding-block: 6px 2px;
@@ -363,6 +448,54 @@ strong {
 
   .site-nav ul {
     column-gap: 18px;
+  }
+
+  /* With menu.js running, the same four links are a menu: the button joins the brand on the
+     first row and the list drops below it, one link to a row, when the button is pressed. */
+  .js-menu .site-header .wrap {
+    padding-block: 6px;
+  }
+
+  .js-menu .nav-toggle {
+    display: inline-flex;
+  }
+
+  /* Closed, the navigation is taken out of the page altogether rather than emptied, so that
+     screen readers do not offer a navigation landmark with nothing in it. */
+  .js-menu .site-nav {
+    display: none;
+    margin-top: 0;
+  }
+
+  .js-menu .site-nav.is-open {
+    display: block;
+    margin-bottom: 4px;
+  }
+
+  .js-menu .site-nav.is-open ul {
+    display: block;
+  }
+
+  .js-menu .site-nav.is-open a {
+    display: flex;
+    align-items: center;
+    min-height: 48px;
+    border-top: 1px solid var(--rule);
+    font-size: 1.0625rem;
+    color: var(--ink);
+  }
+}
+
+@media (max-width: 559px) and (prefers-reduced-motion: no-preference) {
+  .js-menu .site-nav.is-open {
+    animation: nav-open 140ms ease-out;
+  }
+}
+
+@keyframes nav-open {
+  from {
+    opacity: 0;
+    transform: translateY(-4px);
   }
 }
 

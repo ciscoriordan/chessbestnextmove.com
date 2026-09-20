@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Sample positions · Chess Best Move</title>
+<title>Sample Positions · Chess Best Move</title>
 <meta name="description" content="Four sample chess positions to try Chess Best Move with.">
 <link rel="canonical" href="https://ciscoriordan.github.io/chessbestmove.app/samples.html">
 <meta name="color-scheme" content="light dark">
@@ -16,6 +16,8 @@
 <link rel="apple-touch-icon" href="images/apple-touch-icon-180.png">
 <link rel="preload" href="fonts/BricolageGrotesque-Variable-Latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="site.css">
+<!-- The header menu on narrow screens. The links in the header work without it; see menu.js. -->
+<script src="menu.js"></script>
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
@@ -26,12 +28,16 @@
       <span class="brand-mark" aria-hidden="true"></span>
       Chess Best Move
     </a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-menu">
+      <span class="nav-toggle-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Menu</span>
+    </button>
     <nav class="site-nav" aria-label="Site">
-      <ul>
+      <ul id="site-menu">
         <li><a href="support.html" aria-current="page">Support</a></li>
         <li><a href="privacy.html">Privacy</a></li>
         <li><a href="terms.html">Terms</a></li>
-        <li><a href="source.html">Source code</a></li>
+        <li><a href="source.html">Source Code</a></li>
       </ul>
     </nav>
   </div>
@@ -40,7 +46,7 @@
 <main>
   <div class="wrap">
     <article class="doc">
-      <h1>Sample positions</h1>
+      <h1>Sample Positions</h1>
       <p class="lede">Four pictures of chess positions, for trying Chess Best Move without hunting for a
         screenshot of your own. Press and hold a picture, then choose Add to Photos. Open the app and
         import it.</p>
@@ -48,7 +54,7 @@
         else&rsquo;s artwork.</p>
 
       <section>
-        <h2>Four positions</h2>
+        <h2>Four Positions</h2>
         <ul class="samples">
           <li><a href="samples/opening-iphone_6_9.png"><img src="samples/opening-iphone_6_9.png" alt="An opening position, with the last move highlighted" loading="lazy"></a><p>An opening, with the last move marked</p></li>
           <li><a href="samples/middlegame-iphone_6_9.png"><img src="samples/middlegame-iphone_6_9.png" alt="A middlegame position with a tactic" loading="lazy"></a><p>A middlegame with something to find</p></li>
@@ -56,7 +62,7 @@
           <li><a href="samples/puzzle-iphone_6_9.png"><img src="samples/puzzle-iphone_6_9.png" alt="A puzzle position with a forcing move" loading="lazy"></a><p>A puzzle, with one move that works</p></li>
         </ul>
 
-        <h2>One more, partly covered</h2>
+        <h2>One More, Partly Covered</h2>
         <p>The same position as the middlegame above, with another window over part of the board. The app
           should say it cannot read those squares and ask you to look, rather than inventing pieces. It is
           not a fifth position: analyzing it after the middlegame one costs nothing, because the app already
@@ -67,7 +73,7 @@
       </section>
 
       <section>
-        <h2>What to expect</h2>
+        <h2>What to Expect</h2>
         <p>The four positions above are all different, which matters: re-reading a position you have
           already analyzed is free, so the same board imported twice does not use a second analysis. Four
           different positions are what it takes to see the purchase screen.</p>
@@ -86,9 +92,9 @@
     <nav aria-label="Footer">
       <ul>
         <li><a href="support.html">Support</a></li>
-        <li><a href="privacy.html">Privacy policy</a></li>
-        <li><a href="terms.html">Terms of use</a></li>
-        <li><a href="source.html">Source code</a></li>
+        <li><a href="privacy.html">Privacy Policy</a></li>
+        <li><a href="terms.html">Terms of Use</a></li>
+        <li><a href="source.html">Source Code</a></li>
       </ul>
     </nav>
   </div>

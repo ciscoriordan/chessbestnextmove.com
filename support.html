@@ -16,6 +16,8 @@
 <link rel="apple-touch-icon" href="images/apple-touch-icon-180.png">
 <link rel="preload" href="fonts/BricolageGrotesque-Variable-Latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="site.css">
+<!-- The header menu on narrow screens. The links in the header work without it; see menu.js. -->
+<script src="menu.js"></script>
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
@@ -26,12 +28,16 @@
       <span class="brand-mark" aria-hidden="true"></span>
       Chess Best Move
     </a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-menu">
+      <span class="nav-toggle-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Menu</span>
+    </button>
     <nav class="site-nav" aria-label="Site">
-      <ul>
+      <ul id="site-menu">
         <li><a href="support.html" aria-current="page">Support</a></li>
         <li><a href="privacy.html">Privacy</a></li>
         <li><a href="terms.html">Terms</a></li>
-        <li><a href="source.html">Source code</a></li>
+        <li><a href="source.html">Source Code</a></li>
       </ul>
     </nav>
   </div>
@@ -40,7 +46,7 @@
 <main id="main" class="wrap">
   <div class="doc-head">
     <p class="label">Support</p>
-    <h1>Questions and answers</h1>
+    <h1>Questions and Answers</h1>
     <p class="intro">How to bring in a position, fix what the app read, and understand analyses and purchases. Still stuck? Email <a href="mailto:support@motomatic.com">support@motomatic.com</a>.</p>
   </div>
 
@@ -48,26 +54,26 @@
     <nav class="toc" aria-labelledby="toc-title">
       <span class="label" id="toc-title">Topics</span>
       <ol>
-        <li><a href="#importing">Importing a position</a></li>
-        <li><a href="#fixing">Fixing the position</a></li>
+        <li><a href="#importing">Importing a Position</a></li>
+        <li><a href="#fixing">Fixing the Position</a></li>
         <li><a href="#analysis">Analysis</a></li>
-        <li><a href="#shortcut">The one-step Shortcut</a></li>
-        <li><a href="#free-analyses">Free analyses</a></li>
-        <li><a href="#purchases">Pro, packs and subscriptions</a></li>
+        <li><a href="#shortcut">The One-Step Shortcut</a></li>
+        <li><a href="#free-analyses">Free Analyses</a></li>
+        <li><a href="#purchases">Pro, Packs and Subscriptions</a></li>
         <li><a href="#privacy">Privacy</a></li>
-        <li><a href="#fair-play">Fair play</a></li>
+        <li><a href="#fair-play">Fair Play</a></li>
         <li><a href="#contact">Contact</a></li>
       </ol>
     </nav>
 
     <article class="doc">
       <section id="importing" aria-labelledby="importing-title">
-        <h2 id="importing-title">Importing a position</h2>
+        <h2 id="importing-title">Importing a Position</h2>
 
-        <h3 id="devices">Which devices does the app run on?</h3>
+        <h3 id="devices">Which Devices Does the App Run On?</h3>
         <p>iPhone and iPad with iOS 26 or iPadOS 26 or later. The app is in English.</p>
 
-        <h3 id="import-ways">How do I bring in a position?</h3>
+        <h3 id="import-ways">How Do I Bring In a Position?</h3>
         <p>There are five ways:</p>
         <ul>
           <li><strong>Use latest screenshot</strong> on the Home screen picks up the newest screenshot in your photo library.</li>
@@ -78,7 +84,7 @@
         </ul>
         <p>Any image format iOS can read works, including HEIC, PNG and JPEG.</p>
 
-        <h3 id="take-screenshot">How do I take a screenshot?</h3>
+        <h3 id="take-screenshot">How Do I Take a Screenshot?</h3>
         <p>With the position on screen, press:</p>
         <ul>
           <li>iPhone with Face ID: the side button and volume up together.</li>
@@ -88,10 +94,10 @@
         </ul>
         <p>Then come back to Chess Best Move and tap Use latest screenshot.</p>
 
-        <h3 id="photo-access">Why does the app ask for access to my photos?</h3>
+        <h3 id="photo-access">Why Does the App Ask for Access to My Photos?</h3>
         <p>Only for Use latest screenshot, which needs to find your newest screenshot. Until you choose, that button on the Home screen reads Allow access to your screenshots, and the app asks only when you tap it, never at launch. With limited access, the button reads Choose your screenshot and opens a picker that shows your screenshots. If access is turned off, the button offers a link to Settings. Choose from Photos, Paste and drag and drop need no permission. The <a href="privacy.html#photos">privacy policy</a> lists exactly what the app reads.</p>
 
-        <h3 id="best-screenshots">What kind of screenshot works best?</h3>
+        <h3 id="best-screenshots">What Kind of Screenshot Works Best?</h3>
         <ul>
           <li>A real screenshot, not a photo of a screen.</li>
           <li>A flat, digital board, with the whole board visible.</li>
@@ -101,17 +107,17 @@
         </ul>
         <p>The app handles many layouts, including full-width phone boards, a board beside an evaluation bar or at the side of an iPad screen, black bars around the image, dimmed pop-ups, drawn arrows, move dots and last-move highlights in any color. Textured board themes, boards whose top-left square is dark, and unusual piece sets, such as special event pieces, are harder to read. When a board’s colors are unlike any the app was trained on, it says so and asks you to check the pieces rather than guessing. Images smaller than 64 pixels on a side cannot be used.</p>
 
-        <h3 id="no-board">The app says “No board found”</h3>
+        <h3 id="no-board">The App Says “No board found”</h3>
         <p>That didn’t use a free analysis. Check the tips above, then tap Choose another image, or tap Set up the position by hand to place the pieces yourself.</p>
       </section>
 
       <section id="fixing" aria-labelledby="fixing-title">
-        <h2 id="fixing-title">Fixing the position</h2>
+        <h2 id="fixing-title">Fixing the Position</h2>
 
-        <h3 id="marked-squares">Some squares are marked with a question mark</h3>
+        <h3 id="marked-squares">Some Squares Are Marked with a Question Mark</h3>
         <p>When recognition is unsure, the app opens Check position instead of starting the analysis, and nothing is used until you tap Analyze. Uncertain squares have a dashed outline and a “?” badge. Tap a marked square to open the editor with that square selected, or analyze the board as recognized. Press and hold the board to compare it with your screenshot. A square that is less than 55% inside the screenshot is always marked. Under the marked squares the screen also says what is wrong with the board as a whole, when it can: part of it outside the screenshot, something covering it, more than one board, squares too small to read, a board style unlike any the app was trained on, or squares that are tinted in a way it cannot turn into a move, which leaves whose turn it is in doubt.</p>
 
-        <h3 id="fix-piece">How do I fix a piece that was read wrong?</h3>
+        <h3 id="fix-piece">How Do I Fix a Piece That Was Read Wrong?</h3>
         <p>Tap Edit to open the position editor, then:</p>
         <ul>
           <li>Tap a square, then a piece in the palette. Or tap a piece first to place it on every square you tap next.</li>
@@ -121,31 +127,31 @@
         </ul>
         <p>A list under the board explains problems such as “Black has no king.” or “White has more than 8 pawns.”, and Analyze stays unavailable until the problems that block analysis are fixed.</p>
 
-        <h3 id="side-to-move">The wrong side is to move</h3>
+        <h3 id="side-to-move">The Wrong Side Is to Move</h3>
         <p>The app decides whose move it is in this order: if the screenshot shows a highlighted last move, the other side is to move. Without a usable highlight, White moves first in the starting position. Otherwise the app checks the player clocks shown next to the board, if the screenshot includes them, for the one marked as active. Last, if the side that was not chosen is in check, it must be that side’s move, so the app switches sides.</p>
         <p>When the screenshot shows neither a highlighted last move nor a clock, nothing in it says whose turn it is. The app then offers the player at the bottom of the board, but it does not analyze straight away: it opens Check position with the side-to-move button marked for attention, so you confirm it first. Nothing is used until you tap Analyze.</p>
         <p>The caption under the side-to-move, Flip and Edit buttons on the result names the source: “from last-move highlight”, “from the clock”, “from check”, “the game has not started”, or “assumed: you are at the bottom”. When it says assumed, the side-to-move button gets a dashed border: check it. The most common mistake is a screenshot without a last-move highlight where the player at the top is to move.</p>
         <p>To fix it, tap the side-to-move button. The sides swap and the board is analyzed again without using another analysis. The same button is on the Check position screen, and the editor has the side to move too.</p>
 
-        <h3 id="orientation">The board is upside down</h3>
+        <h3 id="orientation">The Board Is Upside Down</h3>
         <p>The app works out which side is at the bottom from the board’s coordinate letters and numbers, where the pawns and kings stand, whether it is the starting position, and the direction of a highlighted last move. If the coordinates do not confirm it, the board goes to Check position. To fix it, tap Flip. The pieces, the arrow and the evaluation bar turn around, and the engine runs again without using another analysis.</p>
 
-        <h3 id="castling">What about castling and en passant?</h3>
+        <h3 id="castling">What about Castling and En Passant?</h3>
         <p>A screenshot cannot show whether a king or rook has already moved, so the app assumes castling is allowed wherever the king and rook stand on their starting squares. If the best move or the first move of the engine line castles with such an assumed right, the result says “Assumes castling is still allowed.” with a link such as Turn off White O-O (O-O is castling kingside, O-O-O queenside). That link removes the right and runs the board again without using another analysis. You can also set castling rights on Check position and in the editor.</p>
         <p>En passant is set automatically when the highlighted last move was a two-square pawn move.</p>
 
-        <h3 id="by-hand">Can I set up a position by hand?</h3>
+        <h3 id="by-hand">Can I Set Up a Position by Hand?</h3>
         <p>Yes. Tap Set up the position by hand on the No board found screen, or use Start position or Clear board in the editor’s menu, then analyze it like any other board.</p>
       </section>
 
       <section id="analysis" aria-labelledby="analysis-title">
         <h2 id="analysis-title">Analysis</h2>
 
-        <h3 id="think-time">How long does the engine think?</h3>
+        <h3 id="think-time">How Long Does the Engine Think?</h3>
         <p>You choose 1, 3, 5, 10 or 30&nbsp;seconds. The default is 3&nbsp;seconds; change it in Settings &gt; Analysis &gt; Default think time. Longer think times find deeper moves.</p>
         <p>On a result, tap a time under Think to run the board again with that time, which also makes it your default. Think longer runs it again with the next longer time. Stop ends a search early and shows the best move found so far. Running a board again with another think time does not use another analysis.</p>
 
-        <h3 id="read-result">How do I read the result?</h3>
+        <h3 id="read-result">How Do I Read the Result?</h3>
         <dl class="pairs">
           <div><dt>Arrow</dt><dd>The best move, drawn in blue over the board. A knight move is drawn as an L, castling as one arrow for the king, and a promotion with a small badge of the new piece.</dd></div>
           <div><dt>Move</dt><dd>The best move in standard notation, for example <span class="mono">Nxf7+</span>, with the words under it: “Knight takes f7, check”.</dd></div>
@@ -156,20 +162,20 @@
         </dl>
         <p>If you edited pieces, the board is shown as a drawn diagram marked Edited. Press and hold it to see your original screenshot.</p>
 
-        <h3 id="offline">Does the app need an internet connection?</h3>
+        <h3 id="offline">Does the App Need an Internet Connection?</h3>
         <p>Not for recognition or analysis: both run entirely on your device, and nothing is uploaded. You need a connection only to load purchase options, buy, restore purchases, and open web links such as this page.</p>
 
-        <h3 id="stopped">The analysis stopped before the think time ended</h3>
+        <h3 id="stopped">The Analysis Stopped Before the Think Time Ended</h3>
         <p>If the app goes to the background during a search, the search stops. Tap Run again for the full think time. It does not use another analysis.</p>
 
-        <h3 id="accessibility">Does the app work with VoiceOver and larger text?</h3>
+        <h3 id="accessibility">Does the App Work with VoiceOver and Larger Text?</h3>
         <p>Yes. VoiceOver reads moves in words, for example “knight takes f7, check”, and announces the best move when the analysis finishes. Text follows your Dynamic Type size, including the accessibility sizes. The app also supports Increase Contrast, Reduce Motion and Smart Invert, and it never relies on color alone: the arrow has a white outline, and uncertain squares have a dashed outline and a badge.</p>
       </section>
 
       <section id="shortcut" aria-labelledby="shortcut-title">
-        <h2 id="shortcut-title">The one-step Shortcut</h2>
+        <h2 id="shortcut-title">The One-Step Shortcut</h2>
 
-        <h3 id="shortcut-setup">How do I set up the one-step Shortcut?</h3>
+        <h3 id="shortcut-setup">How Do I Set Up the One-Step Shortcut?</h3>
         <ol>
           <li>In the Shortcuts app, create a shortcut with the Take Screenshot action, then add Find Best Move after it. In Chess Best Move, Set up the one-step Shortcut on the Home screen (also in Settings &gt; Help) has an Open Shortcuts button.</li>
           <li>On iPhone, you can assign the shortcut to Back Tap in Settings &gt; Accessibility &gt; Touch &gt; Back Tap, or to the Action button on iPhone models that have one. You can also run it from the Shortcuts app.</li>
@@ -177,17 +183,17 @@
         </ol>
         <p>The shortcut uses your default think time and the same free analyses as the app. A screenshot with no board found never uses one.</p>
 
-        <h3 id="shortcut-answers">What does the shortcut answer?</h3>
+        <h3 id="shortcut-answers">What Does the Shortcut Answer?</h3>
         <p>A short sentence rather than notation, for example “Best move: knight to f3. White is ahead by 0.4 pawns.” If some squares need a look, it asks you to check the position in Chess Best Move. If you have no analyses left, it asks you to open the app, where the purchase options open with your board kept.</p>
       </section>
 
       <section id="free-analyses" aria-labelledby="free-title">
-        <h2 id="free-title">Free analyses</h2>
+        <h2 id="free-title">Free Analyses</h2>
 
-        <h3 id="how-many">How many free analyses do I get?</h3>
+        <h3 id="how-many">How Many Free Analyses Do I Get?</h3>
         <p>3. They do not refill, and deleting and reinstalling the app does not give you new ones. The counter at the top of the screen shows how many are left. Your third result is shown in full, with a note that it was your last free analysis.</p>
 
-        <h3 id="what-counts">What counts as an analysis?</h3>
+        <h3 id="what-counts">What Counts as an Analysis?</h3>
         <p>An analysis is used only when the engine actually starts on a new board. If the engine cannot run a board, nothing is used. These never use an analysis:</p>
         <ul>
           <li>Finding the board, including “No board found” and images that cannot be read.</li>
@@ -206,22 +212,22 @@
       </section>
 
       <section id="purchases" aria-labelledby="purchases-title">
-        <h2 id="purchases-title">Pro, packs and subscriptions</h2>
+        <h2 id="purchases-title">Pro, Packs and Subscriptions</h2>
 
-        <h3 id="options">What can I buy?</h3>
+        <h3 id="options">What Can I Buy?</h3>
         <p>After the free analyses, the purchase screen offers three ways to get unlimited analyses: Pro Weekly and Pro Yearly, which are auto-renewing subscriptions, and Pro Lifetime, a single payment. If you close the purchase screen after running out, the app may also offer 15 Analyses, a one-time purchase of 15 analyses that never expire. There are no free trials and no ads. The App Store shows prices in your local currency.</p>
 
-        <h3 id="order">How do Pro, free analyses and packs work together?</h3>
+        <h3 id="order">How Do Pro, Free Analyses and Packs Work Together?</h3>
         <p>Pro is used first, then free analyses, then pack analyses. While Pro is active, the counter is hidden and your remaining free and pack analyses are kept, so you can use them if Pro ends. You can have one subscription at a time; switching between Pro Weekly and Pro Yearly takes effect at your next renewal.</p>
 
-        <h3 id="cancel">How do subscriptions renew, and how do I cancel?</h3>
+        <h3 id="cancel">How Do Subscriptions Renew, and How Do I Cancel?</h3>
         <p>Payment is charged to your Apple Account when you confirm the purchase. A subscription renews automatically each week or year at its regular price unless you cancel at least 24 hours before the current period ends. A discounted App Store offer lasts only for the period it names.</p>
         <p>To manage or cancel, open the Settings app on your device, tap your name (your Apple Account), then Subscriptions. While you are subscribed, Settings &gt; Purchases in Chess Best Move also has a Manage subscription button that opens the same place. Buying Pro Lifetime does not cancel a subscription for you, so cancel it there to stop the renewals.</p>
 
-        <h3 id="restore">How do I restore purchases?</h3>
+        <h3 id="restore">How Do I Restore Purchases?</h3>
         <p>Tap Restore purchases on the purchase screen or in Settings &gt; Purchases. The app reports “Purchases restored.” or “No previous purchases found.” Pro, including Pro Lifetime, works on every device signed in to the same Apple Account. The remaining balance of 15 Analyses follows your Apple Account to your other devices when iCloud Keychain is turned on. Settings &gt; Purchases &gt; Plan shows your current plan.</p>
 
-        <h3 id="refunds">How do refunds work?</h3>
+        <h3 id="refunds">How Do Refunds Work?</h3>
         <p>Purchases are made through Apple, so Apple handles refund requests, for example at <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>. The app has no refund screen of its own. If a Pro purchase is refunded, the Pro access it gave ends. If a pack is refunded, its 15 analyses are removed from your balance, never below zero.</p>
 
         <h3 id="family">Family Sharing and Ask to Buy</h3>
@@ -234,7 +240,7 @@
       </section>
 
       <section id="fair-play" aria-labelledby="fair-play-title">
-        <h2 id="fair-play-title">Fair play</h2>
+        <h2 id="fair-play-title">Fair Play</h2>
         <div class="fair-play-block">
           <p>Most chess sites do not allow engine help in games you are playing.</p>
           <p>Chess Best Move is made for reviewing finished games, checking puzzles and studying positions.</p>
@@ -260,9 +266,9 @@
     <nav aria-label="Footer">
       <ul>
         <li><a href="support.html">Support</a></li>
-        <li><a href="privacy.html">Privacy policy</a></li>
-        <li><a href="terms.html">Terms of use</a></li>
-        <li><a href="source.html">Source code</a></li>
+        <li><a href="privacy.html">Privacy Policy</a></li>
+        <li><a href="terms.html">Terms of Use</a></li>
+        <li><a href="source.html">Source Code</a></li>
       </ul>
     </nav>
   </div>

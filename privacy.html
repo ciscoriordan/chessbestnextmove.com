@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Privacy policy · Chess Best Move</title>
+<title>Privacy Policy · Chess Best Move</title>
 <meta name="description" content="Privacy policy for the Chess Best Move iOS app. The app has no server, no accounts, no analytics and no ads, and screenshots are analyzed on your device.">
 <link rel="canonical" href="https://ciscoriordan.github.io/chessbestmove.app/privacy.html">
 <meta name="color-scheme" content="light dark">
@@ -16,6 +16,8 @@
 <link rel="apple-touch-icon" href="images/apple-touch-icon-180.png">
 <link rel="preload" href="fonts/BricolageGrotesque-Variable-Latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="site.css">
+<!-- The header menu on narrow screens. The links in the header work without it; see menu.js. -->
+<script src="menu.js"></script>
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
@@ -26,12 +28,16 @@
       <span class="brand-mark" aria-hidden="true"></span>
       Chess Best Move
     </a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-menu">
+      <span class="nav-toggle-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Menu</span>
+    </button>
     <nav class="site-nav" aria-label="Site">
-      <ul>
+      <ul id="site-menu">
         <li><a href="support.html">Support</a></li>
         <li><a href="privacy.html" aria-current="page">Privacy</a></li>
         <li><a href="terms.html">Terms</a></li>
-        <li><a href="source.html">Source code</a></li>
+        <li><a href="source.html">Source Code</a></li>
       </ul>
     </nav>
   </div>
@@ -40,7 +46,7 @@
 <main id="main" class="wrap">
   <div class="doc-head">
     <p class="label">Privacy</p>
-    <h1>Privacy policy</h1>
+    <h1>Privacy Policy</h1>
     <p class="meta">Last updated: September 17, 2026</p>
   </div>
 
@@ -49,17 +55,17 @@
       <span class="label" id="toc-title">On this page</span>
       <ol>
         <li><a href="#summary">Summary</a></li>
-        <li><a href="#not-collected">What we do not collect</a></li>
-        <li><a href="#photos">Photos and screenshots</a></li>
+        <li><a href="#not-collected">What We Do Not Collect</a></li>
+        <li><a href="#photos">Photos and Screenshots</a></li>
         <li><a href="#purchases">Purchases</a></li>
-        <li><a href="#stored-data">Data stored on your device and in iCloud Keychain</a></li>
+        <li><a href="#stored-data">Data Stored on Your Device and in iCloud Keychain</a></li>
         <li><a href="#shortcuts">App Shortcuts</a></li>
-        <li><a href="#connections">Apple services and links</a></li>
-        <li><a href="#logs">System log and device information</a></li>
+        <li><a href="#connections">Apple Services and Links</a></li>
+        <li><a href="#logs">System Log and Device Information</a></li>
         <li><a href="#children">Children</a></li>
-        <li><a href="#choices">Your choices and deleting data</a></li>
-        <li><a href="#website">This website and email</a></li>
-        <li><a href="#changes">Changes to this policy</a></li>
+        <li><a href="#choices">Your Choices and Deleting Data</a></li>
+        <li><a href="#website">This Website and Email</a></li>
+        <li><a href="#changes">Changes to This Policy</a></li>
         <li><a href="#contact">Contact</a></li>
       </ol>
     </nav>
@@ -71,10 +77,10 @@
       </section>
 
       <section id="not-collected" aria-labelledby="not-collected-title">
-        <h2 id="not-collected-title">What we do not collect</h2>
+        <h2 id="not-collected-title">What We Do Not Collect</h2>
         <ul>
           <li>No account and no sign-in, so no name or email address.</li>
-          <li>No analytics, crash-reporting or advertising software, and no third-party services or software development kits. The app’s only third-party components are the Stockfish chess engine with its neural network and three typefaces, all credited on the <a href="source.html">Source code</a> page. None of them makes network connections.</li>
+          <li>No analytics, crash-reporting or advertising software, and no third-party services or software development kits. The app’s only third-party components are the Stockfish chess engine with its neural network and three typefaces, all credited on the <a href="source.html">Source Code</a> page. None of them makes network connections.</li>
           <li>No advertising identifier, no vendor identifier, no App Tracking Transparency prompt and no tracking. The app’s privacy manifest declares no tracking and no collected data.</li>
           <li>No location. When the app opens an image, it reads only the image’s pixel size and orientation from the file, not its location or other embedded metadata. For Use latest screenshot it also reads the screenshot’s creation date from your photo library, as described <a href="#latest-screenshot">below</a>.</li>
           <li>No uploads. The app never sends screenshots, positions or photo identifiers anywhere. Positions and photo identifiers that the app keeps in its storage are included in your own device backups, as described under <a href="#backups">Backups</a>.</li>
@@ -83,7 +89,7 @@
       </section>
 
       <section id="photos" aria-labelledby="photos-title">
-        <h2 id="photos-title">Photos and screenshots</h2>
+        <h2 id="photos-title">Photos and Screenshots</h2>
         <p>You can bring a position into the app in several ways. Each one gives the app a single image, which is analyzed on your device.</p>
 
         <h3 id="latest-screenshot">Use latest screenshot</h3>
@@ -93,18 +99,18 @@
         <p>If you use iCloud Photos and only an optimized copy of the screenshot is on your device, iOS may download the full image, and the small thumbnail, from iCloud Photos. That download is Apple’s service, handled by the system, and the image is not sent anywhere else.</p>
         <p>The app never adds, edits or deletes photos.</p>
 
-        <h3 id="other-imports">Choose from Photos, Paste and drag and drop</h3>
+        <h3 id="other-imports">Choose from Photos, Paste and Drag and Drop</h3>
         <ul>
           <li>Choose from Photos opens Apple’s photo picker, which runs outside the app and needs no permission. The app receives only the photo you pick.</li>
           <li>Paste works only through the system Paste button. The app never reads the clipboard on its own, which is why iOS shows no paste permission alert, and it loads only the first image offered.</li>
           <li>Drag and drop, for example on iPad, loads only the image you drop, which is then handled like any other import.</li>
         </ul>
 
-        <h3 id="analysis">How an image is analyzed</h3>
+        <h3 id="analysis">How an Image Is Analyzed</h3>
         <p>Everything happens on your device. The app finds the board with its own image code, identifies the pieces with a Core ML model that is part of the app, and reads the board’s coordinate labels with Apple’s Vision text recognition, which runs on the device. The Stockfish 19 chess engine runs inside the app, and the position is passed to it as text in memory. The engine makes no network connections and writes no files.</p>
         <p>Images longer than 4096 pixels on a side are scaled down while they are decoded.</p>
 
-        <h3 id="where-kept">Where screenshots are kept</h3>
+        <h3 id="where-kept">Where Screenshots Are Kept</h3>
         <p>Imported screenshots and the cropped board are kept only in the app’s memory while the screens that show them are open. They are never written to storage. They are released when you import another image or go back to Home, and they are gone when the app is closed.</p>
         <p>When the app goes to the background, iOS saves a snapshot of its screen for the app switcher in the app’s storage on the device, and that snapshot can show your board. This is system behavior that the app does not change. The snapshot is removed when you delete the app.</p>
       </section>
@@ -117,9 +123,9 @@
       </section>
 
       <section id="stored-data" aria-labelledby="stored-data-title">
-        <h2 id="stored-data-title">Data stored on your device and in iCloud Keychain</h2>
+        <h2 id="stored-data-title">Data Stored on Your Device and in iCloud Keychain</h2>
 
-        <h3 id="preferences">App preferences</h3>
+        <h3 id="preferences">App Preferences</h3>
         <p>The app keeps these values in its preferences on your device:</p>
         <ul>
           <li>Your default think time.</li>
@@ -131,7 +137,7 @@
           <li>Only while a purchase is pending, for example while it waits for approval through Ask to Buy: the position as text, the board orientation, how the side to move was chosen, how the board was brought in (recognized from a screenshot, changed in the editor, set up by hand or sent by the shortcut), the last move, the assumed castling rights and the time it was saved. No image is saved. The position is used for up to 24 hours. It is removed the next time you import an image or go back to Home, when its analysis starts after the purchase goes through, when a purchase update arrives more than 24 hours after it was saved, or when you delete the app. If the purchase is declined or never completes, it can stay in preferences past 24 hours until one of those happens.</li>
         </ul>
 
-        <h3 id="keychain-device">Keychain item on this device</h3>
+        <h3 id="keychain-device">Keychain Item on This Device</h3>
         <p>One Keychain item is not synced and stays on your device, apart from backups. It holds:</p>
         <ul>
           <li>The number of free analyses left, from 0 to 3.</li>
@@ -142,7 +148,7 @@
         </ul>
         <p>This item is kept in the Keychain so that deleting and reinstalling the app does not reset the free analyses.</p>
 
-        <h3 id="keychain-icloud">Keychain item synced through iCloud Keychain</h3>
+        <h3 id="keychain-icloud">Keychain Item Synced through iCloud Keychain</h3>
         <p>If you buy 15 Analyses, a second Keychain item is created and marked for syncing. If you never buy it, this item does not exist. If you have iCloud Keychain turned on, Apple syncs it to your other devices signed in to the same Apple Account, so 15 Analyses bought on one device can be used on all of them. It holds:</p>
         <ul>
           <li>A format version number.</li>
@@ -162,7 +168,7 @@
       </section>
 
       <section id="connections" aria-labelledby="connections-title">
-        <h2 id="connections-title">Apple services and links</h2>
+        <h2 id="connections-title">Apple Services and Links</h2>
         <p>The app contains no networking code of its own. The only outside parties are Apple services, used through iOS:</p>
         <ul>
           <li>The App Store and StoreKit, for purchases, restoring purchases and subscription status.</li>
@@ -175,7 +181,7 @@
       </section>
 
       <section id="logs" aria-labelledby="logs-title">
-        <h2 id="logs-title">System log and device information</h2>
+        <h2 id="logs-title">System Log and Device Information</h2>
         <p>When something goes wrong with purchases or the analysis count, the app writes an error message to Apple’s system log on your device. These messages can include App Store product and transaction identifiers, random identifiers created for each analysis, Keychain error codes and error descriptions. They never include images, positions or photo identifiers. The log stays on your device unless you share diagnostics with someone.</p>
         <p>The app reads your device’s model identifier, to name the right buttons in its screenshot instructions, and the device’s memory and number of performance cores, to size the chess engine. These values are used only on the device. They are not stored or sent.</p>
         <p>If you choose to share analytics with app developers in your device’s settings, Apple can make crash logs and App Analytics available to developers through App Store Connect and Xcode. Apple collects that information; the app does not send it.</p>
@@ -187,7 +193,7 @@
       </section>
 
       <section id="choices" aria-labelledby="choices-title">
-        <h2 id="choices-title">Your choices and deleting data</h2>
+        <h2 id="choices-title">Your Choices and Deleting Data</h2>
         <ul>
           <li>Photo library access is needed only for Use latest screenshot. Choose from Photos, Paste and drag and drop work without it, and you can change photo access at any time in the Settings app.</li>
           <li>Whether the purchased-analyses item syncs depends on your iCloud Keychain setting.</li>
@@ -200,13 +206,13 @@
       </section>
 
       <section id="website" aria-labelledby="website-title">
-        <h2 id="website-title">This website and email</h2>
+        <h2 id="website-title">This Website and Email</h2>
         <p>This website uses no cookies, analytics or trackers, and it loads nothing from other sites. It is hosted on GitHub Pages. GitHub’s documentation says: “When a GitHub Pages site is visited, the visitor’s IP address is logged and stored for security purposes, regardless of whether the visitor has signed into GitHub or not.”</p>
         <p>If you email <a href="mailto:support@motomatic.com">support@motomatic.com</a>, Motomatic LLC receives your message, your email address and anything you attach. Email is separate from the app. We use your email only to answer you and do not share it with anyone else, apart from the email service that hosts our mailbox, and we delete your emails on request.</p>
       </section>
 
       <section id="changes" aria-labelledby="changes-title">
-        <h2 id="changes-title">Changes to this policy</h2>
+        <h2 id="changes-title">Changes to This Policy</h2>
         <p>If the way the app handles data changes, we will update this page and the “Last updated” date above.</p>
       </section>
 
@@ -228,9 +234,9 @@
     <nav aria-label="Footer">
       <ul>
         <li><a href="support.html">Support</a></li>
-        <li><a href="privacy.html">Privacy policy</a></li>
-        <li><a href="terms.html">Terms of use</a></li>
-        <li><a href="source.html">Source code</a></li>
+        <li><a href="privacy.html">Privacy Policy</a></li>
+        <li><a href="terms.html">Terms of Use</a></li>
+        <li><a href="source.html">Source Code</a></li>
       </ul>
     </nav>
   </div>

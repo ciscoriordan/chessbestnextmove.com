@@ -16,6 +16,8 @@
 <link rel="apple-touch-icon" href="images/apple-touch-icon-180.png">
 <link rel="preload" href="fonts/BricolageGrotesque-Variable-Latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="site.css">
+<!-- The header menu on narrow screens. The links in the header work without it; see menu.js. -->
+<script src="menu.js"></script>
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
@@ -26,12 +28,16 @@
       <span class="brand-mark" aria-hidden="true"></span>
       Chess Best Move
     </a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-menu">
+      <span class="nav-toggle-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Menu</span>
+    </button>
     <nav class="site-nav" aria-label="Site">
-      <ul>
+      <ul id="site-menu">
         <li><a href="support.html">Support</a></li>
         <li><a href="privacy.html">Privacy</a></li>
         <li><a href="terms.html">Terms</a></li>
-        <li><a href="source.html">Source code</a></li>
+        <li><a href="source.html">Source Code</a></li>
       </ul>
     </nav>
   </div>
@@ -233,7 +239,7 @@
   <section class="section" id="how-it-works" aria-labelledby="how-title">
     <div class="wrap">
       <div class="section-head">
-        <h2 id="how-title">How it works</h2>
+        <h2 id="how-title">How It Works</h2>
         <p>Four steps from a screenshot to the best move. Finding the board is free; only running the engine on a new board counts as one of your analyses.</p>
       </div>
 
@@ -244,22 +250,22 @@
         <ol class="steps">
           <li>
             <span class="num">1.</span>
-            <h3>Take a screenshot</h3>
+            <h3>Take a Screenshot</h3>
             <p>Capture a flat, digital board with the whole board visible, such as a position from a game you are reviewing or a puzzle.</p>
           </li>
           <li>
             <span class="num">2.</span>
-            <h3>Bring it in</h3>
+            <h3>Bring It In</h3>
             <p>Tap Use latest screenshot, choose the image from Photos, paste it, drop it onto the app, or run the Find Best Move shortcut.</p>
           </li>
           <li>
             <span class="num">3.</span>
-            <h3>Check the position</h3>
+            <h3>Check the Position</h3>
             <p>The app finds the board, identifies each piece, and works out which side is at the bottom and whose move it is. Squares it is unsure about are marked, so you can confirm or fix them before anything runs.</p>
           </li>
           <li>
             <span class="num">4.</span>
-            <h3>See the best move</h3>
+            <h3>See the Best Move</h3>
             <p>Stockfish 19 thinks for the time you choose, then draws the move as an arrow over the board and shows it in notation, with the evaluation and the line it expects.</p>
           </li>
         </ol>
@@ -270,7 +276,7 @@
   <section class="section" id="features" aria-labelledby="features-title">
     <div class="wrap">
       <div class="section-head">
-        <h2 id="features-title">What you get</h2>
+        <h2 id="features-title">What You Get</h2>
         <p>Recognition and analysis both run on your iPhone or iPad. There is no account to create.</p>
       </div>
 
@@ -351,9 +357,9 @@
     <nav aria-label="Footer">
       <ul>
         <li><a href="support.html">Support</a></li>
-        <li><a href="privacy.html">Privacy policy</a></li>
-        <li><a href="terms.html">Terms of use</a></li>
-        <li><a href="source.html">Source code</a></li>
+        <li><a href="privacy.html">Privacy Policy</a></li>
+        <li><a href="terms.html">Terms of Use</a></li>
+        <li><a href="source.html">Source Code</a></li>
       </ul>
     </nav>
   </div>
