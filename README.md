@@ -13,6 +13,7 @@ The site is plain HTML and one stylesheet. It has no build step, no JavaScript e
 ├── privacy.html          # privacy policy
 ├── terms.html            # Terms of Use (End User License Agreement), GPLv3-compatible
 ├── source.html           # GPLv3 notice, source repository, Stockfish, network and font credits
+├── samples.html          # sample screenshots to try the app on
 ├── 404.html              # served by GitHub Pages for any missing address
 ├── site.css              # the only stylesheet (fonts, color tokens, layout)
 ├── _config.yml           # keeps README.md and scripts/ out of the published site
@@ -21,10 +22,16 @@ The site is plain HTML and one stylesheet. It has no build step, no JavaScript e
 │   ├── IBMPlexMono-{Regular,Medium,SemiBold}.woff2   # compressed only, otherwise unchanged
 │   ├── NotoSansSymbols2-Chess.woff2              # subset to the chess pieces U+2654 to U+265F
 │   └── *-OFL.txt                                 # SIL Open Font License texts, linked from source.html
+├── samples/              # the screenshots samples.html offers
 ├── images/
-│   └── icon-*.png, icon-dark-*.png   # favicon, Apple touch icon and header mark, from the app icon
+│   ├── app-icon-1024.png         # the app icon exported from Icon Composer: a source file, not built here
+│   ├── icon-96.png               # the mark in the site header, cut from that export
+│   ├── apple-touch-icon-180.png  # what iOS and iPadOS use for a web clip, cut from that export
+│   ├── favicon.svg               # the favicon, drawn for small sizes rather than resized
+│   └── favicon-{16,32,48}.png    # the same drawing, for browsers that do not take an SVG favicon
 └── scripts/
-    ├── import_assets.py  # converts the app's fonts and icon into fonts/ and images/
+    ├── import_assets.py  # cuts the header mark and the Apple touch icon, and imports the app's font
+    ├── draw_favicon.py   # draws images/favicon.svg and its PNG fallbacks
     └── draw_diagram.py   # draws the chess diagram in index.html as inline SVG
 ```
 
@@ -34,11 +41,12 @@ Links between pages are relative, so the site works unchanged under the github.i
 
 ## Updating
 
-1. Edit the HTML directly. The header and footer are repeated in every page, so change all six files when you change them. Mark the current page in the header with `aria-current="page"`.
+1. Edit the HTML directly. The header and footer are repeated in every page, so change all six of `index.html`, `support.html`, `privacy.html`, `terms.html`, `source.html` and `samples.html` when you change them, and `404.html` too. Mark the current page in the header with `aria-current="page"`. The icon links in `<head>` are repeated the same way, and `404.html` writes its copy of them from JavaScript rather than in the markup, so a change there has to be made in seven places, the seventh being a set of quoted strings.
 2. To change the example position or its arrow, edit the constants at the top of `scripts/draw_diagram.py` and run it. It rewrites the SVG between `<!-- diagram:start -->` and `<!-- diagram:end -->` in `index.html`. Check a new position with Stockfish first; the readout text under the diagram (move, spoken move, evaluation and line) is plain HTML next to the markers and must be updated to match. The notation there is hidden from screen readers (`aria-hidden`), and the evaluation and the line each carry a spoken form in a `visually-hidden` span, so update those too and keep the move read only once, from the spoken move line.
-3. When the app's fonts or icon change, run `python3 scripts/import_assets.py <path to the app's source checkout>`. It needs fontTools with brotli and Pillow (`python3 -m pip install fonttools brotli pillow`). The script checks that the IBM Plex Mono WOFF2 files contain the same font data as the app's files: "Plex" is a Reserved Font Name, so those fonts must not be subset or renamed.
-4. Preview locally with `python3 -m http.server 8000` from the repository folder and open http://localhost:8000/.
-5. Commit and push. GitHub Pages publishes the `main` branch.
+3. When the app icon changes, export it from Icon Composer at 1024 px, replace `images/app-icon-1024.png` with that export, and run `python3 scripts/import_assets.py <path to the app's source checkout>`. It needs fontTools with brotli and Pillow (`python3 -m pip install fonttools brotli pillow`). The export is a source file: the app icon is an Icon Composer document holding two flat SVG layers, and the glass highlight, the drop shadow, the edge lighting and the rounded mask are Icon Composer's work, not the layers', so nothing here can regenerate it. The script cuts the header mark and the Apple touch icon from it, and imports Noto Sans Symbols 2 from the app. Bricolage Grotesque and IBM Plex Mono are the site's own faces, not the app's, and are rebuilt only when a second argument names a folder holding their released TrueType files; the script then checks that the IBM Plex Mono WOFF2 files contain the same font data as those files, because "Plex" is a Reserved Font Name and those fonts must not be subset or renamed.
+4. The favicon is a separate drawing, not a resized app icon: at 16 px a resized app icon loses its arrowhead and its board. Change the constants at the top of `scripts/draw_favicon.py` and run it. It writes `images/favicon.svg` and the PNG fallbacks beside it, and it needs only Pillow. Render the result at 16 px and look at the pixels before committing; the script's comments say which parts of the drawing exist for that size.
+5. Preview locally with `python3 -m http.server 8000` from the repository folder and open http://localhost:8000/.
+6. Commit and push. GitHub Pages publishes the `main` branch.
 
 Keep these rules when editing text:
 

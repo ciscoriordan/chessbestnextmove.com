@@ -308,20 +308,16 @@ strong {
 }
 
 /* The app icon, set from the stylesheet so every page (including 404.html, which is served
-   at any depth) resolves it relative to this file. */
+   at any depth) resolves it relative to this file. The image already carries its own
+   rounded mask, its own transparent corners and the edge lighting that goes with them,
+   so nothing here rounds it again: a CSS corner radius is a circular arc and the icon's
+   corners are not, which left a hairline ring floating beside the shape. The icon is
+   dark with a green arrow and reads on both palettes, so there is no dark variant. */
 .brand-mark {
   flex: none;
   width: 32px;
   height: 32px;
-  border-radius: 7px;
   background: url("images/icon-96.png") center / cover no-repeat;
-  box-shadow: inset 0 0 0 1px var(--rule);
-}
-
-@media (prefers-color-scheme: dark) {
-  .brand-mark {
-    background-image: url("images/icon-dark-96.png");
-  }
 }
 
 .site-nav ul {
