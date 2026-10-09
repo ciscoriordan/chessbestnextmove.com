@@ -51,7 +51,6 @@ OUT = SITE / "images/screens"
 IPHONE = [
     ("iPhone_6.9_Home", "home"),
     ("iPhone_6.9_Check", "check"),
-    ("iPhone_6.9_Editor", "editor"),
     ("iPhone_6.9_Result", "result"),
     ("iPhone_6.9_Readout", "readout"),
     ("iPhone_6.9_Mate", "mate"),
@@ -60,7 +59,7 @@ IPHONE = [
 
 IPAD = [
     ("iPad_Pro_13_Result", "ipad-result"),
-    ("iPad_Pro_13_Editor", "ipad-editor"),
+    ("iPad_Pro_13_Mate", "ipad-mate"),
 ]
 
 # The grid draws a picture at most about 280 pixels wide, so twice that covers a

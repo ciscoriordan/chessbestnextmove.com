@@ -5,7 +5,12 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Chess Best Move: analyze chess positions from screenshots</title>
 <meta name="description" content="Chess Best Move is an iPhone and iPad app that reads a chess position from a screenshot on your device and shows Stockfish 19's best move, for reviewing games, checking puzzles and studying positions.">
-<link rel="canonical" href="https://ciscoriordan.github.io/chessbestmove.app/">
+<link rel="canonical" href="https://chessbestmove.app/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Chess Best Move: analyze chess positions from screenshots">
+<meta property="og:description" content="Chess Best Move is an iPhone and iPad app that reads a chess position from a screenshot on your device and shows Stockfish 19's best move, for reviewing games, checking puzzles and studying positions.">
+<meta property="og:url" content="https://chessbestmove.app/">
+<meta property="og:image" content="https://chessbestmove.app/images/app-icon-1024.png">
 <meta name="color-scheme" content="dark">
 <meta name="theme-color" content="#0f172b">
 <link rel="icon" type="image/svg+xml" sizes="any" href="images/favicon.svg">
@@ -47,10 +52,12 @@
   <div class="wrap opening">
     <img class="app-icon" src="images/icon-384.png" alt="" width="116" height="116">
     <h1 class="display">Chess Best Move</h1>
-    <p class="lede">Import a screenshot of a chess position and see Stockfish&nbsp;19’s best move drawn over it, for reviewing games, checking puzzles and studying positions.</p>
+    <p class="lede">Your best move, in 3 seconds. Automatic analysis, right on your device. Bring a screenshot from a game you’re reviewing, a puzzle or a position you want to study.</p>
+    <p class="download"><a class="app-store-link" href="https://apps.apple.com/app/chess-best-move-screenshot/id6813529654">Download on the App Store</a></p>
+    <p class="launch-offer"><strong>Free through October 31, 2026.</strong> Download during the launch offer and keep unlimited analyses permanently. <a href="support.html#how-many">How the offer works</a></p>
 
     <dl class="facts">
-      <div><dt>App Store</dt><dd>Coming soon</dd></div>
+      <div><dt>App Store</dt><dd>Available now</dd></div>
       <div><dt>Requires</dt><dd>iOS 26 or iPadOS 26, or later</dd></div>
       <div><dt>Runs</dt><dd>On your device, offline</dd></div>
       <div><dt>Account</dt><dd>None</dd></div>
@@ -66,51 +73,44 @@
     <div class="wrap">
       <div class="shots">
         <figure>
-          <a class="shot" href="images/screens/home.webp">
-            <img src="images/screens/home-thumb.webp" width="560" height="1217" loading="lazy" decoding="async"
-                 alt="Bring a position in with one tap: the newest screenshot, the Photos picker, paste or a drop. The home screen of the app, headed Best Move, with a counter reading 2 free. Below it a list of ways to bring a picture in: Use latest screenshot, showing a thumbnail of a board taken 5 minutes ago, then Choose from Photos, then Paste.">
-          </a>
-        </figure>
-
-        <figure>
-          <a class="shot" href="images/screens/check.webp">
-            <img src="images/screens/check-thumb.webp" width="560" height="1217" loading="lazy" decoding="async"
-                 alt="Squares it could not read get marked: nothing is analyzed until you say the position is right. The Check position screen, with the board the app read from the screenshot. Three squares on the a3 rank are outlined in dashes and carry a question mark. Under the board, buttons for White to move and Flip board, and a heading reading 3 squares need a look.">
-          </a>
-        </figure>
-
-        <figure>
-          <a class="shot" href="images/screens/editor.webp">
-            <img src="images/screens/editor-thumb.webp" width="560" height="1217" loading="lazy" decoding="async"
-                 alt="Fix a square, or set one up by hand: tap a square and pick the piece, and correcting a misread square is free. The Edit position screen, with the square a3 selected on the board and labeled empty, not sure. Below it a palette of the six white and six black pieces and an Empty button, then White to move, Black to move and the castling rights.">
-          </a>
-        </figure>
-
-        <figure>
           <a class="shot" href="images/screens/result.webp">
             <img src="images/screens/result-thumb.webp" width="560" height="1217" loading="lazy" decoding="async"
-                 alt="The best move on your own screenshot: Stockfish 19 runs on your device and nothing is uploaded. The Analysis screen, with a blue arrow drawn on the board from the knight to the square it should go to, which is shaded. Under the board the move reads Nf6+, spelled out as Knight to f6, check, beside a Best move tag and an evaluation of plus 8.81.">
+                 alt="Your best move, in 3 seconds. Automatic analysis, right on your device. A green chessboard shows the knight move Nf6+ with an arrow and a Check banner. Analyze new screenshot is the main button.">
+          </a>
+        </figure>
+
+        <figure>
+          <a class="shot" href="images/screens/home.webp">
+            <img src="images/screens/home-thumb.webp" width="560" height="1217" loading="lazy" decoding="async"
+                 alt="Start with a screenshot. Use your latest screenshot or choose one from Photos. The Home screen has the Chess Best Move wordmark beside Settings, a screenshot thumbnail, and the Shortcut setup link.">
           </a>
         </figure>
 
         <figure>
           <a class="shot" href="images/screens/readout.webp">
             <img src="images/screens/readout-thumb.webp" width="560" height="1217" loading="lazy" decoding="async"
-                 alt="The line, the depth, the time it took: choose how long the engine thinks, and re-running is free. The lower half of the Analysis screen. The move Nf6+ with its evaluation of plus 8.97, then the line the engine expects, then a row of think times of 1, 3, 5, 10 and 30 seconds with 10 seconds chosen, and a last line reading depth 34, 10.0 seconds, 6.3 million nodes a second.">
+                 alt="See what happens next. Follow the best line, move by move. The analysis readout shows Nf6+, a Check banner, the engine line, evaluation, and a choice of think times.">
           </a>
         </figure>
 
         <figure>
           <a class="shot" href="images/screens/mate.webp">
             <img src="images/screens/mate-thumb.webp" width="560" height="1217" loading="lazy" decoding="async"
-                 alt="A forced mate is named, not guessed: the evaluation reads M2 when mate is two moves away. The Analysis screen for a position with a forced mate. A long blue arrow runs from the queen across the board to g8, and the move reads Qg8+, spelled out as Queen to g8, check, with M2 where the evaluation in pawns would be.">
+                 alt="See checkmate coming. Find a forced mate and see how many moves it takes. The puzzle’s first move is Qg8+, shown with a queen arrow and a Check banner.">
+          </a>
+        </figure>
+
+        <figure>
+          <a class="shot" href="images/screens/check.webp">
+            <img src="images/screens/check-thumb.webp" width="560" height="1217" loading="lazy" decoding="async"
+                 alt="Check the board before you start. Review any squares the app couldn’t read clearly. Three squares are marked on the green board, with Analyze and Edit controls below.">
           </a>
         </figure>
 
         <figure>
           <a class="shot" href="images/screens/settings.webp">
             <img src="images/screens/settings-thumb.webp" width="560" height="1217" loading="lazy" decoding="async"
-                 alt="Set the default think time, plus the Shortcut setup, the engine’s license and the fair-play note. The Settings screen. An Analysis group holds the default think time, with 10 seconds chosen out of 1, 3, 5, 10 and 30 seconds, then two settings tagged Pro: keeping the search going after the answer, and switching to a better move automatically. A Purchases group below shows the plan as Free, 1 of 3 left.">
+                 alt="Take a closer look. Give Stockfish more time to search when you want more detail. Settings offers think times, continued search, automatic move updates, and Classic green board appearance.">
           </a>
         </figure>
       </div>
@@ -121,21 +121,21 @@
     <div class="wrap">
       <div class="section-head">
         <h2 id="ipad-title">On iPad</h2>
-        <p>The same app and the same engine. On a wide screen the board and the analysis sit side by side, and the picture below each caption is the iPad screen rather than the iPhone one.</p>
+        <p>More room to study the position. On iPad, the board and analysis sit side by side.</p>
       </div>
 
       <div class="shots shots-wide">
         <figure>
           <a class="shot" href="images/screens/ipad-result.webp">
             <img src="images/screens/ipad-result-thumb.webp" width="560" height="747" loading="lazy" decoding="async"
-                 alt="The best move on your own screenshot: Stockfish 19 runs on your device and nothing is uploaded. The same Analysis screen on an iPad. The board with the blue arrow fills the left of the screen, and the move Nf6+, the evaluation of plus 8.91, the line and the row of think times stand in a column on the right.">
+                 alt="Your best move, in 3 seconds. Automatic analysis, right on your device. On iPad, the green board and the analysis appear side by side, with a Check banner above Nf6+.">
           </a>
         </figure>
 
         <figure>
-          <a class="shot" href="images/screens/ipad-editor.webp">
-            <img src="images/screens/ipad-editor-thumb.webp" width="560" height="747" loading="lazy" decoding="async"
-                 alt="Fix a square, or set one up by hand: tap a square and pick the piece, and correcting a misread square is free. The same Edit position screen on an iPad. A large board with the square a3 selected, and the piece palette, the side to move and the castling rights laid out in one row under it instead of stacked.">
+          <a class="shot" href="images/screens/ipad-mate.webp">
+            <img src="images/screens/ipad-mate-thumb.webp" width="560" height="747" loading="lazy" decoding="async"
+                 alt="See checkmate coming. Find a forced mate and see how many moves it takes. The iPad result shows the queen move Qg8+, a Check banner, and M2 for mate in two.">
           </a>
         </figure>
       </div>
@@ -146,7 +146,7 @@
     <div class="wrap">
       <div class="section-head">
         <h2 id="how-title">How It Works</h2>
-        <p>Four steps from a screenshot to the best move. Finding the board is free; only running the engine on a new board counts as one of your analyses.</p>
+        <p>Bring in a screenshot and the app reads the board, then analyzes it automatically. If anything is unclear, it asks you to check the position first.</p>
       </div>
 
       <div class="steps-wrap">
@@ -162,7 +162,7 @@
           <li>
             <span class="num">2.</span>
             <h3>Bring It In</h3>
-            <p>Tap Use latest screenshot, choose the image from Photos, paste it, drop it onto the app, or run the Find Best Move shortcut.</p>
+            <p>Tap Use latest screenshot, choose an image from Photos, share or paste it, or run your screenshot shortcut.</p>
           </li>
           <li>
             <span class="num">3.</span>
@@ -200,12 +200,12 @@
           <dd>Let the engine think for 1, 3, 5, 10 or 30&nbsp;seconds. Running the same board again with a longer time, the other side to move or the board flipped does not use another analysis.</dd>
         </div>
         <div>
-          <dt>Check and edit the position</dt>
-          <dd>Fix a misread piece, set the side to move and castling rights, flip the board, or set up a position by hand. Press and hold the board to compare it with your screenshot.</dd>
+          <dt>A consistent board</dt>
+          <dd>Classic green is the default. In Settings, choose Match screenshot to use the colors and pieces from your image, or choose Standard board. Your preference stays in place. You can still correct any piece the app read incorrectly.</dd>
         </div>
         <div>
           <dt>One-step Shortcut</dt>
-          <dd>Add Find Best Move after Take Screenshot in the Shortcuts app to capture and analyze in one step. On iPhone you can run it with Back Tap, or with the Action button on models that have one.</dd>
+          <dd>Take a screenshot, save it to Recents, and pass that image to Find Best Move. Run your shortcut with Siri, Control Center, the Action button or Back Tap. <a href="support.html#shortcut">Follow the setup steps</a>.</dd>
         </div>
         <div>
           <dt>Screenshots stay on your device</dt>
@@ -216,8 +216,8 @@
           <dd>Moves are read in words, text follows your Dynamic Type size, and the arrow’s blue stays distinct for red-green color blindness.</dd>
         </div>
         <div>
-          <dt>iPhone and iPad</dt>
-          <dd>One app for both. On a wide iPad screen, the board and the analysis sit side by side.</dd>
+          <dt>Home and Lock Screen widgets</dt>
+          <dd>Save a screenshot, then tap the widget to open Chess Best Move and analyze it. Widgets use your latest saved screenshot; they do not take a new one. <a href="support.html#widgets">Add a widget</a>.</dd>
         </div>
       </dl>
     </div>
@@ -227,7 +227,7 @@
     <div class="wrap">
       <div class="section-head">
         <h2 id="pricing-title">Pricing</h2>
-        <p>Start with 3 free analyses. After that, Pro Weekly, Pro Yearly and Pro Lifetime are optional purchases, and 15 Analyses may be offered when you close the purchase screen.</p>
+        <p>Download through October 31, 2026 and keep unlimited analyses permanently. Existing users qualify after updating. The cutoff is November 1 at 12:00 UTC, covering October 31 worldwide. No subscription is needed for the launch offer.</p>
       </div>
 
       <div>
@@ -236,7 +236,8 @@
             <tr><th scope="col">Option</th><th scope="col">What you get</th><th scope="col">How you pay</th></tr>
           </thead>
           <tbody>
-            <tr><th scope="row">Free</th><td>3 analyses</td><td class="kind">Included</td></tr>
+            <tr><th scope="row">October launch offer</th><td>Unlimited analyses, permanently</td><td class="kind">Free for qualifying downloads</td></tr>
+            <tr><th scope="row">After the offer</th><td>3 free analyses</td><td class="kind">Then choose an optional purchase below</td></tr>
             <tr><th scope="row">Pro Weekly</th><td>Unlimited analyses</td><td class="kind">Subscription, billed weekly</td></tr>
             <tr><th scope="row">Pro Yearly</th><td>Unlimited analyses</td><td class="kind">Subscription, billed yearly</td></tr>
             <tr><th scope="row">Pro Lifetime</th><td>Unlimited analyses</td><td class="kind">One payment</td></tr>
@@ -244,7 +245,7 @@
           </tbody>
         </table>
         <div class="after-table">
-          <p>Prices are shown in the App Store and in the app, in your local currency. There are no free trials and no ads. Subscriptions renew automatically until you cancel them in your Apple Account settings.</p>
+          <p>These paid options apply to downloads after the launch offer. Prices are shown in the App Store and in the app, in your local currency. There are no free trials and no ads. Subscriptions renew automatically until you cancel them in your Apple Account settings.</p>
           <p>Finding the board is always free, and so is running a board you already analyzed again with another think time, side to move or orientation. <a href="support.html#free-analyses">What counts as an analysis</a></p>
         </div>
       </div>

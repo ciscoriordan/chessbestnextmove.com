@@ -1340,3 +1340,22 @@ main {
   color: var(--ink2);
   font-size: 0.9375rem;
 }
+
+/* Download and launch offer, October 2026. */
+.download { margin: 1.75rem 0 1rem; }
+.app-store-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 48px;
+  padding: .7rem 1.25rem;
+  border: 1px solid var(--ink);
+  border-radius: .4rem;
+  background: var(--ink);
+  color: var(--canvas);
+  font-weight: 600;
+  text-decoration: none;
+}
+.app-store-link:hover { background: var(--ink2); color: var(--canvas); }
+.launch-offer { max-width: 43rem; color: var(--ink2); }
+.launch-offer strong { color: var(--ink); }

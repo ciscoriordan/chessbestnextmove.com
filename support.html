@@ -5,7 +5,12 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Support · Chess Best Move</title>
 <meta name="description" content="Answers about Chess Best Move: importing a screenshot, fixing a misread position, side to move and orientation, think time, the Find Best Move shortcut, free analyses, subscriptions and restoring purchases.">
-<link rel="canonical" href="https://ciscoriordan.github.io/chessbestmove.app/support.html">
+<link rel="canonical" href="https://chessbestmove.app/support.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Support · Chess Best Move">
+<meta property="og:description" content="Answers about Chess Best Move: importing a screenshot, fixing a misread position, side to move and orientation, think time, the Find Best Move shortcut, free analyses, subscriptions and restoring purchases.">
+<meta property="og:url" content="https://chessbestmove.app/support.html">
+<meta property="og:image" content="https://chessbestmove.app/images/app-icon-1024.png">
 <meta name="color-scheme" content="dark">
 <meta name="theme-color" content="#0f172b">
 <link rel="icon" type="image/svg+xml" sizes="any" href="images/favicon.svg">
@@ -57,7 +62,8 @@
         <li><a href="#fixing">Fixing the Position</a></li>
         <li><a href="#analysis">Analysis</a></li>
         <li><a href="#shortcut">The One-Step Shortcut</a></li>
-        <li><a href="#free-analyses">Free Analyses</a></li>
+        <li><a href="#widgets">Home and Lock Screen Widgets</a></li>
+        <li><a href="#free-analyses">Free Analyses and the Launch Offer</a></li>
         <li><a href="#purchases">Pro, Packs and Subscriptions</a></li>
         <li><a href="#privacy">Privacy</a></li>
         <li><a href="#fair-play">Fair Play</a></li>
@@ -73,13 +79,15 @@
         <p>iPhone and iPad with iOS 26 or iPadOS 26 or later. The app is in English.</p>
 
         <h3 id="import-ways">How Do I Bring In a Position?</h3>
-        <p>There are five ways:</p>
+        <p>Choose whichever is easiest:</p>
         <ul>
           <li><strong>Use latest screenshot</strong> on the Home screen picks up the newest screenshot in your photo library.</li>
           <li><strong>Choose from Photos</strong> opens the system photo picker.</li>
           <li><strong>Paste</strong> uses the system paste button, which is available while the clipboard holds an image.</li>
           <li><strong>Drag and drop</strong> an image anywhere on the Home screen.</li>
-          <li><strong>The Find Best Move shortcut</strong> takes a screenshot and analyzes it in one step. See <a href="#shortcut">The one-step Shortcut</a>.</li>
+          <li><strong>Share</strong> an image from Photos or another app and choose Chess Best Move.</li>
+          <li><strong>Your screenshot shortcut</strong> takes, saves and analyzes a screenshot. See <a href="#shortcut">The One-Step Shortcut</a>.</li>
+          <li><strong>A Home or Lock Screen widget</strong> analyzes your latest saved screenshot. See <a href="#widgets">Widgets</a>.</li>
         </ul>
         <p>Any image format iOS can read works, including HEIC, PNG and JPEG.</p>
 
@@ -94,7 +102,7 @@
         <p>Then come back to Chess Best Move and tap Use latest screenshot.</p>
 
         <h3 id="photo-access">Why Does the App Ask for Access to My Photos?</h3>
-        <p>Only for Use latest screenshot, which needs to find your newest screenshot. Until you choose, that button on the Home screen reads Allow access to your screenshots, and the app asks only when you tap it, never at launch. With limited access, the button reads Choose your screenshot and opens a picker that shows your screenshots. If access is turned off, the button offers a link to Settings. Choose from Photos, Paste and drag and drop need no permission. The <a href="privacy.html#photos">privacy policy</a> lists exactly what the app reads.</p>
+        <p>For Use latest screenshot and widgets, which need to find your newest saved screenshot. Until you choose, that button on the Home screen reads Allow access to your screenshots, and the app asks when you tap it or open the app from a widget. Simply launching the app does not ask for access. With limited access, the button reads Choose your screenshot and opens a picker that shows your screenshots. If access is turned off, the button offers a link to Settings. Choose from Photos, Paste and drag and drop need no permission. The <a href="privacy.html#photos">privacy policy</a> lists exactly what the app reads.</p>
 
         <h3 id="best-screenshots">What Kind of Screenshot Works Best?</h3>
         <ul>
@@ -157,7 +165,7 @@
           <div><dt>Evaluation</dt><dd>From White’s point of view, in pawns. <span class="mono">+0.62</span> means White is better and <span class="mono">−1.20</span> means Black is better. <span class="mono">M3</span> means White mates in 3, and <span class="mono">−M3</span> means Black mates in 3. The bar beside the board shows the same.</dd></div>
           <div><dt>Line</dt><dd>The moves the engine expects next. The first 8 moves, counting White’s and Black’s moves separately, are shown; tap the line to see all of it.</dd></div>
           <div><dt>Depth, time, speed</dt><dd>How deep the search went, how long it ran, and how many positions per second it looked at.</dd></div>
-          <div><dt>Checkmate or Stalemate</dt><dd>Shown instead of a move when the side to move has no legal moves.</dd></div>
+          <div><dt>Check, Checkmate or Stalemate</dt><dd>A Check or Checkmate banner highlights what the displayed move does. When the side to move has no legal moves, the result shows Checkmate or Stalemate instead of a move. A mate score such as M2 means a forced mate is coming; it does not mean the first move is already checkmate.</dd></div>
         </dl>
         <p>If you edited pieces, the board is shown as a drawn diagram marked Edited. Press and hold it to see your original screenshot.</p>
 
@@ -167,33 +175,59 @@
         <h3 id="stopped">The Analysis Stopped Before the Think Time Ended</h3>
         <p>If the app goes to the background during a search, the search stops. Tap Run again for the full think time. It does not use another analysis.</p>
 
+        <h3 id="board-appearance">Can I Choose How the Board Looks?</h3>
+        <p>Yes. Open Settings &gt; Board appearance. Classic green is the default. Match screenshot uses the board colors and pieces from your imported image; Standard board uses the paper-style diagram. Your choice is saved and used across recognition, editing and analysis.</p>
+
+        <h3 id="next-screenshot">How Do I Analyze Another Screenshot?</h3>
+        <p>Tap Analyze new screenshot below the result. To spend more time on the same position, use Think longer or choose a think time in the readout.</p>
+
         <h3 id="accessibility">Does the App Work with VoiceOver and Larger Text?</h3>
         <p>Yes. VoiceOver reads moves in words, for example “knight takes f7, check”, and announces the best move when the analysis finishes. Text follows your Dynamic Type size, including the accessibility sizes. The app also supports Increase Contrast, Reduce Motion and Smart Invert, and it never relies on color alone: the arrow has a white outline, and uncertain squares have a dashed outline and a badge.</p>
       </section>
 
       <section id="shortcut" aria-labelledby="shortcut-title">
         <h2 id="shortcut-title">The One-Step Shortcut</h2>
-
-        <h3 id="shortcut-setup">How Do I Set Up the One-Step Shortcut?</h3>
+        <h3 id="shortcut-setup">Create the Shortcut</h3>
         <ol>
-          <li>In the Shortcuts app, create a shortcut with the Take Screenshot action, then add Find Best Move after it. In Chess Best Move, Set up the one-step Shortcut on the Home screen (also in Settings &gt; Help) has an Open Shortcuts button.</li>
-          <li>On iPhone, you can assign the shortcut to Back Tap in Settings &gt; Accessibility &gt; Touch &gt; Back Tap, or to the Action button on iPhone models that have one. You can also run it from the Shortcuts app.</li>
-          <li>With a position on screen, run the shortcut. Chess Best Move opens and analyzes the screenshot.</li>
+          <li>Open Shortcuts and create a shortcut named <strong>Analyze my chess screenshot</strong>. Add <strong>Take Screenshot</strong> first.</li>
+          <li>Add <strong>Save to Photo Album</strong> and choose <strong>Recents</strong>. Set its input to the Screenshot variable from Take Screenshot. Taking a screenshot in Shortcuts does not save it to Photos by itself.</li>
+          <li>Add <strong>Find Best Move</strong> from Chess Best Move. Tap its Screenshot input, choose Select Variable, and select the output of Take Screenshot. It should read <strong>Find the best move in Screenshot</strong>, with a variable token and screenshot icon. A pale placeholder or the typed word “Screenshot” is not a connected image. Do not leave it set to Ask Each Time.</li>
         </ol>
-        <p>The shortcut uses your default think time and the same free analyses as the app. A screenshot with no board found never uses one.</p>
+        <p>The app receives that image directly. Saving it to Recents keeps a copy in Photos; you do not need a Screenshots album.</p>
+        <h3 id="siri">Run with Siri</h3>
+        <p>Keep the chess position visible and say “Siri, analyze my chess screenshot,” using your shortcut’s exact name. Unlock the device and allow any requested permissions.</p>
+        <p>If Siri offers ChatGPT or another action, say “Siri, run the shortcut Analyze my chess screenshot.” If Siri asks for a screenshot, check that you are running your saved shortcut and that both image inputs are connected to Take Screenshot.</p>
+        <h3 id="control-center">Run from Control Center</h3>
+        <ol>
+          <li><strong>For Control Center only:</strong> duplicate the shortcut, name the copy <strong>Chess Screenshot Control</strong>, and add <strong>Wait (3 seconds)</strong> before Take Screenshot. Leave that delay out of the Siri, Action button and Back Tap shortcut.</li>
+          <li>Open Control Center, tap +, and choose Add a Control &gt; Shortcut. Tap Choose and select Chess Screenshot Control.</li>
+          <li>With the chess position on screen, open Control Center and tap the shortcut control. <strong>Immediately dismiss Control Center</strong> so the board is visible before the wait ends. Otherwise, the screenshot will show Control Center. Increase the wait if you need more time.</li>
+        </ol>
+        <h3 id="action-button">Run with the Action Button</h3>
+        <p>The Action button is the physical button above the volume buttons on supported iPhones. It replaces the Ring/Silent switch. Open Settings &gt; Action Button, choose Shortcut, and select Analyze my chess screenshot without the Wait action. Keep the board visible, then press and hold the Action button.</p>
+        <p>To limit it to your board app, create a separate shortcut: Get Current App → If its Name matches your board app → Run Shortcut “Analyze my chess screenshot.” Leave Otherwise empty and assign this shortcut to the Action button. Check the name reported by Get Current App while that app is visible; it may differ from its App Store name. In other apps, this setup does nothing.</p>
+        <h3 id="back-tap">Run with Back Tap</h3>
+        <p>Back Tap means tapping the back of your iPhone with your finger two or three times. Open Settings &gt; Accessibility &gt; Touch &gt; Back Tap. Choose Double Tap or Triple Tap, then select Analyze my chess screenshot without the Wait action. Keep the board visible and tap the back of the phone to run it.</p>
+        <h3 id="shortcut-answers">What Happens When It Runs?</h3>
+        <p>The shortcut saves the screenshot and opens Chess Best Move. It uses your default think time and your existing unlimited access or analysis allowance. If any squares need a look, the app asks you to check them. A screenshot with no board never uses an analysis.</p>
+        <p>Try the Action button, Back Tap or Siri with a chess position visible. Running from the shortcut editor captures the editor itself.</p>
+      </section>
 
-        <h3 id="shortcut-answers">What Does the Shortcut Answer?</h3>
-        <p>A short sentence rather than notation, for example “Best move: knight to f3. White is ahead by 0.4 pawns.” If some squares need a look, it asks you to check the position in Chess Best Move. If you have no analyses left, it asks you to open the app, where the purchase options open with your board kept.</p>
+      <section id="widgets" aria-labelledby="widgets-title">
+        <h2 id="widgets-title">Home and Lock Screen Widgets</h2>
+        <p>Save a screenshot first. Touch and hold the Home Screen, then choose Edit &gt; Add Widget &gt; Chess Best Move. For the Lock Screen, touch and hold it, choose Customize, then Add Widgets.</p>
+        <p>Tap the widget to open the app and analyze your latest saved screenshot. Allow Photos access or choose the screenshot when prompted. A widget does not take a new screenshot.</p>
       </section>
 
       <section id="free-analyses" aria-labelledby="free-title">
-        <h2 id="free-title">Free Analyses</h2>
+        <h2 id="free-title">Free Analyses and the Launch Offer</h2>
 
         <h3 id="how-many">How Many Free Analyses Do I Get?</h3>
-        <p>3. They do not refill, and deleting and reinstalling the app does not give you new ones. The counter at the top of the screen shows how many are left. Your third result is shown in full, with a note that it was your last free analysis.</p>
+        <p>First downloads through October 31, 2026 keep unlimited analyses permanently. Existing users qualify after updating. The cutoff is November 1, 2026 at 12:00 UTC, covering October 31 worldwide. This is free access, not a subscription or a trial.
+        </p><p>For downloads after the offer, the app includes 3 free analyses. They do not refill, and reinstalling does not reset them. Your third result is shown in full, with a note that it was your last free analysis. Qualifying launch users and Pro users do not spend an analysis allowance.</p>
 
         <h3 id="what-counts">What Counts as an Analysis?</h3>
-        <p>An analysis is used only when the engine actually starts on a new board. If the engine cannot run a board, nothing is used. These never use an analysis:</p>
+        <p>The rules below apply when you have a limited allowance. An analysis is used only when the engine actually starts on a new board. If the engine cannot run a board, nothing is used. These never use an analysis:</p>
         <ul>
           <li>Finding the board, including “No board found” and images that cannot be read.</li>
           <li>Running a board you already analyzed again: another think time, Think longer, Run again, swapping the side to move, flipping the board, or turning off a castling right.</li>
@@ -214,10 +248,10 @@
         <h2 id="purchases-title">Pro, Packs and Subscriptions</h2>
 
         <h3 id="options">What Can I Buy?</h3>
-        <p>After the free analyses, the purchase screen offers three ways to get unlimited analyses: Pro Weekly and Pro Yearly, which are auto-renewing subscriptions, and Pro Lifetime, a single payment. If you close the purchase screen after running out, the app may also offer 15 Analyses, a one-time purchase of 15 analyses that never expire. There are no free trials and no ads. The App Store shows prices in your local currency.</p>
+        <p>Qualifying launch downloads already have unlimited access. For later downloads, after the 3 free analyses, the purchase screen offers three ways to get unlimited analyses: Pro Weekly and Pro Yearly, which are auto-renewing subscriptions, and Pro Lifetime, a single payment. If you close the purchase screen after running out, the app may also offer 15 Analyses, a one-time purchase of 15 analyses that never expire. There are no free trials and no ads. The App Store shows prices in your local currency.</p>
 
         <h3 id="order">How Do Pro, Free Analyses and Packs Work Together?</h3>
-        <p>Pro is used first, then free analyses, then pack analyses. While Pro is active, the counter is hidden and your remaining free and pack analyses are kept, so you can use them if Pro ends. You can have one subscription at a time; switching between Pro Weekly and Pro Yearly takes effect at your next renewal.</p>
+        <p>Launch access and Pro both give unlimited analyses. Without either, free analyses are used first, then pack analyses. While Pro is active, the counter is hidden and your remaining free and pack analyses are kept, so you can use them if Pro ends. You can have one subscription at a time; switching between Pro Weekly and Pro Yearly takes effect at your next renewal.</p>
 
         <h3 id="cancel">How Do Subscriptions Renew, and How Do I Cancel?</h3>
         <p>Payment is charged to your Apple Account when you confirm the purchase. A subscription renews automatically each week or year at its regular price unless you cancel at least 24 hours before the current period ends. A discounted App Store offer lasts only for the period it names.</p>
