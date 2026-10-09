@@ -8,7 +8,7 @@ The site is plain HTML, one stylesheet and one small script. It has no build ste
 
 ```
 .
-├── index.html            # landing page: the app icon, the title, the screenshots, then the text
+├── index.html            # landing page: the wordmark, introduction, screenshots and details
 ├── support.html          # questions and answers, fair-play note, contact
 ├── privacy.html          # privacy policy
 ├── terms.html            # Terms of Use (End User License Agreement), GPLv3-compatible
@@ -25,9 +25,10 @@ The site is plain HTML, one stylesheet and one small script. It has no build ste
 │   └── OleoScript-OFL.txt        # license for the app’s wordmark typeface
 ├── samples/              # the screenshots samples.html offers
 ├── images/
+│   ├── wordmark.svg              # exact outlined wordmark copied from the app
 │   ├── app-icon-1024.png         # the app icon exported from Icon Composer: a source file, not built here
-│   ├── icon-96.png               # the mark in the site header, cut from that export
-│   ├── icon-384.png              # the larger mark above the title on the home page, cut from it too
+│   ├── icon-96.png               # small app-icon export
+│   ├── icon-384.png              # large app-icon export
 │   ├── apple-touch-icon-180.png  # what iOS and iPadOS use for a web clip, cut from that export
 │   ├── favicon.svg               # the favicon, drawn for small sizes rather than resized
 │   ├── favicon-{16,32,48}.png    # the same drawing, for browsers that do not take an SVG favicon
@@ -44,7 +45,9 @@ The site is plain HTML, one stylesheet and one small script. It has no build ste
 
 The page is dark and the screenshots are the content. A gradient runs from slate through deep navy to black, and the App Store screenshots, which are light, sit on it as the main thing the home page has to show. This is the house style of dualdegree.app, the other site by the same developer; the visual language was taken from it, not its toolchain, so there is still no build step here and the stylesheet is still written by hand.
 
-Headings are set in GFS Didot, an editorial serif published by the Greek Font Society under the SIL Open Font License. It ships in one weight, so nothing on the site asks a browser for a bold or an italic copy of it, which the browser would fake; size carries the hierarchy instead. Running text is set in the reader's own system typeface, which on an iPhone, an iPad and a Mac is SF Pro, the face the app itself uses, so the text of the page and the text inside the screenshots are the same shapes. A monospace is used in one place only, for chess notation and file names (`.mono` and `code`), and it too is the system one, SF Mono on Apple devices. No monospace is downloaded.
+The header on every page and the Home title use the app’s outlined wordmark image, copied unchanged from `design/wordmark.svg` in the app repository. CSS displays the black template in white on the dark background. Keep its approved outlines and spacing; do not recreate it with live text. Each image has the accessible name “Chess Best Move”.
+
+Other headings are set in GFS Didot, an editorial serif published by the Greek Font Society under the SIL Open Font License. It ships in one weight, so nothing on the site asks a browser for a bold or an italic copy of it, which the browser would fake; size carries the hierarchy instead. Running text is set in the reader's own system typeface, which on an iPhone, an iPad and a Mac is SF Pro, the face the app itself uses, so the text of the page and the text inside the screenshots are the same shapes. A monospace is used in one place only, for chess notation and file names (`.mono` and `code`), and it too is the system one, SF Mono on Apple devices. No monospace is downloaded.
 
 Everything else follows from that: hairline rules instead of cards, and one cobalt accent, the color of the best-move arrow, kept for keyboard focus and for selection. The color tokens at the top of `site.css` carry the whole palette, with Increase Contrast variants that apply when the browser reports `prefers-contrast: more`.
 
@@ -69,7 +72,7 @@ Links between pages are relative, so the site works unchanged under the github.i
    Each screenshot already carries its caption drawn into the picture by the capture step, which means a screen reader cannot see the caption at all. The `alt` text of each picture therefore has to say what the caption says as well as what is on the screen, and that applies to the two iPad pictures too, whose captions are the repeated ones. Keep that rule when the screenshots change. There is no `figcaption`: it would repeat the caption that is already in the picture.
 
    Clicking a picture opens the full-size copy. That is a plain link, not a script, so it works with JavaScript turned off.
-4. When the app icon changes, export it from Icon Composer at 1024 px, replace `images/app-icon-1024.png` with that export, and run `python3 scripts/import_assets.py <path to the app's source checkout>`. It needs fontTools with brotli and Pillow (`python3 -m pip install fonttools brotli pillow`). The export is a source file: the app icon is an Icon Composer document holding two flat SVG layers, and the glass highlight, the drop shadow, the edge lighting and the rounded mask are Icon Composer's work, not the layers', so nothing here can regenerate it. The script cuts the header mark, the larger mark on the home page and the Apple touch icon from it, and copies the license text of Noto Sans Symbols 2, the app’s chess piece typeface, which `source.html` links.
+4. When the app icon changes, export it from Icon Composer at 1024 px, replace `images/app-icon-1024.png` with that export, and run `python3 scripts/import_assets.py <path to the app's source checkout>`. It needs fontTools with brotli and Pillow (`python3 -m pip install fonttools brotli pillow`). The export is a source file: the app icon is an Icon Composer document holding two flat SVG layers, and the glass highlight, the drop shadow, the edge lighting and the rounded mask are Icon Composer's work, not the layers', so nothing here can regenerate it. The script creates small and large app-icon exports and the Apple touch icon from it, and copies the app’s outlined wordmark plus the Noto Sans Symbols 2 and Oleo Script license texts, which `source.html` links.
 
    GFS Didot is the site's own face, not the app's, and is rebuilt only when a second argument names a folder holding `GFSDidot-Regular.ttf` and its `OFL.txt`; the released files are published at `ofl/gfsdidot/` in the `google/fonts` repository. The script then checks table by table and glyph by glyph that the WOFF2 file holds the same font data as the TrueType file, because "GFS Didot" is a Reserved Font Name and the font must not be subset or renamed.
 5. The favicon is a separate drawing, not a resized app icon: at 16 px a resized app icon loses its arrowhead and its board. Change the constants at the top of `scripts/draw_favicon.py` and run it. It writes `images/favicon.svg` and the PNG fallbacks beside it, and it needs only Pillow. Render the result at 16 px and look at the pixels before committing; the script's comments say which parts of the drawing exist for that size.
@@ -91,7 +94,7 @@ Updated October 9, 2026 against app version 1.0.12, build 13. The home page uses
 
 The app is available on the App Store. First downloads before November 1, 2026 at 12:00 UTC keep unlimited analyses permanently; downloads after the offer receive three free analyses before optional purchases. Keep Home, Support and Terms aligned with the app’s signed-download-date rule. The three-second delay belongs only to the Control Center shortcut copy. Siri, the Action button and Back Tap use the shortcut without Wait. Widgets analyze an already-saved screenshot.
 
-The source repository is published at https://github.com/ciscoriordan/chess-best-move. Its immutable release tags provide the source of each distributed app version. The app’s two bundled font credits are Noto Sans Symbols 2 and Oleo Script Bold; the website uses GFS Didot. All three license texts are in `fonts/`.
+The source repository is published at https://github.com/ciscoriordan/chess-best-move. Its immutable release tags provide the source of each distributed app version. The app’s two bundled font credits are Noto Sans Symbols 2 and Oleo Script Bold; the website uses the same Oleo-based wordmark image and GFS Didot for headings. All three license texts are in `fonts/`.
 
 ## Domain and hosting
 

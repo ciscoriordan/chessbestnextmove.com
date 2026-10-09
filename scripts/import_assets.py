@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Import the site's typeface, and cut the site's icon images from the app icon.
+"""Import the app's wordmark, icon images, and font notices for the website.
 
 Usage:
     python3 scripts/import_assets.py <path to the app's source checkout>
@@ -8,10 +8,10 @@ Usage:
 The app checkout must contain App/Resources/Fonts and App/Resources/AppIcon.icon.
 The script writes:
 
-- fonts/NotoSansSymbols2-OFL.txt, from the app. Noto Sans Symbols 2 is the one
-  typeface the app bundles, for the chess piece characters that the system font
-  does not have, and the Source Code page links this license text for it. The
-  website itself does not load that font: it draws no chess characters.
+- fonts/NotoSansSymbols2-OFL.txt and fonts/OleoScript-OFL.txt, from the app.
+  The Source Code page credits both the chess-piece and wordmark typefaces.
+- images/wordmark.svg, copied unchanged from the app's design/wordmark.svg.
+  Both the site header and Home title use these approved glyph outlines.
 - fonts/GFSDidot-Regular.woff2 and fonts/GFSDidot-OFL.txt, ONLY when a second
   argument names a folder holding GFSDidot-Regular.ttf and its OFL.txt. GFS Didot
   is the website's display typeface and nothing in the app checkout can rebuild
@@ -24,8 +24,7 @@ The script writes:
   so a changed copy may not carry that name, and the compression is therefore
   checked table by table and glyph by glyph. At 55 kB whole it is smaller than a
   subset of most text faces, so nothing is lost by shipping all of it.
-- images/icon-96.png and images/icon-384.png, the mark in the site header and the larger
-  mark above the title of the home page, each at three times the box it is drawn in.
+- images/icon-96.png and images/icon-384.png, small and large app-icon exports.
 - images/apple-touch-icon-180.png, the icon iOS and iPadOS use for a web clip.
 
 images/app-icon-1024.png IS NOT GENERATED HERE, AND IS NOT DERIVED FROM ANYTHING
@@ -37,7 +36,7 @@ on the arrow, the drop shadow under it, the edge lighting and the rounded mask.
 None of that can be reproduced by rendering the SVGs, so the export is a real
 input. Re-export it from Icon Composer and commit it whenever the app icon
 changes; do not delete it as a build product and do not try to regenerate it.
-The mark above the home page's title is cut from that export, like the other two.
+The wordmark is copied separately from its outlined SVG master.
 
 The app checkout is still needed for the icon: App/Resources/AppIcon.icon/Assets/board.svg
 gives the board color behind the rounded corners, which is what fills the corners
@@ -63,9 +62,8 @@ from PIL import Image
 
 SITE = Path(__file__).resolve().parent.parent
 
-# The site header's mark is a 32 px box and the home page's mark is a 116 px box, so 96 px
-# and 384 px cover a three times display of each. The Apple touch icon is the size iOS and
-# iPadOS ask for.
+# Keep the small and large app-icon export sizes stable. The Apple touch icon
+# uses the size requested by iOS and iPadOS.
 HEADER_MARK_SIZE = 96
 HERO_MARK_SIZE = 384
 TOUCH_ICON_SIZE = 180
@@ -168,14 +166,13 @@ def write_icons(export: Path, board_svg: Path, images_out: Path) -> None:
 
 
 def write_app_fonts(fonts_in: Path, fonts_out: Path) -> list:
-    """The license text of the one face the app bundles: Noto Sans Symbols 2.
-
-    The app uses it for the chess piece characters. The website draws no chess
-    characters, so it does not load the font, but the Source Code page credits it
-    with the rest of the app's third-party components and links this text.
-    """
-    shutil.copyfile(fonts_in / "NotoSansSymbols2-OFL.txt", fonts_out / "NotoSansSymbols2-OFL.txt")
-    return [fonts_out / "NotoSansSymbols2-OFL.txt"]
+    """Keep the app's chess-piece and wordmark font notices beside the website."""
+    written = []
+    for name in ("NotoSansSymbols2-OFL.txt", "OleoScript-OFL.txt"):
+        target = fonts_out / name
+        shutil.copyfile(fonts_in / name, target)
+        written.append(target)
+    return written
 
 
 def write_text_fonts(sources: Path, fonts_out: Path) -> list:
@@ -211,6 +208,8 @@ def main() -> None:
 
     images_out = SITE / "images"
     images_out.mkdir(exist_ok=True)
+    shutil.copyfile(app / "design/wordmark.svg", images_out / "wordmark.svg")
+    written.append(images_out / "wordmark.svg")
     write_icons(export, icon_document / "Assets/board.svg", images_out)
     written += [
         images_out / f"icon-{HEADER_MARK_SIZE}.png",

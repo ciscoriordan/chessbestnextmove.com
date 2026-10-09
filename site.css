@@ -149,7 +149,7 @@ h3 {
   text-wrap: balance;
 }
 
-/* The display voice: the page title, the section titles and the wordmark. Set in GFS Didot
+/* The display voice: page and section titles. Set in GFS Didot
    at its one weight, and never in italic, which the family does not ship either. */
 .display,
 .section-head h2,
@@ -284,17 +284,17 @@ strong {
   color: var(--ink);
 }
 
-/* The app icon, set from the stylesheet so every page (including 404.html, which is served
-   at any depth) resolves it relative to this file. The image already carries its own
-   rounded mask, its own transparent corners and the edge lighting that goes with them,
-   so nothing here rounds it again: a CSS corner radius is a circular arc and the icon's
-   corners are not, which left a hairline ring floating beside the shape. The icon is
-   dark with a green arrow and reads on both palettes, so there is no dark variant. */
-.brand-mark {
-  flex: none;
-  width: 32px;
-  height: 32px;
-  background: url("images/icon-96.png") center / cover no-repeat;
+/* The exact outlined image used by the app, shown in white on the dark site.
+   An image keeps the approved kerning independent of browser font shaping. */
+.wordmark {
+  display: block;
+  width: 100%;
+  height: auto;
+  filter: invert(1);
+}
+
+.brand .wordmark {
+  width: 196px;
 }
 
 .site-nav ul {
@@ -532,8 +532,7 @@ main {
 
 /* ---------- Home page: the opening ---------- */
 
-/* The opening is the one centered block on the site: the icon, the name and one sentence,
-   the way the developer's other site opens. Everything under it is set to the left. */
+/* The opening centers the wordmark and introduction. Everything below is left aligned. */
 .opening {
   display: grid;
   justify-items: center;
@@ -542,17 +541,9 @@ main {
   text-align: center;
 }
 
-/* The app icon as exported from Icon Composer, which already carries its rounded mask and
-   its transparent corners, so nothing here rounds it again. */
-.app-icon {
-  width: 96px;
-  height: 96px;
-}
-
 .display {
-  font-size: clamp(3rem, 2.1rem + 3.8vw, 5.25rem);
-  line-height: 1.02;
-  max-width: 14ch;
+  width: min(100%, 44rem);
+  line-height: 1;
 }
 
 .lede {
@@ -615,10 +606,6 @@ main {
     padding-block: 52px 48px;
   }
 
-  .app-icon {
-    width: 116px;
-    height: 116px;
-  }
 }
 
 /* ---------- Home page: the screenshots ---------- */
