@@ -21,8 +21,8 @@ The site is plain HTML, one stylesheet and one small script. It has no build ste
 ├── fonts/
 │   ├── GFSDidot-Regular.woff2    # the headings; compressed only, otherwise unchanged
 │   ├── GFSDidot-OFL.txt          # its SIL Open Font License text, linked from source.html
-│   └── NotoSansSymbols2-OFL.txt  # the license of the app’s chess piece typeface, also
-│                                 # linked from source.html; the site does not load that font
+│   ├── NotoSansSymbols2-OFL.txt  # license for the app’s chess piece typeface
+│   └── OleoScript-OFL.txt        # license for the app’s wordmark typeface
 ├── samples/              # the screenshots samples.html offers
 ├── images/
 │   ├── app-icon-1024.png         # the app icon exported from Icon Composer: a source file, not built here
