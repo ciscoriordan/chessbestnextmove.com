@@ -284,6 +284,11 @@ strong {
   color: var(--ink);
 }
 
+/* Home already has a prominent wordmark in its opening. */
+.site-header-home .wrap {
+  justify-content: flex-end;
+}
+
 /* The exact outlined image used by the app, shown in white on the dark site.
    An image keeps the approved kerning independent of browser font shaping. */
 .wordmark {
