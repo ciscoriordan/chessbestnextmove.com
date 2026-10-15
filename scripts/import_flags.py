@@ -1,0 +1,48 @@
+#!/usr/bin/env python3
+"""Copy the language picker's circular SVGs from a local svg-flags checkout."""
+import argparse
+import hashlib
+import json
+from pathlib import Path
+import shutil
+import subprocess
+import xml.etree.ElementTree as ET
+
+ROOT = Path(__file__).resolve().parents[1]
+FILES = {
+    'en': 'circle/languages/en-us.svg',
+    'es': 'circle/languages/es.svg',
+    'pt-BR': 'circle/countries/br.svg',
+    'fr': 'circle/languages/fr.svg',
+    'de': 'circle/languages/de.svg',
+    'it': 'circle/languages/it.svg',
+    'tr': 'circle/languages/tr.svg',
+}
+
+
+def main():
+    parser=argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('checkout',type=Path)
+    args=parser.parse_args()
+    origin=args.checkout.resolve()
+    revision=subprocess.check_output(['git','-C',str(origin),'rev-parse','HEAD'],text=True).strip()
+    destination=ROOT/'images/flags'
+    destination.mkdir(parents=True,exist_ok=True)
+    manifest={'repository':'https://github.com/ciscoriordan/svg-flags','revision':revision,'license':'MIT','files':{}}
+    for locale,relative in FILES.items():
+        data=(origin/relative).read_bytes()
+        tree=ET.fromstring(data)
+        for node in tree.iter():
+            if node.tag.rsplit('}',1)[-1] in {'script','foreignObject','image'}:
+                raise ValueError(f'Unexpected SVG element in {relative}')
+            for name,value in node.attrib.items():
+                if name.rsplit('}',1)[-1]=='href' and not value.startswith('#'):
+                    raise ValueError(f'External resource in {relative}')
+        (destination/f'{locale}.svg').write_bytes(data)
+        manifest['files'][locale]={'source':relative,'sha256':hashlib.sha256(data).hexdigest()}
+    shutil.copyfile(origin/'LICENSE',destination/'LICENSE.txt')
+    (destination/'manifest.json').write_text(json.dumps(manifest,indent=2)+'\n')
+    print(f'Imported {len(FILES)} circular flags from {revision[:12]}.')
+
+
+if __name__=='__main__':main()

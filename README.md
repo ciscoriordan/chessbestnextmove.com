@@ -2,7 +2,7 @@
 
 Static website for Chess Best Move, the iOS and iPadOS app by Motomatic LLC that reads a chess position from a screenshot and shows Stockfish 19's best move. GitHub Pages serves it from this repository (`ciscoriordan/chessbestmove.app`) at https://chessbestmove.app/. The previous GitHub Pages address redirects to the same pages on this domain.
 
-The site is plain HTML, one stylesheet and one small script. It has no build step, no cookies, no analytics, and it requests nothing from other servers: the one typeface it uses is served from this repository rather than from a font network, because a font fetched from someone else's server hands that server the address of every visitor, and `privacy.html` says this site loads nothing from other sites. The script, `menu.js`, only collapses the header links behind a Menu button on a narrow screen; every page works without it, including the links that open the full-size screenshots.
+The site is plain HTML, one stylesheet and one small script. Localized HTML is generated before publishing. It has no cookies, no analytics, and it requests nothing from other servers: the one typeface it uses is served from this repository rather than from a font network, because a font fetched from someone else's server hands that server the address of every visitor, and `privacy.html` says this site loads nothing from other sites. The script, `menu.js`, collapses the header links on narrow screens and closes the language picker on Escape or an outside click; every page works without it, including the links that open the full-size screenshots.
 
 ## Layout
 
@@ -16,8 +16,10 @@ The site is plain HTML, one stylesheet and one small script. It has no build ste
 ├── samples.html          # sample screenshots to try the app on
 ├── 404.html              # served by GitHub Pages for any missing address
 ├── site.css              # the only stylesheet (fonts, color tokens, layout)
-├── menu.js               # the header menu on screens under 560 px wide, and nothing else
-├── _config.yml           # keeps README.md and scripts/ out of the published site
+├── menu.js               # narrow-screen navigation and language-picker dismissal
+├── _config.yml           # excludes notes, tools, and translation inputs from publishing
+├── localization/         # English sources, immutable drafts, reviewed translations
+├── {es,pt-BR,fr,de,it,tr}/ # generated translated pages
 ├── fonts/
 │   ├── GFSDidot-Regular.woff2    # the headings; compressed only, otherwise unchanged
 │   ├── GFSDidot-OFL.txt          # its SIL Open Font License text, linked from source.html
@@ -43,9 +45,9 @@ The site is plain HTML, one stylesheet and one small script. It has no build ste
 
 ## Design
 
-The page is dark and the screenshots are the content. A gradient runs from slate through deep navy to black, and the App Store screenshots, which are light, sit on it as the main thing the home page has to show. This is the house style of dualdegree.app, the other site by the same developer; the visual language was taken from it, not its toolchain, so there is still no build step here and the stylesheet is still written by hand.
+The page is dark and the screenshots are the content. A gradient runs from slate through deep navy to black, and the App Store screenshots, which are light, sit on it as the main thing the home page has to show. This is the house style of dualdegree.app, the other site by the same developer; the visual language was taken from it, not its toolchain, the stylesheet remains written by hand.
 
-Home uses the app’s outlined wordmark once, as its main title; its header contains only navigation. Other pages use a smaller wordmark in the header as the link back home. The image is copied unchanged from `design/wordmark.svg` in the app repository. CSS displays the black template in white on the dark background. Keep its approved outlines and spacing; do not recreate it with live text. Each image has the accessible name “Chess Best Move”.
+Home pairs the app icon with the outlined wordmark in one title row; its header contains only navigation. The icon uses the existing 384 px export and scales from 52 to 96 px without changing the artwork. Its empty alternative text avoids repeating the adjacent wordmark's accessible name, “Chess Best Move”. Other pages use a smaller wordmark in the header as the link back home. The wordmark is copied unchanged from `design/wordmark.svg` in the app repository. CSS displays the black template in white on the dark background. Keep its approved outlines and spacing; do not recreate it with live text.
 
 Other headings are set in GFS Didot, an editorial serif published by the Greek Font Society under the SIL Open Font License. It ships in one weight, so nothing on the site asks a browser for a bold or an italic copy of it, which the browser would fake; size carries the hierarchy instead. Running text is set in the reader's own system typeface, which on an iPhone, an iPad and a Mac is SF Pro, the face the app itself uses, so the text of the page and the text inside the screenshots are the same shapes. A monospace is used in one place only, for chess notation and file names (`.mono` and `code`), and it too is the system one, SF Mono on Apple devices. No monospace is downloaded.
 
@@ -55,13 +57,13 @@ GFS Didot is served from `fonts/` in this repository. It is deliberately not loa
 
 ## Headings and links
 
-Headings on this site are in title case: capitalize the principal words, and leave articles, coordinating conjunctions and prepositions lowercase unless one of them is the first or the last word of the heading ("Which Devices Does the App Run On?", "Choose from Photos, Paste and Drag and Drop"). Questions follow the same rule as any other heading. Three things stay as they are. The app’s own wording is the app’s and not ours, whether the heading quotes it ("The App Says “No board found”") or the heading is the name of a control the section describes ("Use latest screenshot", which is what that button reads); title-casing either one would make the page disagree with the app and with its own running text. Names that carry their own capitalization, such as VoiceOver, iCloud Keychain, App Store, Ask to Buy, Stockfish and the purchase names, keep it. A reference to a numbered section of GPLv3 keeps the lowercase "section" that the pages use everywhere else ("Additional Term under GPLv3 section 7"). Running text, page introductions and the small uppercase labels stay in sentence case. Where a link names a heading or a page, the two are written the same way: the header and footer lists say Privacy Policy, Terms of Use and Source Code, and each table of contents repeats its headings word for word.
+English headings on this site are in title case: capitalize the principal words, and leave articles, coordinating conjunctions and prepositions lowercase unless one of them is the first or the last word of the heading ("Which Devices Does the App Run On?", "Choose from Photos, Paste and Drag and Drop"). Questions follow the same rule as any other heading. Three things stay as they are. The app’s own wording is the app’s and not ours, whether the heading quotes it ("The App Says “No board found”") or the heading is the name of a control the section describes ("Use latest screenshot", which is what that button reads); title-casing either one would make the page disagree with the app and with its own running text. Names that carry their own capitalization, such as VoiceOver, iCloud Keychain, App Store, Ask to Buy, Stockfish and the purchase names, keep it. A reference to a numbered section of GPLv3 keeps the lowercase "section" that the pages use everywhere else ("Additional Term under GPLv3 section 7"). Running text, page introductions and the small uppercase labels stay in sentence case. Where a link names a heading or a page, the two are written the same way: the header and footer lists say Privacy Policy, Terms of Use and Source Code, and each table of contents repeats its headings word for word.
 
-Links between pages are relative, so the site works unchanged under the github.io project path or on a custom domain. Canonical URLs, sharing metadata and the sitemap use the custom domain.
+Page links stay within the selected language. Shared assets use relative links, while the 404 page uses absolute paths for missing URLs at any depth. Canonical URLs, sharing metadata and the sitemap use the custom domain.
 
 ## Updating
 
-1. Edit the HTML directly. The header and footer are repeated in every page, so change all six of `index.html`, `support.html`, `privacy.html`, `terms.html`, `source.html` and `samples.html` when you change them, and `404.html` too. Mark the current page in the header with `aria-current="page"`. The icon links in `<head>`, the `<link rel="preload">` for the typeface and the `<script src="menu.js">` tag beside them are repeated the same way, and `404.html` writes its copy of them from JavaScript rather than in the markup, so a change there has to be made in seven places, the seventh being a set of quoted strings.
+1. Edit English HTML in `localization/en/`, then run `python3 scripts/localization/website.py extract`. Review translations in `localization/reviewed/<language>.json` and run `python3 scripts/localization/website.py build`. Root HTML and language folders are generated; do not edit them directly. Update repeated navigation and footer markup in all seven English source pages. The builder generates language menus, canonical links, alternate-language links, and the sitemap. It validates every translation before replacing any output.
 2. The header menu. Below 560 px the four header links collapse behind a Menu button. The links themselves are ordinary markup: `menu.js` puts the class `js-menu` on `<html>` as its first statement, and only then does `site.css` hide the row of links and show the button, so with JavaScript turned off, or if the file never arrives, the header keeps the four links it has always had. Keep it that way, and load `menu.js` from `<head>` without `defer` so the class is set before the first paint. The button carries `aria-expanded` and `aria-controls="site-menu"`, which is the `<ul>` of links, so a new header link is only a new `<li>` in that list.
 3. The screenshots on the home page. After capturing a new set of App Store screenshots, run `python3 scripts/import_screenshots.py <folder of framed screenshots>`. It needs only Pillow. It empties `images/screens/` and writes a 560 px thumbnail and a 1500 px full-size copy of each screen into it, both as WebP. The list of screens it imports is `IPHONE` and `IPAD` at the top of the script; the committed images are build products of the capture, never edited by hand.
 
@@ -114,6 +116,33 @@ GitHub Pages publishes `main` from the repository root. `CNAME` contains `chessb
 
 The `www` CNAME points to `ciscoriordan.github.io`. GitHub Pages handles the redirects from `www` and from the old `ciscoriordan.github.io/chessbestmove.app/` URLs. Leave the Namecheap email records alone. HTTPS is managed by GitHub Pages; check the certificate and Enforce HTTPS after any domain change.
 
-Canonical URLs, the sitemap, and robots.txt use https://chessbestmove.app/. Relative page and asset links also work in a local preview. `404.html` chooses `/` as its base on the custom domain and the repository path on github.io.
+Canonical URLs, the sitemap, and robots.txt use https://chessbestmove.app/. Relative page and asset links also work in a local preview. `404.html` uses absolute local links so missing URLs at any depth keep working.
 
 Before pushing, check every internal link and fragment, image dimensions and alt text, and the narrow-screen menu. Open Home and Support at phone and desktop widths. After publishing, verify the main pages over HTTPS and that old support/privacy/terms URLs redirect successfully, since installed app versions still use them.
+
+## Localization and circular flags
+
+English remains at the root. Spanish, Brazilian Portuguese, French, German, Italian, and Turkish
+have matching pages under `es/`, `pt-BR/`, `fr/`, `de/`, `it/`, and `tr/`. The language picker keeps
+the current page and shows each language's own name. It is a native disclosure, works without
+JavaScript, uses 44 px minimum targets, and treats flag images as decorative. English uses the
+same U.S.-first English flag as Tonos; Brazilian Portuguese uses Brazil.
+
+Run `python3 -m pip install -r scripts/localization/requirements.txt` before using the generator.
+Every translated entry must have a reviewed source record. The builder rejects stale or missing
+reviews and any changed HTML tags, identifiers, or link destinations. `--draft` is for local
+previews only. The stored DeepL drafts are retained unchanged; later translations and corrections
+are manual. Extracting and building never make translation API requests.
+
+After building, run `python3 scripts/localization/check.py` to check all 49 pages, internal links
+and fragments, language navigation, image alternatives, the sitemap, and flag asset hashes.
+
+Circular flags are unmodified svg-flags assets under its MIT license. Regenerate them with
+`python3 scripts/import_flags.py <svg-flags-checkout>`. `images/flags/manifest.json` records source
+paths, revision, and hashes, and `images/flags/LICENSE.txt` retains the license. The importer rejects
+scripts and external resources. The existing GFS Didot font includes all characters needed by
+these six translations, including Turkish dotted and dotless I.
+
+The app icon and wordmark share the top title row. Screenshot images remain the existing English
+App Store captures; their alternative text is translated. Fresh localized store artwork is a
+separate release task.

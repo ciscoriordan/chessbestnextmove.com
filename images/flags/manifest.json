@@ -1,0 +1,35 @@
+{
+  "repository": "https://github.com/ciscoriordan/svg-flags",
+  "revision": "e96389ae47910f045a8f2c74b93694a296a9ecca",
+  "license": "MIT",
+  "files": {
+    "en": {
+      "source": "circle/languages/en-us.svg",
+      "sha256": "3cd590a556478a120ab045abcfec4e6f9e6a3bd6a88e52495308e442792eeeee"
+    },
+    "es": {
+      "source": "circle/languages/es.svg",
+      "sha256": "f0dc04a5720a537dc4b03be4e40ea422c31d50b7550c4075d64e6d7b1849f662"
+    },
+    "pt-BR": {
+      "source": "circle/countries/br.svg",
+      "sha256": "b8cc12a157342f00ca6175e3e21a44a72582b830452b2f38264f6b72cd7f652c"
+    },
+    "fr": {
+      "source": "circle/languages/fr.svg",
+      "sha256": "544dea5ef560ef3a78370290a78a704ebe86c99e8205c7cb5bc4978e5334760a"
+    },
+    "de": {
+      "source": "circle/languages/de.svg",
+      "sha256": "9ecbccb1566f09f5e6c4df31b5226716912a4daa649b86d7fd9cd96932e0d630"
+    },
+    "it": {
+      "source": "circle/languages/it.svg",
+      "sha256": "80da462c3e15894a5b38f30a5149fa8bb7988931ce1586c70fb28146c9c910e0"
+    },
+    "tr": {
+      "source": "circle/languages/tr.svg",
+      "sha256": "82dd81446823b4630573cec04d329d3f8c608dd21e3efa73672599dad3256ea2"
+    }
+  }
+}

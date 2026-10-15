@@ -32,6 +32,21 @@
     }
 
     var narrow = window.matchMedia(NARROW);
+    var languages = header.querySelector('.language-picker');
+    if (languages) {
+      document.addEventListener('keydown', function (event) {
+        if (event.key === 'Escape' && languages.open) {
+          languages.open = false;
+          languages.querySelector('summary').focus();
+        }
+      });
+      document.addEventListener('pointerdown', function (event) {
+        if (!languages.contains(event.target)) languages.open = false;
+      }, true);
+      document.addEventListener('focusin', function (event) {
+        if (!languages.contains(event.target)) languages.open = false;
+      });
+    }
 
     function isOpen() {
       return toggle.getAttribute("aria-expanded") === "true";

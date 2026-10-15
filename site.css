@@ -537,7 +537,7 @@ main {
 
 /* ---------- Home page: the opening ---------- */
 
-/* The opening centers the wordmark and introduction. Everything below is left aligned. */
+/* The opening pairs the app icon with the wordmark above the introduction. */
 .opening {
   display: grid;
   justify-items: center;
@@ -547,8 +547,22 @@ main {
 }
 
 .display {
+  display: flex;
+  align-items: center;
+  gap: clamp(12px, 2vw, 24px);
   width: min(100%, 44rem);
   line-height: 1;
+}
+
+.display .app-mark {
+  flex: none;
+  width: clamp(52px, 8vw, 96px);
+  height: auto;
+}
+
+.display .wordmark {
+  flex: 1;
+  min-width: 0;
 }
 
 .lede {
@@ -1351,3 +1365,33 @@ main {
 .app-store-link:hover { background: var(--ink2); color: var(--canvas); }
 .launch-offer { max-width: 43rem; color: var(--ink2); }
 .launch-offer strong { color: var(--ink); }
+
+/* Native disclosure keeps language switching available without JavaScript. */
+.language-picker { position: relative; flex: none; margin-left: auto; font-size: .875rem; }
+.language-picker summary {
+  display: flex; align-items: center; gap: 8px; min-height: 44px;
+  padding: 6px 10px; cursor: pointer; color: var(--ink2); list-style: none;
+  border: 1px solid var(--rule2);
+}
+.language-picker summary::-webkit-details-marker { display: none; }
+.language-picker summary::after {
+  content: ''; width: 6px; height: 6px; margin: -3px 0 0 3px;
+  border: solid currentColor; border-width: 0 1.5px 1.5px 0; transform: rotate(45deg);
+}
+.language-picker[open] summary::after { transform: rotate(225deg); margin-top: 3px; }
+.language-picker img { display: block; flex: none; }
+.language-picker[open] summary { color: var(--ink); }
+.language-picker ul {
+  position: absolute; z-index: 20; right: 0; top: 100%; min-width: 12rem;
+  list-style: none; margin: 0; padding: 8px; background: var(--canvas);
+  border: 1px solid var(--rule2); max-width: calc(100vw - 2rem);
+  max-height: 65vh; overflow-y: auto;
+}
+.language-picker a { display: flex; align-items: center; gap: 10px; min-height: 44px; padding: 9px 12px; white-space: nowrap; }
+.language-picker summary:focus-visible { outline: 2px solid var(--ink); outline-offset: 3px; }
+.language-picker a[aria-current] { color: var(--ink); text-decoration: underline; text-underline-offset: .2em; }
+@media (max-width: 760px) {
+  .site-header .wrap { flex-wrap: wrap; }
+  .language-picker { order: 2; }
+  .site-nav { order: 3; }
+}

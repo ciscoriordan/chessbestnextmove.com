@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Page Not Found · Chess Best Move</title>
+<meta name="description" content="This page does not exist on the Chess Best Move website.">
+<meta name="robots" content="noindex">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#0f172b">
+<script>
+  // GitHub Pages serves this page for a missing address at any depth, so its relative links
+  // need the site root as their base: the first path segment on a github.io project site, or
+  // "/" on a custom domain. The base and the files that depend on it are written here, not in
+  // the markup, so the browser does not request them from the wrong folder first. The last of
+  // them is menu.js, the header menu on narrow screens; when this script does not run, it is
+  // not written either, and the header keeps the row of links it has in the markup.
+  (function () {
+    var segments = location.pathname.split("/");
+    var root = /\.github\.io$/.test(location.hostname) && segments.length > 2 ? "/" + segments[1] + "/" : "/";
+    document.write(
+      '<base href="' + root + '">' +
+      '<link rel="icon" type="image/svg+xml" sizes="any" href="images/favicon.svg">' +
+      '<link rel="icon" type="image/png" sizes="48x48" href="images/favicon-48.png">' +
+      '<link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32.png">' +
+      '<link rel="icon" type="image/png" sizes="16x16" href="images/favicon-16.png">' +
+      '<link rel="apple-touch-icon" href="images/apple-touch-icon-180.png">' +
+      '<link rel="preload" href="fonts/GFSDidot-Regular.woff2" as="font" type="font/woff2" crossorigin>' +
+      '<link rel="stylesheet" href="site.css">' +
+      '<script src="menu.js"><\/script>'
+    );
+  })();
+</script>
+<noscript><link rel="stylesheet" href="site.css"></noscript>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="./">
+      <img class="wordmark" src="images/wordmark.svg" alt="Chess Best Move" width="224" height="29">
+    </a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-menu">
+      <span class="nav-toggle-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Menu</span>
+    </button>
+    <nav class="site-nav" aria-label="Site">
+      <ul id="site-menu">
+        <li><a href="support.html">Support</a></li>
+        <li><a href="privacy.html">Privacy</a></li>
+        <li><a href="terms.html">Terms</a></li>
+        <li><a href="source.html">Source Code</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main" class="wrap not-found">
+  <div>
+    <p class="code">404</p>
+    <h1>Page Not Found</h1>
+    <p>There is nothing at this address. The page may have moved, or the address may have a typo.</p>
+  </div>
+
+  <nav aria-labelledby="pages-title">
+    <p class="label" id="pages-title">Pages on this site</p>
+    <ul>
+      <li><a href="./">Chess Best Move <span>Home</span></a></li>
+      <li><a href="support.html">Support <span>Questions and contact</span></a></li>
+      <li><a href="privacy.html">Privacy Policy <span>No data collected</span></a></li>
+      <li><a href="terms.html">Terms of Use <span>License agreement</span></a></li>
+      <li><a href="source.html">Source Code <span>GPLv3</span></a></li>
+    </ul>
+  </nav>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-meta">
+      <p>© 2026 Motomatic LLC</p>
+      <p>Chess Best Move is free software under the GNU General Public License version&nbsp;3.</p>
+      <p><a href="mailto:support@motomatic.com">support@motomatic.com</a></p>
+    </div>
+    <nav aria-label="Footer">
+      <ul>
+        <li><a href="support.html">Support</a></li>
+        <li><a href="privacy.html">Privacy Policy</a></li>
+        <li><a href="terms.html">Terms of Use</a></li>
+        <li><a href="source.html">Source Code</a></li>
+      </ul>
+    </nav>
+  </div>
+</footer>
+</body>
+</html>
