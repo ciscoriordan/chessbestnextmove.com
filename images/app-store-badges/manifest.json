@@ -1,0 +1,34 @@
+{
+  "description": "Unmodified Apple App Store badges, matching the Tonos website.",
+  "guidelines": "https://developer.apple.com/app-store/marketing/guidelines/",
+  "files": {
+    "en": {
+      "source": "https://tonospolytonic.com/assets/app-store-badges/en.svg",
+      "sha256": "a26fc5b38380272c92e9019a2eb8b45542a66814b3e2b203772db8904b9fb99f"
+    },
+    "es": {
+      "source": "https://tonospolytonic.com/assets/app-store-badges/es.svg",
+      "sha256": "e4d7c2c1606454536482735c96b933b04ea86a2e72701b3319ae1f3a369b0479"
+    },
+    "pt-BR": {
+      "source": "https://tonospolytonic.com/assets/app-store-badges/pt-br.svg",
+      "sha256": "0e9291a9c654e479762b75b51dd94a150af6fab76390a79cb2218cdc8f6cc893"
+    },
+    "fr": {
+      "source": "https://tonospolytonic.com/assets/app-store-badges/fr.svg",
+      "sha256": "86b6a05f6c8ac9e9a0637edf4f15420d06c8c7bc69662792a46793c1f948b023"
+    },
+    "de": {
+      "source": "https://tonospolytonic.com/assets/app-store-badges/de.svg",
+      "sha256": "4f2967e1f642dd16eec36ac4022f07b7a881cab6301a13be3a4ccfcd3206a614"
+    },
+    "it": {
+      "source": "https://tonospolytonic.com/assets/app-store-badges/it.svg",
+      "sha256": "ec8e9566058da3382fc0c8b8a8532a342e3587be801fee42e110f8fd707cee0b"
+    },
+    "tr": {
+      "source": "https://tonospolytonic.com/assets/app-store-badges/tr.svg",
+      "sha256": "b85100fb20198a13c50a056f49ba2889d0510ac4a40e54cd3e19a578299e0170"
+    }
+  }
+}

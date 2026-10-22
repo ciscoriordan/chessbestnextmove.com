@@ -41,6 +41,10 @@ for language in website.LANGUAGES:
                     check(target.find(id=unquote(parts.fragment)) is not None,'missing fragment '+value)
         if page=='index.html':
             check(len(soup.select('.opening .display img'))==2,'icon and wordmark must share title row')
+            badge=soup.select_one('.app-store-link')
+            check(badge is not None and bool(badge.get('aria-label')), 'App Store badge needs an accessible link name')
+            check(badge is not None and badge.img is not None and badge.img.get('alt')=='', 'App Store badge image must be decorative')
+            check(badge is not None and badge.img is not None and badge.img.get('src','').endswith(f'app-store-badges/{language}.svg'), 'wrong App Store badge language')
 urls=ET.fromstring((root/'sitemap.xml').read_text())
 if len(urls)!=42:problems.append('sitemap must list 42 public pages')
 manifest=json.loads((root/'images/flags/manifest.json').read_text())
@@ -50,5 +54,10 @@ for flag in (root/'images/flags').glob('*.svg'):
     tree=ET.fromstring(flag.read_text())
     for element in tree.iter():
         if element.tag.split('}')[-1] in {'script','foreignObject','image'}:problems.append('unsafe flag '+flag.name)
+badge_manifest=json.loads((root/'images/app-store-badges/manifest.json').read_text())
+for language in website.LANGUAGES:
+    badge=root/f'images/app-store-badges/{language}.svg'
+    if not badge.exists() or hashlib.sha256(badge.read_bytes()).hexdigest()!=badge_manifest['files'][language]['sha256']:
+        problems.append('missing or changed App Store badge '+language)
 if problems:raise SystemExit('\n'.join(problems))
 print(f'{count} pages: language navigation, links, fragments, images, and sitemap valid; 7 circular flags checked.')

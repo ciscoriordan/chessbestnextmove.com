@@ -63,6 +63,11 @@ Page links stay within the selected language. Shared assets use relative links, 
 
 ## Updating
 
+The home page uses the same unmodified, localized Apple App Store badge as the Tonos website,
+at 56 px high. `python3 scripts/import_app_store_badges.py` refreshes all seven SVG files and
+their source/hash manifest. The localization builder selects each language's image through
+`data-localized-src`; the link has a translated accessible name and the image is decorative.
+
 1. Edit English HTML in `localization/en/`, then run `python3 scripts/localization/website.py extract`. Review translations in `localization/reviewed/<language>.json` and run `python3 scripts/localization/website.py build`. Root HTML and language folders are generated; do not edit them directly. Update repeated navigation and footer markup in all seven English source pages. The builder generates language menus, canonical links, alternate-language links, and the sitemap. It validates every translation before replacing any output.
 2. The header menu. Below 560 px the four header links collapse behind a Menu button. The links themselves are ordinary markup: `menu.js` puts the class `js-menu` on `<html>` as its first statement, and only then does `site.css` hide the row of links and show the button, so with JavaScript turned off, or if the file never arrives, the header keeps the four links it has always had. Keep it that way, and load `menu.js` from `<head>` without `defer` so the class is set before the first paint. The button carries `aria-expanded` and `aria-controls="site-menu"`, which is the `<ul>` of links, so a new header link is only a new `<li>` in that list.
 3. The screenshots on the home page. After capturing a new set of App Store screenshots, run `python3 scripts/import_screenshots.py <folder of framed screenshots>`. It needs only Pillow. It empties `images/screens/` and writes a 560 px thumbnail and a 1500 px full-size copy of each screen into it, both as WebP. The list of screens it imports is `IPHONE` and `IPAD` at the top of the script; the committed images are build products of the capture, never edited by hand.

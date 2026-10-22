@@ -75,14 +75,8 @@
       "404.html"
     ]
   },
-  "2903310079c155dd3af7": {
-    "source": "Your best move, in 3 seconds. Automatic analysis, right on your device. Bring a screenshot from a game you’re reviewing, a puzzle or a position you want to study.",
-    "pages": [
-      "index.html"
-    ]
-  },
-  "bb86899b0307006ac0d9": {
-    "source": "<a class=\"app-store-link\" href=\"https://apps.apple.com/app/chess-best-move-screenshot/id6813529654\">Download on the App Store</a>",
+  "00ea8f609fcc724b423f": {
+    "source": "Reopen the app or tap Analyze on your iPhone, iPad, or Apple Watch to see your next best move.",
     "pages": [
       "index.html"
     ]
@@ -549,6 +543,12 @@
       "source.html",
       "samples.html",
       "404.html"
+    ]
+  },
+  "98e9bf3edd5e36f1d395": {
+    "source": "Get Chess Best Move on the App Store",
+    "pages": [
+      "index.html"
     ]
   },
   "6335d59d030b4de31327": {

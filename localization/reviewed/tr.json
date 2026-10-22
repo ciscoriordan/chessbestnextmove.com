@@ -189,11 +189,11 @@
     "translation": "Ekran görüntüsü alın, Son Kullanılanlar’a kaydedin ve bu görüntüyü En iyi hamleyi bul eylemine iletin. Kestirmenizi Siri, Denetim Merkezi, Eylem düğmesi veya Arkaya Dokunma ile çalıştırın. <a href=\"support.html#shortcut\">Kurulum adımlarını izleyin</a>."
   },
   "0a0153eefa5f15375fa6": {
-    "source": "The Watch companion is included in version 1.0.25 or later. It requires watchOS 26 or later and a paired iPhone with Chess Best Move installed.",
-    "translation": "Watch uygulaması 1.0.25 ve sonraki sürümlere dahildir. watchOS 26 veya sonrası ve Chess Best Move yüklü, eşlenmiş bir iPhone gerekir.",
     "origin": "manual-reviewed",
     "reason": "Authored and reviewed against the implemented Watch flow, permission and credit rules, local data transfer, device requirements, native control labels, and unchanged HTML links.",
-    "reviewedAt": "2026-10-22T17:29:59.628726+00:00"
+    "reviewedAt": "2026-10-22T17:29:59.628726+00:00",
+    "source": "The Watch companion is included in version 1.0.25 or later. It requires watchOS 26 or later and a paired iPhone with Chess Best Move installed.",
+    "translation": "Watch uygulaması 1.0.25 ve sonraki sürümlere dahildir. watchOS 26 veya sonrası ve Chess Best Move yüklü, eşlenmiş bir iPhone gerekir."
   },
   "0b346cca9c8f52eec00d": {
     "origin": "deepl-reviewed",
@@ -957,11 +957,11 @@
     "translation": "Telif Hakkı 2022 The Noto Project Authors. Uygulamanın satranç taşı karakterleri. <a href=\"fonts/NotoSansSymbols2-OFL.txt\">Lisans metni</a>"
   },
   "406594f6f6379a560bc3": {
-    "source": "Read the move and see its arrow on your wrist, with a haptic when the result arrives. Add a watch-face complication to open the app quickly. Your existing Pro access or analysis balance applies.",
-    "translation": "Hamleyi ve oku bileğinizde görün; sonuç geldiğinde dokunsal bildirim alın. Uygulamayı hızla açmak için kadrana komplikasyon ekleyin. Mevcut Pro erişiminiz veya analiz bakiyeniz geçerlidir.",
     "origin": "manual-reviewed",
     "reason": "Authored and reviewed against the implemented Watch flow, permission and credit rules, local data transfer, device requirements, native control labels, and unchanged HTML links.",
-    "reviewedAt": "2026-10-22T17:29:59.628729+00:00"
+    "reviewedAt": "2026-10-22T17:29:59.628729+00:00",
+    "source": "Read the move and see its arrow on your wrist, with a haptic when the result arrives. Add a watch-face complication to open the app quickly. Your existing Pro access or analysis balance applies.",
+    "translation": "Hamleyi ve oku bileğinizde görün; sonuç geldiğinde dokunsal bildirim alın. Uygulamayı hızla açmak için kadrana komplikasyon ekleyin. Mevcut Pro erişiminiz veya analiz bakiyeniz geçerlidir."
   },
   "415c1ae83eb2a2bb8dac": {
     "origin": "deepl-reviewed",
@@ -1125,11 +1125,11 @@
     "translation": "Taş tanıma ve analiz için gerekmez: ikisi de tamamen aygıtınızda çalışır ve hiçbir şey yüklenmez. Yalnızca satın alma seçeneklerini yüklemek, satın almak, satın alımları geri yüklemek ve bu sayfa gibi web bağlantılarını açmak için internet gerekir."
   },
   "48b61aaec330dfc11ecb": {
-    "source": "<a href=\"#apple-watch\">Apple Watch</a>",
-    "translation": "<a href=\"#apple-watch\">Apple Watch</a>",
     "origin": "manual-reviewed",
     "reason": "Authored and reviewed against the implemented Watch flow, permission and credit rules, local data transfer, device requirements, native control labels, and unchanged HTML links.",
-    "reviewedAt": "2026-10-22T17:29:59.628732+00:00"
+    "reviewedAt": "2026-10-22T17:29:59.628732+00:00",
+    "source": "<a href=\"#apple-watch\">Apple Watch</a>",
+    "translation": "<a href=\"#apple-watch\">Apple Watch</a>"
   },
   "48ba7f9a55b7f6608d02": {
     "origin": "deepl-reviewed",
@@ -1474,11 +1474,11 @@
     "translation": "&quot;Fotoğraflar&#x27;dan Seç&quot; seçeneği, uygulamanın dışında çalışan ve izin gerektirmeyen Apple&#x27;ın fotoğraf seçicisini açar. Uygulama yalnızca seçtiğiniz fotoğrafı alır."
   },
   "5e9069620ffcc690da59": {
-    "source": "Why Is My Watch Not Getting a Result?",
-    "translation": "Watch neden sonuç alamıyor?",
     "origin": "manual-reviewed",
     "reason": "Authored and reviewed against the implemented Watch flow, permission and credit rules, local data transfer, device requirements, native control labels, and unchanged HTML links.",
-    "reviewedAt": "2026-10-22T17:29:59.628738+00:00"
+    "reviewedAt": "2026-10-22T17:29:59.628738+00:00",
+    "source": "Why Is My Watch Not Getting a Result?",
+    "translation": "Watch neden sonuç alamıyor?"
   },
   "5ec4dab7833b4f5eb67c": {
     "origin": "deepl-reviewed",
@@ -1656,11 +1656,11 @@
     "translation": "Bu şartlarda yer alan hiçbir husus, GPLv3’ün size tanıdığı hakları sınırlamaz, koşullandırmaz veya bunlara kısıtlamalar getirmez (GPLv3, bölüm 10). Bu, lisansın kapsamı, yasal uyumluluk, üçüncü taraf şartları ve üçüncü taraf lehtarları bölümleri dahil olmak üzere aşağıdaki her bölüm için geçerlidir."
   },
   "6ac86af7f4ca3ca8b3f7": {
-    "source": "<a href=\"support.html#apple-watch\">Set up Apple Watch</a>",
-    "translation": "<a href=\"support.html#apple-watch\">Apple Watch’u ayarlama</a>",
     "origin": "manual-reviewed",
     "reason": "Authored and reviewed against the implemented Watch flow, permission and credit rules, local data transfer, device requirements, native control labels, and unchanged HTML links.",
-    "reviewedAt": "2026-10-22T17:29:59.628730+00:00"
+    "reviewedAt": "2026-10-22T17:29:59.628730+00:00",
+    "source": "<a href=\"support.html#apple-watch\">Set up Apple Watch</a>",
+    "translation": "<a href=\"support.html#apple-watch\">Apple Watch’u ayarlama</a>"
   },
   "6ad200022454e6537f13": {
     "origin": "deepl-reviewed",
@@ -2132,11 +2132,11 @@
     "translation": "Neler Analiz Olarak Kabul Edilir?"
   },
   "864aa3e07f72b6a21d41": {
-    "source": "Take an iPhone screenshot of a puzzle or study position, then tap Analyze latest screenshot on your Watch within 30 seconds. Your iPhone recognizes the board and runs a three-second Stockfish search in the background.",
-    "translation": "Bir bulmacanın veya çalışılacak konumun iPhone ekran görüntüsünü alın, ardından 30 saniye içinde Watch’ta Son ekran görüntüsünü analiz et’e dokunun. iPhone tahtayı tanır ve arka planda üç saniyelik Stockfish araması yapar.",
     "origin": "manual-reviewed",
     "reason": "Authored and reviewed against the implemented Watch flow, permission and credit rules, local data transfer, device requirements, native control labels, and unchanged HTML links.",
-    "reviewedAt": "2026-10-22T17:29:59.628727+00:00"
+    "reviewedAt": "2026-10-22T17:29:59.628727+00:00",
+    "source": "Take an iPhone screenshot of a puzzle or study position, then tap Analyze latest screenshot on your Watch within 30 seconds. Your iPhone recognizes the board and runs a three-second Stockfish search in the background.",
+    "translation": "Bir bulmacanın veya çalışılacak konumun iPhone ekran görüntüsünü alın, ardından 30 saniye içinde Watch’ta Son ekran görüntüsünü analiz et’e dokunun. iPhone tahtayı tanır ve arka planda üç saniyelik Stockfish araması yapar."
   },
   "864af16155eaa58296d2": {
     "origin": "deepl-reviewed",
@@ -2334,11 +2334,11 @@
     "translation": "<a href=\"#widgets\">Ana Ekran ve Kilitli Ekran araç takımları</a>"
   },
   "9371bab2ce8d97650539": {
-    "source": "Apple Watch",
-    "translation": "Apple Watch",
     "origin": "manual-reviewed",
     "reason": "Authored and reviewed against the implemented Watch flow, permission and credit rules, local data transfer, device requirements, native control labels, and unchanged HTML links.",
-    "reviewedAt": "2026-10-22T17:29:59.628733+00:00"
+    "reviewedAt": "2026-10-22T17:29:59.628733+00:00",
+    "source": "Apple Watch",
+    "translation": "Apple Watch"
   },
   "94b1604ef1c1a7de470a": {
     "origin": "deepl-reviewed",
@@ -2411,11 +2411,11 @@
     "translation": "Bu uygulama, GNU Genel Kamu Lisansı sürüm 3 (GPLv3) kapsamında size lisanslanan özgür bir yazılımdır. Bu şartlarda yer alan hiçbir hüküm, GPLv3’ün size tanıdığı hakları ortadan kaldırmaz veya kısıtlamaz."
   },
   "99bc23d6a1e75129b589": {
-    "source": "On Apple Watch",
-    "translation": "Apple Watch’ta",
     "origin": "manual-reviewed",
     "reason": "Authored and reviewed against the implemented Watch flow, permission and credit rules, local data transfer, device requirements, native control labels, and unchanged HTML links.",
-    "reviewedAt": "2026-10-22T17:29:59.628705+00:00"
+    "reviewedAt": "2026-10-22T17:29:59.628705+00:00",
+    "source": "On Apple Watch",
+    "translation": "Apple Watch’ta"
   },
   "99f7e67ad04b9b9d13ce": {
     "origin": "deepl-reviewed",
@@ -2782,11 +2782,11 @@
     "translation": "Bu politika veya uygulamanın verileri nasıl işlediği hakkında sorularınız mı var? <a href=\"mailto:support@motomatic.com\">support@motomatic.com</a> adresine e-posta gönderin. Chess Best Move, Motomatic LLC tarafından geliştirilmiştir."
   },
   "b4a33a9b3c6f30089964": {
-    "source": "From version 1.0.25, the source also includes the Apple Watch companion, watch-face complications and the local communication code shared with iPhone. Recognition and Stockfish remain in the iPhone app.",
-    "translation": "1.0.25 sürümünden itibaren kaynak kodu Apple Watch uygulamasını, komplikasyonları ve iPhone ile paylaşılan yerel iletişim kodunu da içerir. Tanıma ve Stockfish iPhone uygulamasında kalır.",
     "origin": "manual-reviewed",
     "reason": "Authored and reviewed against the implemented Watch flow, permission and credit rules, local data transfer, device requirements, native control labels, and unchanged HTML links.",
-    "reviewedAt": "2026-10-22T17:29:59.628742+00:00"
+    "reviewedAt": "2026-10-22T17:29:59.628742+00:00",
+    "source": "From version 1.0.25, the source also includes the Apple Watch companion, watch-face complications and the local communication code shared with iPhone. Recognition and Stockfish remain in the iPhone app.",
+    "translation": "1.0.25 sürümünden itibaren kaynak kodu Apple Watch uygulamasını, komplikasyonları ve iPhone ile paylaşılan yerel iletişim kodunu da içerir. Tanıma ve Stockfish iPhone uygulamasında kalır."
   },
   "b4c1b70d707d6b713787": {
     "origin": "deepl-reviewed",
@@ -2936,11 +2936,11 @@
     "translation": "Az sayıda taşın bulunduğu bir oyun sonu konumu"
   },
   "bf9bff0c127a7545a74d": {
-    "source": "Apple Watch with the Analyze latest screenshot button and instructions to take a new screenshot on iPhone.",
-    "translation": "Son ekran görüntüsünü analiz et düğmesini ve önce iPhone’da yeni ekran görüntüsü alma talimatını gösteren Apple Watch.",
     "origin": "manual-reviewed",
     "reason": "Authored and reviewed against the implemented Watch flow, permission and credit rules, local data transfer, device requirements, native control labels, and unchanged HTML links.",
-    "reviewedAt": "2026-10-22T17:29:59.628731+00:00"
+    "reviewedAt": "2026-10-22T17:29:59.628731+00:00",
+    "source": "Apple Watch with the Analyze latest screenshot button and instructions to take a new screenshot on iPhone.",
+    "translation": "Son ekran görüntüsünü analiz et düğmesini ve önce iPhone’da yeni ekran görüntüsü alma talimatını gösteren Apple Watch."
   },
   "bfda5b5f5960034db5de": {
     "origin": "deepl-reviewed",
@@ -3139,11 +3139,11 @@
     "translation": "Bir örnek daha: kısmen kapalı tahta"
   },
   "cc41ea0afed0415297ec": {
-    "source": "Last updated: October 22, 2026",
-    "translation": "Son güncelleme: 22 Ekim 2026",
     "origin": "manual-reviewed",
     "reason": "Authored and reviewed against the implemented Watch flow, permission and credit rules, local data transfer, device requirements, native control labels, and unchanged HTML links.",
-    "reviewedAt": "2026-10-22T17:29:59.628739+00:00"
+    "reviewedAt": "2026-10-22T17:29:59.628739+00:00",
+    "source": "Last updated: October 22, 2026",
+    "translation": "Son güncelleme: 22 Ekim 2026"
   },
   "cc7e8131aa35ca27074c": {
     "origin": "deepl-reviewed",
@@ -3174,11 +3174,11 @@
     "translation": "Chess Best Move iOS uygulaması için gizlilik politikası. Uygulamanın sunucusu, hesabı, analitik özelliği ve reklamı yoktur; ekran görüntüleri aygıtınızda analiz edilir."
   },
   "d1d076383f192417b991": {
-    "source": "How Do I Use the Watch App?",
-    "translation": "Watch uygulamasını nasıl kullanırım?",
     "origin": "manual-reviewed",
     "reason": "Authored and reviewed against the implemented Watch flow, permission and credit rules, local data transfer, device requirements, native control labels, and unchanged HTML links.",
-    "reviewedAt": "2026-10-22T17:29:59.628734+00:00"
+    "reviewedAt": "2026-10-22T17:29:59.628734+00:00",
+    "source": "How Do I Use the Watch App?",
+    "translation": "Watch uygulamasını nasıl kullanırım?"
   },
   "d38ddc64dcbb6f9a2328": {
     "origin": "deepl-reviewed",
@@ -3329,11 +3329,11 @@
   },
   "dc7ac051f0545b61a707": {
     "origin": "manual-reviewed",
+    "previousReviewKey": "2c5bd761fc01d1f8abc9",
     "reason": "Owner requested title case for the Fair Play label. Re-reviewed the existing translation against this capitalization-only source change; retained target-language conventions.",
     "reviewedAt": "2026-10-22T18:58:19.981870+00:00",
     "source": "<strong>Fair Play</strong>Most chess sites do not allow engine help in games you are playing.",
-    "translation": "<strong>Adil oyun:</strong> Çoğu satranç sitesi, oynadığınız oyunlarda motor yardımına izin vermez.",
-    "previousReviewKey": "2c5bd761fc01d1f8abc9"
+    "translation": "<strong>Adil oyun:</strong> Çoğu satranç sitesi, oynadığınız oyunlarda motor yardımına izin vermez."
   },
   "dc937b59892604f5a86a": {
     "origin": "deepl-reviewed",
@@ -3441,11 +3441,11 @@
     "translation": "Kullanım Koşulları (Son Kullanıcı Lisans Sözleşmesi) · Chess Best Move"
   },
   "e36cbb5b86ec82523a3b": {
-    "source": "Install Chess Best Move 1.0.25 or later on your paired iPhone and install its Watch companion. The Watch requires watchOS 26 or later. Open the iPhone app once and grant Full Access to Photos. Take a new screenshot of a puzzle or study position, then tap Analyze latest screenshot on the Watch within 30 seconds. The iPhone performs a three-second analysis in the background and returns the move and board arrow. A haptic signals completion.",
-    "translation": "Eşlenmiş iPhone’a Chess Best Move 1.0.25 veya sonrasını ve Watch uygulamasını yükleyin. Saat için watchOS 26 veya sonrası gerekir. iPhone uygulamasını bir kez açıp Fotoğraflar’a tam erişim verin. Bir bulmacanın veya çalışılacak konumun yeni ekran görüntüsünü alın, ardından 30 saniye içinde Watch’ta Son ekran görüntüsünü analiz et’e dokunun. iPhone arka planda üç saniye analiz yapar, hamleyi ve oku gönderir. Tamamlandığında dokunsal bildirim gelir.",
     "origin": "manual-reviewed",
     "reason": "Authored and reviewed against the implemented Watch flow, permission and credit rules, local data transfer, device requirements, native control labels, and unchanged HTML links.",
-    "reviewedAt": "2026-10-22T17:29:59.628735+00:00"
+    "reviewedAt": "2026-10-22T17:29:59.628735+00:00",
+    "source": "Install Chess Best Move 1.0.25 or later on your paired iPhone and install its Watch companion. The Watch requires watchOS 26 or later. Open the iPhone app once and grant Full Access to Photos. Take a new screenshot of a puzzle or study position, then tap Analyze latest screenshot on the Watch within 30 seconds. The iPhone performs a three-second analysis in the background and returns the move and board arrow. A haptic signals completion.",
+    "translation": "Eşlenmiş iPhone’a Chess Best Move 1.0.25 veya sonrasını ve Watch uygulamasını yükleyin. Saat için watchOS 26 veya sonrası gerekir. iPhone uygulamasını bir kez açıp Fotoğraflar’a tam erişim verin. Bir bulmacanın veya çalışılacak konumun yeni ekran görüntüsünü alın, ardından 30 saniye içinde Watch’ta Son ekran görüntüsünü analiz et’e dokunun. iPhone arka planda üç saniye analiz yapar, hamleyi ve oku gönderir. Tamamlandığında dokunsal bildirim gelir."
   },
   "e3e8cc3d83efdd62df26": {
     "origin": "deepl-reviewed",
@@ -3595,11 +3595,11 @@
     "translation": "Bir Konumu Elle Ayarlayabilir miyim?"
   },
   "f0136ba6a77a102b25d7": {
-    "source": "Keep the paired iPhone nearby, open Chess Best Move on it once, and check that Photos access is set to Full Access. Take a fresh screenshot and try again. The screenshot must already be on the phone; Watch requests do not download images from iCloud Photos. An uncertain position needs confirmation in the iPhone app. Use the phone for corrections, purchases and longer think times.",
-    "translation": "Eşlenmiş iPhone’u yakında tutun, Chess Best Move’u bir kez açın ve Fotoğraflar erişiminin Tam Erişim olduğunu kontrol edin. Yeni bir ekran görüntüsü alıp yeniden deneyin. Görüntü telefonda bulunmalıdır; Watch istekleri iCloud Fotoğrafları’ndan görüntü indirmez. Belirsiz bir konumun iPhone uygulamasında onaylanması gerekir. Düzeltmeler, satın alımlar ve daha uzun düşünme süreleri için telefonu kullanın.",
     "origin": "manual-reviewed",
     "reason": "Authored and reviewed against the implemented Watch flow, permission and credit rules, local data transfer, device requirements, native control labels, and unchanged HTML links.",
-    "reviewedAt": "2026-10-22T17:29:59.628738+00:00"
+    "reviewedAt": "2026-10-22T17:29:59.628738+00:00",
+    "source": "Keep the paired iPhone nearby, open Chess Best Move on it once, and check that Photos access is set to Full Access. Take a fresh screenshot and try again. The screenshot must already be on the phone; Watch requests do not download images from iCloud Photos. An uncertain position needs confirmation in the iPhone app. Use the phone for corrections, purchases and longer think times.",
+    "translation": "Eşlenmiş iPhone’u yakında tutun, Chess Best Move’u bir kez açın ve Fotoğraflar erişiminin Tam Erişim olduğunu kontrol edin. Yeni bir ekran görüntüsü alıp yeniden deneyin. Görüntü telefonda bulunmalıdır; Watch istekleri iCloud Fotoğrafları’ndan görüntü indirmez. Belirsiz bir konumun iPhone uygulamasında onaylanması gerekir. Düzeltmeler, satın alımlar ve daha uzun düşünme süreleri için telefonu kullanın."
   },
   "f141002b6e7774a78db0": {
     "origin": "deepl-reviewed",
@@ -3623,11 +3623,11 @@
     "translation": "Konum bilgisi yoktur. Uygulama bir görüntüyü açtığında, dosyadan yalnızca görüntünün piksel boyutunu ve yönünü okur; konumunu veya diğer gömülü meta verileri okumaz. “En son ekran görüntüsünü kullan” seçeneği için ise, <a href=\"#latest-screenshot\">aşağıda</a> açıklandığı gibi fotoğraf kitaplığınızdan ekran görüntüsünün oluşturulma tarihini de okur."
   },
   "f40019745cf312a11c6e": {
-    "source": "Does the Watch Analyze Positions by Itself?",
-    "translation": "Watch konumları kendisi mi analiz eder?",
     "origin": "manual-reviewed",
     "reason": "Authored and reviewed against the implemented Watch flow, permission and credit rules, local data transfer, device requirements, native control labels, and unchanged HTML links.",
-    "reviewedAt": "2026-10-22T17:29:59.628735+00:00"
+    "reviewedAt": "2026-10-22T17:29:59.628735+00:00",
+    "source": "Does the Watch Analyze Positions by Itself?",
+    "translation": "Watch konumları kendisi mi analiz eder?"
   },
   "f411a1fb62758b4c5469": {
     "origin": "deepl-reviewed",
@@ -3644,11 +3644,11 @@
     "translation": "<a href=\"privacy.html\">Gizlilik Politikası</a>"
   },
   "f6161672b52643a5d1d2": {
-    "source": "From version 1.0.25, tapping Analyze latest screenshot on a paired Apple Watch asks the iPhone app to read a screenshot taken within 30 seconds, using Full Access to Photos already granted on iPhone. Recognition and analysis run locally on the iPhone, including when it wakes in the background. The Watch request never downloads a photo from iCloud. A cropped board preview, move, screenshot time and side to move pass through Apple’s Watch Connectivity to your paired Watch and remain only in memory. The full screenshot is not transferred to the Watch. No screenshot, position or result is sent to a server or to Motomatic LLC.",
-    "translation": "1.0.25 sürümünden itibaren, eşlenmiş Apple Watch’ta Son ekran görüntüsünü analiz et’e dokunmak iPhone uygulamasından son 30 saniye içinde alınmış görüntüyü okumasını ister. iPhone’da önceden verilmiş Fotoğraflar’a tam erişim kullanılır. Tanıma ve analiz, iPhone arka planda uyandırıldığında da yerel olarak yapılır. Watch isteği iCloud’dan fotoğraf indirmez. Kırpılmış tahta önizlemesi, hamle, ekran görüntüsünün saati ve hamle sırası Apple’ın Watch Connectivity sistemiyle eşlenmiş Watch’a aktarılır ve yalnızca bellekte tutulur. Ekran görüntüsünün tamamı Watch’a aktarılmaz. Hiçbir ekran görüntüsü, konum veya sonuç bir sunucuya ya da Motomatic LLC’ye gönderilmez.",
     "origin": "manual-reviewed",
     "reason": "Authored and reviewed against the implemented Watch flow, permission and credit rules, local data transfer, device requirements, native control labels, and unchanged HTML links.",
-    "reviewedAt": "2026-10-22T17:29:59.628741+00:00"
+    "reviewedAt": "2026-10-22T17:29:59.628741+00:00",
+    "source": "From version 1.0.25, tapping Analyze latest screenshot on a paired Apple Watch asks the iPhone app to read a screenshot taken within 30 seconds, using Full Access to Photos already granted on iPhone. Recognition and analysis run locally on the iPhone, including when it wakes in the background. The Watch request never downloads a photo from iCloud. A cropped board preview, move, screenshot time and side to move pass through Apple’s Watch Connectivity to your paired Watch and remain only in memory. The full screenshot is not transferred to the Watch. No screenshot, position or result is sent to a server or to Motomatic LLC.",
+    "translation": "1.0.25 sürümünden itibaren, eşlenmiş Apple Watch’ta Son ekran görüntüsünü analiz et’e dokunmak iPhone uygulamasından son 30 saniye içinde alınmış görüntüyü okumasını ister. iPhone’da önceden verilmiş Fotoğraflar’a tam erişim kullanılır. Tanıma ve analiz, iPhone arka planda uyandırıldığında da yerel olarak yapılır. Watch isteği iCloud’dan fotoğraf indirmez. Kırpılmış tahta önizlemesi, hamle, ekran görüntüsünün saati ve hamle sırası Apple’ın Watch Connectivity sistemiyle eşlenmiş Watch’a aktarılır ve yalnızca bellekte tutulur. Ekran görüntüsünün tamamı Watch’a aktarılmaz. Hiçbir ekran görüntüsü, konum veya sonuç bir sunucuya ya da Motomatic LLC’ye gönderilmez."
   },
   "f6a03a95382eb1b98817": {
     "origin": "deepl-reviewed",
@@ -3700,11 +3700,11 @@
     "translation": "App Store abonelik grubu tanımlayıcısı."
   },
   "f8a0284c2eb3b1276c09": {
-    "source": "No. Recognition and Stockfish run on your iPhone. The Watch requests an analysis and displays the result; it does not continuously monitor screenshots. A watch-face complication opens the app without starting a search. Watch requests use your existing Pro access, free analyses or purchased analyses. A search that starts can use an analysis even if the connection drops before its result returns.",
-    "translation": "Hayır. Tanıma ve Stockfish iPhone’da çalışır. Watch analiz ister ve sonucu gösterir; ekran görüntülerini sürekli izlemez. Komplikasyon, arama başlatmadan uygulamayı açar. Watch istekleri Pro erişiminizi, ücretsiz veya satın alınmış analizlerinizi kullanır. Başlayan bir arama, sonuç dönmeden bağlantı kesilse bile bir analiz tüketebilir.",
     "origin": "manual-reviewed",
     "reason": "Authored and reviewed against the implemented Watch flow, permission and credit rules, local data transfer, device requirements, native control labels, and unchanged HTML links.",
-    "reviewedAt": "2026-10-22T17:29:59.628736+00:00"
+    "reviewedAt": "2026-10-22T17:29:59.628736+00:00",
+    "source": "No. Recognition and Stockfish run on your iPhone. The Watch requests an analysis and displays the result; it does not continuously monitor screenshots. A watch-face complication opens the app without starting a search. Watch requests use your existing Pro access, free analyses or purchased analyses. A search that starts can use an analysis even if the connection drops before its result returns.",
+    "translation": "Hayır. Tanıma ve Stockfish iPhone’da çalışır. Watch analiz ister ve sonucu gösterir; ekran görüntülerini sürekli izlemez. Komplikasyon, arama başlatmadan uygulamayı açar. Watch istekleri Pro erişiminizi, ücretsiz veya satın alınmış analizlerinizi kullanır. Başlayan bir arama, sonuç dönmeden bağlantı kesilse bile bir analiz tüketebilir."
   },
   "f8bb6a3b52024880ee8c": {
     "origin": "deepl-reviewed",
@@ -3831,5 +3831,19 @@
     "reviewedAt": "2026-10-15T02:38:54.799048+00:00",
     "source": "Let the engine think for 1, 3, 5, 10 or 30 seconds. Running the same board again with a longer time, the other side to move or the board flipped does not use another analysis.",
     "translation": "Motorun 1, 3, 5, 10 veya 30 saniye düşünmesini seçin. Aynı tahtayı daha uzun süreyle, diğer tarafın hamle sırasıyla veya çevrilmiş olarak yeniden analiz etmek başka bir analiz hakkı kullanmaz."
+  },
+  "00ea8f609fcc724b423f": {
+    "origin": "manual-reviewed",
+    "reason": "Owner requested concise launch instructions and the localized Apple badge used on Tonos; reviewed for natural wording and device names.",
+    "reviewedAt": "2026-10-22T19:40:51.273057+00:00",
+    "source": "Reopen the app or tap Analyze on your iPhone, iPad, or Apple Watch to see your next best move.",
+    "translation": "Bir sonraki en iyi hamleni görmek için uygulamayı yeniden aç veya iPhone, iPad ya da Apple Watch’unda Analiz Et’e dokun."
+  },
+  "98e9bf3edd5e36f1d395": {
+    "origin": "manual-reviewed",
+    "reason": "Owner requested concise launch instructions and the localized Apple badge used on Tonos; reviewed for natural wording and device names.",
+    "reviewedAt": "2026-10-22T19:40:51.273073+00:00",
+    "source": "Get Chess Best Move on the App Store",
+    "translation": "Chess Best Move’u App Store’dan indir"
   }
 }
