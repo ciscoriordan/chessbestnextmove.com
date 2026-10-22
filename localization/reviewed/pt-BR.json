@@ -3281,6 +3281,14 @@
     "source": "The app has no accounts, collects no personal information and has no features aimed at children. When a purchase needs approval, for example through Ask to Buy, the app keeps only the position in its preferences while it waits, as described under <a href=\"#preferences\">App preferences</a>.",
     "translation": "O aplicativo não possui contas, não coleta informações pessoais e não possui recursos voltados para crianças. Quando uma compra precisa de aprovação, por exemplo, por meio do “Pedir para comprar”, o aplicativo mantém apenas a posição em suas preferências enquanto aguarda, conforme descrito na seção <a href=\"#preferences\">“Preferências do aplicativo</a>”."
   },
+  "dc7ac051f0545b61a707": {
+    "origin": "manual-reviewed",
+    "reason": "Owner requested title case for the Fair Play label. Re-reviewed the existing translation against this capitalization-only source change; retained target-language conventions.",
+    "reviewedAt": "2026-10-22T18:58:19.970515+00:00",
+    "source": "<strong>Fair Play</strong>Most chess sites do not allow engine help in games you are playing.",
+    "translation": "<strong>Jogo limpo:</strong> a maioria dos sites de xadrez não permite o uso de motores de xadrez durante as partidas em andamento.",
+    "previousReviewKey": "2c5bd761fc01d1f8abc9"
+  },
   "dc937b59892604f5a86a": {
     "reason": "Editorial review of DeepL draft: concise headings, chess meaning, Apple terminology, or legal section meaning.",
     "reviewedAt": "2026-10-15T02:32:38.291914+00:00",

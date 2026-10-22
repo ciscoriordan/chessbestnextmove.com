@@ -3327,6 +3327,14 @@
     "source": "The app has no accounts, collects no personal information and has no features aimed at children. When a purchase needs approval, for example through Ask to Buy, the app keeps only the position in its preferences while it waits, as described under <a href=\"#preferences\">App preferences</a>.",
     "translation": "Uygulamanın hesapları yoktur; kişisel bilgi toplamaz ve çocuklara yönelik özellikler içermez. Satın Alma İzni gibi bir nedenle satın alma onay bekliyorsa uygulama, <a href=\"#preferences\">Uygulama tercihleri</a> bölümünde açıklandığı gibi, bekleme sırasında tercihlerde yalnızca konumu saklar."
   },
+  "dc7ac051f0545b61a707": {
+    "origin": "manual-reviewed",
+    "reason": "Owner requested title case for the Fair Play label. Re-reviewed the existing translation against this capitalization-only source change; retained target-language conventions.",
+    "reviewedAt": "2026-10-22T18:58:19.981870+00:00",
+    "source": "<strong>Fair Play</strong>Most chess sites do not allow engine help in games you are playing.",
+    "translation": "<strong>Adil oyun:</strong> Çoğu satranç sitesi, oynadığınız oyunlarda motor yardımına izin vermez.",
+    "previousReviewKey": "2c5bd761fc01d1f8abc9"
+  },
   "dc937b59892604f5a86a": {
     "origin": "deepl-reviewed",
     "reason": "Reviewed the complete DeepL draft against the English source; corrected Turkish chess meaning, natural wording, and Apple terminology where needed.",

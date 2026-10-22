@@ -3303,6 +3303,14 @@
     "source": "The app has no accounts, collects no personal information and has no features aimed at children. When a purchase needs approval, for example through Ask to Buy, the app keeps only the position in its preferences while it waits, as described under <a href=\"#preferences\">App preferences</a>.",
     "translation": "L’app non prevede account, non raccoglie informazioni personali e non ha funzioni rivolte ai bambini. Se un acquisto richiede l’approvazione, per esempio tramite Chiedi di acquistare, l’app conserva in attesa solo la posizione nelle preferenze, come descritto in <a href=\"#preferences\">Preferenze dell’app</a>."
   },
+  "dc7ac051f0545b61a707": {
+    "origin": "manual-reviewed",
+    "reason": "Owner requested title case for the Fair Play label. Re-reviewed the existing translation against this capitalization-only source change; retained target-language conventions.",
+    "reviewedAt": "2026-10-22T18:58:19.978734+00:00",
+    "source": "<strong>Fair Play</strong>Most chess sites do not allow engine help in games you are playing.",
+    "translation": "<strong>Fair Play:</strong> la maggior parte dei siti di scacchi non consente l’uso di motori di scacchi durante le partite in corso.",
+    "previousReviewKey": "2c5bd761fc01d1f8abc9"
+  },
   "dc937b59892604f5a86a": {
     "origin": "deepl-reviewed",
     "reason": "Reviewed against English source for meaning, natural Italian, chess terminology, and official Apple UI terms; corrected where needed.",
