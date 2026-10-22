@@ -169,9 +169,12 @@ def build(source, draft=False):
         translations[locale]={k:checked_translation(source,raw,reviewed,locale,k,draft) for k in source}
     urls=[]
     outputs={}
+    stylesheet_version=hashlib.sha256((ROOT/'site.css').read_bytes()).hexdigest()[:12]
     for locale in LANGUAGES:
         for page in PAGES:
             soup=BeautifulSoup((DATA/'en'/page).read_text(),'html.parser')
+            for stylesheet in soup.select('link[rel=stylesheet][href="site.css"]'):
+                stylesheet['href']='site.css?v='+stylesheet_version
             for image in soup.select('img[data-localized-src]'):
                 image['src'] = image['data-localized-src'].replace('{locale}', locale)
                 del image['data-localized-src']
