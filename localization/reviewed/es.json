@@ -3821,5 +3821,33 @@
     "reviewedAt": "2026-10-22T19:40:51.254020+00:00",
     "source": "Get Chess Best Move on the App Store",
     "translation": "Consigue Chess Best Move en el App Store"
+  },
+  "d7fd37b3038676173a7a": {
+    "origin": "manual-reviewed",
+    "source": "No server uploads. Screenshots, positions and photo identifiers are never sent to Motomatic LLC or another server. A paired Watch can receive the local result as described below. Some stored values enter your own device backups, as described under <a href=\"#backups\">Backups</a>.",
+    "translation": "No se suben datos a servidores. Las capturas, posiciones e identificadores de fotos nunca se envían a Motomatic LLC ni a otro servidor. Un Watch enlazado puede recibir el resultado local, como se explica más abajo. Algunos valores guardados se incluyen en tus copias de seguridad, como se describe en <a href=\"#backups\">Copias de seguridad</a>.",
+    "reviewedAt": "2026-10-22T19:44:06.060739+00:00",
+    "reason": "Version-qualified disclosure of device-only History, its metadata and backup exclusion, and local Watch playback; reviewed against the implementation."
+  },
+  "83830838f5614bc660e3": {
+    "origin": "manual-reviewed",
+    "source": "From version 1.0.26, the Watch also receives the position and before/after board states to animate the move. They remain in Watch memory. Completed Watch analyses join the same local History on iPhone.",
+    "translation": "A partir de la versión 1.0.26, el Watch también recibe la posición y los estados del tablero anteriores y posteriores a la jugada para animarla. Permanecen en la memoria del Watch. Los análisis completados en el Watch se añaden al mismo historial local del iPhone.",
+    "reviewedAt": "2026-10-22T19:44:06.061589+00:00",
+    "reason": "Version-qualified disclosure of device-only History, its metadata and backup exclusion, and local Watch playback; reviewed against the implementation."
+  },
+  "0424bad8418ead221530": {
+    "origin": "manual-reviewed",
+    "source": "Analysis History",
+    "translation": "Historial de análisis",
+    "reviewedAt": "2026-10-22T19:44:06.061594+00:00",
+    "reason": "Version-qualified disclosure of device-only History, its metadata and backup exclusion, and local Watch playback; reviewed against the implementation."
+  },
+  "6be45e4744d4178c53a5": {
+    "origin": "manual-reviewed",
+    "source": "From version 1.0.26, History keeps the last 500 completed positions and visible analysis results, their dates, engine version and analysis settings on this device. To recognize a screenshot already analyzed, it also stores image fingerprints and crop geometry. It does not save original screenshots or photo library identifiers in History. You can delete individual entries or clear History in the app. This file is excluded from iCloud and computer backups and is not synced to other devices. Clearing it does not reset spent analyses.",
+    "translation": "A partir de la versión 1.0.26, el historial guarda en este dispositivo las últimas 500 posiciones completadas y sus resultados de análisis visibles, con las fechas, la versión del motor y los ajustes de análisis. Para reconocer una captura ya analizada, también guarda huellas digitales de las imágenes y la geometría del recorte. El historial no guarda capturas originales ni identificadores de la fototeca. Puedes eliminar entradas individuales o borrar el historial en la app. Este archivo queda excluido de las copias de seguridad de iCloud y del ordenador y no se sincroniza con otros dispositivos. Borrarlo no restablece los análisis utilizados.",
+    "reviewedAt": "2026-10-22T19:44:06.061597+00:00",
+    "reason": "Version-qualified disclosure of device-only History, its metadata and backup exclusion, and local Watch playback; reviewed against the implementation."
   }
 }

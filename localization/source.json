@@ -1775,8 +1775,8 @@
       "privacy.html"
     ]
   },
-  "459b4b04a88eb10b827a": {
-    "source": "No uploads. The app never sends screenshots, positions or photo identifiers anywhere. Positions and photo identifiers that the app keeps in its storage are included in your own device backups, as described under <a href=\"#backups\">Backups</a>.",
+  "d7fd37b3038676173a7a": {
+    "source": "No server uploads. Screenshots, positions and photo identifiers are never sent to Motomatic LLC or another server. A paired Watch can receive the local result as described below. Some stored values enter your own device backups, as described under <a href=\"#backups\">Backups</a>.",
     "pages": [
       "privacy.html"
     ]
@@ -1843,6 +1843,12 @@
   },
   "f6161672b52643a5d1d2": {
     "source": "From version 1.0.25, tapping Analyze latest screenshot on a paired Apple Watch asks the iPhone app to read a screenshot taken within 30 seconds, using Full Access to Photos already granted on iPhone. Recognition and analysis run locally on the iPhone, including when it wakes in the background. The Watch request never downloads a photo from iCloud. A cropped board preview, move, screenshot time and side to move pass through Apple’s Watch Connectivity to your paired Watch and remain only in memory. The full screenshot is not transferred to the Watch. No screenshot, position or result is sent to a server or to Motomatic LLC.",
+    "pages": [
+      "privacy.html"
+    ]
+  },
+  "83830838f5614bc660e3": {
+    "source": "From version 1.0.26, the Watch also receives the position and before/after board states to animate the move. They remain in Watch memory. Completed Watch analyses join the same local History on iPhone.",
     "pages": [
       "privacy.html"
     ]
@@ -1951,6 +1957,18 @@
   },
   "53942f6df496a251a7a8": {
     "source": "Data Stored on Your Device and in iCloud Keychain",
+    "pages": [
+      "privacy.html"
+    ]
+  },
+  "0424bad8418ead221530": {
+    "source": "Analysis History",
+    "pages": [
+      "privacy.html"
+    ]
+  },
+  "6be45e4744d4178c53a5": {
+    "source": "From version 1.0.26, History keeps the last 500 completed positions and visible analysis results, their dates, engine version and analysis settings on this device. To recognize a screenshot already analyzed, it also stores image fingerprints and crop geometry. It does not save original screenshots or photo library identifiers in History. You can delete individual entries or clear History in the app. This file is excluded from iCloud and computer backups and is not synced to other devices. Clearing it does not reset spent analyses.",
     "pages": [
       "privacy.html"
     ]

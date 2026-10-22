@@ -82,7 +82,7 @@
 <li>Kullanım analitiği, çökme raporlama veya reklam yazılımı; üçüncü taraf hizmetler veya yazılım geliştirme kitleri yoktur. Uygulamanın tek üçüncü taraf bileşenleri Stockfish satranç motoru, sinir ağı ve birlikte gelen yazı tipleridir. Tümü <a href="source.html">Kaynak kodu</a> sayfasında belirtilmiştir. Hiçbiri ağ bağlantısı kurmaz.</li>
 <li>Reklam tanımlayıcısı, satıcı tanımlayıcısı, Uygulama İzleme Şeffaflığı uyarısı ve izleme yoktur. Uygulamanın gizlilik beyanında izleme yapılmadığı ve veri toplanmadığı belirtilmiştir.</li>
 <li>Konum bilgisi yoktur. Uygulama bir görüntüyü açtığında, dosyadan yalnızca görüntünün piksel boyutunu ve yönünü okur; konumunu veya diğer gömülü meta verileri okumaz. “En son ekran görüntüsünü kullan” seçeneği için ise, <a href="#latest-screenshot">aşağıda</a> açıklandığı gibi fotoğraf kitaplığınızdan ekran görüntüsünün oluşturulma tarihini de okur.</li>
-<li>Yükleme yapılmaz. Uygulama hiçbir zaman ekran görüntülerini, konumları veya fotoğraf tanımlayıcılarını hiçbir yere göndermez. Uygulamanın depolama alanında tuttuğu konumlar ve fotoğraf tanımlayıcıları, <a href="#backups">Yedeklemeler</a> bölümünde açıklandığı gibi kendi aygıt yedeklemelerinize dahil edilir.</li>
+<li>Sunucuya yükleme yapılmaz. Ekran görüntüleri, konumlar ve fotoğraf kimlikleri hiçbir zaman Motomatic LLC’ye veya başka bir sunucuya gönderilmez. Eşlenmiş bir Watch, aşağıda açıklandığı gibi yerel sonucu alabilir. Saklanan bazı değerler, <a href="#backups">Yedekler</a> bölümünde açıklandığı gibi kendi aygıt yedeklerine dahil edilir.</li>
 <li>Paylaşım yapılmaz. Uygulama hiçbir şirketle veri paylaşmaz. Uygulamanın kullandığı Apple hizmetleri aşağıda açıklanmıştır.</li>
 </ul>
 </section>
@@ -98,6 +98,7 @@
 <p>Ana Ekran ve Kilitli Ekran araç takımları, son kaydedilmiş ekran görüntüsünü analiz etmek için uygulamayı açar. Kendileri ekran görüntüsü almaz. Fotoğraf erişimi yukarıda açıklanan seçimlere uyar.</p>
 <h3 id="apple-watch">Apple Watch</h3>
 <p>1.0.25 sürümünden itibaren, eşlenmiş Apple Watch’ta Son ekran görüntüsünü analiz et’e dokunmak iPhone uygulamasından son 30 saniye içinde alınmış görüntüyü okumasını ister. iPhone’da önceden verilmiş Fotoğraflar’a tam erişim kullanılır. Tanıma ve analiz, iPhone arka planda uyandırıldığında da yerel olarak yapılır. Watch isteği iCloud’dan fotoğraf indirmez. Kırpılmış tahta önizlemesi, hamle, ekran görüntüsünün saati ve hamle sırası Apple’ın Watch Connectivity sistemiyle eşlenmiş Watch’a aktarılır ve yalnızca bellekte tutulur. Ekran görüntüsünün tamamı Watch’a aktarılmaz. Hiçbir ekran görüntüsü, konum veya sonuç bir sunucuya ya da Motomatic LLC’ye gönderilmez.</p>
+<p>1.0.26 sürümünden itibaren Watch, hamleyi canlandırmak için konumu ve tahtanın hamleden önceki ve sonraki durumlarını da alır. Bunlar Watch’un belleğinde kalır. Watch’ta tamamlanan analizler, iPhone’daki aynı yerel geçmişe eklenir.</p>
 <h3 id="other-imports">Fotoğraflar’dan seç, Yapıştır ve sürükleyip bırakma</h3>
 <ul>
 <li>"Fotoğraflar'dan Seç" seçeneği, uygulamanın dışında çalışan ve izin gerektirmeyen Apple'ın fotoğraf seçicisini açar. Uygulama yalnızca seçtiğiniz fotoğrafı alır.</li>
@@ -122,6 +123,8 @@
 </section>
 <section aria-labelledby="stored-data-title" id="stored-data">
 <h2 id="stored-data-title">Aygıtınızda ve iCloud Anahtar Zincirinde Depolanan Veriler</h2>
+<h3 id="history">Analiz Geçmişi</h3>
+<p>1.0.26 sürümünden itibaren Geçmiş, bu aygıtta tamamlanan son 500 konumu ve görünür analiz sonuçlarını, tarihlerini, motor sürümünü ve analiz ayarlarını saklar. Daha önce analiz edilmiş bir ekran görüntüsünü tanımak için görüntü parmak izlerini ve kırpma geometrisini de saklar. Geçmiş, orijinal ekran görüntülerini veya fotoğraf arşivi kimliklerini kaydetmez. Uygulamada tek tek kayıtları silebilir veya Geçmiş’i temizleyebilirsin. Bu dosya iCloud ve bilgisayar yedeklerine dahil edilmez ve diğer aygıtlarla eşzamanlanmaz. Temizlemek, kullanılmış analizleri geri getirmez.</p>
 <h3 id="preferences">Uygulama Tercihleri</h3>
 <p>Uygulama, aygıtınızdaki tercihlerinde şu değerleri saklar:</p>
 <ul>

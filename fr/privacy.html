@@ -82,7 +82,7 @@
 <li>Aucun logiciel de mesure d’audience, de rapport de plantage ou de publicité, ni service ou kit de développement tiers. Les seuls composants tiers sont le moteur Stockfish, son réseau neuronal et les polices intégrées, tous mentionnés sur la page <a href="source.html">Code source</a>. Aucun n’établit de connexion réseau.</li>
 <li>Pas d’identifiant publicitaire, pas d’identifiant de fournisseur, pas de message « Transparence du suivi des applications » et pas de suivi. Le manifeste de confidentialité de l’application déclare l’absence de suivi et de collecte de données.</li>
 <li>Aucune géolocalisation. Lorsqu’elle ouvre une image, l’app ne lit dans le fichier que ses dimensions en pixels et son orientation, pas sa localisation ni d’autres métadonnées. Pour Utiliser la dernière capture, elle lit aussi la date de création dans votre photothèque, comme décrit <a href="#latest-screenshot">ci-dessous</a>.</li>
-<li>Aucun envoi de données. L’app n’envoie jamais vos captures, positions ou identifiants de photos. Les positions et identifiants conservés dans son stockage sont inclus dans les sauvegardes de votre appareil, comme décrit dans <a href="#backups">Sauvegardes</a>.</li>
+<li>Aucun envoi vers un serveur. Les captures d’écran, positions et identifiants de photos ne sont jamais envoyés à Motomatic LLC ni à un autre serveur. Une Watch jumelée peut recevoir le résultat local, comme indiqué ci-dessous. Certaines données enregistrées figurent dans vos propres sauvegardes, comme décrit dans <a href="#backups">Sauvegardes</a>.</li>
 <li>Aucun partage. L’application ne partage de données avec aucune entreprise. Les services Apple qu’elle utilise sont décrits ci-dessous.</li>
 </ul>
 </section>
@@ -98,6 +98,7 @@
 <p>Les widgets de l’écran d’accueil et de l’écran verrouillé ouvrent l’application pour analyser la dernière capture d’écran enregistrée. Ils ne capturent pas l’écran eux-mêmes. L’accès aux photos suit les mêmes choix que ceux décrits ci-dessus.</p>
 <h3 id="apple-watch">Apple Watch</h3>
 <p>À partir de la version 1.0.25, toucher Analyser la dernière capture sur une Apple Watch jumelée demande à l’app sur l’iPhone de lire une capture prise dans les 30 dernières secondes, avec l’accès complet à Photos déjà accordé sur l’iPhone. La reconnaissance et l’analyse se font localement sur l’iPhone, y compris lorsqu’il est réveillé en arrière-plan. La demande de la Watch ne télécharge jamais de photo depuis iCloud. Un aperçu recadré de l’échiquier, le coup, l’heure de la capture et le trait passent par Watch Connectivity d’Apple vers la Watch jumelée et restent uniquement en mémoire. La capture complète n’est pas transférée à la Watch. Aucune capture, position ou résultat n’est envoyé à un serveur ou à Motomatic LLC.</p>
+<p>À partir de la version 1.0.26, la Watch reçoit aussi la position et les états de l’échiquier avant et après le coup pour l’animer. Ils restent en mémoire sur la Watch. Les analyses terminées sur la Watch rejoignent le même historique local sur l’iPhone.</p>
 <h3 id="other-imports">Choisir dans Photos, Coller et glisser-déposer</h3>
 <ul>
 <li>L’option « Choisir dans Photos » ouvre la fenêtre de sélection de photos d’Apple, qui s’exécute en dehors de l’application et ne nécessite aucune autorisation. L’application ne reçoit que la photo que vous sélectionnez.</li>
@@ -122,6 +123,8 @@
 </section>
 <section aria-labelledby="stored-data-title" id="stored-data">
 <h2 id="stored-data-title">Données stockées sur votre appareil et dans le trousseau iCloud</h2>
+<h3 id="history">Historique des analyses</h3>
+<p>À partir de la version 1.0.26, l’Historique conserve sur cet appareil les 500 dernières positions terminées et leurs résultats d’analyse visibles, leurs dates, la version du moteur et les réglages d’analyse. Pour reconnaître une capture déjà analysée, il enregistre aussi des empreintes des images et la géométrie du recadrage. L’Historique ne conserve ni les captures originales ni les identifiants de la photothèque. Vous pouvez supprimer des entrées ou effacer l’Historique dans l’app. Ce fichier est exclu des sauvegardes iCloud et sur ordinateur et n’est pas synchronisé avec d’autres appareils. L’effacer ne rétablit pas les analyses utilisées.</p>
 <h3 id="preferences">Préférences de l’application</h3>
 <p>L’application conserve ces valeurs dans ses préférences sur votre appareil :</p>
 <ul>

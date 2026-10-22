@@ -82,7 +82,7 @@
 <li>No analytics, crash-reporting or advertising software, and no third-party services or software development kits. The app’s only third-party components are the Stockfish chess engine with its neural network and bundled fonts, all credited on the <a href="source.html">Source Code</a> page. None of them makes network connections.</li>
 <li>No advertising identifier, no vendor identifier, no App Tracking Transparency prompt and no tracking. The app’s privacy manifest declares no tracking and no collected data.</li>
 <li>No location. When the app opens an image, it reads only the image’s pixel size and orientation from the file, not its location or other embedded metadata. For Use latest screenshot it also reads the screenshot’s creation date from your photo library, as described <a href="#latest-screenshot">below</a>.</li>
-<li>No uploads. The app never sends screenshots, positions or photo identifiers anywhere. Positions and photo identifiers that the app keeps in its storage are included in your own device backups, as described under <a href="#backups">Backups</a>.</li>
+<li>No server uploads. Screenshots, positions and photo identifiers are never sent to Motomatic LLC or another server. A paired Watch can receive the local result as described below. Some stored values enter your own device backups, as described under <a href="#backups">Backups</a>.</li>
 <li>No sharing. The app shares data with no company. The Apple services it uses are described below.</li>
 </ul>
 </section>
@@ -98,6 +98,7 @@
 <p>Home and Lock Screen widgets open the app to analyze the latest saved screenshot. They do not capture the screen themselves. Photo access follows the same choices described above.</p>
 <h3 id="apple-watch">Apple Watch</h3>
 <p>From version 1.0.25, tapping Analyze latest screenshot on a paired Apple Watch asks the iPhone app to read a screenshot taken within 30 seconds, using Full Access to Photos already granted on iPhone. Recognition and analysis run locally on the iPhone, including when it wakes in the background. The Watch request never downloads a photo from iCloud. A cropped board preview, move, screenshot time and side to move pass through Apple’s Watch Connectivity to your paired Watch and remain only in memory. The full screenshot is not transferred to the Watch. No screenshot, position or result is sent to a server or to Motomatic LLC.</p>
+<p>From version 1.0.26, the Watch also receives the position and before/after board states to animate the move. They remain in Watch memory. Completed Watch analyses join the same local History on iPhone.</p>
 <h3 id="other-imports">Choose from Photos, Paste and Drag and Drop</h3>
 <ul>
 <li>Choose from Photos opens Apple’s photo picker, which runs outside the app and needs no permission. The app receives only the photo you pick.</li>
@@ -122,6 +123,8 @@
 </section>
 <section aria-labelledby="stored-data-title" id="stored-data">
 <h2 id="stored-data-title">Data Stored on Your Device and in iCloud Keychain</h2>
+<h3 id="history">Analysis History</h3>
+<p>From version 1.0.26, History keeps the last 500 completed positions and visible analysis results, their dates, engine version and analysis settings on this device. To recognize a screenshot already analyzed, it also stores image fingerprints and crop geometry. It does not save original screenshots or photo library identifiers in History. You can delete individual entries or clear History in the app. This file is excluded from iCloud and computer backups and is not synced to other devices. Clearing it does not reset spent analyses.</p>
 <h3 id="preferences">App Preferences</h3>
 <p>The app keeps these values in its preferences on your device:</p>
 <ul>

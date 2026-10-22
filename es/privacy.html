@@ -82,7 +82,7 @@
 <li>Sin software de estadísticas de uso, informes de fallos o publicidad, ni servicios o kits de desarrollo de terceros. Los únicos componentes de terceros son el motor Stockfish con su red neuronal y las fuentes incluidas, todos reconocidos en la página de <a href="source.html">código fuente</a>. Ninguno establece conexiones de red.</li>
 <li>Sin identificador de publicidad, sin identificador de proveedor, sin aviso de «Transparencia en el seguimiento de aplicaciones» y sin seguimiento. El manifiesto de privacidad de la aplicación declara que no se realiza ningún seguimiento ni se recopilan datos.</li>
 <li>Sin datos de ubicación. Al abrir una imagen, la app solo lee del archivo su tamaño en píxeles y orientación, no la ubicación ni otros metadatos. Para «Usar última captura» también lee la fecha de creación de la captura en tu fototeca, como se describe <a href="#latest-screenshot">más abajo</a>.</li>
-<li>Sin subidas. La app nunca envía capturas, posiciones ni identificadores de fotos a ningún sitio. Las posiciones y los identificadores que conserva se incluyen en las copias de seguridad de tu dispositivo, como se explica en <a href="#backups">Copias de seguridad</a>.</li>
+<li>No se suben datos a servidores. Las capturas, posiciones e identificadores de fotos nunca se envían a Motomatic LLC ni a otro servidor. Un Watch enlazado puede recibir el resultado local, como se explica más abajo. Algunos valores guardados se incluyen en tus copias de seguridad, como se describe en <a href="#backups">Copias de seguridad</a>.</li>
 <li>Sin intercambio de datos. La aplicación no comparte datos con ninguna empresa. A continuación se describen los servicios de Apple que utiliza.</li>
 </ul>
 </section>
@@ -98,6 +98,7 @@
 <p>Los widgets de la pantalla de inicio y de bloqueo abren la aplicación para analizar la última captura de pantalla guardada. No capturan la pantalla por sí mismos. El acceso a las fotos sigue las mismas opciones descritas anteriormente.</p>
 <h3 id="apple-watch">Apple Watch</h3>
 <p>Desde la versión 1.0.25, tocar Analizar última captura en un Apple Watch enlazado pide a la app del iPhone que lea una captura hecha en los últimos 30 segundos, con acceso completo a Fotos concedido previamente. El reconocimiento y el análisis se ejecutan localmente en el iPhone, incluso cuando se activa en segundo plano. La solicitud del Watch nunca descarga fotos de iCloud. Una vista recortada del tablero, el movimiento, la hora de la captura y el turno se envían mediante Watch Connectivity de Apple al Watch enlazado y permanecen solo en memoria. La captura completa no se transfiere al Watch. Ninguna captura, posición ni resultado se envía a un servidor ni a Motomatic LLC.</p>
+<p>A partir de la versión 1.0.26, el Watch también recibe la posición y los estados del tablero anteriores y posteriores a la jugada para animarla. Permanecen en la memoria del Watch. Los análisis completados en el Watch se añaden al mismo historial local del iPhone.</p>
 <h3 id="other-imports">Elegir en Fotos, Pegar y arrastrar y soltar</h3>
 <ul>
 <li>«Elegir en Fotos» abre el selector de Apple, que se ejecuta fuera de la app y no necesita permiso. La app solo recibe la foto que eliges.</li>
@@ -122,6 +123,8 @@
 </section>
 <section aria-labelledby="stored-data-title" id="stored-data">
 <h2 id="stored-data-title">Datos almacenados en tu dispositivo y en el llavero de iCloud</h2>
+<h3 id="history">Historial de análisis</h3>
+<p>A partir de la versión 1.0.26, el historial guarda en este dispositivo las últimas 500 posiciones completadas y sus resultados de análisis visibles, con las fechas, la versión del motor y los ajustes de análisis. Para reconocer una captura ya analizada, también guarda huellas digitales de las imágenes y la geometría del recorte. El historial no guarda capturas originales ni identificadores de la fototeca. Puedes eliminar entradas individuales o borrar el historial en la app. Este archivo queda excluido de las copias de seguridad de iCloud y del ordenador y no se sincroniza con otros dispositivos. Borrarlo no restablece los análisis utilizados.</p>
 <h3 id="preferences">Preferencias de la aplicación</h3>
 <p>La aplicación guarda estos valores en sus preferencias en tu dispositivo:</p>
 <ul>

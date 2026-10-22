@@ -113,6 +113,10 @@ Edit Watch copy in the English templates and reviewed translation records, then 
 
 ## Automatic screenshot analysis
 
+The privacy policy describes the device-only, 500-position History and Watch playback data
+with a version 1.0.26 qualifier. History stores results and image fingerprints, never original
+screenshots, and is excluded from device backups. Keep this qualifier until the release ships.
+
 The privacy policy and Support describe the automatic screenshot option introduced in 1.0.15,
 including its default, Photos access, local recognition, duplicate tracking, and the explicit
 Analyze tap for finite credits. The version qualifier keeps these instructions clear while

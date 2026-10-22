@@ -82,7 +82,7 @@
 <li>Sem software de estatísticas de uso, relatórios de falhas ou publicidade, e sem serviços ou kits de desenvolvimento de terceiros. Os únicos componentes de terceiros do app são o motor de xadrez Stockfish, sua rede neural e as fontes incluídas, todos creditados na página <a href="source.html">Código-fonte</a>. Nenhum deles faz conexões de rede.</li>
 <li>Sem identificador de publicidade, sem identificador de fornecedor, sem solicitação de “Transparência no Rastreamento de Aplicativos” e sem rastreamento. O manifesto de privacidade do aplicativo declara que não há rastreamento nem coleta de dados.</li>
 <li>Sem localização. Quando o aplicativo abre uma imagem, ele lê apenas o tamanho em pixels e a orientação da imagem a partir do arquivo, não sua localização ou outros metadados incorporados. Para a função “Usar captura mais recente”, ele também lê a data de criação da captura de tela a partir da sua biblioteca de fotos, conforme descrito <a href="#latest-screenshot">abaixo</a>.</li>
-<li>Sem envios. O aplicativo nunca envia capturas de tela, posições ou identificadores de fotos para lugar algum. As posições e os identificadores de fotos que o aplicativo mantém em seu armazenamento estão incluídos nos backups do seu próprio dispositivo, conforme descrito na seção <a href="#backups">“Backups</a>”.</li>
+<li>Nenhum envio a servidores. Capturas de tela, posições e identificadores de fotos nunca são enviados à Motomatic LLC nem a outro servidor. Um Watch emparelhado pode receber o resultado local, conforme descrito abaixo. Alguns valores armazenados são incluídos nos seus backups, conforme descrito em <a href="#backups">Backups</a>.</li>
 <li>Sem compartilhamento. O aplicativo não compartilha dados com nenhuma empresa. Os serviços da Apple que ele utiliza estão descritos abaixo.</li>
 </ul>
 </section>
@@ -98,6 +98,7 @@
 <p>Os widgets da tela inicial e da Tela Bloqueada abrem o aplicativo para analisar a última captura de tela salva. Eles não capturam a tela por conta própria. O acesso às fotos segue as mesmas opções descritas acima.</p>
 <h3 id="apple-watch">Apple Watch</h3>
 <p>A partir da versão 1.0.25, tocar em Analisar última captura no Apple Watch emparelhado pede ao app do iPhone que leia uma captura feita nos últimos 30 segundos, usando o acesso completo ao Fotos já concedido. O reconhecimento e a análise são feitos localmente no iPhone, inclusive quando ele é ativado em segundo plano. A solicitação do Watch nunca baixa fotos do iCloud. Uma prévia recortada do tabuleiro, o lance, o horário da captura e o lado a jogar passam pelo Watch Connectivity da Apple para o Watch emparelhado e ficam apenas na memória. A captura completa não é transferida ao Watch. Nenhuma captura, posição ou resultado é enviado a um servidor ou à Motomatic LLC.</p>
+<p>A partir da versão 1.0.26, o Watch também recebe a posição e os estados do tabuleiro antes e depois do lance para animá-lo. Eles permanecem na memória do Watch. As análises concluídas no Watch são adicionadas ao mesmo histórico local do iPhone.</p>
 <h3 id="other-imports">Escolher em Fotos, Colar e arrastar e soltar</h3>
 <ul>
 <li>A opção “Escolher em Fotos” abre o seletor de fotos da Apple, que é executado fora do aplicativo e não requer permissão. O aplicativo recebe apenas a foto que você escolher.</li>
@@ -122,6 +123,8 @@
 </section>
 <section aria-labelledby="stored-data-title" id="stored-data">
 <h2 id="stored-data-title">Dados armazenados no seu dispositivo e nas Chaves do iCloud</h2>
+<h3 id="history">Histórico de análises</h3>
+<p>A partir da versão 1.0.26, o Histórico guarda neste dispositivo as últimas 500 posições concluídas e os resultados de análise visíveis, com suas datas, a versão do motor e os ajustes de análise. Para reconhecer uma captura já analisada, também armazena impressões digitais das imagens e a geometria do recorte. O Histórico não salva capturas originais nem identificadores da fototeca. Você pode apagar entradas individuais ou limpar o Histórico no app. Esse arquivo é excluído dos backups do iCloud e do computador e não é sincronizado com outros dispositivos. Limpá-lo não restaura análises utilizadas.</p>
 <h3 id="preferences">Preferências do aplicativo</h3>
 <p>O aplicativo mantém esses valores em suas preferências no seu dispositivo:</p>
 <ul>

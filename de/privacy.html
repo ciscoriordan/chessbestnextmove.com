@@ -82,7 +82,7 @@
 <li>Keine Software für Nutzungsstatistiken, Absturzberichte oder Werbung und keine Dienste oder SDKs von Drittanbietern. Die einzigen Komponenten von Drittanbietern sind die Schachengine Stockfish mit ihrem neuronalen Netz sowie die mitgelieferten Schriften. Alle sind auf der Seite <a href="source.html">Quellcode</a> genannt. Keine davon stellt Netzwerkverbindungen her.</li>
 <li>Keine Werbe-ID, keine Anbieterkennung, keine Aufforderung zur „App Tracking Transparency“ und kein Tracking. Das Datenschutzmanifest der App erklärt, dass kein Tracking stattfindet und keine Daten erfasst werden.</li>
 <li>Keine Standortdaten. Beim Öffnen eines Bildes liest die App aus der Datei nur die Bildgröße in Pixeln und die Ausrichtung, nicht den Aufnahmeort oder andere eingebettete Metadaten. Für „Neuesten Screenshot verwenden“ liest sie außerdem das Erstellungsdatum aus deiner Fotomediathek, wie <a href="#latest-screenshot">unten</a> beschrieben.</li>
-<li>Keine Uploads. Die App sendet Screenshots, Stellungen oder Foto-IDs niemals irgendwohin. Gespeicherte Stellungen und Foto-IDs sind Bestandteil deiner eigenen Gerätebackups, wie unter <a href="#backups">Backups</a> beschrieben.</li>
+<li>Keine Uploads auf Server. Screenshots, Stellungen und Foto-IDs werden niemals an Motomatic LLC oder einen anderen Server gesendet. Eine gekoppelte Watch kann das lokale Ergebnis empfangen, wie unten beschrieben. Einige gespeicherte Werte sind in deinen eigenen Gerätesicherungen enthalten, wie unter <a href="#backups">Backups</a> beschrieben.</li>
 <li>Keine Weitergabe. Die App gibt keine Daten an Unternehmen weiter. Die von ihr genutzten Apple-Dienste werden im Folgenden beschrieben.</li>
 </ul>
 </section>
@@ -98,6 +98,7 @@
 <p>Widgets auf dem Home- und Sperrbildschirm öffnen die App zur Analyse des neuesten gespeicherten Screenshots. Sie nehmen den Bildschirm nicht selbst auf. Für den Fotozugriff gelten dieselben Auswahlmöglichkeiten wie oben.</p>
 <h3 id="apple-watch">Apple Watch</h3>
 <p>Ab Version 1.0.25 fordert ein Tippen auf Neuesten Screenshot analysieren auf einer gekoppelten Apple Watch die iPhone-App auf, einen höchstens 30 Sekunden alten Screenshot zu lesen. Dafür wird zuvor gewährter voller Fotozugriff auf dem iPhone genutzt. Erkennung und Analyse laufen lokal auf dem iPhone, auch wenn es im Hintergrund aktiviert wird. Die Watch-Anfrage lädt niemals ein Foto aus iCloud. Eine zugeschnittene Brettvorschau, Zug, Screenshot-Uhrzeit und Zugrecht werden über Apples Watch Connectivity an deine gekoppelte Watch übertragen und bleiben nur im Arbeitsspeicher. Der vollständige Screenshot wird nicht an die Watch übertragen. Kein Screenshot, keine Position und kein Ergebnis wird an einen Server oder an Motomatic LLC gesendet.</p>
+<p>Ab Version 1.0.26 erhält die Watch auch die Stellung und die Brettzustände vor und nach dem Zug, um ihn zu animieren. Sie bleiben im Arbeitsspeicher der Watch. Abgeschlossene Watch-Analysen werden demselben lokalen Verlauf auf dem iPhone hinzugefügt.</p>
 <h3 id="other-imports">Aus Fotos auswählen, Einfügen und Drag &amp; Drop</h3>
 <ul>
 <li>„Aus Fotos auswählen“ öffnet Apples Fotoauswahl. Sie läuft außerhalb der App und benötigt keine Berechtigung. Die App erhält nur das ausgewählte Foto.</li>
@@ -122,6 +123,8 @@
 </section>
 <section aria-labelledby="stored-data-title" id="stored-data">
 <h2 id="stored-data-title">Daten auf deinem Gerät und im iCloud-Schlüsselbund</h2>
+<h3 id="history">Analyseverlauf</h3>
+<p>Ab Version 1.0.26 speichert der Verlauf auf diesem Gerät die letzten 500 abgeschlossenen Stellungen mit den sichtbaren Analyseergebnissen, dem Datum, der Engine-Version und den Analyseeinstellungen. Um einen bereits analysierten Screenshot wiederzuerkennen, werden außerdem Bildfingerabdrücke und die Zuschnittgeometrie gespeichert. Der Verlauf enthält weder ursprüngliche Screenshots noch IDs aus der Fotomediathek. Du kannst einzelne Einträge löschen oder den Verlauf in der App leeren. Diese Datei ist von iCloud- und Computer-Backups ausgeschlossen und wird nicht mit anderen Geräten synchronisiert. Das Leeren setzt verbrauchte Analysen nicht zurück.</p>
 <h3 id="preferences">App-Einstellungen</h3>
 <p>Die App speichert folgende Werte in ihren lokalen Einstellungen:</p>
 <ul>

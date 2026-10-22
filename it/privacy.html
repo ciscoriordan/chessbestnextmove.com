@@ -82,7 +82,7 @@
 <li>Nessun software di monitoraggio dell’utilizzo, segnalazione degli arresti anomali o pubblicità, né servizi o kit di sviluppo software di terze parti. Gli unici componenti di terze parti sono il motore Stockfish con la sua rete neurale e i caratteri inclusi, tutti citati nella pagina <a href="source.html">Codice sorgente</a>. Nessuno di questi effettua connessioni di rete.</li>
 <li>Nessun identificatore pubblicitario, nessun identificatore del fornitore, nessun messaggio relativo alla trasparenza sul tracciamento delle app e nessun tracciamento. Il manifesto sulla privacy dell’app dichiara l’assenza di tracciamento e di dati raccolti.</li>
 <li>Nessuna geolocalizzazione. Quando apre un’immagine, l’app legge dal file solo le dimensioni in pixel e l’orientamento, non la posizione geografica né altri metadati incorporati. Per Usa ultimo screenshot legge anche la data di creazione nella libreria foto, come descritto <a href="#latest-screenshot">sotto</a>.</li>
-<li>Nessun caricamento. L’app non invia mai screenshot, posizioni o identificatori di foto a nessuna destinazione. Le posizioni e gli identificatori di foto che l’app conserva nella propria memoria sono inclusi nei backup del tuo dispositivo, come descritto nella sezione <a href="#backups">Backup</a>.</li>
+<li>Nessun caricamento su server. Screenshot, posizioni e identificatori delle foto non vengono mai inviati a Motomatic LLC né ad altri server. Un Watch abbinato può ricevere il risultato locale, come descritto sotto. Alcuni valori salvati sono inclusi nei tuoi backup, come descritto in <a href="#backups">Backup</a>.</li>
 <li>Nessuna condivisione. L’app non condivide dati con alcuna azienda. I servizi Apple che utilizza sono descritti di seguito.</li>
 </ul>
 </section>
@@ -98,6 +98,7 @@
 <p>I widget della schermata Home e della schermata di blocco aprono l’app per analizzare l’ultimo screenshot salvato. Non effettuano essi stessi alcuna cattura dello schermo. L’accesso alle foto segue le stesse opzioni descritte sopra.</p>
 <h3 id="apple-watch">Apple Watch</h3>
 <p>Dalla versione 1.0.25, toccare Analizza ultimo screenshot su un Apple Watch abbinato chiede all’app sull’iPhone di leggere uno screenshot scattato negli ultimi 30 secondi, usando l’accesso completo a Foto già concesso sull’iPhone. Riconoscimento e analisi avvengono localmente sull’iPhone, anche quando viene riattivato in background. La richiesta del Watch non scarica mai foto da iCloud. Un’anteprima ritagliata della scacchiera, la mossa, l’ora dello screenshot e il tratto vengono trasferiti tramite Watch Connectivity di Apple al Watch abbinato e restano solo in memoria. Lo screenshot completo non viene trasferito al Watch. Nessuno screenshot, posizione o risultato viene inviato a un server o a Motomatic LLC.</p>
+<p>Dalla versione 1.0.26, il Watch riceve anche la posizione e gli stati della scacchiera prima e dopo la mossa per animarla. Rimangono nella memoria del Watch. Le analisi completate sul Watch vengono aggiunte alla stessa cronologia locale su iPhone.</p>
 <h3 id="other-imports">Scegli da Foto, Incolla e trascinamento</h3>
 <ul>
 <li>L’opzione “Scegli da Foto” apre il selettore di foto di Apple, che viene eseguito al di fuori dell’app e non richiede alcuna autorizzazione. L’app riceve solo la foto selezionata dall’utente.</li>
@@ -122,6 +123,8 @@
 </section>
 <section aria-labelledby="stored-data-title" id="stored-data">
 <h2 id="stored-data-title">Dati memorizzati sul dispositivo e nel Portachiavi iCloud</h2>
+<h3 id="history">Cronologia delle analisi</h3>
+<p>Dalla versione 1.0.26, la Cronologia conserva su questo dispositivo le ultime 500 posizioni completate e i risultati di analisi visibili, con le date, la versione del motore e le impostazioni di analisi. Per riconoscere uno screenshot già analizzato, salva anche le impronte digitali delle immagini e la geometria del ritaglio. La Cronologia non salva screenshot originali né identificatori della libreria foto. Puoi eliminare singole voci o cancellare la Cronologia nell’app. Questo file è escluso dai backup iCloud e su computer e non viene sincronizzato con altri dispositivi. Cancellarlo non ripristina le analisi utilizzate.</p>
 <h3 id="preferences">Preferenze dell’app</h3>
 <p>L’app conserva questi valori nelle sue preferenze sul dispositivo:</p>
 <ul>
