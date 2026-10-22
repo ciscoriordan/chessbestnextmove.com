@@ -3825,5 +3825,26 @@
     "translation": "A partir da versão 1.0.26, o Histórico guarda neste dispositivo as últimas 500 posições concluídas e os resultados de análise visíveis, com suas datas, a versão do motor e os ajustes de análise. Para reconhecer uma captura já analisada, também armazena impressões digitais das imagens e a geometria do recorte. O Histórico não salva capturas originais nem identificadores da fototeca. Você pode apagar entradas individuais ou limpar o Histórico no app. Esse arquivo é excluído dos backups do iCloud e do computador e não é sincronizado com outros dispositivos. Limpá-lo não restaura análises utilizadas.",
     "reviewedAt": "2026-10-22T19:44:06.064931+00:00",
     "reason": "Version-qualified disclosure of device-only History, its metadata and backup exclusion, and local Watch playback; reviewed against the implementation."
+  },
+  "7d512d053bf7fe4bcb1e": {
+    "source": "From version 1.0.27, tap Analyze latest screenshot on your Watch to analyze the latest iPhone screenshot, regardless of its age. Your iPhone recognizes the board and runs a three-second Stockfish search in the background.",
+    "translation": "A partir da versão 1.0.27, toque em Analisar última captura no Watch para analisar a captura mais recente do iPhone, independentemente de quando foi feita. O iPhone reconhece o tabuleiro e executa uma busca de três segundos com o Stockfish em segundo plano.",
+    "origin": "manual-reviewed",
+    "reviewedAt": "2026-10-22T20:50:03.629310+00:00",
+    "reason": "Version-qualified Watch age-limit removal, latest-image retry behavior, and local Move Format preference; checked against the app and reviewed interface labels."
+  },
+  "de456877e639f440c2f0": {
+    "source": "Install Chess Best Move on your paired iPhone and its companion on Apple Watch (watchOS 26 or later). Open the iPhone app once and grant Full Access to Photos. From version 1.0.27, Analyze latest screenshot uses the latest iPhone screenshot with no age cutoff. Try again checks the latest screenshot again and reconnects if needed. Choose Words or Chess Notation in Settings &gt; Analysis &gt; Move Format on iPhone; the preference also applies on Watch.",
+    "translation": "Instale Chess Best Move no iPhone emparelhado e o app complementar no Apple Watch (watchOS 26 ou posterior). Abra o app do iPhone uma vez e conceda acesso completo ao Fotos. A partir da versão 1.0.27, Analisar última captura usa a captura mais recente do iPhone sem limite de idade. Tentar novamente busca a captura mais recente e reconecta se necessário. Escolha Por extenso ou Notação de xadrez em Ajustes > Análise > Formato da jogada no iPhone; a preferência também vale no Watch.",
+    "origin": "manual-reviewed",
+    "reviewedAt": "2026-10-22T20:50:03.630500+00:00",
+    "reason": "Version-qualified Watch age-limit removal, latest-image retry behavior, and local Move Format preference; checked against the app and reviewed interface labels."
+  },
+  "cd8b8b89d2ce47251b93": {
+    "source": "From version 1.0.27, Watch requests have no screenshot-age cutoff. The Move Format preference is saved in the iPhone app’s preferences and sent locally to the paired Watch so it can show words or chess notation. No server is involved.",
+    "translation": "A partir da versão 1.0.27, as solicitações do Watch não limitam a idade da captura. A preferência Formato da jogada é salva nos ajustes do app do iPhone e enviada localmente ao Watch emparelhado para exibir palavras ou notação de xadrez. Nenhum servidor é envolvido.",
+    "origin": "manual-reviewed",
+    "reviewedAt": "2026-10-22T20:50:03.633475+00:00",
+    "reason": "Version-qualified Watch age-limit removal, latest-image retry behavior, and local Move Format preference; checked against the app and reviewed interface labels."
   }
 }

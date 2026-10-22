@@ -147,8 +147,8 @@
       "index.html"
     ]
   },
-  "864aa3e07f72b6a21d41": {
-    "source": "Take an iPhone screenshot of a puzzle or study position, then tap Analyze latest screenshot on your Watch within 30 seconds. Your iPhone recognizes the board and runs a three-second Stockfish search in the background.",
+  "7d512d053bf7fe4bcb1e": {
+    "source": "From version 1.0.27, tap Analyze latest screenshot on your Watch to analyze the latest iPhone screenshot, regardless of its age. Your iPhone recognizes the board and runs a three-second Stockfish search in the background.",
     "pages": [
       "index.html"
     ]
@@ -739,8 +739,8 @@
       "support.html"
     ]
   },
-  "e36cbb5b86ec82523a3b": {
-    "source": "Install Chess Best Move 1.0.25 or later on your paired iPhone and install its Watch companion. The Watch requires watchOS 26 or later. Open the iPhone app once and grant Full Access to Photos. Take a new screenshot of a puzzle or study position, then tap Analyze latest screenshot on the Watch within 30 seconds. The iPhone performs a three-second analysis in the background and returns the move and board arrow. A haptic signals completion.",
+  "de456877e639f440c2f0": {
+    "source": "Install Chess Best Move on your paired iPhone and its companion on Apple Watch (watchOS 26 or later). Open the iPhone app once and grant Full Access to Photos. From version 1.0.27, Analyze latest screenshot uses the latest iPhone screenshot with no age cutoff. Try again checks the latest screenshot again and reconnects if needed. Choose Words or Chess Notation in Settings &gt; Analysis &gt; Move Format on iPhone; the preference also applies on Watch.",
     "pages": [
       "support.html"
     ]
@@ -1849,6 +1849,12 @@
   },
   "83830838f5614bc660e3": {
     "source": "From version 1.0.26, the Watch also receives the position and before/after board states to animate the move. They remain in Watch memory. Completed Watch analyses join the same local History on iPhone.",
+    "pages": [
+      "privacy.html"
+    ]
+  },
+  "cd8b8b89d2ce47251b93": {
+    "source": "From version 1.0.27, Watch requests have no screenshot-age cutoff. The Move Format preference is saved in the iPhone app’s preferences and sent locally to the paired Watch so it can show words or chess notation. No server is involved.",
     "pages": [
       "privacy.html"
     ]

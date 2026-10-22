@@ -101,9 +101,11 @@ Keep these rules when editing text:
 
 The home page, Support, Privacy Policy and Source Code pages describe the Watch companion
 included from version 1.0.25. They cover the paired iPhone and watchOS 26 requirements,
-Full Access to Photos, the 30-second screenshot window, the fixed three-second phone search,
+Full Access to Photos, the fixed three-second phone search,
 existing Pro/analysis access, launch-only complications and local cropped-result transfer.
-The Watch requests work from iPhone; it does not continuously monitor screenshots.
+The Watch requests work from iPhone; it does not continuously monitor screenshots. The version
+1.0.27 instructions remove the image-age cutoff, explain latest-image retries and document the
+locally synchronized Move Format preference. Earlier Watch builds used a 30-second image window.
 
 Use `python3 scripts/import_watch_screenshots.py CAPTURE_FOLDER --source-tag vVERSION`
 to import the app's seven verified native 416 × 496 Watch captures. It validates input

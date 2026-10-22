@@ -3873,5 +3873,26 @@
     "translation": "1.0.26 sürümünden itibaren Geçmiş, bu aygıtta tamamlanan son 500 konumu ve görünür analiz sonuçlarını, tarihlerini, motor sürümünü ve analiz ayarlarını saklar. Daha önce analiz edilmiş bir ekran görüntüsünü tanımak için görüntü parmak izlerini ve kırpma geometrisini de saklar. Geçmiş, orijinal ekran görüntülerini veya fotoğraf arşivi kimliklerini kaydetmez. Uygulamada tek tek kayıtları silebilir veya Geçmiş’i temizleyebilirsin. Bu dosya iCloud ve bilgisayar yedeklerine dahil edilmez ve diğer aygıtlarla eşzamanlanmaz. Temizlemek, kullanılmış analizleri geri getirmez.",
     "reviewedAt": "2026-10-22T19:44:06.077969+00:00",
     "reason": "Version-qualified disclosure of device-only History, its metadata and backup exclusion, and local Watch playback; reviewed against the implementation."
+  },
+  "7d512d053bf7fe4bcb1e": {
+    "source": "From version 1.0.27, tap Analyze latest screenshot on your Watch to analyze the latest iPhone screenshot, regardless of its age. Your iPhone recognizes the board and runs a three-second Stockfish search in the background.",
+    "translation": "1.0.27 sürümünden itibaren, ne zaman alındığına bakmadan iPhone’daki en son ekran görüntüsünü analiz etmek için Watch’unda Son ekran görüntüsünü analiz et’e dokun. iPhone tahtayı tanır ve arka planda üç saniyelik bir Stockfish araması çalıştırır.",
+    "origin": "manual-reviewed",
+    "reviewedAt": "2026-10-22T20:50:03.655998+00:00",
+    "reason": "Version-qualified Watch age-limit removal, latest-image retry behavior, and local Move Format preference; checked against the app and reviewed interface labels."
+  },
+  "de456877e639f440c2f0": {
+    "source": "Install Chess Best Move on your paired iPhone and its companion on Apple Watch (watchOS 26 or later). Open the iPhone app once and grant Full Access to Photos. From version 1.0.27, Analyze latest screenshot uses the latest iPhone screenshot with no age cutoff. Try again checks the latest screenshot again and reconnects if needed. Choose Words or Chess Notation in Settings &gt; Analysis &gt; Move Format on iPhone; the preference also applies on Watch.",
+    "translation": "Eşlenmiş iPhone’a Chess Best Move’u, Apple Watch’a da eşlik eden uygulamayı yükle (watchOS 26 veya sonrası). iPhone uygulamasını bir kez açıp Fotoğraflar’a tam erişim ver. 1.0.27 sürümünden itibaren Son ekran görüntüsünü analiz et, iPhone’daki en son ekran görüntüsünü süre sınırı olmadan kullanır. Yeniden dene, en son ekran görüntüsünü tekrar kontrol eder ve gerekirse yeniden bağlanır. iPhone’da Ayarlar > Analiz > Hamle Biçimi altında Sözcüklerle veya Satranç Notasyonu’nu seç; bu tercih Watch için de geçerlidir.",
+    "origin": "manual-reviewed",
+    "reviewedAt": "2026-10-22T20:50:03.657146+00:00",
+    "reason": "Version-qualified Watch age-limit removal, latest-image retry behavior, and local Move Format preference; checked against the app and reviewed interface labels."
+  },
+  "cd8b8b89d2ce47251b93": {
+    "source": "From version 1.0.27, Watch requests have no screenshot-age cutoff. The Move Format preference is saved in the iPhone app’s preferences and sent locally to the paired Watch so it can show words or chess notation. No server is involved.",
+    "translation": "1.0.27 sürümünden itibaren Watch isteklerinde ekran görüntüsünün ne kadar eski olduğuna ilişkin bir sınır yoktur. Hamle Biçimi tercihi iPhone uygulamasının ayarlarına kaydedilir ve sözcükleri veya satranç notasyonunu gösterebilmesi için eşlenmiş Watch’a yerel olarak gönderilir. Sunucu kullanılmaz.",
+    "origin": "manual-reviewed",
+    "reviewedAt": "2026-10-22T20:50:03.660099+00:00",
+    "reason": "Version-qualified Watch age-limit removal, latest-image retry behavior, and local Move Format preference; checked against the app and reviewed interface labels."
   }
 }
