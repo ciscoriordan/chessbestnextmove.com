@@ -1,0 +1,53 @@
+{
+  "appVersion": "1.0.25",
+  "sourceTag": "v1.0.25",
+  "capture": "native launch, no preview data",
+  "dimensions": [
+    416,
+    496
+  ],
+  "locales": {
+    "en": {
+      "image": "en.webp",
+      "sourceSHA256": "ea5c685c62d011bc5dd58fc9ba0c0cbbb937eacd67f0e514e745fadcb2b08c7a",
+      "webSHA256": "5e1019c574ac56c41eccfde87cf5a3aa8d067a2c688079683aad0ae438f1f5d2",
+      "capturedAt": "2026-10-22T17:34:04.331432+00:00"
+    },
+    "es": {
+      "image": "es.webp",
+      "sourceSHA256": "08969d04e6c70653a861ad8807e65d904348e3b2d7f29ffc90c0dc77330fa6b1",
+      "webSHA256": "4857680bbc7a0cfa7da58b7f3e73b1c4ca31052a4fcb03a28adba2919318e54a",
+      "capturedAt": "2026-10-22T17:34:08.460239+00:00"
+    },
+    "pt-BR": {
+      "image": "pt-BR.webp",
+      "sourceSHA256": "cc4bc006c73acd76f5658efe067b2ac149b8ee788385399c25d1ead146a7d5ce",
+      "webSHA256": "444f69706ff7e8c71dae7699a37c68c3e478d0b9d9525d9c86ebc691f2455491",
+      "capturedAt": "2026-10-22T17:34:13.338687+00:00"
+    },
+    "fr": {
+      "image": "fr.webp",
+      "sourceSHA256": "fdaeb3683386e7d00097dcc2b0e3ee7144ec0b7d78bef19a11f44bb878fd79d3",
+      "webSHA256": "54a055d1f599dad2a1743b6c58a57c0ad1b7d73a83323e4b3439d99aee444b66",
+      "capturedAt": "2026-10-22T17:34:18.329435+00:00"
+    },
+    "de": {
+      "image": "de.webp",
+      "sourceSHA256": "855193b40abcdc7d741bf84e0076e407312f8191e2a4dbd765658cf0d3d1103f",
+      "webSHA256": "4d02bd33aa9f43a67fbb651f3eaa87f8cfd89f627d07e8ace70b8975e1617181",
+      "capturedAt": "2026-10-22T17:34:23.256128+00:00"
+    },
+    "it": {
+      "image": "it.webp",
+      "sourceSHA256": "44d8866e0e092081ea554d118c44b51038390488ff5b21ab84cfa73b68462837",
+      "webSHA256": "238913a48be964ab1ce1d8245fa20ba3133e52d0daada34288b748ae3e1fb8db",
+      "capturedAt": "2026-10-22T17:34:28.270127+00:00"
+    },
+    "tr": {
+      "image": "tr.webp",
+      "sourceSHA256": "32a447b032931a345e183b3f444eb242319c60f77ad007c8c46ef4e21d7dbb6a",
+      "webSHA256": "787f8bcdcdb25de65b019109abbbf8050e668bcff1a2877a5f7ea07d7c7e3ac0",
+      "capturedAt": "2026-10-22T17:34:32.622194+00:00"
+    }
+  }
+}

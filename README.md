@@ -90,6 +90,22 @@ Keep these rules when editing text:
 - Do not hard-code prices. The App Store shows them in each user's currency.
 - Every statement in `privacy.html` describes verified app behavior. When the app changes how it handles data (for example new stored values, network use or a price experiment that stores something), update the policy and its "Last updated" date. Update the effective date in `terms.html` when the terms change.
 
+## Apple Watch
+
+The home page, Support, Privacy Policy and Source Code pages describe the Watch companion
+included from version 1.0.25. They cover the paired iPhone and watchOS 26 requirements,
+Full Access to Photos, the 30-second screenshot window, the fixed three-second phone search,
+existing Pro/analysis access, launch-only complications and local cropped-result transfer.
+The Watch requests work from iPhone; it does not continuously monitor screenshots.
+
+Use `python3 scripts/import_watch_screenshots.py CAPTURE_FOLDER --source-tag vVERSION`
+to import the app's seven verified native 416 × 496 Watch captures. It validates input
+checksums and records the public source tag, capture time and image hashes in
+`images/watch/manifest.json`. The website uses WebP derivatives with no resized canvas.
+English source images can declare `data-localized-src="images/watch/{locale}.webp"`;
+the page generator chooses the matching language and removes that build-only attribute.
+Edit Watch copy in the English templates and reviewed translation records, then regenerate.
+
 ## Automatic screenshot analysis
 
 The privacy policy and Support describe the automatic screenshot option introduced in 1.0.15,

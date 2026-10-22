@@ -1395,3 +1395,17 @@ main {
   .language-picker { order: 2; }
   .site-nav { order: 3; }
 }
+
+/* Native Watch captures retain their full canvas; text uses the existing page layout. */
+.watch-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 13rem) minmax(0, 1fr);
+  gap: clamp(1.5rem, 4vw, 3rem);
+  align-items: start;
+}
+.watch-screen { display: block; width: 100%; height: auto; border-radius: 14%; }
+.watch-layout p + p { margin-top: 1rem; }
+@media (max-width: 560px) {
+  .watch-layout { grid-template-columns: 1fr; }
+  .watch-screen { width: 13rem; max-width: 100%; }
+}

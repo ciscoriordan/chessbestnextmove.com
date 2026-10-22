@@ -172,6 +172,9 @@ def build(source, draft=False):
     for locale in LANGUAGES:
         for page in PAGES:
             soup=BeautifulSoup((DATA/'en'/page).read_text(),'html.parser')
+            for image in soup.select('img[data-localized-src]'):
+                image['src'] = image['data-localized-src'].replace('{locale}', locale)
+                del image['data-localized-src']
             if locale!='en':
                 for tag,attribute,text in [item for item in entries(soup) if item[1] is None]:
                     k=key(text)

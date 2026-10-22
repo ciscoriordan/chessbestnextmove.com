@@ -80,6 +80,7 @@
 <h2 id="contents-title">Qué contiene el repositorio</h2>
 <p>El repositorio contiene lo necesario para compilar la app: su código Swift, los paquetes Swift de reglas de ajedrez, el motor con el código de Stockfish 19, el reconocimiento de tableros, el archivo de XcodeGen (<code>project.yml</code>) que genera el proyecto de Xcode y los scripts de compilación. Incluye el modelo de reconocimiento como paquete Core ML (<code>PieceClassifier.mlpackage</code>) y como modelo compilado, además de la red de Stockfish en el archivo <code>nn-1a298aa575a0.nnue</code>. El README indica las herramientas y los pasos para compilar con Xcode en un Mac.</p>
 <p>Se ha omitido el material de desarrollo que no es necesario para compilar la aplicación, incluyendo el programa y las imágenes utilizadas para entrenar el modelo de reconocimiento. El archivo README describe exactamente qué contiene el repositorio.</p>
+<p>Desde la versión 1.0.25, el código también incluye la app para Apple Watch, las complicaciones y el código de comunicación local compartido con el iPhone. El reconocimiento y Stockfish siguen en la app del iPhone.</p>
 <p>El modelo de reconocimiento se entrenó con tableros renderizados. Algunas imágenes de tableros y piezas usadas para generarlos tienen licencias que exigen atribución. <code>NOTICE.md</code>, en el repositorio, enumera esos conjuntos, sus autores y sus licencias. Esas imágenes no están incluidas en el repositorio ni en la app: solo se distribuye el modelo entrenado.</p>
 </section>
 <section aria-labelledby="stockfish-title" id="stockfish">
