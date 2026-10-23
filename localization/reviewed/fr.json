@@ -4346,5 +4346,12 @@
     "origin": "editorial",
     "reason": "Keep Apple Watch together with a nonbreaking space in the homepage introduction.",
     "reviewedAt": "2026-10-23T05:35:05.258951+00:00"
+  },
+  "11dde17d6c3e2098e138": {
+    "origin": "manual-reviewed",
+    "reason": "Short pricing-table value; the column heading already names analyses. Preserve the natural standalone form in this language.",
+    "reviewedAt": "2026-10-23T16:04:00.217838+00:00",
+    "source": "Unlimited",
+    "translation": "Illimitées"
   }
 }
