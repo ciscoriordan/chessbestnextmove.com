@@ -89,9 +89,8 @@ for language in website.LANGUAGES:
     if len(screens['locales'].get(language,{}))!=7:
         problems.append('missing reviewed screenshots '+language)
     for scene in screens['locales'].get(language,{}).values():
-        if scene['sourceImage'].startswith('iPad_'):
-            if scene.get('presentation')!='native-capture':
-                problems.append('iPad image must use the native capture '+language)
+        if scene.get('presentation')!='native-capture':
+            problems.append('screenshot must use the native capture '+language+'/'+scene['sourceImage'])
         for asset in scene['images'].values():
             file=root/'images/screens'/asset['image']
             if not file.exists() or hashlib.sha256(file.read_bytes()).hexdigest()!=asset['sha256']:

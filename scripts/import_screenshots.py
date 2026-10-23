@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Import reviewed iPhone artwork and native iPad captures in all seven languages."""
+"""Import reviewed native iPhone and iPad captures in all seven languages."""
 import argparse
 import hashlib
 import json
@@ -47,7 +47,7 @@ def main():
     plans = []
     record = {'appVersion': audit['version'], 'sourceTag': args.source_tag,
               'sourceCommit': public_source_commit(args.source_tag),
-              'renderer': 'Koubou (iPhone); native capture (iPad)', 'locales': {}}
+              'renderer': 'native capture', 'locales': {}}
     for store_locale, locale in LOCALES.items():
         folder = args.release / ('koubou-preview' + ('' if store_locale == 'en-US' else '-' + store_locale))
         manifest = json.loads((folder / 'manifest.json').read_text())
@@ -61,27 +61,23 @@ def main():
         reviewed = {row['file']: row['sha256'] for row in audit['locales'][store_locale]}
         for family, screens in [('iPhone', IPHONE), ('iPad', IPAD)]:
             device = next(row for row in manifest['devices'] if family in row['deviceType'])
+            raw_device = next(row for row in raw_manifest['devices'] if row['deviceType'] == device['deviceType'])
+            assert raw_device['locale'] == device['locale'] == store_locale
             for name, stem in screens:
                 shot = next(row for row in device['screenshots'] if row['name'] == name)
-                source = folder / shot['filename']
+                artwork = folder / shot['filename']
+                assert digest(artwork) == shot['renderedSHA256'] == reviewed[str(artwork.relative_to(args.release))]
+                raw_shot = next(row for row in raw_device['screenshots'] if row['name'] == name)
+                source = raw_folder / raw_shot['filename']
                 checksum = digest(source)
-                assert checksum == shot['renderedSHA256'] == reviewed[str(source.relative_to(args.release))]
-                presentation = 'koubou-artwork'
-                if family == 'iPad':
-                    raw_device = next(row for row in raw_manifest['devices'] if row['deviceType'] == device['deviceType'])
-                    assert raw_device['locale'] == device['locale'] == store_locale
-                    raw_shot = next(row for row in raw_device['screenshots'] if row['name'] == name)
-                    source = raw_folder / raw_shot['filename']
-                    checksum = digest(source)
-                    assert checksum == raw_shot['rawSHA256'] == shot['rawSHA256']
-                    assert raw_shot['capturedAt'] == shot['capturedAt']
-                    presentation = 'native-capture'
-                plans.append((locale, stem, source, shot, checksum, presentation))
+                assert checksum == raw_shot['rawSHA256'] == shot['rawSHA256']
+                assert raw_shot['capturedAt'] == shot['capturedAt']
+                plans.append((locale, stem, source, shot, checksum))
     # Validate all sources before replacing generated assets. Failed imports leave
     # the previous published set intact.
     with tempfile.TemporaryDirectory(prefix='cbm-web-screens-') as temporary:
         staged = Path(temporary) / 'screens'
-        for locale, stem, source, shot, checksum, presentation in plans:
+        for locale, stem, source, shot, checksum in plans:
             folder = staged / locale
             folder.mkdir(parents=True, exist_ok=True)
             images = {}
@@ -95,7 +91,7 @@ def main():
                     images[name] = {'image': str(destination.relative_to(staged)),
                                     'dimensions': list(dimensions), 'sha256': digest(destination)}
             record['locales'].setdefault(locale, {})[stem] = {
-                'sourceImage': source.name, 'sourceSHA256': checksum, 'presentation': presentation,
+                'sourceImage': source.name, 'sourceSHA256': checksum, 'presentation': 'native-capture',
                 'reviewedArtworkSHA256': shot['renderedSHA256'],
                 'capturedAt': shot['capturedAt'], 'images': images}
         (staged / 'manifest.json').write_text(json.dumps(record, indent=2) + '\n')

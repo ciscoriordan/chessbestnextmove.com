@@ -4304,5 +4304,40 @@
     "origin": "editorial",
     "reason": "Renamed the iPad section and aligned descriptions with caption-free native captures.",
     "reviewedAt": "2026-10-23T04:17:31.815939+00:00"
+  },
+  "6ff5935c7151aaa5d4bb": {
+    "source": "The analysis screen shows a chessboard, the recommended move, and the evaluation.",
+    "translation": "La schermata di analisi mostra la scacchiera, la mossa consigliata e la valutazione.",
+    "origin": "editorial",
+    "reason": "Aligned alternative text with caption-free native iPhone captures.",
+    "reviewedAt": "2026-10-23T05:05:44.563854+00:00"
+  },
+  "44317db01945e661a207": {
+    "source": "The analysis screen shows a forced mate and a red-tinted chessboard.",
+    "translation": "La schermata di analisi mostra un matto forzato e la scacchiera con sfumatura rossa.",
+    "origin": "editorial",
+    "reason": "Aligned alternative text with caption-free native iPhone captures.",
+    "reviewedAt": "2026-10-23T05:05:44.563857+00:00"
+  },
+  "d5d76652a4eb7f54d8f7": {
+    "source": "The result includes the move, evaluation, engine line, and think-time choices.",
+    "translation": "Il risultato include la mossa, la valutazione, la variante del motore e le opzioni per il tempo di analisi.",
+    "origin": "editorial",
+    "reason": "Aligned alternative text with caption-free native iPhone captures.",
+    "reviewedAt": "2026-10-23T05:05:44.563859+00:00"
+  },
+  "5766e1b127d8e99b953d": {
+    "source": "The Home screen offers screenshot import and shortcut setup.",
+    "translation": "La schermata iniziale consente di importare screenshot e configurare comandi rapidi.",
+    "origin": "editorial",
+    "reason": "Aligned alternative text with caption-free native iPhone captures.",
+    "reviewedAt": "2026-10-23T05:05:44.563861+00:00"
+  },
+  "e82042568076e49574c1": {
+    "source": "Settings includes think time, Move Format, and board appearance.",
+    "translation": "Le impostazioni includono il tempo di analisi, il formato delle mosse e l’aspetto della scacchiera.",
+    "origin": "editorial",
+    "reason": "Aligned alternative text with caption-free native iPhone captures.",
+    "reviewedAt": "2026-10-23T05:05:44.563862+00:00"
   }
 }

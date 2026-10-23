@@ -4304,5 +4304,40 @@
     "origin": "editorial",
     "reason": "Renamed the iPad section and aligned descriptions with caption-free native captures.",
     "reviewedAt": "2026-10-23T04:17:31.807398+00:00"
+  },
+  "6ff5935c7151aaa5d4bb": {
+    "source": "The analysis screen shows a chessboard, the recommended move, and the evaluation.",
+    "translation": "La pantalla de análisis muestra un tablero, la jugada recomendada y la evaluación.",
+    "origin": "editorial",
+    "reason": "Aligned alternative text with caption-free native iPhone captures.",
+    "reviewedAt": "2026-10-23T05:05:44.555051+00:00"
+  },
+  "44317db01945e661a207": {
+    "source": "The analysis screen shows a forced mate and a red-tinted chessboard.",
+    "translation": "La pantalla de análisis muestra un mate forzado y un tablero teñido de rojo.",
+    "origin": "editorial",
+    "reason": "Aligned alternative text with caption-free native iPhone captures.",
+    "reviewedAt": "2026-10-23T05:05:44.555213+00:00"
+  },
+  "d5d76652a4eb7f54d8f7": {
+    "source": "The result includes the move, evaluation, engine line, and think-time choices.",
+    "translation": "El resultado incluye la jugada, la evaluación, la variante del motor y las opciones de tiempo de cálculo.",
+    "origin": "editorial",
+    "reason": "Aligned alternative text with caption-free native iPhone captures.",
+    "reviewedAt": "2026-10-23T05:05:44.555216+00:00"
+  },
+  "5766e1b127d8e99b953d": {
+    "source": "The Home screen offers screenshot import and shortcut setup.",
+    "translation": "La pantalla de inicio permite importar capturas y configurar atajos.",
+    "origin": "editorial",
+    "reason": "Aligned alternative text with caption-free native iPhone captures.",
+    "reviewedAt": "2026-10-23T05:05:44.555217+00:00"
+  },
+  "e82042568076e49574c1": {
+    "source": "Settings includes think time, Move Format, and board appearance.",
+    "translation": "Los ajustes incluyen el tiempo de cálculo, el formato de las jugadas y la apariencia del tablero.",
+    "origin": "editorial",
+    "reason": "Aligned alternative text with caption-free native iPhone captures.",
+    "reviewedAt": "2026-10-23T05:05:44.555219+00:00"
   }
 }
