@@ -49,7 +49,7 @@
 <div class="doc-head">
 <p class="label">Ayuda</p>
 <h1>Preguntas y respuestas</h1>
-<p class="intro">Cómo importar una posición, corregir errores de reconocimiento y entender los análisis y las compras. ¿Necesitas ayuda? Escribe a <a href="mailto:support@motomatic.com">support@motomatic.com</a>.</p>
+<p class="intro">¿Necesitas ayuda con una captura, una jugada o una compra? Empieza aquí. Si no encuentras la respuesta, escribe a <a href="mailto:support@motomatic.com">support@motomatic.com</a>.</p>
 </div>
 <div class="doc-layout">
 <nav aria-labelledby="toc-title" class="toc">
@@ -72,11 +72,22 @@
 <section aria-labelledby="apple-watch-title" id="apple-watch">
 <h2 id="apple-watch-title">Apple Watch</h2>
 <h3>¿Cómo uso la app del Watch?</h3>
-<p>Instala Chess Best Move en el iPhone enlazado y su app complementaria en el Apple Watch (watchOS 26 o posterior). Abre la app del iPhone una vez y concede acceso completo a Fotos. A partir de la versión 1.0.27, Analizar última captura usa la última captura del iPhone sin límite de antigüedad. Reintentar vuelve a buscar la última captura y reconecta si hace falta. Elige Palabras o Notación de ajedrez en Ajustes &gt; Análisis &gt; Formato de jugada en el iPhone; la preferencia también se aplica en el Watch.</p>
+<p>Necesitas watchOS 26 o posterior y un iPhone enlazado con iOS 26 o posterior.</p>
+<ol class="watch-setup">
+<li>Instala Chess Best Move en el iPhone y en el Apple Watch.</li>
+<li>En el iPhone, abre Chess Best Move y toca <strong>Permitir acceso a tus capturas</strong>. Permite el acceso completo a Fotos.</li>
+<li>Haz una captura de la posición que quieras estudiar. Deja Chess Best Move en segundo plano en el iPhone.</li>
+<li>Abre Chess Best Move en el Watch y toca <strong>Analizar última captura</strong>.</li>
+<li>Espera unos segundos. La jugada y el tablero aparecerán en el Watch, que te avisará con una vibración.</li>
+</ol>
+<p>A partir de la versión 1.0.27 también funcionan las capturas antiguas. Toca Reintentar para volver a conectarte y comprobar la última captura.</p>
+<p>Para cambiar cómo se escriben las jugadas, elige Palabras o Notación de ajedrez en Ajustes &gt; Análisis &gt; Formato de jugada del iPhone. El Watch usa el mismo ajuste.</p>
 <h3>¿Analiza el Watch las posiciones por sí solo?</h3>
-<p>No. El reconocimiento y Stockfish se ejecutan en el iPhone. El Watch solicita un análisis y muestra el resultado; no vigila continuamente las capturas. Una complicación abre la app sin iniciar una búsqueda. Las solicitudes del Watch usan tu acceso Pro, análisis gratis o análisis comprados. Una búsqueda que haya empezado puede consumir un análisis aunque se pierda la conexión antes de recibir el resultado.</p>
+<p>No. El iPhone hace el análisis. El Watch envía la petición y muestra la respuesta; no detecta nuevas capturas. Una complicación abre la app, pero aún tienes que tocar Analizar.</p>
+<p>Los análisis del Watch usan el acceso Pro o los análisis que ya tengas. Una vez iniciada la búsqueda, puede gastarse un análisis aunque se pierda la conexión antes de recibir el resultado.</p>
 <h3>¿Por qué no recibe mi Watch un resultado?</h3>
-<p>Mantén cerca el iPhone enlazado, abre Chess Best Move una vez y comprueba que Fotos tenga acceso completo. Haz una captura nueva y vuelve a intentarlo. La captura debe estar ya en el teléfono; las solicitudes del Watch no descargan imágenes de Fotos en iCloud. Una posición dudosa requiere confirmación en la app del iPhone. Usa el teléfono para corregir posiciones, comprar y elegir tiempos más largos.</p>
+<p>Abre Chess Best Move en el iPhone y comprueba que tenga acceso completo a Fotos. Después, deja la app en segundo plano, mantén el iPhone cerca y vuelve a intentarlo en el Watch. La captura debe estar guardada en el teléfono; el Watch no puede descargarla de Fotos en iCloud.</p>
+<p>Usa la app del iPhone para revisar las piezas dudosas, hacer correcciones, comprar más análisis o elegir un tiempo de análisis mayor.</p>
 </section>
 <section aria-labelledby="importing-title" id="importing">
 <h2 id="importing-title">Importación de una posición</h2>
@@ -151,11 +162,11 @@
 <h3 id="read-result">¿Cómo interpreto el resultado?</h3>
 <dl class="pairs">
 <div><dt>Flecha</dt><dd>La mejor jugada, dibujada en azul sobre el tablero. El salto del caballo se representa con una L; el enroque, con una flecha para el rey; y la coronación, con un pequeño símbolo de la nueva pieza.</dd></div>
-<div><dt>Jugada</dt><dd>La mejor jugada en notación estándar, por ejemplo <span class="mono">Nxf7+</span>, con una descripción debajo: «Caballo captura en f7, jaque».</dd></div>
+<div><dt>Jugada</dt><dd>Por defecto, las jugadas se muestran en palabras, como «Caballo captura f7, jaque». Elige Notación de ajedrez en Ajustes &gt; Análisis &gt; Formato de jugada para ver una jugada como <span class="mono">Nxf7+</span>.</dd></div>
 <div><dt>Evaluación</dt><dd>Desde el punto de vista de las blancas, en unidades de peón. <span class="mono">+0.62</span> indica ventaja de las blancas y <span class="mono">−1.20</span>, de las negras. <span class="mono">M3</span> indica que las blancas dan mate en 3 jugadas; <span class="mono">−M3</span>, que lo hacen las negras. La barra junto al tablero muestra lo mismo.</dd></div>
 <div><dt>Línea</dt><dd>Las jugadas que el motor prevé a continuación. Se muestran las primeras 8 jugadas, contando por separado las de las blancas y las de las negras; toca la línea para verlas todas.</dd></div>
 <div><dt>Profundidad, tiempo, velocidad</dt><dd>La profundidad de la búsqueda, el tiempo que duró y el número de posiciones por segundo que analizó.</dd></div>
-<div><dt>Jaque, jaque mate o tablas por ahogado</dt><dd>Un aviso de jaque o jaque mate destaca lo que hace la jugada mostrada. Si el bando que tiene el turno no dispone de jugadas legales, el resultado indica «Jaque mate» o «Tablas por ahogado» en lugar de una jugada. Una evaluación como M2 significa que hay un mate forzado por venir, no que la primera jugada ya sea jaque mate.</dd></div>
+<div><dt>Jaque, jaque mate o tablas por ahogado</dt><dd>El texto de la jugada indica si da jaque o mate, y el tablero cambia ligeramente de color. Si no hay jugadas legales, el resultado muestra Jaque mate o Tablas por ahogado. Una valoración M2 significa que el motor prevé mate en dos jugadas.</dd></div>
 </dl>
 <p>Si editas las piezas, la app mantiene el estilo del tablero y marca la posición como editada. Mantén pulsado el tablero para compararlo con tu captura original.</p>
 <h3 id="offline">¿Necesita la aplicación conexión a Internet?</h3>

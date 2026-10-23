@@ -49,7 +49,7 @@
 <div class="doc-head">
 <p class="label">Support</p>
 <h1>Fragen und Antworten</h1>
-<p class="intro">So importierst du eine Stellung, korrigierst erkannte Figuren und verstehst Analysen und Käufe. Noch Fragen? Schreib an <a href="mailto:support@motomatic.com">support@motomatic.com</a>.</p>
+<p class="intro">Brauchst du Hilfe mit einem Screenshot, einem Zug oder einem Kauf? Schau hier nach. Falls du keine Antwort findest, schreib an <a href="mailto:support@motomatic.com">support@motomatic.com</a>.</p>
 </div>
 <div class="doc-layout">
 <nav aria-labelledby="toc-title" class="toc">
@@ -72,11 +72,22 @@
 <section aria-labelledby="apple-watch-title" id="apple-watch">
 <h2 id="apple-watch-title">Apple Watch</h2>
 <h3>Wie verwende ich die Watch-App?</h3>
-<p>Installiere Chess Best Move auf dem gekoppelten iPhone und die Begleit-App auf der Apple Watch (watchOS 26 oder neuer). Öffne die iPhone-App einmal und gewähre vollen Zugriff auf Fotos. Ab Version 1.0.27 verwendet Neuesten Screenshot analysieren den neuesten iPhone-Screenshot ohne Altersgrenze. Erneut versuchen sucht nochmals nach dem neuesten Screenshot und stellt bei Bedarf die Verbindung wieder her. Wähle auf dem iPhone unter Einstellungen &gt; Analyse &gt; Zugformat zwischen Ausgeschrieben und Schachnotation; die Auswahl gilt auch auf der Watch.</p>
+<p>Du brauchst watchOS 26 oder neuer und ein gekoppeltes iPhone mit iOS 26 oder neuer.</p>
+<ol class="watch-setup">
+<li>Installiere Chess Best Move auf deinem iPhone und deiner Apple Watch.</li>
+<li>Öffne Chess Best Move auf dem iPhone und tippe auf <strong>Zugriff auf deine Screenshots erlauben</strong>. Erlaube den Vollzugriff auf Fotos.</li>
+<li>Mache einen Screenshot von der Schachstellung, die du untersuchen möchtest. Lass Chess Best Move auf dem iPhone im Hintergrund.</li>
+<li>Öffne Chess Best Move auf deiner Watch und tippe auf <strong>Neuesten Screenshot analysieren</strong>.</li>
+<li>Warte ein paar Sekunden. Zug und Brett erscheinen auf deiner Watch. Ein kurzes Tippen am Handgelenk sagt dir, dass das Ergebnis da ist.</li>
+</ol>
+<p>Ab Version 1.0.27 funktionieren auch ältere Screenshots. Tippe auf Erneut versuchen, um die Verbindung wiederherzustellen und den neuesten Screenshot zu prüfen.</p>
+<p>Wähle auf dem iPhone unter Einstellungen &gt; Analyse &gt; Zugformat zwischen Ausgeschrieben und Schachnotation. Deine Watch verwendet dieselbe Einstellung.</p>
 <h3>Analysiert die Watch Positionen selbst?</h3>
-<p>Nein. Erkennung und Stockfish laufen auf deinem iPhone. Die Watch fordert eine Analyse an und zeigt das Ergebnis; sie überwacht Screenshots nicht dauerhaft. Eine Komplikation öffnet die App, ohne eine Suche zu starten. Watch-Anfragen nutzen deinen Pro-Zugang, kostenlose oder gekaufte Analysen. Eine gestartete Suche kann eine Analyse verbrauchen, auch wenn die Verbindung vor der Rückgabe des Ergebnisses abbricht.</p>
+<p>Nein. Dein iPhone übernimmt die Analyse. Die Watch schickt die Anfrage und zeigt die Antwort an. Sie erkennt keine neuen Screenshots von selbst. Eine Komplikation öffnet die App; danach musst du noch auf Analysieren tippen.</p>
+<p>Analysen auf der Watch nutzen deinen Pro-Zugang oder deine vorhandenen Analysen. Sobald die Suche beginnt, kann eine Analyse verbraucht werden, auch wenn die Verbindung vor der Antwort abbricht.</p>
 <h3>Warum erhält meine Watch kein Ergebnis?</h3>
-<p>Halte das gekoppelte iPhone in der Nähe, öffne Chess Best Move darauf einmal und prüfe, ob voller Fotozugriff gewährt ist. Erstelle einen neuen Screenshot und versuche es erneut. Der Screenshot muss bereits auf dem iPhone liegen; Watch-Anfragen laden keine Bilder aus iCloud-Fotos. Eine unsichere Position muss in der iPhone-App bestätigt werden. Verwende das iPhone für Korrekturen, Käufe und längere Bedenkzeiten.</p>
+<p>Öffne Chess Best Move auf dem iPhone und prüfe, ob die App Vollzugriff auf Fotos hat. Lass sie dann im Hintergrund, halte das iPhone in der Nähe und versuche es auf der Watch noch einmal. Der Screenshot muss auf dem Telefon gespeichert sein; die Watch kann ihn nicht aus iCloud-Fotos laden.</p>
+<p>In der iPhone-App kannst du unsichere Figuren prüfen, Fehler korrigieren, weitere Analysen kaufen oder eine längere Bedenkzeit wählen.</p>
 </section>
 <section aria-labelledby="importing-title" id="importing">
 <h2 id="importing-title">Eine Stellung importieren</h2>
@@ -151,11 +162,11 @@
 <h3 id="read-result">Wie lese ich das Ergebnis?</h3>
 <dl class="pairs">
 <div><dt>Pfeil</dt><dd>Der beste Zug, blau auf dem Brett eingezeichnet. Ein Springerzug wird als „L“ dargestellt, die Rochade als ein Pfeil für den König und eine Umwandlung mit einem kleinen Symbol für die neue Figur.</dd></div>
-<div><dt>Zug</dt><dd>Der beste Zug in Standardnotation, zum Beispiel <span class="mono">Nxf7+</span>, mit den Worten darunter: „Springer schlägt auf f7, Schach“.</dd></div>
+<div><dt>Zug</dt><dd>Züge werden standardmäßig ausgeschrieben, etwa „Springer schlägt f7, Schach“. Wähle unter Einstellungen &gt; Analyse &gt; Zugformat die Schachnotation, um stattdessen einen Zug wie <span class="mono">Nxf7+</span> zu sehen.</dd></div>
 <div><dt>Bewertung</dt><dd>Aus Sicht von Weiß, in Bauerneinheiten. <span class="mono">+0.62</span> bedeutet Vorteil für Weiß, <span class="mono">−1.20</span> Vorteil für Schwarz. <span class="mono">M3</span> bedeutet, dass Weiß in 3 Zügen matt setzt, <span class="mono">−M3</span>, dass Schwarz in 3 Zügen matt setzt. Der Balken neben dem Brett zeigt dieselbe Bewertung.</dd></div>
 <div><dt>Variante</dt><dd>Die Züge, die die Engine als Nächstes erwartet. Zunächst werden 8 Halbzüge angezeigt, also weiße und schwarze Züge einzeln gezählt. Tippe auf die Variante, um sie vollständig zu sehen.</dd></div>
 <div><dt>Tiefe, Zeit, Geschwindigkeit</dt><dd>Wie tief die Suche ging, wie lange sie lief und wie viele Stellungen pro Sekunde sie untersuchte.</dd></div>
-<div><dt>Schach, Schachmatt oder Patt</dt><dd>Ein „Schach“ oder „Schachmatt“-Banner hebt hervor, was der angezeigte Zug bewirkt. Wenn die am Zug befindliche Seite keine zulässigen Züge hat, zeigt das Ergebnis „Schachmatt“ oder „Patt“ anstelle eines Zuges an. Eine Matt-Bewertung wie „M2“ bedeutet, dass ein erzwungenes Matt bevorsteht; sie bedeutet nicht, dass der erste Zug bereits Schachmatt ist.</dd></div>
+<div><dt>Schach, Schachmatt oder Patt</dt><dd>Der Zugtext sagt, ob der Zug Schach oder Matt gibt, und das Brett wird leicht eingefärbt. Gibt es keine legalen Züge, zeigt das Ergebnis Schachmatt oder Patt. M2 bedeutet, dass die Engine ein Matt in zwei Zügen erwartet.</dd></div>
 </dl>
 <p>Wenn du Figuren bearbeitest, bleibt der Brettstil erhalten und die Stellung wird als „Bearbeitet“ markiert. Halte das Brett gedrückt, um es mit deinem ursprünglichen Screenshot zu vergleichen.</p>
 <h3 id="offline">Benötigt die App eine Internetverbindung?</h3>

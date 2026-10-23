@@ -66,6 +66,10 @@ for language in website.LANGUAGES:
             check(badge is not None and bool(badge.get('aria-label')), 'App Store badge needs an accessible link name')
             check(badge is not None and badge.img is not None and badge.img.get('alt')=='', 'App Store badge image must be decorative')
             check(badge is not None and badge.img is not None and badge.img.get('src','').endswith(f'app-store-badges/{language}.svg'), 'wrong App Store badge language')
+        if page=='support.html':
+            setup=soup.select_one('#apple-watch ol.watch-setup')
+            check(setup is not None and len(setup.find_all('li',recursive=False))>=4,
+                  'Watch setup must be an ordered list of steps')
 urls=ET.fromstring((root/'sitemap.xml').read_text())
 if len(urls)!=42:problems.append('sitemap must list 42 public pages')
 manifest=json.loads((root/'images/flags/manifest.json').read_text())

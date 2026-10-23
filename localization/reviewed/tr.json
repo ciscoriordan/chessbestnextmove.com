@@ -3950,5 +3950,222 @@
     "origin": "editorial",
     "reason": "Matched the reviewed 1.0.27 screenshot captions, current interface, and Watch case/band artwork.",
     "reviewedAt": "2026-10-23T01:46:34.532239+00:00"
+  },
+  "d91e6ba56dee639c9123": {
+    "source": "The Watch app is included. You'll need watchOS 26 or later and a paired iPhone with Chess Best Move installed.",
+    "translation": "Watch uygulaması dahildir. watchOS 26 veya sonrası ve Chess Best Move yüklü, eşlenmiş bir iPhone gerekir.",
+    "origin": "editorial",
+    "reason": "Reviewed for direct instructions, natural phrasing, current result behavior, and exact localized app control names.",
+    "reviewedAt": "2026-10-23T02:32:27.047026+00:00"
+  },
+  "8836948daecada3d9da9": {
+    "source": "Tap Analyze latest screenshot on your Watch. Your iPhone reads the board and spends three seconds finding a move. Older screenshots work too in version 1.0.27 or later.",
+    "translation": "Watch’ta Son ekran görüntüsünü analiz et’e dokunun. iPhone tahtayı okur ve bir hamle bulmak için üç saniye düşünür. 1.0.27 ve sonraki sürümlerde eski ekran görüntüleri de kullanılabilir.",
+    "origin": "editorial",
+    "reason": "Reviewed for direct instructions, natural phrasing, current result behavior, and exact localized app control names.",
+    "reviewedAt": "2026-10-23T02:32:27.047032+00:00"
+  },
+  "cbcd4cb8ad789dc32a64": {
+    "source": "The move and board appear on your Watch, and you'll feel a tap when they're ready. Add a complication to your watch face to open the app. Use the Pro access or analyses you already have.",
+    "translation": "Hamle ve tahta Watch’ta görünür; hazır olduğunda saatiniz titreşimle haber verir. Uygulamayı açmak için saat kadranına bir komplikasyon ekleyebilirsiniz. Mevcut Pro erişiminiz veya analizleriniz geçerlidir.",
+    "origin": "editorial",
+    "reason": "Reviewed for direct instructions, natural phrasing, current result behavior, and exact localized app control names.",
+    "reviewedAt": "2026-10-23T02:32:27.047034+00:00"
+  },
+  "28bb1d23c31df607e240": {
+    "source": "On iPad, the board and analysis sit side by side.",
+    "translation": "iPad’de tahta ve analiz yan yana görünür.",
+    "origin": "editorial",
+    "reason": "Reviewed for direct instructions, natural phrasing, current result behavior, and exact localized app control names.",
+    "reviewedAt": "2026-10-23T02:32:27.047035+00:00"
+  },
+  "38abacb61c065ff62850": {
+    "source": "Choose a screenshot and the app reads the board. It asks you to check any pieces it isn't sure about. With unlimited access, analysis starts automatically; otherwise, tap Analyze.",
+    "translation": "Bir ekran görüntüsü seçin; uygulama tahtayı okusun. Emin olamadığı taşları kontrol etmenizi ister. Sınırsız erişiminiz varsa analiz otomatik başlar; yoksa Analiz Et’e dokunun.",
+    "origin": "editorial",
+    "reason": "Reviewed for direct instructions, natural phrasing, current result behavior, and exact localized app control names.",
+    "reviewedAt": "2026-10-23T02:32:27.047036+00:00"
+  },
+  "407a0c055c9602f3e678": {
+    "source": "Take a screenshot of a puzzle or a position you want to review. Make sure the whole board is visible.",
+    "translation": "İncelemek istediğiniz bir bulmacanın veya konumun ekran görüntüsünü alın. Tahtanın tamamı görünsün.",
+    "origin": "editorial",
+    "reason": "Reviewed for direct instructions, natural phrasing, current result behavior, and exact localized app control names.",
+    "reviewedAt": "2026-10-23T02:32:27.047037+00:00"
+  },
+  "6c94b103854d2356ecb8": {
+    "source": "Tap Use latest screenshot, choose from Photos, or share or paste an image. You can also use a shortcut.",
+    "translation": "Son ekran görüntüsünü kullan’a dokunun, Fotoğraflar’dan bir görüntü seçin ya da bir görüntüyü paylaşın veya yapıştırın. Kestirme de kullanabilirsiniz.",
+    "origin": "editorial",
+    "reason": "Reviewed for direct instructions, natural phrasing, current result behavior, and exact localized app control names.",
+    "reviewedAt": "2026-10-23T02:32:27.047038+00:00"
+  },
+  "dd70193d4fc2222f3b48": {
+    "source": "Check that the pieces are in the right places and the correct side is to move. Tap a marked square to fix it before you analyze.",
+    "translation": "Taşların yerlerini ve hamle sırasını kontrol edin. Analizden önce işaretli bir kareye dokunarak düzeltme yapabilirsiniz.",
+    "origin": "editorial",
+    "reason": "Reviewed for direct instructions, natural phrasing, current result behavior, and exact localized app control names.",
+    "reviewedAt": "2026-10-23T02:33:35.961026+00:00"
+  },
+  "e051ad3e613b21c81651": {
+    "source": "Choose how long to think, then read the move or follow the arrow on the board. You can show moves in words or chess notation.",
+    "translation": "Düşünme süresini seçin, ardından hamleyi okuyun veya tahtadaki oku izleyin. Hamleleri sözcüklerle ya da satranç notasyonuyla gösterebilirsiniz.",
+    "origin": "editorial",
+    "reason": "Reviewed for direct instructions, natural phrasing, current result behavior, and exact localized app control names.",
+    "reviewedAt": "2026-10-23T02:32:27.047042+00:00"
+  },
+  "4d3ad0c722f5c061956c": {
+    "source": "Your iPhone or iPad does the analysis. You don't need an account or an internet connection.",
+    "translation": "Analizi iPhone veya iPad’iniz yapar. Hesap veya internet bağlantısı gerekmez.",
+    "origin": "editorial",
+    "reason": "Reviewed for direct instructions, natural phrasing, current result behavior, and exact localized app control names.",
+    "reviewedAt": "2026-10-23T02:32:27.047042+00:00"
+  },
+  "9ec0e90b22646c297334": {
+    "source": "The app reads the pieces from your screenshot and marks any it isn't sure about. It can handle arrows, highlighted moves, and an evaluation bar beside the board. Unusual pieces or textured boards can be harder to read.",
+    "translation": "Uygulama ekran görüntüsündeki taşları okur ve emin olamadıklarını işaretler. Oklar, vurgulanmış hamleler ve tahtanın yanındaki değerlendirme çubuğu sorun oluşturmaz. Alışılmadık taşlar ve dokulu tahtalar daha zor okunabilir.",
+    "origin": "editorial",
+    "reason": "Reviewed for direct instructions, natural phrasing, current result behavior, and exact localized app control names.",
+    "reviewedAt": "2026-10-23T02:32:27.047044+00:00"
+  },
+  "cab0574e6578395fe664": {
+    "source": "Need help with a screenshot, a move, or a purchase? Start here. If you're still stuck, email <a href=\"mailto:support@motomatic.com\">support@motomatic.com</a>.",
+    "translation": "Bir ekran görüntüsü, hamle veya satın alma konusunda yardıma mı ihtiyacınız var? Buradan başlayın. Yanıtı bulamazsanız <a href=\"mailto:support@motomatic.com\">support@motomatic.com</a> adresine yazın.",
+    "origin": "editorial",
+    "reason": "Reviewed for direct instructions, natural phrasing, current result behavior, and exact localized app control names.",
+    "reviewedAt": "2026-10-23T02:32:27.047045+00:00"
+  },
+  "93aeea1e2682c83f5d8e": {
+    "source": "You'll need watchOS 26 or later and a paired iPhone with iOS 26 or later.",
+    "translation": "watchOS 26 veya sonrası ve iOS 26 veya sonrası yüklü, eşlenmiş bir iPhone gerekir.",
+    "origin": "editorial",
+    "reason": "Reviewed for direct instructions, natural phrasing, current result behavior, and exact localized app control names.",
+    "reviewedAt": "2026-10-23T02:32:27.047046+00:00"
+  },
+  "ccae6c76af30fcbb6fd3": {
+    "source": "Install Chess Best Move on your iPhone and Apple Watch.",
+    "translation": "Chess Best Move’u iPhone ve Apple Watch’unuza yükleyin.",
+    "origin": "editorial",
+    "reason": "Reviewed for direct instructions, natural phrasing, current result behavior, and exact localized app control names.",
+    "reviewedAt": "2026-10-23T02:32:27.047046+00:00"
+  },
+  "d8d062aa26d8e126d1b9": {
+    "source": "On your iPhone, open Chess Best Move and tap <strong>Allow access to your screenshots</strong>. Allow Full Access to Photos.",
+    "translation": "iPhone’da Chess Best Move’u açıp <strong>Ekran görüntülerinize erişime izin verin</strong> düğmesine dokunun. Fotoğraflar’a Tam Erişim izni verin.",
+    "origin": "editorial",
+    "reason": "Reviewed for direct instructions, natural phrasing, current result behavior, and exact localized app control names.",
+    "reviewedAt": "2026-10-23T02:32:27.047047+00:00"
+  },
+  "1e232db86ef72a5e613d": {
+    "source": "Take a screenshot of the chess position you want to study. Leave Chess Best Move in the background on your iPhone.",
+    "translation": "İncelemek istediğiniz satranç konumunun ekran görüntüsünü alın. iPhone’da Chess Best Move’u arka planda bırakın.",
+    "origin": "editorial",
+    "reason": "Reviewed for direct instructions, natural phrasing, current result behavior, and exact localized app control names.",
+    "reviewedAt": "2026-10-23T02:32:27.047048+00:00"
+  },
+  "ce4992e923d385ce37ac": {
+    "source": "Open Chess Best Move on your Watch and tap <strong>Analyze latest screenshot</strong>.",
+    "translation": "Watch’ta Chess Best Move’u açıp <strong>Son ekran görüntüsünü analiz et</strong> düğmesine dokunun.",
+    "origin": "editorial",
+    "reason": "Reviewed for direct instructions, natural phrasing, current result behavior, and exact localized app control names.",
+    "reviewedAt": "2026-10-23T02:32:27.047049+00:00"
+  },
+  "66d34fa0a69b9d9156f4": {
+    "source": "Give it a few seconds. The move and board will appear on your Watch, with a tap to let you know they're ready.",
+    "translation": "Birkaç saniye bekleyin. Hamle ve tahta Watch’ta görünecek; saatiniz titreşimle haber verecek.",
+    "origin": "editorial",
+    "reason": "Reviewed for direct instructions, natural phrasing, current result behavior, and exact localized app control names.",
+    "reviewedAt": "2026-10-23T02:32:27.047049+00:00"
+  },
+  "ed552947e46868973074": {
+    "source": "In version 1.0.27 or later, older screenshots work too. Tap Try again to reconnect and check the latest screenshot.",
+    "translation": "1.0.27 ve sonraki sürümlerde eski ekran görüntüleri de kullanılabilir. Yeniden bağlanıp son ekran görüntüsünü kontrol etmek için Tekrar dene’ye dokunun.",
+    "origin": "editorial",
+    "reason": "Reviewed for direct instructions, natural phrasing, current result behavior, and exact localized app control names.",
+    "reviewedAt": "2026-10-23T02:32:27.047050+00:00"
+  },
+  "ac988bbf4094f0a9a5ea": {
+    "source": "To change how moves are written, choose Words or Chess Notation in Settings &gt; Analysis &gt; Move Format on your iPhone. Your Watch uses the same setting.",
+    "translation": "Hamlelerin yazım biçimini değiştirmek için iPhone’da Ayarlar &gt; Analiz &gt; Hamle Biçimi bölümünden Sözcüklerle veya Satranç Notasyonu’nu seçin. Watch da aynı ayarı kullanır.",
+    "origin": "editorial",
+    "reason": "Reviewed for direct instructions, natural phrasing, current result behavior, and exact localized app control names.",
+    "reviewedAt": "2026-10-23T02:32:27.047051+00:00"
+  },
+  "2b47156de8ce8e4c7359": {
+    "source": "No. Your iPhone does the analysis. The Watch sends the request and shows the answer. It doesn't watch for new screenshots. A complication opens the app; you still need to tap Analyze.",
+    "translation": "Hayır. Analizi iPhone yapar. Watch isteği gönderir ve yanıtı gösterir; yeni ekran görüntülerini kendiliğinden algılamaz. Komplikasyon uygulamayı açar; ardından Analiz Et’e dokunmanız gerekir.",
+    "origin": "editorial",
+    "reason": "Reviewed for direct instructions, natural phrasing, current result behavior, and exact localized app control names.",
+    "reviewedAt": "2026-10-23T02:32:27.047052+00:00"
+  },
+  "0397a940401e529cba52": {
+    "source": "Watch analyses use the Pro access or analyses you already have. Once a search starts, it may use an analysis even if the connection drops before the result arrives.",
+    "translation": "Watch analizlerinde mevcut Pro erişiminiz veya analizleriniz kullanılır. Arama başladıktan sonra, sonuç gelmeden bağlantı kopsa bile bir analiz harcanabilir.",
+    "origin": "editorial",
+    "reason": "Reviewed for direct instructions, natural phrasing, current result behavior, and exact localized app control names.",
+    "reviewedAt": "2026-10-23T02:32:27.047053+00:00"
+  },
+  "baf14459cee96b8c5c29": {
+    "source": "First, open the iPhone app and check that Photos access is set to Full Access. Keep your iPhone nearby and try again on the Watch. The screenshot has to be saved on your phone; the Watch can't download it from iCloud Photos.",
+    "translation": "Önce iPhone uygulamasını açıp Fotoğraflar erişiminin Tam Erişim olarak ayarlandığını kontrol edin. iPhone’u yakınınızda tutup Watch’ta tekrar deneyin. Ekran görüntüsü telefonda kayıtlı olmalıdır; Watch bunu iCloud Fotoğrafları’ndan indiremez.",
+    "origin": "editorial",
+    "reason": "Reviewed for direct instructions, natural phrasing, current result behavior, and exact localized app control names.",
+    "reviewedAt": "2026-10-23T02:32:27.047054+00:00"
+  },
+  "1405b0145e6a066b4d7b": {
+    "source": "Use the iPhone app to check any pieces it isn't sure about, make corrections, buy more analyses, or choose a longer think time.",
+    "translation": "Emin olunamayan taşları kontrol etmek, düzeltme yapmak, daha fazla analiz satın almak veya daha uzun düşünme süresi seçmek için iPhone uygulamasını kullanın.",
+    "origin": "editorial",
+    "reason": "Reviewed for direct instructions, natural phrasing, current result behavior, and exact localized app control names.",
+    "reviewedAt": "2026-10-23T02:32:27.047054+00:00"
+  },
+  "3c2f6fdbf447f4952994": {
+    "source": "Words are the default, such as “Knight takes f7, check.” Choose Chess Notation in Settings &gt; Analysis &gt; Move Format to show a move such as <span class=\"mono\">Nxf7+</span> instead.",
+    "translation": "Hamleler varsayılan olarak “At f7’deki taşı alır, şah” gibi sözcüklerle gösterilir. Bunun yerine <span class=\"mono\">Nxf7+</span> gibi bir hamle görmek için Ayarlar &gt; Analiz &gt; Hamle Biçimi bölümünden Satranç Notasyonu’nu seçin.",
+    "origin": "editorial",
+    "reason": "Reviewed for direct instructions, natural phrasing, current result behavior, and exact localized app control names.",
+    "reviewedAt": "2026-10-23T02:32:27.047055+00:00"
+  },
+  "d710b2b206c065fe0501": {
+    "source": "The move text says when the move gives check or checkmate, and the board gets a light tint. If there are no legal moves, the result says Checkmate or Stalemate. An M2 score means the engine expects mate in two moves.",
+    "translation": "Hamle metni, hamlenin şah mı yoksa mat mı verdiğini belirtir ve tahta hafifçe renklenir. Yasal hamle yoksa sonuç Şah Mat veya Pat olarak gösterilir. M2, motorun iki hamlede mat beklediği anlamına gelir.",
+    "origin": "editorial",
+    "reason": "Reviewed for direct instructions, natural phrasing, current result behavior, and exact localized app control names.",
+    "reviewedAt": "2026-10-23T02:32:27.047056+00:00"
+  },
+  "14877135ed61dd08b4c8": {
+    "source": "Try the app with one of these positions. Press and hold an image, choose Add to Photos, then open Chess Best Move and import it.",
+    "translation": "Uygulamayı bu konumlardan biriyle deneyin. Bir görüntüye basılı tutup Fotoğraflar’a Ekle’yi seçin; ardından Chess Best Move’u açıp görüntüyü içe aktarın.",
+    "origin": "editorial",
+    "reason": "Reviewed for direct instructions, natural phrasing, current result behavior, and exact localized app control names.",
+    "reviewedAt": "2026-10-23T02:32:27.047057+00:00"
+  },
+  "399918855f503a97d50c": {
+    "source": "We drew these boards for this page.",
+    "translation": "Bu tahtaları bu sayfa için çizdik.",
+    "origin": "editorial",
+    "reason": "Reviewed for direct instructions, natural phrasing, current result behavior, and exact localized app control names.",
+    "reviewedAt": "2026-10-23T02:32:27.047058+00:00"
+  },
+  "d14261b886a5fffcf928": {
+    "source": "This is the middlegame position from above, with part of the board covered. The app should mark the hidden squares for you to check. If you've already analyzed the uncovered board, trying this image doesn't use another analysis.",
+    "translation": "Bu, yukarıdaki oyun ortası konumunun kısmen örtülmüş hâlidir. Uygulamanın gizli kareleri kontrol etmeniz için işaretlemesi gerekir. Tahtanın örtülmemiş hâlini zaten analiz ettiyseniz bu görüntüyü denemek başka bir analiz harcamaz.",
+    "origin": "editorial",
+    "reason": "Reviewed for direct instructions, natural phrasing, current result behavior, and exact localized app control names.",
+    "reviewedAt": "2026-10-23T02:32:27.047059+00:00"
+  },
+  "eaa752c955def4b82683": {
+    "source": "New users get three free analyses. Try all four positions to see the purchase options. You can analyze the same position again without using another analysis.",
+    "translation": "Yeni kullanıcılar üç ücretsiz analiz alır. Satın alma seçeneklerini görmek için dört konumu da deneyin. Aynı konumu başka bir analiz harcamadan tekrar analiz edebilirsiniz.",
+    "origin": "editorial",
+    "reason": "Reviewed for direct instructions, natural phrasing, current result behavior, and exact localized app control names.",
+    "reviewedAt": "2026-10-23T02:32:27.047060+00:00"
+  },
+  "2b04abd915d9e67bc66c": {
+    "source": "Open Chess Best Move on your iPhone and check that it has Full Access to Photos. Then leave it in the background, keep your iPhone nearby, and try again on the Watch. The screenshot must be saved on your phone; the Watch can't download it from iCloud Photos.",
+    "translation": "iPhone’da Chess Best Move’u açıp uygulamanın Fotoğraflar’a Tam Erişim izni olduğunu kontrol edin. Ardından uygulamayı arka planda bırakın, iPhone’u yakınınızda tutup Watch’ta tekrar deneyin. Ekran görüntüsü telefonda kayıtlı olmalıdır; Watch bunu iCloud Fotoğrafları’ndan indiremez.",
+    "origin": "editorial",
+    "reason": "Clarified that the app needs Photos permission and must return to the background before retrying from Watch.",
+    "reviewedAt": "2026-10-23T02:33:35.961028+00:00"
   }
 }

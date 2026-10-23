@@ -3926,5 +3926,222 @@
     "origin": "editorial",
     "reason": "Matched the reviewed 1.0.27 screenshot captions, current interface, and Watch case/band artwork.",
     "reviewedAt": "2026-10-23T01:46:34.532239+00:00"
+  },
+  "d91e6ba56dee639c9123": {
+    "source": "The Watch app is included. You'll need watchOS 26 or later and a paired iPhone with Chess Best Move installed.",
+    "translation": "Die Watch-App ist dabei. Du brauchst watchOS 26 oder neuer und ein gekoppeltes iPhone, auf dem Chess Best Move installiert ist.",
+    "origin": "editorial",
+    "reason": "Reviewed for direct instructions, natural phrasing, current result behavior, and exact localized app control names.",
+    "reviewedAt": "2026-10-23T02:31:44.695131+00:00"
+  },
+  "8836948daecada3d9da9": {
+    "source": "Tap Analyze latest screenshot on your Watch. Your iPhone reads the board and spends three seconds finding a move. Older screenshots work too in version 1.0.27 or later.",
+    "translation": "Tippe auf deiner Watch auf Neuesten Screenshot analysieren. Dein iPhone liest das Brett und sucht drei Sekunden lang nach einem Zug. Ab Version 1.0.27 funktionieren auch ältere Screenshots.",
+    "origin": "editorial",
+    "reason": "Reviewed for direct instructions, natural phrasing, current result behavior, and exact localized app control names.",
+    "reviewedAt": "2026-10-23T02:31:44.695136+00:00"
+  },
+  "cbcd4cb8ad789dc32a64": {
+    "source": "The move and board appear on your Watch, and you'll feel a tap when they're ready. Add a complication to your watch face to open the app. Use the Pro access or analyses you already have.",
+    "translation": "Zug und Brett erscheinen auf deiner Watch. Ein kurzes Tippen am Handgelenk sagt dir, dass das Ergebnis da ist. Mit einer Komplikation auf dem Zifferblatt öffnest du die App. Dein Pro-Zugang oder deine vorhandenen Analysen gelten auch hier.",
+    "origin": "editorial",
+    "reason": "Reviewed for direct instructions, natural phrasing, current result behavior, and exact localized app control names.",
+    "reviewedAt": "2026-10-23T02:31:44.695137+00:00"
+  },
+  "28bb1d23c31df607e240": {
+    "source": "On iPad, the board and analysis sit side by side.",
+    "translation": "Auf dem iPad stehen Brett und Analyse nebeneinander.",
+    "origin": "editorial",
+    "reason": "Reviewed for direct instructions, natural phrasing, current result behavior, and exact localized app control names.",
+    "reviewedAt": "2026-10-23T02:31:44.695138+00:00"
+  },
+  "38abacb61c065ff62850": {
+    "source": "Choose a screenshot and the app reads the board. It asks you to check any pieces it isn't sure about. With unlimited access, analysis starts automatically; otherwise, tap Analyze.",
+    "translation": "Wähle einen Screenshot aus, damit die App das Brett liest. Bei unsicheren Figuren bittet sie dich, sie zu prüfen. Mit unbegrenztem Zugang startet die Analyse automatisch; sonst tippst du auf Analysieren.",
+    "origin": "editorial",
+    "reason": "Reviewed for direct instructions, natural phrasing, current result behavior, and exact localized app control names.",
+    "reviewedAt": "2026-10-23T02:31:44.695139+00:00"
+  },
+  "407a0c055c9602f3e678": {
+    "source": "Take a screenshot of a puzzle or a position you want to review. Make sure the whole board is visible.",
+    "translation": "Mache einen Screenshot von einer Aufgabe oder einer Stellung, die du dir ansehen möchtest. Das ganze Brett muss sichtbar sein.",
+    "origin": "editorial",
+    "reason": "Reviewed for direct instructions, natural phrasing, current result behavior, and exact localized app control names.",
+    "reviewedAt": "2026-10-23T02:31:44.695140+00:00"
+  },
+  "6c94b103854d2356ecb8": {
+    "source": "Tap Use latest screenshot, choose from Photos, or share or paste an image. You can also use a shortcut.",
+    "translation": "Tippe auf Neuesten Screenshot verwenden oder wähle ein Bild aus Fotos. Du kannst auch ein Bild teilen, es einfügen oder einen Kurzbefehl verwenden.",
+    "origin": "editorial",
+    "reason": "Reviewed for direct instructions, natural phrasing, current result behavior, and exact localized app control names.",
+    "reviewedAt": "2026-10-23T02:33:35.951379+00:00"
+  },
+  "dd70193d4fc2222f3b48": {
+    "source": "Check that the pieces are in the right places and the correct side is to move. Tap a marked square to fix it before you analyze.",
+    "translation": "Prüfe, ob die Figuren richtig stehen und die richtige Seite am Zug ist. Tippe auf ein markiertes Feld, um es vor der Analyse zu korrigieren.",
+    "origin": "editorial",
+    "reason": "Reviewed for direct instructions, natural phrasing, current result behavior, and exact localized app control names.",
+    "reviewedAt": "2026-10-23T02:31:44.695142+00:00"
+  },
+  "e051ad3e613b21c81651": {
+    "source": "Choose how long to think, then read the move or follow the arrow on the board. You can show moves in words or chess notation.",
+    "translation": "Wähle die Bedenkzeit und lies dann den Zug ab oder folge dem Pfeil auf dem Brett. Du kannst Züge ausgeschrieben oder in Schachnotation anzeigen lassen.",
+    "origin": "editorial",
+    "reason": "Reviewed for direct instructions, natural phrasing, current result behavior, and exact localized app control names.",
+    "reviewedAt": "2026-10-23T02:31:44.695143+00:00"
+  },
+  "4d3ad0c722f5c061956c": {
+    "source": "Your iPhone or iPad does the analysis. You don't need an account or an internet connection.",
+    "translation": "Dein iPhone oder iPad übernimmt die Analyse. Du brauchst weder ein Konto noch eine Internetverbindung.",
+    "origin": "editorial",
+    "reason": "Reviewed for direct instructions, natural phrasing, current result behavior, and exact localized app control names.",
+    "reviewedAt": "2026-10-23T02:31:44.695143+00:00"
+  },
+  "9ec0e90b22646c297334": {
+    "source": "The app reads the pieces from your screenshot and marks any it isn't sure about. It can handle arrows, highlighted moves, and an evaluation bar beside the board. Unusual pieces or textured boards can be harder to read.",
+    "translation": "Die App liest die Figuren aus deinem Screenshot und markiert unsichere Stellen. Sie kommt mit Pfeilen, hervorgehobenen Zügen und einem Bewertungsbalken neben dem Brett zurecht. Ungewöhnliche Figuren und strukturierte Bretter können schwerer zu lesen sein.",
+    "origin": "editorial",
+    "reason": "Reviewed for direct instructions, natural phrasing, current result behavior, and exact localized app control names.",
+    "reviewedAt": "2026-10-23T02:31:44.695144+00:00"
+  },
+  "cab0574e6578395fe664": {
+    "source": "Need help with a screenshot, a move, or a purchase? Start here. If you're still stuck, email <a href=\"mailto:support@motomatic.com\">support@motomatic.com</a>.",
+    "translation": "Brauchst du Hilfe mit einem Screenshot, einem Zug oder einem Kauf? Schau hier nach. Falls du keine Antwort findest, schreib an <a href=\"mailto:support@motomatic.com\">support@motomatic.com</a>.",
+    "origin": "editorial",
+    "reason": "Reviewed for direct instructions, natural phrasing, current result behavior, and exact localized app control names.",
+    "reviewedAt": "2026-10-23T02:31:44.695145+00:00"
+  },
+  "93aeea1e2682c83f5d8e": {
+    "source": "You'll need watchOS 26 or later and a paired iPhone with iOS 26 or later.",
+    "translation": "Du brauchst watchOS 26 oder neuer und ein gekoppeltes iPhone mit iOS 26 oder neuer.",
+    "origin": "editorial",
+    "reason": "Reviewed for direct instructions, natural phrasing, current result behavior, and exact localized app control names.",
+    "reviewedAt": "2026-10-23T02:31:44.695146+00:00"
+  },
+  "ccae6c76af30fcbb6fd3": {
+    "source": "Install Chess Best Move on your iPhone and Apple Watch.",
+    "translation": "Installiere Chess Best Move auf deinem iPhone und deiner Apple Watch.",
+    "origin": "editorial",
+    "reason": "Reviewed for direct instructions, natural phrasing, current result behavior, and exact localized app control names.",
+    "reviewedAt": "2026-10-23T02:31:44.695146+00:00"
+  },
+  "d8d062aa26d8e126d1b9": {
+    "source": "On your iPhone, open Chess Best Move and tap <strong>Allow access to your screenshots</strong>. Allow Full Access to Photos.",
+    "translation": "Öffne Chess Best Move auf dem iPhone und tippe auf <strong>Zugriff auf deine Screenshots erlauben</strong>. Erlaube den Vollzugriff auf Fotos.",
+    "origin": "editorial",
+    "reason": "Reviewed for direct instructions, natural phrasing, current result behavior, and exact localized app control names.",
+    "reviewedAt": "2026-10-23T02:31:44.695155+00:00"
+  },
+  "1e232db86ef72a5e613d": {
+    "source": "Take a screenshot of the chess position you want to study. Leave Chess Best Move in the background on your iPhone.",
+    "translation": "Mache einen Screenshot von der Schachstellung, die du untersuchen möchtest. Lass Chess Best Move auf dem iPhone im Hintergrund.",
+    "origin": "editorial",
+    "reason": "Reviewed for direct instructions, natural phrasing, current result behavior, and exact localized app control names.",
+    "reviewedAt": "2026-10-23T02:31:44.695161+00:00"
+  },
+  "ce4992e923d385ce37ac": {
+    "source": "Open Chess Best Move on your Watch and tap <strong>Analyze latest screenshot</strong>.",
+    "translation": "Öffne Chess Best Move auf deiner Watch und tippe auf <strong>Neuesten Screenshot analysieren</strong>.",
+    "origin": "editorial",
+    "reason": "Reviewed for direct instructions, natural phrasing, current result behavior, and exact localized app control names.",
+    "reviewedAt": "2026-10-23T02:31:44.695163+00:00"
+  },
+  "66d34fa0a69b9d9156f4": {
+    "source": "Give it a few seconds. The move and board will appear on your Watch, with a tap to let you know they're ready.",
+    "translation": "Warte ein paar Sekunden. Zug und Brett erscheinen auf deiner Watch. Ein kurzes Tippen am Handgelenk sagt dir, dass das Ergebnis da ist.",
+    "origin": "editorial",
+    "reason": "Reviewed for direct instructions, natural phrasing, current result behavior, and exact localized app control names.",
+    "reviewedAt": "2026-10-23T02:31:44.695164+00:00"
+  },
+  "ed552947e46868973074": {
+    "source": "In version 1.0.27 or later, older screenshots work too. Tap Try again to reconnect and check the latest screenshot.",
+    "translation": "Ab Version 1.0.27 funktionieren auch ältere Screenshots. Tippe auf Erneut versuchen, um die Verbindung wiederherzustellen und den neuesten Screenshot zu prüfen.",
+    "origin": "editorial",
+    "reason": "Reviewed for direct instructions, natural phrasing, current result behavior, and exact localized app control names.",
+    "reviewedAt": "2026-10-23T02:31:44.695172+00:00"
+  },
+  "ac988bbf4094f0a9a5ea": {
+    "source": "To change how moves are written, choose Words or Chess Notation in Settings &gt; Analysis &gt; Move Format on your iPhone. Your Watch uses the same setting.",
+    "translation": "Wähle auf dem iPhone unter Einstellungen &gt; Analyse &gt; Zugformat zwischen Ausgeschrieben und Schachnotation. Deine Watch verwendet dieselbe Einstellung.",
+    "origin": "editorial",
+    "reason": "Reviewed for direct instructions, natural phrasing, current result behavior, and exact localized app control names.",
+    "reviewedAt": "2026-10-23T02:31:44.695192+00:00"
+  },
+  "2b47156de8ce8e4c7359": {
+    "source": "No. Your iPhone does the analysis. The Watch sends the request and shows the answer. It doesn't watch for new screenshots. A complication opens the app; you still need to tap Analyze.",
+    "translation": "Nein. Dein iPhone übernimmt die Analyse. Die Watch schickt die Anfrage und zeigt die Antwort an. Sie erkennt keine neuen Screenshots von selbst. Eine Komplikation öffnet die App; danach musst du noch auf Analysieren tippen.",
+    "origin": "editorial",
+    "reason": "Reviewed for direct instructions, natural phrasing, current result behavior, and exact localized app control names.",
+    "reviewedAt": "2026-10-23T02:31:44.695193+00:00"
+  },
+  "0397a940401e529cba52": {
+    "source": "Watch analyses use the Pro access or analyses you already have. Once a search starts, it may use an analysis even if the connection drops before the result arrives.",
+    "translation": "Analysen auf der Watch nutzen deinen Pro-Zugang oder deine vorhandenen Analysen. Sobald die Suche beginnt, kann eine Analyse verbraucht werden, auch wenn die Verbindung vor der Antwort abbricht.",
+    "origin": "editorial",
+    "reason": "Reviewed for direct instructions, natural phrasing, current result behavior, and exact localized app control names.",
+    "reviewedAt": "2026-10-23T02:31:44.695194+00:00"
+  },
+  "baf14459cee96b8c5c29": {
+    "source": "First, open the iPhone app and check that Photos access is set to Full Access. Keep your iPhone nearby and try again on the Watch. The screenshot has to be saved on your phone; the Watch can't download it from iCloud Photos.",
+    "translation": "Öffne zuerst die App auf dem iPhone und prüfe, ob Fotos auf Vollzugriff eingestellt ist. Lass das iPhone in der Nähe und versuche es auf der Watch noch einmal. Der Screenshot muss auf dem Telefon gespeichert sein; die Watch kann ihn nicht aus iCloud-Fotos laden.",
+    "origin": "editorial",
+    "reason": "Reviewed for direct instructions, natural phrasing, current result behavior, and exact localized app control names.",
+    "reviewedAt": "2026-10-23T02:31:44.695195+00:00"
+  },
+  "1405b0145e6a066b4d7b": {
+    "source": "Use the iPhone app to check any pieces it isn't sure about, make corrections, buy more analyses, or choose a longer think time.",
+    "translation": "In der iPhone-App kannst du unsichere Figuren prüfen, Fehler korrigieren, weitere Analysen kaufen oder eine längere Bedenkzeit wählen.",
+    "origin": "editorial",
+    "reason": "Reviewed for direct instructions, natural phrasing, current result behavior, and exact localized app control names.",
+    "reviewedAt": "2026-10-23T02:31:44.695196+00:00"
+  },
+  "3c2f6fdbf447f4952994": {
+    "source": "Words are the default, such as “Knight takes f7, check.” Choose Chess Notation in Settings &gt; Analysis &gt; Move Format to show a move such as <span class=\"mono\">Nxf7+</span> instead.",
+    "translation": "Züge werden standardmäßig ausgeschrieben, etwa „Springer schlägt f7, Schach“. Wähle unter Einstellungen &gt; Analyse &gt; Zugformat die Schachnotation, um stattdessen einen Zug wie <span class=\"mono\">Nxf7+</span> zu sehen.",
+    "origin": "editorial",
+    "reason": "Reviewed for direct instructions, natural phrasing, current result behavior, and exact localized app control names.",
+    "reviewedAt": "2026-10-23T02:31:44.695197+00:00"
+  },
+  "d710b2b206c065fe0501": {
+    "source": "The move text says when the move gives check or checkmate, and the board gets a light tint. If there are no legal moves, the result says Checkmate or Stalemate. An M2 score means the engine expects mate in two moves.",
+    "translation": "Der Zugtext sagt, ob der Zug Schach oder Matt gibt, und das Brett wird leicht eingefärbt. Gibt es keine legalen Züge, zeigt das Ergebnis Schachmatt oder Patt. M2 bedeutet, dass die Engine ein Matt in zwei Zügen erwartet.",
+    "origin": "editorial",
+    "reason": "Reviewed for direct instructions, natural phrasing, current result behavior, and exact localized app control names.",
+    "reviewedAt": "2026-10-23T02:31:44.695197+00:00"
+  },
+  "14877135ed61dd08b4c8": {
+    "source": "Try the app with one of these positions. Press and hold an image, choose Add to Photos, then open Chess Best Move and import it.",
+    "translation": "Probiere die App mit einer dieser Stellungen aus. Halte ein Bild gedrückt, wähle Zu Fotos hinzufügen und öffne dann Chess Best Move, um es zu importieren.",
+    "origin": "editorial",
+    "reason": "Reviewed for direct instructions, natural phrasing, current result behavior, and exact localized app control names.",
+    "reviewedAt": "2026-10-23T02:31:44.695198+00:00"
+  },
+  "399918855f503a97d50c": {
+    "source": "We drew these boards for this page.",
+    "translation": "Wir haben diese Bretter für diese Seite gezeichnet.",
+    "origin": "editorial",
+    "reason": "Reviewed for direct instructions, natural phrasing, current result behavior, and exact localized app control names.",
+    "reviewedAt": "2026-10-23T02:31:44.695199+00:00"
+  },
+  "d14261b886a5fffcf928": {
+    "source": "This is the middlegame position from above, with part of the board covered. The app should mark the hidden squares for you to check. If you've already analyzed the uncovered board, trying this image doesn't use another analysis.",
+    "translation": "Das ist die Mittelspielstellung von oben, mit einem teilweise verdeckten Brett. Die App sollte die verdeckten Felder zur Prüfung markieren. Wenn du das unverdeckte Brett schon analysiert hast, verbraucht dieses Bild keine weitere Analyse.",
+    "origin": "editorial",
+    "reason": "Reviewed for direct instructions, natural phrasing, current result behavior, and exact localized app control names.",
+    "reviewedAt": "2026-10-23T02:31:44.695200+00:00"
+  },
+  "eaa752c955def4b82683": {
+    "source": "New users get three free analyses. Try all four positions to see the purchase options. You can analyze the same position again without using another analysis.",
+    "translation": "Neue Nutzer bekommen drei kostenlose Analysen. Probiere alle vier Stellungen aus, um die Kaufoptionen zu sehen. Dieselbe Stellung kannst du erneut analysieren, ohne eine weitere Analyse zu verbrauchen.",
+    "origin": "editorial",
+    "reason": "Reviewed for direct instructions, natural phrasing, current result behavior, and exact localized app control names.",
+    "reviewedAt": "2026-10-23T02:31:44.695201+00:00"
+  },
+  "2b04abd915d9e67bc66c": {
+    "source": "Open Chess Best Move on your iPhone and check that it has Full Access to Photos. Then leave it in the background, keep your iPhone nearby, and try again on the Watch. The screenshot must be saved on your phone; the Watch can't download it from iCloud Photos.",
+    "translation": "Öffne Chess Best Move auf dem iPhone und prüfe, ob die App Vollzugriff auf Fotos hat. Lass sie dann im Hintergrund, halte das iPhone in der Nähe und versuche es auf der Watch noch einmal. Der Screenshot muss auf dem Telefon gespeichert sein; die Watch kann ihn nicht aus iCloud-Fotos laden.",
+    "origin": "editorial",
+    "reason": "Clarified that the app needs Photos permission and must return to the background before retrying from Watch.",
+    "reviewedAt": "2026-10-23T02:33:35.951547+00:00"
   }
 }

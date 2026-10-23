@@ -49,7 +49,7 @@
 <div class="doc-head">
 <p class="label">Destek</p>
 <h1>Sorular ve Cevaplar</h1>
-<p class="intro">Bir konumu içe aktarmayı, uygulamanın okuduğu taşları düzeltmeyi, analizleri ve satın alımları öğrenin. Yardım mı gerekiyor? <a href="mailto:support@motomatic.com">support@motomatic.com</a> adresine e-posta gönderin.</p>
+<p class="intro">Bir ekran görüntüsü, hamle veya satın alma konusunda yardıma mı ihtiyacınız var? Buradan başlayın. Yanıtı bulamazsanız <a href="mailto:support@motomatic.com">support@motomatic.com</a> adresine yazın.</p>
 </div>
 <div class="doc-layout">
 <nav aria-labelledby="toc-title" class="toc">
@@ -72,11 +72,22 @@
 <section aria-labelledby="apple-watch-title" id="apple-watch">
 <h2 id="apple-watch-title">Apple Watch</h2>
 <h3>Watch uygulamasını nasıl kullanırım?</h3>
-<p>Eşlenmiş iPhone’a Chess Best Move’u, Apple Watch’a da eşlik eden uygulamayı yükle (watchOS 26 veya sonrası). iPhone uygulamasını bir kez açıp Fotoğraflar’a tam erişim ver. 1.0.27 sürümünden itibaren Son ekran görüntüsünü analiz et, iPhone’daki en son ekran görüntüsünü süre sınırı olmadan kullanır. Yeniden dene, en son ekran görüntüsünü tekrar kontrol eder ve gerekirse yeniden bağlanır. iPhone’da Ayarlar &gt; Analiz &gt; Hamle Biçimi altında Sözcüklerle veya Satranç Notasyonu’nu seç; bu tercih Watch için de geçerlidir.</p>
+<p>watchOS 26 veya sonrası ve iOS 26 veya sonrası yüklü, eşlenmiş bir iPhone gerekir.</p>
+<ol class="watch-setup">
+<li>Chess Best Move’u iPhone ve Apple Watch’unuza yükleyin.</li>
+<li>iPhone’da Chess Best Move’u açıp <strong>Ekran görüntülerinize erişime izin verin</strong> düğmesine dokunun. Fotoğraflar’a Tam Erişim izni verin.</li>
+<li>İncelemek istediğiniz satranç konumunun ekran görüntüsünü alın. iPhone’da Chess Best Move’u arka planda bırakın.</li>
+<li>Watch’ta Chess Best Move’u açıp <strong>Son ekran görüntüsünü analiz et</strong> düğmesine dokunun.</li>
+<li>Birkaç saniye bekleyin. Hamle ve tahta Watch’ta görünecek; saatiniz titreşimle haber verecek.</li>
+</ol>
+<p>1.0.27 ve sonraki sürümlerde eski ekran görüntüleri de kullanılabilir. Yeniden bağlanıp son ekran görüntüsünü kontrol etmek için Tekrar dene’ye dokunun.</p>
+<p>Hamlelerin yazım biçimini değiştirmek için iPhone’da Ayarlar &gt; Analiz &gt; Hamle Biçimi bölümünden Sözcüklerle veya Satranç Notasyonu’nu seçin. Watch da aynı ayarı kullanır.</p>
 <h3>Watch konumları kendisi mi analiz eder?</h3>
-<p>Hayır. Tanıma ve Stockfish iPhone’da çalışır. Watch analiz ister ve sonucu gösterir; ekran görüntülerini sürekli izlemez. Komplikasyon, arama başlatmadan uygulamayı açar. Watch istekleri Pro erişiminizi, ücretsiz veya satın alınmış analizlerinizi kullanır. Başlayan bir arama, sonuç dönmeden bağlantı kesilse bile bir analiz tüketebilir.</p>
+<p>Hayır. Analizi iPhone yapar. Watch isteği gönderir ve yanıtı gösterir; yeni ekran görüntülerini kendiliğinden algılamaz. Komplikasyon uygulamayı açar; ardından Analiz Et’e dokunmanız gerekir.</p>
+<p>Watch analizlerinde mevcut Pro erişiminiz veya analizleriniz kullanılır. Arama başladıktan sonra, sonuç gelmeden bağlantı kopsa bile bir analiz harcanabilir.</p>
 <h3>Watch neden sonuç alamıyor?</h3>
-<p>Eşlenmiş iPhone’u yakında tutun, Chess Best Move’u bir kez açın ve Fotoğraflar erişiminin Tam Erişim olduğunu kontrol edin. Yeni bir ekran görüntüsü alıp yeniden deneyin. Görüntü telefonda bulunmalıdır; Watch istekleri iCloud Fotoğrafları’ndan görüntü indirmez. Belirsiz bir konumun iPhone uygulamasında onaylanması gerekir. Düzeltmeler, satın alımlar ve daha uzun düşünme süreleri için telefonu kullanın.</p>
+<p>iPhone’da Chess Best Move’u açıp uygulamanın Fotoğraflar’a Tam Erişim izni olduğunu kontrol edin. Ardından uygulamayı arka planda bırakın, iPhone’u yakınınızda tutup Watch’ta tekrar deneyin. Ekran görüntüsü telefonda kayıtlı olmalıdır; Watch bunu iCloud Fotoğrafları’ndan indiremez.</p>
+<p>Emin olunamayan taşları kontrol etmek, düzeltme yapmak, daha fazla analiz satın almak veya daha uzun düşünme süresi seçmek için iPhone uygulamasını kullanın.</p>
 </section>
 <section aria-labelledby="importing-title" id="importing">
 <h2 id="importing-title">Bir Konumu İçe Aktarma</h2>
@@ -151,11 +162,11 @@
 <h3 id="read-result">Sonucu Nasıl Okumalıyım?</h3>
 <dl class="pairs">
 <div><dt>Ok</dt><dd>En iyi hamle, tahtanın üzerinde mavi okla gösterilir. At hamlesi L şeklinde, rok şah için tek okla, terfi ise yeni taşın küçük simgesiyle çizilir.</dd></div>
-<div><dt>Hamle</dt><dd>Standart notasyondaki en iyi hamle, örneğin <span class="mono">Nxf7+</span>. Altında sözcüklerle açıklanır: “At f7 karesindeki taşı alır, şah”.</dd></div>
+<div><dt>Hamle</dt><dd>Hamleler varsayılan olarak “At f7’deki taşı alır, şah” gibi sözcüklerle gösterilir. Bunun yerine <span class="mono">Nxf7+</span> gibi bir hamle görmek için Ayarlar &gt; Analiz &gt; Hamle Biçimi bölümünden Satranç Notasyonu’nu seçin.</dd></div>
 <div><dt>Değerlendirme</dt><dd>Beyazın bakış açısından, piyon değeriyle gösterilir. <span class="mono">+0.62</span> Beyazın, <span class="mono">−1.20</span> Siyahın üstün olduğunu belirtir. <span class="mono">M3</span> Beyazın 3 hamlede, <span class="mono">−M3</span> Siyahın 3 hamlede mat edeceğini gösterir. Tahtanın yanındaki çubuk aynı değerlendirmeyi gösterir.</dd></div>
 <div><dt>Varyant</dt><dd>Motorun devamında beklediği hamleler. Beyazın ve Siyahın hamleleri ayrı sayılarak ilk 8 hamle gösterilir. Tamamını görmek için varyanta dokunun.</dd></div>
 <div><dt>Derinlik, süre, hız</dt><dd>Aramanın ne kadar derinlemesine yapıldığı, ne kadar süre devam ettiği ve saniyede kaç konuma bakıldığı.</dd></div>
-<div><dt>Şah, mat veya pat</dt><dd>Şah veya Mat başlığı, gösterilen hamlenin sonucunu vurgular. Hamle sırası gelen tarafın yasal hamlesi yoksa sonuçta hamle yerine Mat veya Pat gösterilir. M2 gibi bir değer, zorunlu matın yaklaştığını gösterir; ilk hamlenin zaten mat olduğu anlamına gelmez.</dd></div>
+<div><dt>Şah, mat veya pat</dt><dd>Hamle metni, hamlenin şah mı yoksa mat mı verdiğini belirtir ve tahta hafifçe renklenir. Yasal hamle yoksa sonuç Şah Mat veya Pat olarak gösterilir. M2, motorun iki hamlede mat beklediği anlamına gelir.</dd></div>
 </dl>
 <p>Taşları düzenlediğinizde uygulama tahta stilini korur ve konumu Düzenlendi olarak işaretler. Orijinal ekran görüntünüzle karşılaştırmak için tahtayı basılı tutun.</p>
 <h3 id="offline">Uygulama İnternet Bağlantısına İhtiyaç Duyar mı?</h3>

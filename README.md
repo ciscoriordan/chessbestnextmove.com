@@ -90,6 +90,10 @@ reuse a previous stylesheet from the browser cache.
 
 Keep these rules when editing text:
 
+- Use direct instructions and everyday words. Explain setup in the order someone would do it;
+  the Watch setup answer uses a numbered HTML list, followed by separate retry and settings
+  notes. Match button names to the app's localized interface. Keep version requirements,
+  purchase rules, privacy statements, and license terms precise when shortening copy.
 - The app is presented as a tool for analyzing positions, reviewing games and puzzles, never as help in a game being played, and the fair-play note ("Most chess sites do not allow engine help in games you are playing.") stays on the home page and the support page.
 - Never name or show another chess site, its logo, board or piece art. Diagrams are drawn with the Noto Sans Symbols 2 pieces, never taken from screenshots.
 - Follow the app's copy rules for positioning: never "your game", "in your chess app", "from a chess app", "without switching apps" or "the best move on your board". Say what to screenshot, not where the user is playing.

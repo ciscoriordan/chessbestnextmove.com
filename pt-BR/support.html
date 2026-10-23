@@ -49,7 +49,7 @@
 <div class="doc-head">
 <p class="label">Suporte</p>
 <h1>Perguntas e respostas</h1>
-<p class="intro">Como importar uma posição, corrigir o que o aplicativo leu e entender análises e compras. Ainda está com dúvidas? Envie um e-mail para <a href="mailto:support@motomatic.com">support@motomatic.com</a>.</p>
+<p class="intro">Precisa de ajuda com uma captura, um lance ou uma compra? Comece por aqui. Se ainda tiver dúvidas, escreva para <a href="mailto:support@motomatic.com">support@motomatic.com</a>.</p>
 </div>
 <div class="doc-layout">
 <nav aria-labelledby="toc-title" class="toc">
@@ -72,11 +72,22 @@
 <section aria-labelledby="apple-watch-title" id="apple-watch">
 <h2 id="apple-watch-title">Apple Watch</h2>
 <h3>Como uso o app do Watch?</h3>
-<p>Instale Chess Best Move no iPhone emparelhado e o app complementar no Apple Watch (watchOS 26 ou posterior). Abra o app do iPhone uma vez e conceda acesso completo ao Fotos. A partir da versão 1.0.27, Analisar última captura usa a captura mais recente do iPhone sem limite de idade. Tentar novamente busca a captura mais recente e reconecta se necessário. Escolha Por extenso ou Notação de xadrez em Ajustes &gt; Análise &gt; Formato da jogada no iPhone; a preferência também vale no Watch.</p>
+<p>Você precisa do watchOS 26 ou posterior e de um iPhone emparelhado com iOS 26 ou posterior.</p>
+<ol class="watch-setup">
+<li>Instale o Chess Best Move no iPhone e no Apple Watch.</li>
+<li>No iPhone, abra o Chess Best Move e toque em <strong>Permitir acesso às capturas</strong>. Permita acesso total ao Fotos.</li>
+<li>Faça uma captura da posição de xadrez que queira estudar. Deixe o Chess Best Move em segundo plano no iPhone.</li>
+<li>Abra o Chess Best Move no Watch e toque em <strong>Analisar última captura</strong>.</li>
+<li>Aguarde alguns segundos. O lance e o tabuleiro aparecerão no Watch, que avisará com uma vibração.</li>
+</ol>
+<p>A partir da versão 1.0.27, capturas antigas também funcionam. Toque em Tentar novamente para reconectar e conferir a captura mais recente.</p>
+<p>Para mudar como os lances são escritos, escolha Por extenso ou Notação de xadrez em Ajustes &gt; Análise &gt; Formato da jogada no iPhone. O Watch usa o mesmo ajuste.</p>
 <h3>O Watch analisa posições sozinho?</h3>
-<p>Não. O reconhecimento e o Stockfish são executados no iPhone. O Watch solicita uma análise e mostra o resultado; ele não monitora capturas continuamente. Uma complicação abre o app sem iniciar uma busca. As solicitações usam seu acesso Pro, análises grátis ou análises compradas. Uma busca iniciada pode consumir uma análise mesmo se a conexão cair antes de o resultado chegar.</p>
+<p>Não. O iPhone faz a análise. O Watch envia o pedido e mostra a resposta; ele não detecta novas capturas. Uma complicação abre o app, mas você ainda precisa tocar em Analisar.</p>
+<p>As análises no Watch usam o acesso Pro ou as análises que você já tem. Depois que a busca começa, uma análise pode ser usada mesmo que a conexão caia antes de o resultado chegar.</p>
 <h3>Por que meu Watch não recebe um resultado?</h3>
-<p>Mantenha o iPhone emparelhado por perto, abra Chess Best Move nele uma vez e confira se o Fotos tem acesso completo. Faça uma captura nova e tente de novo. A captura já deve estar no telefone; as solicitações do Watch não baixam imagens do Fotos do iCloud. Uma posição incerta precisa de confirmação no app do iPhone. Use o telefone para correções, compras e tempos maiores.</p>
+<p>Abra o Chess Best Move no iPhone e confira se o app tem acesso total ao Fotos. Depois, deixe o app em segundo plano, mantenha o iPhone por perto e tente novamente no Watch. A captura precisa estar salva no telefone; o Watch não consegue baixá-la do Fotos do iCloud.</p>
+<p>Use o app no iPhone para conferir peças duvidosas, fazer correções, comprar mais análises ou escolher um tempo de análise maior.</p>
 </section>
 <section aria-labelledby="importing-title" id="importing">
 <h2 id="importing-title">Importando uma posição</h2>
@@ -151,11 +162,11 @@
 <h3 id="read-result">Como interpreto o resultado?</h3>
 <dl class="pairs">
 <div><dt>Seta</dt><dd>O melhor lance, desenhada em azul sobre o tabuleiro. Um movimento de cavalo é desenhado como um L, o roque como uma seta para o rei e uma promoção com um pequeno ícone da nova peça.</dd></div>
-<div><dt>Lance</dt><dd>O melhor lance na notação padrão, por exemplo, <span class="mono">Nxf7+</span>, com as palavras abaixo dela: “Cavalo captura em f7, xeque”.</dd></div>
+<div><dt>Lance</dt><dd>Por padrão, os lances aparecem por extenso, como “Cavalo captura f7, xeque”. Escolha Notação de xadrez em Ajustes &gt; Análise &gt; Formato da jogada para ver um lance como <span class="mono">Nxf7+</span>.</dd></div>
 <div><dt>Avaliação</dt><dd>Do ponto de vista das brancas, em peões. <span class="mono">+0,62</span> significa que as brancas estão em vantagem e <span class="mono">−1,20</span> significa que as pretas estão em vantagem. <span class="mono">M3</span> significa que as brancas dão xeque-mate em 3 lances, e <span class="mono">−M3</span> significa que as pretas dão xeque-mate em 3 lances. A barra ao lado do tabuleiro mostra o mesmo.</dd></div>
 <div><dt>Linha</dt><dd>Os lances que o motor espera a seguir. São exibidos os primeiros 8 lances, contando separadamente os lances das brancas e das pretas; toque na linha para ver tudo.</dd></div>
 <div><dt>Profundidade, tempo, velocidade</dt><dd>Qual foi a profundidade da busca, quanto tempo ela durou e quantas posições por segundo foram analisadas.</dd></div>
-<div><dt>Xeque, xeque-mate ou empate por afogamento</dt><dd>Um banner de Xeque ou Xeque-mate destaca o efeito do lance exibido. Quando o lado a jogar não tem lances legais, o resultado mostra Xeque-mate ou Empate por afogamento em vez de um lance. Uma avaliação como M2 indica um mate forçado nos próximos lances; não significa que o primeiro lance já seja xeque-mate.</dd></div>
+<div><dt>Xeque, xeque-mate ou empate por afogamento</dt><dd>O texto do lance indica xeque ou xeque-mate, e o tabuleiro ganha uma leve tonalidade. Se não houver lances legais, o resultado mostra Xeque-mate ou Afogamento. Uma avaliação M2 significa que o motor prevê mate em dois lances.</dd></div>
 </dl>
 <p>Se você editar as peças, o app mantém o estilo do tabuleiro e marca a posição como Editada. Mantenha o tabuleiro pressionado para compará-lo com a captura original.</p>
 <h3 id="offline">O aplicativo precisa de conexão com a Internet?</h3>

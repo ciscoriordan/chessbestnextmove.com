@@ -49,7 +49,7 @@
 <div class="doc-head">
 <p class="label">Support</p>
 <h1>Questions and Answers</h1>
-<p class="intro">How to bring in a position, fix what the app read, and understand analyses and purchases. Still stuck? Email <a href="mailto:support@motomatic.com">support@motomatic.com</a>.</p>
+<p class="intro">Need help with a screenshot, a move, or a purchase? Start here. If you're still stuck, email <a href="mailto:support@motomatic.com">support@motomatic.com</a>.</p>
 </div>
 <div class="doc-layout">
 <nav aria-labelledby="toc-title" class="toc">
@@ -72,11 +72,22 @@
 <section aria-labelledby="apple-watch-title" id="apple-watch">
 <h2 id="apple-watch-title">Apple Watch</h2>
 <h3>How Do I Use the Watch App?</h3>
-<p>Install Chess Best Move on your paired iPhone and its companion on Apple Watch (watchOS 26 or later). Open the iPhone app once and grant Full Access to Photos. From version 1.0.27, Analyze latest screenshot uses the latest iPhone screenshot with no age cutoff. Try again checks the latest screenshot again and reconnects if needed. Choose Words or Chess Notation in Settings &gt; Analysis &gt; Move Format on iPhone; the preference also applies on Watch.</p>
+<p>You'll need watchOS 26 or later and a paired iPhone with iOS 26 or later.</p>
+<ol class="watch-setup">
+<li>Install Chess Best Move on your iPhone and Apple Watch.</li>
+<li>On your iPhone, open Chess Best Move and tap <strong>Allow access to your screenshots</strong>. Allow Full Access to Photos.</li>
+<li>Take a screenshot of the chess position you want to study. Leave Chess Best Move in the background on your iPhone.</li>
+<li>Open Chess Best Move on your Watch and tap <strong>Analyze latest screenshot</strong>.</li>
+<li>Give it a few seconds. The move and board will appear on your Watch, with a tap to let you know they're ready.</li>
+</ol>
+<p>In version 1.0.27 or later, older screenshots work too. Tap Try again to reconnect and check the latest screenshot.</p>
+<p>To change how moves are written, choose Words or Chess Notation in Settings &gt; Analysis &gt; Move Format on your iPhone. Your Watch uses the same setting.</p>
 <h3>Does the Watch Analyze Positions by Itself?</h3>
-<p>No. Recognition and Stockfish run on your iPhone. The Watch requests an analysis and displays the result; it does not continuously monitor screenshots. A watch-face complication opens the app without starting a search. Watch requests use your existing Pro access, free analyses or purchased analyses. A search that starts can use an analysis even if the connection drops before its result returns.</p>
+<p>No. Your iPhone does the analysis. The Watch sends the request and shows the answer. It doesn't watch for new screenshots. A complication opens the app; you still need to tap Analyze.</p>
+<p>Watch analyses use the Pro access or analyses you already have. Once a search starts, it may use an analysis even if the connection drops before the result arrives.</p>
 <h3>Why Is My Watch Not Getting a Result?</h3>
-<p>Keep the paired iPhone nearby, open Chess Best Move on it once, and check that Photos access is set to Full Access. Take a fresh screenshot and try again. The screenshot must already be on the phone; Watch requests do not download images from iCloud Photos. An uncertain position needs confirmation in the iPhone app. Use the phone for corrections, purchases and longer think times.</p>
+<p>Open Chess Best Move on your iPhone and check that it has Full Access to Photos. Then leave it in the background, keep your iPhone nearby, and try again on the Watch. The screenshot must be saved on your phone; the Watch can't download it from iCloud Photos.</p>
+<p>Use the iPhone app to check any pieces it isn't sure about, make corrections, buy more analyses, or choose a longer think time.</p>
 </section>
 <section aria-labelledby="importing-title" id="importing">
 <h2 id="importing-title">Importing a Position</h2>
@@ -151,11 +162,11 @@
 <h3 id="read-result">How Do I Read the Result?</h3>
 <dl class="pairs">
 <div><dt>Arrow</dt><dd>The best move, drawn in blue over the board. A knight move is drawn as an L, castling as one arrow for the king, and a promotion with a small badge of the new piece.</dd></div>
-<div><dt>Move</dt><dd>The best move in standard notation, for example <span class="mono">Nxf7+</span>, with the words under it: “Knight takes f7, check”.</dd></div>
+<div><dt>Move</dt><dd>Words are the default, such as “Knight takes f7, check.” Choose Chess Notation in Settings &gt; Analysis &gt; Move Format to show a move such as <span class="mono">Nxf7+</span> instead.</dd></div>
 <div><dt>Evaluation</dt><dd>From White’s point of view, in pawns. <span class="mono">+0.62</span> means White is better and <span class="mono">−1.20</span> means Black is better. <span class="mono">M3</span> means White mates in 3, and <span class="mono">−M3</span> means Black mates in 3. The bar beside the board shows the same.</dd></div>
 <div><dt>Line</dt><dd>The moves the engine expects next. The first 8 moves, counting White’s and Black’s moves separately, are shown; tap the line to see all of it.</dd></div>
 <div><dt>Depth, time, speed</dt><dd>How deep the search went, how long it ran, and how many positions per second it looked at.</dd></div>
-<div><dt>Check, Checkmate or Stalemate</dt><dd>A Check or Checkmate banner highlights what the displayed move does. When the side to move has no legal moves, the result shows Checkmate or Stalemate instead of a move. A mate score such as M2 means a forced mate is coming; it does not mean the first move is already checkmate.</dd></div>
+<div><dt>Check, Checkmate or Stalemate</dt><dd>The move text says when the move gives check or checkmate, and the board gets a light tint. If there are no legal moves, the result says Checkmate or Stalemate. An M2 score means the engine expects mate in two moves.</dd></div>
 </dl>
 <p>If you edit pieces, the app keeps the board style and marks the position Edited. Press and hold the board to compare it with your original screenshot.</p>
 <h3 id="offline">Does the App Need an Internet Connection?</h3>

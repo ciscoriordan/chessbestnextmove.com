@@ -49,7 +49,7 @@
 <div class="doc-head">
 <p class="label">Assistance</p>
 <h1>Questions et réponses</h1>
-<p class="intro">Comment importer une position, corriger ce que l’application a lu et comprendre les analyses et les achats. Vous êtes toujours bloqué ? Envoyez un e-mail à <a href="mailto:support@motomatic.com">support@motomatic.com</a>.</p>
+<p class="intro">Besoin d’aide pour une capture, un coup ou un achat ? Commencez ici. Si vous ne trouvez pas la réponse, écrivez à <a href="mailto:support@motomatic.com">support@motomatic.com</a>.</p>
 </div>
 <div class="doc-layout">
 <nav aria-labelledby="toc-title" class="toc">
@@ -72,11 +72,22 @@
 <section aria-labelledby="apple-watch-title" id="apple-watch">
 <h2 id="apple-watch-title">Apple Watch</h2>
 <h3>Comment utiliser l’app sur la Watch ?</h3>
-<p>Installez Chess Best Move sur l’iPhone jumelé et son app compagnon sur l’Apple Watch (watchOS 26 ou ultérieur). Ouvrez une fois l’app iPhone et accordez l’accès complet à Photos. À partir de la version 1.0.27, Analyser la dernière capture utilise la dernière capture de l’iPhone sans limite d’ancienneté. Réessayer recherche à nouveau la dernière capture et rétablit la connexion si nécessaire. Choisissez En toutes lettres ou Notation échiquéenne dans Réglages &gt; Analyse &gt; Format des coups sur iPhone ; ce choix s’applique aussi à la Watch.</p>
+<p>Il vous faut watchOS 26 ou une version ultérieure et un iPhone jumelé avec iOS 26 ou une version ultérieure.</p>
+<ol class="watch-setup">
+<li>Installez Chess Best Move sur votre iPhone et votre Apple Watch.</li>
+<li>Sur l’iPhone, ouvrez Chess Best Move et touchez <strong>Autoriser l’accès aux captures</strong>. Accordez l’accès complet à Photos.</li>
+<li>Prenez une capture de la position d’échecs que vous voulez étudier. Laissez Chess Best Move en arrière-plan sur l’iPhone.</li>
+<li>Ouvrez Chess Best Move sur votre Watch et touchez <strong>Analyser la dernière capture</strong>.</li>
+<li>Patientez quelques secondes. Le coup et l’échiquier apparaîtront sur votre Watch, qui vous préviendra par une vibration.</li>
+</ol>
+<p>À partir de la version 1.0.27, les captures plus anciennes fonctionnent aussi. Touchez Réessayer pour rétablir la connexion et vérifier la dernière capture.</p>
+<p>Sur l’iPhone, ouvrez Réglages &gt; Analyse &gt; Format des coups et choisissez En toutes lettres ou Notation échiquéenne. La Watch utilise le même réglage.</p>
 <h3>La Watch analyse-t-elle les positions elle-même ?</h3>
-<p>Non. La reconnaissance et Stockfish fonctionnent sur l’iPhone. La Watch demande une analyse et affiche le résultat ; elle ne surveille pas les captures en continu. Une complication ouvre l’app sans lancer de recherche. Les demandes utilisent votre accès Pro, vos analyses gratuites ou vos analyses achetées. Une recherche commencée peut consommer une analyse même si la connexion est coupée avant le retour du résultat.</p>
+<p>Non. C’est l’iPhone qui fait l’analyse. La Watch envoie la demande et affiche la réponse ; elle ne détecte pas les nouvelles captures. Une complication ouvre l’app, mais il faut ensuite toucher Analyser.</p>
+<p>Les analyses sur Watch utilisent votre accès Pro ou les analyses qu’il vous reste. Une fois la recherche lancée, une analyse peut être décomptée même si la connexion est perdue avant l’arrivée du résultat.</p>
 <h3>Pourquoi ma Watch ne reçoit-elle pas de résultat ?</h3>
-<p>Gardez l’iPhone jumelé à proximité, ouvrez Chess Best Move dessus une fois et vérifiez que Photos dispose de l’accès complet. Prenez une nouvelle capture et réessayez. La capture doit déjà être sur le téléphone ; les demandes de la Watch ne téléchargent pas d’images depuis Photos iCloud. Une position incertaine doit être confirmée dans l’app sur l’iPhone. Utilisez le téléphone pour les corrections, les achats et les temps de réflexion plus longs.</p>
+<p>Ouvrez Chess Best Move sur l’iPhone et vérifiez que l’app a l’accès complet à Photos. Laissez-la ensuite en arrière-plan, gardez l’iPhone à proximité et réessayez sur la Watch. La capture doit être enregistrée sur le téléphone ; la Watch ne peut pas la télécharger depuis Photos iCloud.</p>
+<p>Utilisez l’app sur l’iPhone pour vérifier les pièces incertaines, faire des corrections, acheter des analyses ou choisir un temps de réflexion plus long.</p>
 </section>
 <section aria-labelledby="importing-title" id="importing">
 <h2 id="importing-title">Importation d’une position</h2>
@@ -151,11 +162,11 @@
 <h3 id="read-result">Comment interpréter le résultat ?</h3>
 <dl class="pairs">
 <div><dt>Flèche</dt><dd>Le meilleur coup, tracé en bleu sur l’échiquier. Un coup de cavalier est représenté par un L, le roque par une flèche pour le roi, et une promotion par un petit badge indiquant la nouvelle pièce.</dd></div>
-<div><dt>Coup</dt><dd>Le meilleur coup en notation standard, par exemple <span class="mono">Nxf7+</span>, avec les mots en dessous : « Le cavalier prend en f7, échec ».</dd></div>
+<div><dt>Coup</dt><dd>Les coups s’affichent par défaut en toutes lettres, par exemple « Cavalier prend f7, échec ». Choisissez Notation échiquéenne dans Réglages &gt; Analyse &gt; Format des coups pour afficher un coup comme <span class="mono">Nxf7+</span>.</dd></div>
 <div><dt>Évaluation</dt><dd>Du point de vue des Blancs, en pions. <span class="mono">+0.62</span> indique un avantage blanc et <span class="mono">−1.20</span> un avantage noir. <span class="mono">M3</span> indique que les Blancs font mat en 3 coups, <span class="mono">−M3</span> que les Noirs font mat en 3. La barre à côté de l’échiquier représente la même évaluation.</dd></div>
 <div><dt>Variante</dt><dd>Les coups prévus par le moteur. Les 8 premiers demi-coups sont affichés, en comptant séparément ceux des Blancs et des Noirs ; touchez la variante pour la voir entièrement.</dd></div>
 <div><dt>Profondeur, temps, vitesse</dt><dd>La profondeur de la recherche, sa durée et le nombre de positions analysées par seconde.</dd></div>
-<div><dt>Échec, échec et mat ou pat</dt><dd>Une bannière « Échec » ou « Échec et mat » met en évidence l’effet du coup affiché. Lorsque le camp dont c’est le tour de jouer n’a aucun coup légal, le résultat affiche « Échec et mat » ou « Pat » à la place d’un coup. Un score de mat tel que M2 signifie qu’un mat forcé est imminent ; cela ne signifie pas que le premier coup est déjà un échec et mat.</dd></div>
+<div><dt>Échec, échec et mat ou pat</dt><dd>Le texte du coup indique s’il donne échec ou mat, et l’échiquier prend une légère teinte. S’il n’y a aucun coup légal, le résultat indique Échec et mat ou Pat. Un score M2 signifie que le moteur prévoit un mat en deux coups.</dd></div>
 </dl>
 <p>Si vous modifiez les pièces, l’app conserve le style de l’échiquier et marque la position comme « Modifié ». Maintenez le doigt sur l’échiquier pour le comparer à votre capture d’origine.</p>
 <h3 id="offline">L’application nécessite-t-elle une connexion Internet ?</h3>

@@ -143,20 +143,20 @@
       "privacy.html"
     ]
   },
-  "0a0153eefa5f15375fa6": {
-    "source": "The Watch companion is included in version 1.0.25 or later. It requires watchOS 26 or later and a paired iPhone with Chess Best Move installed.",
+  "d91e6ba56dee639c9123": {
+    "source": "The Watch app is included. You'll need watchOS 26 or later and a paired iPhone with Chess Best Move installed.",
     "pages": [
       "index.html"
     ]
   },
-  "7d512d053bf7fe4bcb1e": {
-    "source": "From version 1.0.27, tap Analyze latest screenshot on your Watch to analyze the latest iPhone screenshot, regardless of its age. Your iPhone recognizes the board and runs a three-second Stockfish search in the background.",
+  "8836948daecada3d9da9": {
+    "source": "Tap Analyze latest screenshot on your Watch. Your iPhone reads the board and spends three seconds finding a move. Older screenshots work too in version 1.0.27 or later.",
     "pages": [
       "index.html"
     ]
   },
-  "406594f6f6379a560bc3": {
-    "source": "Read the move and see its arrow on your wrist, with a haptic when the result arrives. Add a watch-face complication to open the app quickly. Your existing Pro access or analysis balance applies.",
+  "cbcd4cb8ad789dc32a64": {
+    "source": "The move and board appear on your Watch, and you'll feel a tap when they're ready. Add a complication to your watch face to open the app. Use the Pro access or analyses you already have.",
     "pages": [
       "index.html"
     ]
@@ -173,8 +173,8 @@
       "index.html"
     ]
   },
-  "6541c3c71651bfbd8ea4": {
-    "source": "More room to study the position. On iPad, the board and analysis sit side by side.",
+  "28bb1d23c31df607e240": {
+    "source": "On iPad, the board and analysis sit side by side.",
     "pages": [
       "index.html"
     ]
@@ -185,8 +185,8 @@
       "index.html"
     ]
   },
-  "ca286d6a74a1c1975fa7": {
-    "source": "Bring in a screenshot and the app reads the board. With unlimited access, analysis starts automatically; with individual analyses, tap Analyze. If anything is unclear, it asks you to check the position first.",
+  "38abacb61c065ff62850": {
+    "source": "Choose a screenshot and the app reads the board. It asks you to check any pieces it isn't sure about. With unlimited access, analysis starts automatically; otherwise, tap Analyze.",
     "pages": [
       "index.html"
     ]
@@ -215,8 +215,8 @@
       "index.html"
     ]
   },
-  "808bda5a3f898a7171d1": {
-    "source": "Capture a flat, digital board with the whole board visible, such as a position from a game you are reviewing or a puzzle.",
+  "407a0c055c9602f3e678": {
+    "source": "Take a screenshot of a puzzle or a position you want to review. Make sure the whole board is visible.",
     "pages": [
       "index.html"
     ]
@@ -227,8 +227,8 @@
       "index.html"
     ]
   },
-  "d50b6bea64c406ed562b": {
-    "source": "Tap Use latest screenshot, choose an image from Photos, share or paste it, or run your screenshot shortcut.",
+  "6c94b103854d2356ecb8": {
+    "source": "Tap Use latest screenshot, choose from Photos, or share or paste an image. You can also use a shortcut.",
     "pages": [
       "index.html"
     ]
@@ -239,8 +239,8 @@
       "index.html"
     ]
   },
-  "76046a3edaf78b54c571": {
-    "source": "The app finds the board, identifies each piece, and works out which side is at the bottom and whose move it is. Squares it is unsure about are marked, so you can confirm or fix them before anything runs.",
+  "dd70193d4fc2222f3b48": {
+    "source": "Check that the pieces are in the right places and the correct side is to move. Tap a marked square to fix it before you analyze.",
     "pages": [
       "index.html"
     ]
@@ -251,8 +251,8 @@
       "index.html"
     ]
   },
-  "fb94f5757edc597d4dbf": {
-    "source": "Stockfish 19 thinks for the time you choose, then draws the move as an arrow over the board and shows it in notation, with the evaluation and the line it expects.",
+  "e051ad3e613b21c81651": {
+    "source": "Choose how long to think, then read the move or follow the arrow on the board. You can show moves in words or chess notation.",
     "pages": [
       "index.html"
     ]
@@ -263,8 +263,8 @@
       "index.html"
     ]
   },
-  "5d13bcb10fc86bfae839": {
-    "source": "Recognition and analysis both run on your iPhone or iPad. There is no account to create.",
+  "4d3ad0c722f5c061956c": {
+    "source": "Your iPhone or iPad does the analysis. You don't need an account or an internet connection.",
     "pages": [
       "index.html"
     ]
@@ -275,8 +275,8 @@
       "index.html"
     ]
   },
-  "bce73995b4c86882709c": {
-    "source": "The app finds the board with its own image code and reads the pieces with a Core ML model built into the app. Squares it is unsure about are marked for you to check. It handles common layouts, such as a board beside an evaluation bar, highlighted last moves and drawn arrows. Textured board themes and unusual piece sets may not be recognized yet.",
+  "9ec0e90b22646c297334": {
+    "source": "The app reads the pieces from your screenshot and marks any it isn't sure about. It can handle arrows, highlighted moves, and an evaluation bar beside the board. Unusual pieces or textured boards can be harder to read.",
     "pages": [
       "index.html"
     ]
@@ -643,8 +643,8 @@
       "support.html"
     ]
   },
-  "3b71e7e5193ebff6acf3": {
-    "source": "How to bring in a position, fix what the app read, and understand analyses and purchases. Still stuck? Email <a href=\"mailto:support@motomatic.com\">support@motomatic.com</a>.",
+  "cab0574e6578395fe664": {
+    "source": "Need help with a screenshot, a move, or a purchase? Start here. If you're still stuck, email <a href=\"mailto:support@motomatic.com\">support@motomatic.com</a>.",
     "pages": [
       "support.html"
     ]
@@ -728,8 +728,50 @@
       "support.html"
     ]
   },
-  "de456877e639f440c2f0": {
-    "source": "Install Chess Best Move on your paired iPhone and its companion on Apple Watch (watchOS 26 or later). Open the iPhone app once and grant Full Access to Photos. From version 1.0.27, Analyze latest screenshot uses the latest iPhone screenshot with no age cutoff. Try again checks the latest screenshot again and reconnects if needed. Choose Words or Chess Notation in Settings &gt; Analysis &gt; Move Format on iPhone; the preference also applies on Watch.",
+  "93aeea1e2682c83f5d8e": {
+    "source": "You'll need watchOS 26 or later and a paired iPhone with iOS 26 or later.",
+    "pages": [
+      "support.html"
+    ]
+  },
+  "ccae6c76af30fcbb6fd3": {
+    "source": "Install Chess Best Move on your iPhone and Apple Watch.",
+    "pages": [
+      "support.html"
+    ]
+  },
+  "d8d062aa26d8e126d1b9": {
+    "source": "On your iPhone, open Chess Best Move and tap <strong>Allow access to your screenshots</strong>. Allow Full Access to Photos.",
+    "pages": [
+      "support.html"
+    ]
+  },
+  "1e232db86ef72a5e613d": {
+    "source": "Take a screenshot of the chess position you want to study. Leave Chess Best Move in the background on your iPhone.",
+    "pages": [
+      "support.html"
+    ]
+  },
+  "ce4992e923d385ce37ac": {
+    "source": "Open Chess Best Move on your Watch and tap <strong>Analyze latest screenshot</strong>.",
+    "pages": [
+      "support.html"
+    ]
+  },
+  "66d34fa0a69b9d9156f4": {
+    "source": "Give it a few seconds. The move and board will appear on your Watch, with a tap to let you know they're ready.",
+    "pages": [
+      "support.html"
+    ]
+  },
+  "ed552947e46868973074": {
+    "source": "In version 1.0.27 or later, older screenshots work too. Tap Try again to reconnect and check the latest screenshot.",
+    "pages": [
+      "support.html"
+    ]
+  },
+  "ac988bbf4094f0a9a5ea": {
+    "source": "To change how moves are written, choose Words or Chess Notation in Settings &gt; Analysis &gt; Move Format on your iPhone. Your Watch uses the same setting.",
     "pages": [
       "support.html"
     ]
@@ -740,8 +782,14 @@
       "support.html"
     ]
   },
-  "f8a0284c2eb3b1276c09": {
-    "source": "No. Recognition and Stockfish run on your iPhone. The Watch requests an analysis and displays the result; it does not continuously monitor screenshots. A watch-face complication opens the app without starting a search. Watch requests use your existing Pro access, free analyses or purchased analyses. A search that starts can use an analysis even if the connection drops before its result returns.",
+  "2b47156de8ce8e4c7359": {
+    "source": "No. Your iPhone does the analysis. The Watch sends the request and shows the answer. It doesn't watch for new screenshots. A complication opens the app; you still need to tap Analyze.",
+    "pages": [
+      "support.html"
+    ]
+  },
+  "0397a940401e529cba52": {
+    "source": "Watch analyses use the Pro access or analyses you already have. Once a search starts, it may use an analysis even if the connection drops before the result arrives.",
     "pages": [
       "support.html"
     ]
@@ -752,8 +800,14 @@
       "support.html"
     ]
   },
-  "f0136ba6a77a102b25d7": {
-    "source": "Keep the paired iPhone nearby, open Chess Best Move on it once, and check that Photos access is set to Full Access. Take a fresh screenshot and try again. The screenshot must already be on the phone; Watch requests do not download images from iCloud Photos. An uncertain position needs confirmation in the iPhone app. Use the phone for corrections, purchases and longer think times.",
+  "2b04abd915d9e67bc66c": {
+    "source": "Open Chess Best Move on your iPhone and check that it has Full Access to Photos. Then leave it in the background, keep your iPhone nearby, and try again on the Watch. The screenshot must be saved on your phone; the Watch can't download it from iCloud Photos.",
+    "pages": [
+      "support.html"
+    ]
+  },
+  "1405b0145e6a066b4d7b": {
+    "source": "Use the iPhone app to check any pieces it isn't sure about, make corrections, buy more analyses, or choose a longer think time.",
     "pages": [
       "support.html"
     ]
@@ -1124,8 +1178,8 @@
       "support.html"
     ]
   },
-  "68556a9d77f987be98de": {
-    "source": "The best move in standard notation, for example <span class=\"mono\">Nxf7+</span>, with the words under it: “Knight takes f7, check”.",
+  "3c2f6fdbf447f4952994": {
+    "source": "Words are the default, such as “Knight takes f7, check.” Choose Chess Notation in Settings &gt; Analysis &gt; Move Format to show a move such as <span class=\"mono\">Nxf7+</span> instead.",
     "pages": [
       "support.html"
     ]
@@ -1172,8 +1226,8 @@
       "support.html"
     ]
   },
-  "4aad07daedf850061d9a": {
-    "source": "A Check or Checkmate banner highlights what the displayed move does. When the side to move has no legal moves, the result shows Checkmate or Stalemate instead of a move. A mate score such as M2 means a forced mate is coming; it does not mean the first move is already checkmate.",
+  "d710b2b206c065fe0501": {
+    "source": "The move text says when the move gives check or checkmate, and the board gets a light tint. If there are no legal moves, the result says Checkmate or Stalemate. An M2 score means the engine expects mate in two moves.",
     "pages": [
       "support.html"
     ]
@@ -3174,14 +3228,14 @@
       "samples.html"
     ]
   },
-  "48ba7f9a55b7f6608d02": {
-    "source": "Four pictures of chess positions, for trying Chess Best Move without hunting for a\n        screenshot of your own. Press and hold a picture, then choose Add to Photos. Open the app and\n        import it.",
+  "14877135ed61dd08b4c8": {
+    "source": "Try the app with one of these positions. Press and hold an image, choose Add to Photos, then open Chess Best Move and import it.",
     "pages": [
       "samples.html"
     ]
   },
-  "ea5731a566092cbd791d": {
-    "source": "These are drawn for this page. They are not from any chess site, and nothing here is anyone\n        else’s artwork.",
+  "399918855f503a97d50c": {
+    "source": "We drew these boards for this page.",
     "pages": [
       "samples.html"
     ]
@@ -3222,8 +3276,8 @@
       "samples.html"
     ]
   },
-  "f9fe5ecf7b5ea0fc4b0a": {
-    "source": "The same position as the middlegame above, with another window over part of the board. The app\n          should say it cannot read those squares and ask you to look, rather than inventing pieces. It is\n          not a fifth position: analyzing it after the middlegame one costs nothing, because the app already\n          read that board.",
+  "d14261b886a5fffcf928": {
+    "source": "This is the middlegame position from above, with part of the board covered. The app should mark the hidden squares for you to check. If you've already analyzed the uncovered board, trying this image doesn't use another analysis.",
     "pages": [
       "samples.html"
     ]
@@ -3240,8 +3294,8 @@
       "samples.html"
     ]
   },
-  "5c4963638b27f50fe558": {
-    "source": "The four positions above are all different, which matters: re-reading a position you have\n          already analyzed is free, so the same board imported twice does not use a second analysis. Four\n          different positions are what it takes to see the purchase screen.",
+  "eaa752c955def4b82683": {
+    "source": "New users get three free analyses. Try all four positions to see the purchase options. You can analyze the same position again without using another analysis.",
     "pages": [
       "samples.html"
     ]

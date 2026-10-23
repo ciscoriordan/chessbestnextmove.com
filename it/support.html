@@ -49,7 +49,7 @@
 <div class="doc-head">
 <p class="label">Assistenza</p>
 <h1>Domande e risposte</h1>
-<p class="intro">Come importare una posizione, correggere ciò che l’app ha letto e comprendere le analisi e gli acquisti. Ancora in difficoltà? Invia un’e-mail a <a href="mailto:support@motomatic.com">support@motomatic.com</a>.</p>
+<p class="intro">Ti serve aiuto con uno screenshot, una mossa o un acquisto? Inizia da qui. Se non trovi la risposta, scrivi a <a href="mailto:support@motomatic.com">support@motomatic.com</a>.</p>
 </div>
 <div class="doc-layout">
 <nav aria-labelledby="toc-title" class="toc">
@@ -72,11 +72,22 @@
 <section aria-labelledby="apple-watch-title" id="apple-watch">
 <h2 id="apple-watch-title">Apple Watch</h2>
 <h3>Come si usa l’app sul Watch?</h3>
-<p>Installa Chess Best Move sull’iPhone abbinato e l’app complementare su Apple Watch (watchOS 26 o successivo). Apri una volta l’app per iPhone e concedi accesso completo a Foto. Dalla versione 1.0.27, Analizza ultimo screenshot usa l’ultimo screenshot dell’iPhone senza limiti di data. Riprova cerca di nuovo l’ultimo screenshot e ristabilisce la connessione se necessario. Scegli In parole o Notazione scacchistica in Impostazioni &gt; Analisi &gt; Formato delle mosse su iPhone; la preferenza vale anche sul Watch.</p>
+<p>Servono watchOS 26 o successivo e un iPhone abbinato con iOS 26 o successivo.</p>
+<ol class="watch-setup">
+<li>Installa Chess Best Move sull’iPhone e sull’Apple Watch.</li>
+<li>Sull’iPhone, apri Chess Best Move e tocca <strong>Consenti l’accesso agli screenshot</strong>. Consenti l’accesso completo a Foto.</li>
+<li>Fai uno screenshot della posizione di scacchi che vuoi studiare. Lascia Chess Best Move in background sull’iPhone.</li>
+<li>Apri Chess Best Move sul Watch e tocca <strong>Analizza ultimo screenshot</strong>.</li>
+<li>Aspetta qualche secondo. La mossa e la scacchiera compariranno sul Watch, che ti avviserà con una vibrazione.</li>
+</ol>
+<p>Dalla versione 1.0.27 funzionano anche gli screenshot meno recenti. Tocca Riprova per riconnetterti e controllare l’ultimo screenshot.</p>
+<p>Per scegliere il formato delle mosse, apri Impostazioni &gt; Analisi &gt; Formato delle mosse sull’iPhone e scegli In parole o Notazione scacchistica. Il Watch usa la stessa impostazione.</p>
 <h3>Il Watch analizza le posizioni da solo?</h3>
-<p>No. Il riconoscimento e Stockfish funzionano sull’iPhone. Il Watch richiede un’analisi e mostra il risultato; non monitora continuamente gli screenshot. Una complicazione apre l’app senza avviare una ricerca. Le richieste usano l’accesso Pro, le analisi gratuite o quelle acquistate. Una ricerca avviata può consumare un’analisi anche se la connessione si interrompe prima che il risultato arrivi.</p>
+<p>No. L’analisi la fa l’iPhone. Il Watch invia la richiesta e mostra la risposta; non rileva nuovi screenshot. Una complicazione apre l’app, ma devi ancora toccare Analizza.</p>
+<p>Le analisi sul Watch usano l’accesso Pro o le analisi che hai già. Una volta iniziata la ricerca, può essere usata un’analisi anche se la connessione cade prima che arrivi il risultato.</p>
 <h3>Perché il mio Watch non riceve un risultato?</h3>
-<p>Tieni vicino l’iPhone abbinato, apri Chess Best Move una volta e verifica che Foto abbia accesso completo. Scatta un nuovo screenshot e riprova. Lo screenshot deve essere già sul telefono; le richieste del Watch non scaricano immagini da Foto di iCloud. Una posizione incerta richiede conferma nell’app sull’iPhone. Usa il telefono per correzioni, acquisti e tempi di riflessione più lunghi.</p>
+<p>Apri Chess Best Move sull’iPhone e controlla che abbia l’accesso completo a Foto. Poi lascia l’app in background, tieni l’iPhone vicino e riprova sul Watch. Lo screenshot deve essere salvato sul telefono: il Watch non può scaricarlo da Foto di iCloud.</p>
+<p>Usa l’app sull’iPhone per controllare i pezzi incerti, correggere la posizione, comprare altre analisi o scegliere un tempo di analisi più lungo.</p>
 </section>
 <section aria-labelledby="importing-title" id="importing">
 <h2 id="importing-title">Importazione di una posizione</h2>
@@ -151,11 +162,11 @@
 <h3 id="read-result">Come si legge il risultato?</h3>
 <dl class="pairs">
 <div><dt>Freccia</dt><dd>La mossa migliore, tracciata in blu sulla scacchiera. La mossa del cavallo è rappresentata da una L, l’arrocco da una freccia per il re e la promozione da un piccolo simbolo del nuovo pezzo.</dd></div>
-<div><dt>Mossa</dt><dd>La mossa migliore in notazione standard, per esempio <span class="mono">Nxf7+</span>, accompagnata dalla descrizione “Cavallo cattura in f7, scacco”.</dd></div>
+<div><dt>Mossa</dt><dd>Le mosse sono scritte in parole per impostazione predefinita, ad esempio «Cavallo prende f7, scacco». Scegli Notazione scacchistica in Impostazioni &gt; Analisi &gt; Formato delle mosse per vedere una mossa come <span class="mono">Nxf7+</span>.</dd></div>
 <div><dt>Valutazione</dt><dd>Dal punto di vista del Bianco, in pedoni. <span class="mono">+0.62</span> significa che il Bianco è in vantaggio e <span class="mono">−1.20</span> che è in vantaggio il Nero. <span class="mono">M3</span> indica matto in 3 mosse per il Bianco, <span class="mono">−M3</span> matto in 3 per il Nero. La barra accanto alla scacchiera mostra la stessa valutazione.</dd></div>
 <div><dt>Variante</dt><dd>Le mosse che il motore prevede. Sono mostrate le prime 8 semimosse, contando separatamente quelle del Bianco e del Nero; tocca la variante per vederla interamente.</dd></div>
 <div><dt>Profondità, tempo, velocità</dt><dd>La profondità della ricerca, la durata dell’esecuzione e il numero di posizioni esaminate al secondo.</dd></div>
-<div><dt>Scacco, scacco matto o stallo</dt><dd>Un banner «Scacco» o «Scacco matto» evidenzia l’effetto della mossa visualizzata. Quando la parte che deve muovere non ha mosse valide, il risultato mostra «Scacco matto» o «Stallo» al posto di una mossa. Un punteggio di matto come M2 indica che sta per verificarsi un matto forzato; non significa che la prima mossa sia già uno scacco matto.</dd></div>
+<div><dt>Scacco, scacco matto o stallo</dt><dd>Il testo della mossa indica se dà scacco o matto e la scacchiera assume una leggera tinta. Se non ci sono mosse legali, il risultato mostra Scacco matto o Stallo. Una valutazione M2 significa che il motore prevede matto in due mosse.</dd></div>
 </dl>
 <p>Se modifichi i pezzi, l’app mantiene lo stile della scacchiera e contrassegna la posizione come Modificata. Tieni premuta la scacchiera per confrontarla con lo screenshot originale.</p>
 <h3 id="offline">L’app richiede una connessione a Internet?</h3>
