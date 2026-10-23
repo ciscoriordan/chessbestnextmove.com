@@ -4167,5 +4167,12 @@
     "origin": "editorial",
     "reason": "Clarified that the app needs Photos permission and must return to the background before retrying from Watch.",
     "reviewedAt": "2026-10-23T02:33:35.961028+00:00"
+  },
+  "c3f448f9c3bfff4ed7ca": {
+    "source": "Import the Screenshot",
+    "translation": "Ekran görüntüsünü içe aktarın",
+    "origin": "editorial",
+    "reason": "Matched the explicit screenshot import heading.",
+    "reviewedAt": "2026-10-23T02:40:26.499736+00:00"
   }
 }
