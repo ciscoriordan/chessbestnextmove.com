@@ -114,11 +114,14 @@ locally synchronized Move Format preference. Earlier Watch builds used a 30-seco
 Use `python3 scripts/import_watch_screenshots.py CAPTURE_FOLDER --source-tag vVERSION`
 to import the app's seven verified native 416 × 496 Watch captures. It requires passed
 app-readiness UI test evidence and validates the input checksums. Koubou composes each unchanged
-native screen inside its Apple Watch case and band, using the source-controlled
-`scripts/koubou-watch.yml` layout and a verified installed frame asset. The 560 × 880 WebP
-derivatives preserve transparency around the device; the central display pixels are checked
-before encoding. The source tag, app source, capture time, frame identity and image hashes
-are recorded in `images/watch/manifest.json`. Install Koubou and its frames before importing.
+native screen inside its Apple Watch case, using the source-controlled
+`scripts/koubou-watch.yml` layout and a verified installed frame asset. The source-controlled
+`scripts/watch-case-mask.svg` removes the band, then the importer crops the extra vertical space.
+The 560 × 600 WebP derivatives preserve transparency around the case; the central display pixels
+and opacity are checked before encoding. The source tag, app source, capture time, frame identity and image hashes
+are recorded in `images/watch/manifest.json`, along with the mask hash and crop bounds.
+Install Koubou, its frames, and CairoSVG with its Cairo shared library before importing.
+Install the Python dependency with `python3 -m pip install CairoSVG`.
 English source images can declare `data-localized-src="images/watch/{locale}.webp"`;
 the page generator chooses the matching language and removes that build-only attribute.
 Edit Watch copy in the English templates and reviewed translation records, then regenerate.
@@ -139,7 +142,7 @@ App Review is pending. Earlier versions continue using the manual screenshot but
 Updated October 22, 2026 against the reviewed 1.0.27 (1) captures. All seven languages use five
 current iPhone screenshots and two iPad screenshots (result and forced mate), captured with
 StoreScreens and rendered with Koubou. The Watch section is titled "Apple Watch" and uses the
-matching 1.0.27 native launch capture inside a Koubou case and band. This release is awaiting
+matching 1.0.27 native launch capture inside a Koubou case with no band. This release is awaiting
 App Review; version-qualified instructions distinguish it from earlier app versions. Re-import
 the reviewed sets when the app changes, and keep each image's alt text aligned with its caption
 and visible interface. The local checker verifies image dimensions, locale, content hashes,

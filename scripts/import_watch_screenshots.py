@@ -3,11 +3,20 @@
 import argparse
 import hashlib
 import json
+import os
 from pathlib import Path
 import copy
 import subprocess
+import sys
 import tempfile
+from io import BytesIO
 
+# macOS does not search Homebrew's shared libraries by default. CairoSVG uses
+# the system Cairo library even when Python itself is managed by mise.
+if sys.platform == 'darwin':
+    os.environ.setdefault('DYLD_FALLBACK_LIBRARY_PATH', '/opt/homebrew/lib:/usr/local/lib:/usr/lib')
+
+import cairosvg
 import yaml
 
 from PIL import Image, ImageChops
@@ -35,6 +44,12 @@ def main():
     frame = frames / (configuration['device'] + '.png')
     assert hashlib.sha256(frame.read_bytes()).hexdigest() == configuration['frame_sha256']
     dimensions = configuration['output_size']
+    render_dimensions = configuration['render_size']
+    crop = configuration['output_crop']
+    assert dimensions == [crop[2] - crop[0], crop[3] - crop[1]]
+    mask_path = ROOT / 'scripts' / configuration['case_mask']
+    mask = Image.open(BytesIO(cairosvg.svg2png(url=str(mask_path)))).getchannel('A')
+    assert list(mask.size) == render_dimensions
     bounds = configuration['screen_bounds']
     assert bounds == {'x': 72, 'y': 192, 'width': 416, 'height': 496}
     images = {}
@@ -52,11 +67,14 @@ def main():
               'dimensions': dimensions, 'nativeDimensions': [416, 496],
               'renderer': subprocess.check_output(['kou', '--version'], text=True).strip(),
               'frame': configuration['device'], 'frameSHA256': configuration['frame_sha256'],
+              'framing': {'band': False, 'renderDimensions': render_dimensions,
+                          'crop': crop, 'mask': 'scripts/' + configuration['case_mask'],
+                          'maskSHA256': hashlib.sha256(mask_path.read_bytes()).hexdigest()},
               'locales': {}}
     with tempfile.TemporaryDirectory(prefix='cbm-web-watch-') as temporary:
         work = Path(temporary)
         config = {'project': {'name': 'Chess Best Move website Watch',
-                             'device': configuration['device'], 'output_size': dimensions,
+                             'device': configuration['device'], 'output_size': render_dimensions,
                              'output_dir': 'rendered'}, 'screenshots': {}}
         for locale, source in images.items():
             content = copy.deepcopy(configuration['content'])
@@ -75,16 +93,24 @@ def main():
             candidates = list((work / 'rendered').rglob(locale + '.png'))
             assert len(candidates) == 1
             with Image.open(candidates[0]) as image:
-                assert list(image.size) == dimensions and image.mode == 'RGBA'
+                assert list(image.size) == render_dimensions and image.mode == 'RGBA'
                 assert image.getpixel((0, 0))[3] == 0, 'Device artwork must remain transparent'
+                image.putalpha(ImageChops.multiply(image.getchannel('A'), mask))
+                image = image.crop(crop)
+                assert list(image.size) == dimensions
                 # The central display must retain the native pixels. This catches
                 # incorrect automatic bounds that move or crop text inside a bezel.
                 with Image.open(images[locale]) as native:
                     center = (64, 64, 352, 432)
-                    framed_center = (136, 256, 424, 624)
+                    framed_center = (bounds['x'] + center[0] - crop[0],
+                                     bounds['y'] + center[1] - crop[1],
+                                     bounds['x'] + center[2] - crop[0],
+                                     bounds['y'] + center[3] - crop[1])
                     difference = ImageChops.difference(native.crop(center).convert('RGB'),
                                                       image.crop(framed_center).convert('RGB'))
                     assert difference.getbbox() is None, 'Framing changed native display geometry'
+                    assert image.crop(framed_center).getchannel('A').getextrema() == (255, 255), \
+                        'Case mask obscured the native display'
                 target = work / (locale + '.webp')
                 image.save(target, 'WEBP', quality=90, method=6)
             staged[locale] = target.read_bytes()
@@ -94,7 +120,7 @@ def main():
         for locale, data in staged.items():
             (output / (locale + '.webp')).write_bytes(data)
     (output / 'manifest.json').write_text(json.dumps(record, indent=2) + '\n')
-    print('Imported seven localized Watch captures with Koubou case/band artwork and provenance')
+    print('Imported seven localized Watch captures with Koubou case artwork and provenance')
 
 
 if __name__ == '__main__':

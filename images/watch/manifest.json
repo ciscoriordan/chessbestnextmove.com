@@ -5,7 +5,7 @@
   "capture": "StoreScreens XCUITest: Analyze exists, enabled, visible, no alert",
   "dimensions": [
     560,
-    880
+    600
   ],
   "nativeDimensions": [
     416,
@@ -14,47 +14,62 @@
   "renderer": "Koubou v0.21.0",
   "frame": "Apple Watch S11 - 46mm - Titanium Natural + Sport Band Stone Gray",
   "frameSHA256": "b917a8d6a77e5bef3fba3554285abd7f0fa488d558cccaa5e86653b3c92c81f6",
+  "framing": {
+    "band": false,
+    "renderDimensions": [
+      560,
+      880
+    ],
+    "crop": [
+      0,
+      140,
+      560,
+      740
+    ],
+    "mask": "scripts/watch-case-mask.svg",
+    "maskSHA256": "a9d047f2f36256cd5758691a5a233a7713841a1690de8c77492fc52764da36cf"
+  },
   "locales": {
     "en": {
       "image": "en.webp",
       "sourceSHA256": "c4f35eb3848381545d7caea0864881780ac2604f24b0cf00ae3397eb2c78d464",
-      "webSHA256": "0f15f3ebecac507e6b4c66f78cfd105b7a38c4e3e8fdce2e83fa3f08cafcd13c",
+      "webSHA256": "a69c41962944dc75c0bfa306ab8ccde9ab02e0cfd950bcd3a66f7bd76f66f2ce",
       "capturedAt": "2026-10-23T00:24:16.945300+00:00"
     },
     "es": {
       "image": "es.webp",
       "sourceSHA256": "b593b62b985be9f07fff10cec7cd3f7b35cd0433587bfa79d7e412d4aa6244da",
-      "webSHA256": "d6313ef57576c069736c0587baa5a592a0d6fa6c1035cb5bdc245175e530e93e",
+      "webSHA256": "b8570cc49e711943e0ff9021c35868a1916ff74184df493ec987149954d8dff0",
       "capturedAt": "2026-10-23T00:24:16.948033+00:00"
     },
     "pt-BR": {
       "image": "pt-BR.webp",
       "sourceSHA256": "c46639e416d10591049d750755df7f6ecff3f09824a026ba609c8d87fc66a503",
-      "webSHA256": "7786a4b965b95c6b79ea05fbc357e8735537bbfd1ab7f5f704c3cb99ef87bc8b",
+      "webSHA256": "933615ae07818fa02707e8a86e74b2e2fc9862b95add89aec3b3d2c169b84d76",
       "capturedAt": "2026-10-23T00:24:16.950825+00:00"
     },
     "fr": {
       "image": "fr.webp",
       "sourceSHA256": "e48f37b4fc084d7ac9b848956ff105b70d32c988b6fdb03deb8863135f6bc011",
-      "webSHA256": "75a3e80a5f1204a992d762e0e936dcdcf786de9e996fc2c2d4557a31435a2675",
+      "webSHA256": "386048d06885f98298ea2542505ce1a55f93f52859bc2e4b13ec158fc8dd22ab",
       "capturedAt": "2026-10-23T00:24:16.953401+00:00"
     },
     "de": {
       "image": "de.webp",
       "sourceSHA256": "2a870785aebd188610736d60dd636613e2a64ce8da1404beb7999c7c5e5ac00f",
-      "webSHA256": "e9745a7179629c9070668edca72b08bc45053f649436e9cb08ac807168dcfd49",
+      "webSHA256": "3cf58a885035d8ddad45a8689cc91ee55ee5b4b9534c65807b34633d0cb6ee0f",
       "capturedAt": "2026-10-23T00:24:16.955933+00:00"
     },
     "it": {
       "image": "it.webp",
       "sourceSHA256": "2e49ee831b392d97cfc6424f5bdde086dbb91fbc91db225132f82111771bca0d",
-      "webSHA256": "700c991137a22e9964d4a2bd1a4a99c648eda1e1abb5174ba6801d15546207ab",
+      "webSHA256": "44a2397a67f864a0180176918c65aa36f122bd73e675cb02fadadc9fcf62e876",
       "capturedAt": "2026-10-23T00:24:16.958383+00:00"
     },
     "tr": {
       "image": "tr.webp",
       "sourceSHA256": "ca1a8ff3229799d3ac671da9d4ff52d4fb2203dba7d859e830982686ae9bae9a",
-      "webSHA256": "6530fa0683df1a2d4ecc69da1ad68c2d572fa5dd408c3e668b6fb761f1841ba5",
+      "webSHA256": "b7d107ead9c82c6763740ced7546c2841c27a95ef328f52119267ca88abf3929",
       "capturedAt": "2026-10-23T00:24:16.960930+00:00"
     }
   }

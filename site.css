@@ -1342,7 +1342,7 @@ main {
   .site-nav { order: 3; }
 }
 
-/* Koubou adds the case and band around an unchanged native Watch capture. */
+/* Koubou adds the case around an unchanged native Watch capture; the band is masked out. */
 .watch-layout {
   display: grid;
   grid-template-columns: minmax(0, 17rem) minmax(0, 1fr);

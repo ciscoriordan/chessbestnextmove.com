@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="880" viewBox="0 0 560 880">
+  <!-- Retain the case silhouette and crown from the verified Koubou frame. -->
+  <path fill="white" d="M280 153
+    C197 153 133 151 88 182
+    C44 212 31 265 31 352
+    V529
+    C31 613 42 656 77 690
+    C113 725 173 728 280 728
+    C387 728 447 725 483 690
+    C518 656 529 613 529 529
+    V352
+    C529 265 516 212 472 182
+    C427 151 363 153 280 153Z"/>
+  <rect x="518" y="286" width="35" height="92" rx="13" fill="white"/>
+</svg>
