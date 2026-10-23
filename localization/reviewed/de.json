@@ -4276,5 +4276,12 @@
     "origin": "editorial",
     "reason": "Updated pricing labels and removed the named analysis pack from website copy while preserving purchase-data disclosures.",
     "reviewedAt": "2026-10-23T03:00:57.151629+00:00"
+  },
+  "bffac914c289fdb2c460": {
+    "source": "<a href=\"support.html#apple-watch\">Setup Instructions</a>",
+    "translation": "<a href=\"support.html#apple-watch\">Einrichtungsanleitung</a>",
+    "origin": "editorial",
+    "reason": "Updated the Watch setup link label to Setup Instructions.",
+    "reviewedAt": "2026-10-23T04:15:44.627417+00:00"
   }
 }
