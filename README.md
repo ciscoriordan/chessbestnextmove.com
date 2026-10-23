@@ -97,7 +97,7 @@ Keep these rules when editing text:
 - The app is presented as a tool for analyzing positions, reviewing games and puzzles, never as help in a game being played. Keep the Fair Play guidance on the support page.
 - Never name or show another chess site, its logo, board or piece art. Diagrams are drawn with the Noto Sans Symbols 2 pieces, never taken from screenshots.
 - Follow the app's copy rules for positioning: never "your game", "in your chess app", "from a chess app", "without switching apps" or "the best move on your board". Say what to screenshot, not where the user is playing.
-- Use the App Store display names of the purchases: Pro Weekly, Pro Yearly, Pro Lifetime and 15 Analyses. 15 Analyses is offered only when the purchase screen is closed after the free analyses run out, so do not present it as an ordinary option.
+- Pricing and purchase guidance list Free, Pro Weekly, Pro Yearly, and Pro Lifetime. The table shows the number of analyses and payment type. Do not promote individual-analysis packs; Privacy retains generic disclosures of stored purchase data.
 - Do not hard-code prices. The App Store shows them in each user's currency.
 - Every statement in `privacy.html` describes verified app behavior. When the app changes how it handles data (for example new stored values, network use or a price experiment that stores something), update the policy and its "Last updated" date. Update the effective date in `terms.html` when the terms change.
 

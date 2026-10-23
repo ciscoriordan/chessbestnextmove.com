@@ -305,26 +305,20 @@
       "index.html"
     ]
   },
-  "bb46c2966cdc7c4ae5f3": {
-    "source": "Your first three analyses are free. After that, choose a Pro plan for unlimited analysis or buy individual analyses when offered. Customers who already received free unlimited access keep it.",
+  "bc565ab3c17f7ce3fadd": {
+    "source": "Your first three analyses are free. After that, choose a Pro plan for unlimited analysis. Customers who already received free unlimited access keep it.",
     "pages": [
       "index.html"
     ]
   },
-  "45aaacba7ea1a668da79": {
-    "source": "Option",
+  "a4ca40a94d3abeb4dcd2": {
+    "source": "# of analyses",
     "pages": [
       "index.html"
     ]
   },
-  "41a1acbef29623685b95": {
-    "source": "What you get",
-    "pages": [
-      "index.html"
-    ]
-  },
-  "b0c48b3dc812605437f9": {
-    "source": "How you pay",
+  "040ffd5925d40e11c67b": {
+    "source": "payment",
     "pages": [
       "index.html"
     ]
@@ -341,12 +335,6 @@
       "index.html"
     ]
   },
-  "2e763ed20ca70f9ca66d": {
-    "source": "Then choose an optional purchase below",
-    "pages": [
-      "index.html"
-    ]
-  },
   "864af16155eaa58296d2": {
     "source": "Pro Weekly",
     "pages": [
@@ -359,20 +347,14 @@
       "index.html"
     ]
   },
-  "c646234c1f7a213acbd9": {
-    "source": "Subscription, billed weekly",
+  "4999c6c6c7badf456f5b": {
+    "source": "Subscription",
     "pages": [
       "index.html"
     ]
   },
   "a80329b0c8d4b2839d5e": {
     "source": "Pro Yearly",
-    "pages": [
-      "index.html"
-    ]
-  },
-  "261ed297a1e65bdd0bc1": {
-    "source": "Subscription, billed yearly",
     "pages": [
       "index.html"
     ]
@@ -384,27 +366,8 @@
       "terms.html"
     ]
   },
-  "d38ddc64dcbb6f9a2328": {
-    "source": "One payment",
-    "pages": [
-      "index.html"
-    ]
-  },
-  "fafa06217140c2397472": {
-    "source": "15 Analyses",
-    "pages": [
-      "index.html",
-      "terms.html"
-    ]
-  },
-  "2d72ac61817353b99f3b": {
-    "source": "15 analyses that never expire",
-    "pages": [
-      "index.html"
-    ]
-  },
-  "b5457ca2c810afa8a9f0": {
-    "source": "One-time purchase, may be offered when you close the purchase screen",
+  "905ac4ef110da439ce57": {
+    "source": "One-time purchase",
     "pages": [
       "index.html"
     ]
@@ -637,8 +600,8 @@
       "support.html"
     ]
   },
-  "bcbe3ac2d96f825b6abc": {
-    "source": "<a href=\"#purchases\">Pro, Packs and Subscriptions</a>",
+  "19e5c1cbec8655538e12": {
+    "source": "<a href=\"#purchases\">Pro and Subscriptions</a>",
     "pages": [
       "support.html"
     ]
@@ -1478,8 +1441,8 @@
       "support.html"
     ]
   },
-  "00fa5955ee92907fdecb": {
-    "source": "Pro, Packs and Subscriptions",
+  "f1c3bb9a9ebb3b4f81e0": {
+    "source": "Pro and Subscriptions",
     "pages": [
       "support.html"
     ]
@@ -1490,20 +1453,20 @@
       "support.html"
     ]
   },
-  "c464986e407cf3733e1e": {
-    "source": "After the 3 free analyses, the purchase screen offers three ways to get unlimited analyses: Pro Weekly and Pro Yearly, which are auto-renewing subscriptions, and Pro Lifetime, a single payment. If you close the purchase screen after running out, the app may also offer 15 Analyses, a one-time purchase of 15 analyses that never expire. There are no free trials and no ads. The App Store shows prices in your local currency.",
+  "0afa87516c240149bd83": {
+    "source": "After the 3 free analyses, the purchase screen offers three ways to get unlimited analyses: Pro Weekly and Pro Yearly, which are auto-renewing subscriptions, and Pro Lifetime, a single payment. There are no free trials and no ads. The App Store shows prices in your local currency.",
     "pages": [
       "support.html"
     ]
   },
-  "1e4ddc33274b7cc092a0": {
-    "source": "How Do Pro, Free Analyses and Packs Work Together?",
+  "a598d61313ff51d44c55": {
+    "source": "How Do Pro and Free Analyses Work Together?",
     "pages": [
       "support.html"
     ]
   },
-  "dbb642928d8b22ef34be": {
-    "source": "Launch access and Pro both give unlimited analyses. Without either, free analyses are used first, then pack analyses. While Pro is active, the counter is hidden and your remaining free and pack analyses are kept, so you can use them if Pro ends. You can have one subscription at a time; switching between Pro Weekly and Pro Yearly takes effect at your next renewal.",
+  "d2b7e116abe7436664ac": {
+    "source": "Launch access and Pro both give unlimited analyses. While Pro is active, the counter is hidden and your remaining free analyses are kept, so you can use them if Pro ends. You can have one subscription at a time; switching between Pro Weekly and Pro Yearly takes effect at your next renewal.",
     "pages": [
       "support.html"
     ]
@@ -1532,8 +1495,8 @@
       "support.html"
     ]
   },
-  "e3e8cc3d83efdd62df26": {
-    "source": "Tap Restore purchases on the purchase screen or in Settings &gt; Purchases. The app reports “Purchases restored.” or “No previous purchases found.” Pro, including Pro Lifetime, works on every device signed in to the same Apple Account. The remaining balance of 15 Analyses follows your Apple Account to your other devices when iCloud Keychain is turned on. Settings &gt; Purchases &gt; Plan shows your current plan.",
+  "efa9c27256fb7c9143a1": {
+    "source": "Tap Restore purchases on the purchase screen or in Settings &gt; Purchases. The app reports “Purchases restored.” or “No previous purchases found.” Pro, including Pro Lifetime, works on every device signed in to the same Apple Account. Settings &gt; Purchases &gt; Plan shows your current plan.",
     "pages": [
       "support.html"
     ]
@@ -1544,8 +1507,8 @@
       "support.html"
     ]
   },
-  "768c3f1c72a6b481eaf8": {
-    "source": "Purchases are made through Apple, so Apple handles refund requests, for example at <a href=\"https://reportaproblem.apple.com\">reportaproblem.apple.com</a>. The app has no refund screen of its own. If a Pro purchase is refunded, the Pro access it gave ends. If a pack is refunded, its 15 analyses are removed from your balance, never below zero.",
+  "c6e70a05f3f823e3fd95": {
+    "source": "Purchases are made through Apple, so Apple handles refund requests, for example at <a href=\"https://reportaproblem.apple.com\">reportaproblem.apple.com</a>. The app has no refund screen of its own. If a Pro purchase is refunded, the Pro access it gave ends.",
     "pages": [
       "support.html"
     ]
@@ -1926,8 +1889,8 @@
       "privacy.html"
     ]
   },
-  "5ae41e073892dfac77cc": {
-    "source": "The app contacts the App Store even if you never buy anything. At every launch it reads unfinished transactions, your current purchases, your transaction history and the list of products. It checks your purchases again each time the app becomes active, and it loads the products when the purchase screen or the offer for 15 Analyses opens, or when the card that offers switching to the yearly plan appears. While the app is open, it checks your purchases once more when an active subscription or its billing grace period is due to end. It also contacts Apple when you buy something, when you restore purchases (which can ask you to sign in to your Apple Account), when you open subscription management, and, for weekly subscribers or during a billing grace period, to read the subscription’s renewal status.",
+  "4ff51ec51af016d95b5b": {
+    "source": "The app contacts the App Store even if you never buy anything. At every launch it reads unfinished transactions, your current purchases, your transaction history and the list of products. It checks your purchases again each time the app becomes active, and it loads the products when the purchase screen or a purchase offer opens, or when the card that offers switching to the yearly plan appears. While the app is open, it checks your purchases once more when an active subscription or its billing grace period is due to end. It also contacts Apple when you buy something, when you restore purchases (which can ask you to sign in to your Apple Account), when you open subscription management, and, for weekly subscribers or during a billing grace period, to read the subscription’s renewal status.",
     "pages": [
       "privacy.html"
     ]
@@ -2046,8 +2009,8 @@
       "privacy.html"
     ]
   },
-  "7f9ac70379bac63dd3c2": {
-    "source": "When the offer for 15 Analyses was last closed without buying.",
+  "ca940b02823166e0ebcd": {
+    "source": "When a purchase offer was last closed without buying.",
     "pages": [
       "privacy.html"
     ]
@@ -2076,8 +2039,8 @@
       "privacy.html"
     ]
   },
-  "0ec48a0df7e7b95a7779": {
-    "source": "If you buy 15 Analyses, a second Keychain item is created and marked for syncing. If you never buy it, this item does not exist. If you have iCloud Keychain turned on, Apple syncs it to your other devices signed in to the same Apple Account, so 15 Analyses bought on one device can be used on all of them. It holds:",
+  "282934c0535e78aa81a0": {
+    "source": "If you buy individual analyses, a second Keychain item is created and marked for syncing. If you never buy them, this item does not exist. If you have iCloud Keychain turned on, Apple syncs it to your other devices signed in to the same Apple Account, so analyses bought on one device can be used on all of them. It holds:",
     "pages": [
       "privacy.html"
     ]
@@ -2256,8 +2219,8 @@
       "privacy.html"
     ]
   },
-  "6d7743f50679cdf7e624": {
-    "source": "The Keychain items remain after the app is deleted. The purchased-analyses record is created only if you buy 15 Analyses; launch eligibility is stored separately. This is intended, so that reinstalling does not reset the free analyses or the record of analyzed boards. Synced records can also remain in iCloud Keychain and on your other devices. The app has no setting that erases the Keychain items. Erasing your device removes the device-only item.",
+  "52f38b090f9c834aee1d": {
+    "source": "The Keychain items remain after the app is deleted. The purchased-analyses record is created only if you buy individual analyses; launch eligibility is stored separately. This is intended, so that reinstalling does not reset the free analyses or the record of analyzed boards. Synced records can also remain in iCloud Keychain and on your other devices. The app has no setting that erases the Keychain items. Erasing your device removes the device-only item.",
     "pages": [
       "privacy.html"
     ]
@@ -2346,8 +2309,8 @@
       "terms.html"
     ]
   },
-  "1085789d10c3e8504814": {
-    "source": "Effective date: October 13, 2026",
+  "0ef769cac22e0f1c611d": {
+    "source": "Effective date: October 22, 2026",
     "pages": [
       "terms.html"
     ]
@@ -2646,12 +2609,6 @@
       "terms.html"
     ]
   },
-  "194b246e2b6840b38242": {
-    "source": "15 Analyses is a one-time purchase of 15 analyses. Purchased analyses do not expire. Pro is used first, then free analyses, then purchased analyses, and any analyses you have left are kept while Pro is active. The remaining balance of 15 Analyses follows your Apple Account to your other devices when iCloud Keychain is turned on. Analyses have no cash value.",
-    "pages": [
-      "terms.html"
-    ]
-  },
   "b94d575b221540217563": {
     "source": "Restoring Purchases, Family Sharing and Approval",
     "pages": [
@@ -2682,8 +2639,8 @@
       "terms.html"
     ]
   },
-  "3706e58fb4b62c5934f1": {
-    "source": "Purchases are billed by Apple, and Apple handles refund requests under its own policies, for example at <a href=\"https://reportaproblem.apple.com\">reportaproblem.apple.com</a>. If Apple refunds a Pro purchase, the Pro access that purchase gave ends. If Apple refunds a purchase of 15 Analyses, its 15 analyses are removed from your balance, never below zero.",
+  "693e1fda73ebbdd64598": {
+    "source": "Purchases are billed by Apple, and Apple handles refund requests under its own policies, for example at <a href=\"https://reportaproblem.apple.com\">reportaproblem.apple.com</a>. If Apple refunds a Pro purchase, the Pro access that purchase gave ends.",
     "pages": [
       "terms.html"
     ]

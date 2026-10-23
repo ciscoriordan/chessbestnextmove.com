@@ -4174,5 +4174,131 @@
     "origin": "editorial",
     "reason": "Matched the explicit screenshot import heading.",
     "reviewedAt": "2026-10-23T02:40:26.499736+00:00"
+  },
+  "a4ca40a94d3abeb4dcd2": {
+    "source": "# of analyses",
+    "translation": "Analiz sayısı",
+    "origin": "editorial",
+    "reason": "Updated pricing labels and removed the named analysis pack from website copy while preserving purchase-data disclosures.",
+    "reviewedAt": "2026-10-23T03:00:57.151629+00:00"
+  },
+  "040ffd5925d40e11c67b": {
+    "source": "payment",
+    "translation": "ödeme",
+    "origin": "editorial",
+    "reason": "Updated pricing labels and removed the named analysis pack from website copy while preserving purchase-data disclosures.",
+    "reviewedAt": "2026-10-23T03:00:57.151629+00:00"
+  },
+  "4999c6c6c7badf456f5b": {
+    "source": "Subscription",
+    "translation": "Abonelik",
+    "origin": "editorial",
+    "reason": "Updated pricing labels and removed the named analysis pack from website copy while preserving purchase-data disclosures.",
+    "reviewedAt": "2026-10-23T03:00:57.151629+00:00"
+  },
+  "905ac4ef110da439ce57": {
+    "source": "One-time purchase",
+    "translation": "Tek seferlik satın alma",
+    "origin": "editorial",
+    "reason": "Updated pricing labels and removed the named analysis pack from website copy while preserving purchase-data disclosures.",
+    "reviewedAt": "2026-10-23T03:00:57.151629+00:00"
+  },
+  "bc565ab3c17f7ce3fadd": {
+    "source": "Your first three analyses are free. After that, choose a Pro plan for unlimited analysis. Customers who already received free unlimited access keep it.",
+    "translation": "İlk üç analiziniz ücretsizdir. Bundan sonra, sınırsız analiz için bir Pro planı seçin. Halihazırda ücretsiz sınırsız erişim hakkı olan müşteriler bu haklarını korurlar.",
+    "origin": "editorial",
+    "reason": "Updated pricing labels and removed the named analysis pack from website copy while preserving purchase-data disclosures.",
+    "reviewedAt": "2026-10-23T03:00:57.151629+00:00"
+  },
+  "f1c3bb9a9ebb3b4f81e0": {
+    "source": "Pro and Subscriptions",
+    "translation": "Pro ve abonelikler",
+    "origin": "editorial",
+    "reason": "Updated pricing labels and removed the named analysis pack from website copy while preserving purchase-data disclosures.",
+    "reviewedAt": "2026-10-23T03:00:57.151629+00:00"
+  },
+  "19e5c1cbec8655538e12": {
+    "source": "<a href=\"#purchases\">Pro and Subscriptions</a>",
+    "translation": "<a href=\"#purchases\">Pro ve abonelikler</a>",
+    "origin": "editorial",
+    "reason": "Updated pricing labels and removed the named analysis pack from website copy while preserving purchase-data disclosures.",
+    "reviewedAt": "2026-10-23T03:00:57.151629+00:00"
+  },
+  "0afa87516c240149bd83": {
+    "source": "After the 3 free analyses, the purchase screen offers three ways to get unlimited analyses: Pro Weekly and Pro Yearly, which are auto-renewing subscriptions, and Pro Lifetime, a single payment. There are no free trials and no ads. The App Store shows prices in your local currency.",
+    "translation": "İlk 3 ücretsiz analizden sonra satın alma ekranında sınırsız analiz için üç seçenek sunulur: otomatik yenilenen Pro haftalık ve Pro yıllık abonelikleri ile tek ödemeli Pro ömür boyu. Ücretsiz deneme veya reklam yoktur. App Store fiyatları yerel para biriminizde gösterir.",
+    "origin": "editorial",
+    "reason": "Updated pricing labels and removed the named analysis pack from website copy while preserving purchase-data disclosures.",
+    "reviewedAt": "2026-10-23T03:00:57.151629+00:00"
+  },
+  "a598d61313ff51d44c55": {
+    "source": "How Do Pro and Free Analyses Work Together?",
+    "translation": "Pro ve ücretsiz analizler birlikte nasıl çalışır?",
+    "origin": "editorial",
+    "reason": "Updated pricing labels and removed the named analysis pack from website copy while preserving purchase-data disclosures.",
+    "reviewedAt": "2026-10-23T03:00:57.151629+00:00"
+  },
+  "d2b7e116abe7436664ac": {
+    "source": "Launch access and Pro both give unlimited analyses. While Pro is active, the counter is hidden and your remaining free analyses are kept, so you can use them if Pro ends. You can have one subscription at a time; switching between Pro Weekly and Pro Yearly takes effect at your next renewal.",
+    "translation": "Başlangıçta kazanılmış ücretsiz erişim ve Pro, sınırsız analiz sağlar. Pro etkinken sayaç gizlenir ve kalan ücretsiz analizleriniz korunur. Pro sona ererse bunları kullanabilirsiniz. Aynı anda bir aboneliğiniz olabilir. Pro haftalık ve Pro yıllık arasındaki geçiş, bir sonraki yenilemede geçerli olur.",
+    "origin": "editorial",
+    "reason": "Updated pricing labels and removed the named analysis pack from website copy while preserving purchase-data disclosures.",
+    "reviewedAt": "2026-10-23T03:00:57.151629+00:00"
+  },
+  "efa9c27256fb7c9143a1": {
+    "source": "Tap Restore purchases on the purchase screen or in Settings &gt; Purchases. The app reports “Purchases restored.” or “No previous purchases found.” Pro, including Pro Lifetime, works on every device signed in to the same Apple Account. Settings &gt; Purchases &gt; Plan shows your current plan.",
+    "translation": "Satın alma ekranında veya Ayarlar &gt; Satın alımlar bölümünde Satın alımları geri yükle’ye dokunun. Uygulama “Satın alımlar geri yüklendi.” veya “Önceki satın alımlar bulunamadı.” mesajını gösterir. Pro ömür boyu dahil Pro erişimi, aynı Apple Hesabıyla giriş yaptığınız tüm aygıtlarda çalışır. Ayarlar &gt; Satın alımlar &gt; Plan, mevcut planınızı gösterir.",
+    "origin": "editorial",
+    "reason": "Updated pricing labels and removed the named analysis pack from website copy while preserving purchase-data disclosures.",
+    "reviewedAt": "2026-10-23T03:00:57.151629+00:00"
+  },
+  "c6e70a05f3f823e3fd95": {
+    "source": "Purchases are made through Apple, so Apple handles refund requests, for example at <a href=\"https://reportaproblem.apple.com\">reportaproblem.apple.com</a>. The app has no refund screen of its own. If a Pro purchase is refunded, the Pro access it gave ends.",
+    "translation": "Satın alımlar Apple üzerinden gerçekleştirildiğinden, geri ödeme talepleri Apple tarafından işleme alınır; örneğin <a href=\"https://reportaproblem.apple.com\">reportaproblem.apple.com</a> adresinden. Uygulamanın kendine ait bir geri ödeme ekranı yoktur. Pro sürümü satın alımı için geri ödeme yapılırsa, bu satın alımın sağladığı Pro erişimi sona erer.",
+    "origin": "editorial",
+    "reason": "Updated pricing labels and removed the named analysis pack from website copy while preserving purchase-data disclosures.",
+    "reviewedAt": "2026-10-23T03:00:57.151629+00:00"
+  },
+  "4ff51ec51af016d95b5b": {
+    "source": "The app contacts the App Store even if you never buy anything. At every launch it reads unfinished transactions, your current purchases, your transaction history and the list of products. It checks your purchases again each time the app becomes active, and it loads the products when the purchase screen or a purchase offer opens, or when the card that offers switching to the yearly plan appears. While the app is open, it checks your purchases once more when an active subscription or its billing grace period is due to end. It also contacts Apple when you buy something, when you restore purchases (which can ask you to sign in to your Apple Account), when you open subscription management, and, for weekly subscribers or during a billing grace period, to read the subscription’s renewal status.",
+    "translation": "Uygulama, hiçbir şey satın almamış olsanız bile App Store ile iletişim kurar. Her başlatıldığında, tamamlanmamış işlemleri, mevcut satın alımlarınızı, işlem geçmişinizi ve ürün listesini okur. Uygulama her etkinleştiğinde satın alımlarınızı yeniden kontrol eder ve satın alma ekranı veya bir satın alma teklifi açıldığında ya da yıllık plana geçişi öneren kart göründüğünde ürünleri yükler. Uygulama açıkken, aktif bir aboneliğin veya faturalandırma için tanınan ek sürenin sona erme zamanı geldiğinde satın alımlarınızı bir kez daha kontrol eder. Ayrıca, bir şey satın aldığınızda, satın alımlarınızı geri yüklediğinizde (bu işlem sırasında Apple Hesabınıza giriş yapmanız istenebilir), abonelik yönetimini açtığınızda ve haftalık aboneler için veya fatura ödemesi için ek süre sırasında aboneliğin yenileme durumunu okumak amacıyla Apple ile iletişim kurar.",
+    "origin": "editorial",
+    "reason": "Updated pricing labels and removed the named analysis pack from website copy while preserving purchase-data disclosures.",
+    "reviewedAt": "2026-10-23T03:00:57.151629+00:00"
+  },
+  "ca940b02823166e0ebcd": {
+    "source": "When a purchase offer was last closed without buying.",
+    "translation": "Bir satın alma teklifinin en son satın alınmadan kapatıldığı zaman.",
+    "origin": "editorial",
+    "reason": "Updated pricing labels and removed the named analysis pack from website copy while preserving purchase-data disclosures.",
+    "reviewedAt": "2026-10-23T03:00:57.151629+00:00"
+  },
+  "282934c0535e78aa81a0": {
+    "source": "If you buy individual analyses, a second Keychain item is created and marked for syncing. If you never buy them, this item does not exist. If you have iCloud Keychain turned on, Apple syncs it to your other devices signed in to the same Apple Account, so analyses bought on one device can be used on all of them. It holds:",
+    "translation": "Tek tek analiz satın alırsanız, ikinci bir Anahtar Zinciri öğesi oluşturulur ve eşzamanlama için işaretlenir. Hiç satın almazsanız, bu öğe oluşturulmaz. iCloud Anahtar Zinciri’ni etkinleştirdiyseniz Apple bunu aynı Apple Hesabıyla giriş yaptığınız diğer aygıtlarınızla eşzamanlar. Böylece bir aygıtta satın alınan analizler tüm aygıtlarınızda kullanılabilir. İçeriği şöyledir:",
+    "origin": "editorial",
+    "reason": "Updated pricing labels and removed the named analysis pack from website copy while preserving purchase-data disclosures.",
+    "reviewedAt": "2026-10-23T03:00:57.151629+00:00"
+  },
+  "52f38b090f9c834aee1d": {
+    "source": "The Keychain items remain after the app is deleted. The purchased-analyses record is created only if you buy individual analyses; launch eligibility is stored separately. This is intended, so that reinstalling does not reset the free analyses or the record of analyzed boards. Synced records can also remain in iCloud Keychain and on your other devices. The app has no setting that erases the Keychain items. Erasing your device removes the device-only item.",
+    "translation": "Uygulama silindikten sonra Anahtar Zinciri öğeleri kalır. Satın alınan analiz kaydı, yalnızca tek tek analiz satın aldığınızda oluşturulur; başlangıç teklifinden kazanılan erişim ayrı olarak saklanır. Bu, yeniden yükleme yapıldığında ücretsiz analizlerin veya analiz edilen tahtaların kaydının sıfırlanmaması için tasarlanmıştır. Senkronize edilmiş kayıtlar, iCloud Anahtar Zinciri’nde ve diğer aygıtlarınızda da kalabilir. Uygulamada Anahtar Zinciri öğelerini silen bir ayar bulunmamaktadır. Aygıtınızı silmek, yalnızca o aygıta ait öğeyi kaldırır.",
+    "origin": "editorial",
+    "reason": "Updated pricing labels and removed the named analysis pack from website copy while preserving purchase-data disclosures.",
+    "reviewedAt": "2026-10-23T03:00:57.151629+00:00"
+  },
+  "693e1fda73ebbdd64598": {
+    "source": "Purchases are billed by Apple, and Apple handles refund requests under its own policies, for example at <a href=\"https://reportaproblem.apple.com\">reportaproblem.apple.com</a>. If Apple refunds a Pro purchase, the Pro access that purchase gave ends.",
+    "translation": "Satın alımlar Apple tarafından faturalandırılır ve Apple, geri ödeme taleplerini kendi politikaları doğrultusunda, örneğin <a href=\"https://reportaproblem.apple.com\">reportaproblem.apple.com</a> adresinde ele alır. Apple bir Pro satın alımını geri öderse, o satın alımın sağladığı Pro erişimi sona erer.",
+    "origin": "editorial",
+    "reason": "Updated pricing labels and removed the named analysis pack from website copy while preserving purchase-data disclosures.",
+    "reviewedAt": "2026-10-23T03:00:57.151629+00:00"
+  },
+  "0ef769cac22e0f1c611d": {
+    "source": "Effective date: October 22, 2026",
+    "translation": "Yürürlük tarihi: 22 Ekim 2026",
+    "origin": "editorial",
+    "reason": "Updated pricing labels and removed the named analysis pack from website copy while preserving purchase-data disclosures.",
+    "reviewedAt": "2026-10-23T03:00:57.151629+00:00"
   }
 }

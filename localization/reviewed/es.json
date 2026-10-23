@@ -4150,5 +4150,131 @@
     "origin": "editorial",
     "reason": "Matched the explicit screenshot import heading.",
     "reviewedAt": "2026-10-23T02:40:26.489009+00:00"
+  },
+  "a4ca40a94d3abeb4dcd2": {
+    "source": "# of analyses",
+    "translation": "N.º de análisis",
+    "origin": "editorial",
+    "reason": "Updated pricing labels and removed the named analysis pack from website copy while preserving purchase-data disclosures.",
+    "reviewedAt": "2026-10-23T03:00:57.151629+00:00"
+  },
+  "040ffd5925d40e11c67b": {
+    "source": "payment",
+    "translation": "pago",
+    "origin": "editorial",
+    "reason": "Updated pricing labels and removed the named analysis pack from website copy while preserving purchase-data disclosures.",
+    "reviewedAt": "2026-10-23T03:00:57.151629+00:00"
+  },
+  "4999c6c6c7badf456f5b": {
+    "source": "Subscription",
+    "translation": "Suscripción",
+    "origin": "editorial",
+    "reason": "Updated pricing labels and removed the named analysis pack from website copy while preserving purchase-data disclosures.",
+    "reviewedAt": "2026-10-23T03:00:57.151629+00:00"
+  },
+  "905ac4ef110da439ce57": {
+    "source": "One-time purchase",
+    "translation": "Compra única",
+    "origin": "editorial",
+    "reason": "Updated pricing labels and removed the named analysis pack from website copy while preserving purchase-data disclosures.",
+    "reviewedAt": "2026-10-23T03:00:57.151629+00:00"
+  },
+  "bc565ab3c17f7ce3fadd": {
+    "source": "Your first three analyses are free. After that, choose a Pro plan for unlimited analysis. Customers who already received free unlimited access keep it.",
+    "translation": "Tus tres primeros análisis son gratuitos. A partir de ahí, elige un plan Pro para disfrutar de análisis ilimitados. Los clientes que ya hayan recibido acceso ilimitado gratuito lo conservarán.",
+    "origin": "editorial",
+    "reason": "Updated pricing labels and removed the named analysis pack from website copy while preserving purchase-data disclosures.",
+    "reviewedAt": "2026-10-23T03:00:57.151629+00:00"
+  },
+  "f1c3bb9a9ebb3b4f81e0": {
+    "source": "Pro and Subscriptions",
+    "translation": "Pro y suscripciones",
+    "origin": "editorial",
+    "reason": "Updated pricing labels and removed the named analysis pack from website copy while preserving purchase-data disclosures.",
+    "reviewedAt": "2026-10-23T03:00:57.151629+00:00"
+  },
+  "19e5c1cbec8655538e12": {
+    "source": "<a href=\"#purchases\">Pro and Subscriptions</a>",
+    "translation": "<a href=\"#purchases\">Pro y suscripciones</a>",
+    "origin": "editorial",
+    "reason": "Updated pricing labels and removed the named analysis pack from website copy while preserving purchase-data disclosures.",
+    "reviewedAt": "2026-10-23T03:00:57.151629+00:00"
+  },
+  "0afa87516c240149bd83": {
+    "source": "After the 3 free analyses, the purchase screen offers three ways to get unlimited analyses: Pro Weekly and Pro Yearly, which are auto-renewing subscriptions, and Pro Lifetime, a single payment. There are no free trials and no ads. The App Store shows prices in your local currency.",
+    "translation": "Tras los 3 análisis gratuitos, puedes elegir tres opciones de análisis ilimitados: «Pro semanal» y «Pro anual», con renovación automática, o «Pro de por vida», con un único pago. No hay periodos de prueba gratuitos ni anuncios. El App Store muestra los precios en tu moneda local.",
+    "origin": "editorial",
+    "reason": "Updated pricing labels and removed the named analysis pack from website copy while preserving purchase-data disclosures.",
+    "reviewedAt": "2026-10-23T03:00:57.151629+00:00"
+  },
+  "a598d61313ff51d44c55": {
+    "source": "How Do Pro and Free Analyses Work Together?",
+    "translation": "¿Cómo funcionan Pro y los análisis gratuitos?",
+    "origin": "editorial",
+    "reason": "Updated pricing labels and removed the named analysis pack from website copy while preserving purchase-data disclosures.",
+    "reviewedAt": "2026-10-23T03:00:57.151629+00:00"
+  },
+  "d2b7e116abe7436664ac": {
+    "source": "Launch access and Pro both give unlimited analyses. While Pro is active, the counter is hidden and your remaining free analyses are kept, so you can use them if Pro ends. You can have one subscription at a time; switching between Pro Weekly and Pro Yearly takes effect at your next renewal.",
+    "translation": "Tanto el acceso de la oferta de lanzamiento como Pro ofrecen análisis ilimitados. Mientras Pro está activo, el contador se oculta y se conservan tus análisis gratuitos restantes para cuando termine. Solo puedes tener una suscripción a la vez. El cambio entre «Pro semanal» y «Pro anual» se aplica en la siguiente renovación.",
+    "origin": "editorial",
+    "reason": "Updated pricing labels and removed the named analysis pack from website copy while preserving purchase-data disclosures.",
+    "reviewedAt": "2026-10-23T03:00:57.151629+00:00"
+  },
+  "efa9c27256fb7c9143a1": {
+    "source": "Tap Restore purchases on the purchase screen or in Settings &gt; Purchases. The app reports “Purchases restored.” or “No previous purchases found.” Pro, including Pro Lifetime, works on every device signed in to the same Apple Account. Settings &gt; Purchases &gt; Plan shows your current plan.",
+    "translation": "Pulsa en «Restaurar compras» en la pantalla de compra o en Ajustes &gt; Compras. La aplicación mostrará el mensaje «Compras restauradas» o «No se han encontrado compras anteriores». La versión Pro, incluida la Pro de por vida, funciona en todos los dispositivos que hayan iniciado sesión en la misma cuenta de Apple. En «Ajustes» &gt; «Compras» &gt; «Plan» se muestra tu plan actual.",
+    "origin": "editorial",
+    "reason": "Updated pricing labels and removed the named analysis pack from website copy while preserving purchase-data disclosures.",
+    "reviewedAt": "2026-10-23T03:00:57.151629+00:00"
+  },
+  "c6e70a05f3f823e3fd95": {
+    "source": "Purchases are made through Apple, so Apple handles refund requests, for example at <a href=\"https://reportaproblem.apple.com\">reportaproblem.apple.com</a>. The app has no refund screen of its own. If a Pro purchase is refunded, the Pro access it gave ends.",
+    "translation": "Las compras se realizan a través de Apple, por lo que es Apple quien gestiona las solicitudes de reembolso, por ejemplo, en <a href=\"https://reportaproblem.apple.com\">reportaproblem.apple.com</a>. La aplicación no dispone de una pantalla de reembolso propia. Si se reembolsa una compra de la versión Pro, el acceso a la versión Pro que esta proporcionaba finaliza.",
+    "origin": "editorial",
+    "reason": "Updated pricing labels and removed the named analysis pack from website copy while preserving purchase-data disclosures.",
+    "reviewedAt": "2026-10-23T03:00:57.151629+00:00"
+  },
+  "4ff51ec51af016d95b5b": {
+    "source": "The app contacts the App Store even if you never buy anything. At every launch it reads unfinished transactions, your current purchases, your transaction history and the list of products. It checks your purchases again each time the app becomes active, and it loads the products when the purchase screen or a purchase offer opens, or when the card that offers switching to the yearly plan appears. While the app is open, it checks your purchases once more when an active subscription or its billing grace period is due to end. It also contacts Apple when you buy something, when you restore purchases (which can ask you to sign in to your Apple Account), when you open subscription management, and, for weekly subscribers or during a billing grace period, to read the subscription’s renewal status.",
+    "translation": "La aplicación se conecta con el App Store aunque nunca compres nada. Cada vez que se inicia, lee las transacciones pendientes, tus compras actuales, tu historial de transacciones y la lista de productos. Vuelve a comprobar tus compras cada vez que la aplicación se activa, y carga los productos cuando se abre la pantalla de compra o una oferta de compra, o cuando aparece la tarjeta que ofrece cambiar al plan anual. Mientras la aplicación está abierta, comprueba tus compras una vez más cuando una suscripción activa o su periodo de gracia de facturación está a punto de finalizar. También se pone en contacto con Apple cuando compras algo, cuando restauras compras (lo que puede requerir que inicies sesión en tu cuenta de Apple), cuando abres la gestión de suscripciones y, en el caso de los suscriptores semanales o durante un periodo de gracia de facturación, para consultar el estado de renovación de la suscripción.",
+    "origin": "editorial",
+    "reason": "Updated pricing labels and removed the named analysis pack from website copy while preserving purchase-data disclosures.",
+    "reviewedAt": "2026-10-23T03:00:57.151629+00:00"
+  },
+  "ca940b02823166e0ebcd": {
+    "source": "When a purchase offer was last closed without buying.",
+    "translation": "La última vez que se cerró una oferta de compra sin comprar.",
+    "origin": "editorial",
+    "reason": "Updated pricing labels and removed the named analysis pack from website copy while preserving purchase-data disclosures.",
+    "reviewedAt": "2026-10-23T03:00:57.151629+00:00"
+  },
+  "282934c0535e78aa81a0": {
+    "source": "If you buy individual analyses, a second Keychain item is created and marked for syncing. If you never buy them, this item does not exist. If you have iCloud Keychain turned on, Apple syncs it to your other devices signed in to the same Apple Account, so analyses bought on one device can be used on all of them. It holds:",
+    "translation": "Si compras análisis individuales, se crea un segundo elemento en el Llavero y se marca para su sincronización. Si nunca los compras, este elemento no existe. Si tienes activado el Llavero de iCloud, Apple lo sincroniza con tus otros dispositivos que hayan iniciado sesión en la misma cuenta de Apple, por lo que los análisis comprados en un dispositivo se pueden utilizar en todos ellos. Contiene:",
+    "origin": "editorial",
+    "reason": "Updated pricing labels and removed the named analysis pack from website copy while preserving purchase-data disclosures.",
+    "reviewedAt": "2026-10-23T03:00:57.151629+00:00"
+  },
+  "52f38b090f9c834aee1d": {
+    "source": "The Keychain items remain after the app is deleted. The purchased-analyses record is created only if you buy individual analyses; launch eligibility is stored separately. This is intended, so that reinstalling does not reset the free analyses or the record of analyzed boards. Synced records can also remain in iCloud Keychain and on your other devices. The app has no setting that erases the Keychain items. Erasing your device removes the device-only item.",
+    "translation": "Los elementos del Llavero permanecen después de borrar la app. El registro de análisis comprados solo se crea al comprar análisis individuales; el derecho a la oferta de lanzamiento se guarda aparte. Esto es intencional: reinstalar no repone los análisis gratuitos ni borra el registro de posiciones analizadas. Los registros sincronizados también pueden permanecer en el Llavero de iCloud y en otros dispositivos. La app no incluye una opción para borrarlos. Borrar por completo el dispositivo elimina el elemento exclusivamente local.",
+    "origin": "editorial",
+    "reason": "Updated pricing labels and removed the named analysis pack from website copy while preserving purchase-data disclosures.",
+    "reviewedAt": "2026-10-23T03:00:57.151629+00:00"
+  },
+  "693e1fda73ebbdd64598": {
+    "source": "Purchases are billed by Apple, and Apple handles refund requests under its own policies, for example at <a href=\"https://reportaproblem.apple.com\">reportaproblem.apple.com</a>. If Apple refunds a Pro purchase, the Pro access that purchase gave ends.",
+    "translation": "Las compras las factura Apple, y Apple gestiona las solicitudes de reembolso según sus propias políticas, por ejemplo, en <a href=\"https://reportaproblem.apple.com\">reportaproblem.apple.com</a>. Si Apple reembolsa una compra de la versión Pro, el acceso a la versión Pro que otorgaba dicha compra finaliza.",
+    "origin": "editorial",
+    "reason": "Updated pricing labels and removed the named analysis pack from website copy while preserving purchase-data disclosures.",
+    "reviewedAt": "2026-10-23T03:00:57.151629+00:00"
+  },
+  "0ef769cac22e0f1c611d": {
+    "source": "Effective date: October 22, 2026",
+    "translation": "Fecha de entrada en vigor: 22 de octubre de 2026",
+    "origin": "editorial",
+    "reason": "Updated pricing labels and removed the named analysis pack from website copy while preserving purchase-data disclosures.",
+    "reviewedAt": "2026-10-23T03:00:57.151629+00:00"
   }
 }

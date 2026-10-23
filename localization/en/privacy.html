@@ -131,7 +131,7 @@
       <section id="purchases" aria-labelledby="purchases-title">
         <h2 id="purchases-title">Purchases</h2>
         <p>Purchases go through Apple’s App Store using StoreKit, which iOS handles. Apple processes payments, and the app never sees your payment details. Apple’s handling of that data is covered by <a href="https://www.apple.com/legal/privacy/">Apple’s Privacy Policy</a>.</p>
-        <p>The app contacts the App Store even if you never buy anything. At every launch it reads unfinished transactions, your current purchases, your transaction history and the list of products. It checks your purchases again each time the app becomes active, and it loads the products when the purchase screen or the offer for 15 Analyses opens, or when the card that offers switching to the yearly plan appears. While the app is open, it checks your purchases once more when an active subscription or its billing grace period is due to end. It also contacts Apple when you buy something, when you restore purchases (which can ask you to sign in to your Apple Account), when you open subscription management, and, for weekly subscribers or during a billing grace period, to read the subscription’s renewal status.</p>
+        <p>The app contacts the App Store even if you never buy anything. At every launch it reads unfinished transactions, your current purchases, your transaction history and the list of products. It checks your purchases again each time the app becomes active, and it loads the products when the purchase screen or a purchase offer opens, or when the card that offers switching to the yearly plan appears. While the app is open, it checks your purchases once more when an active subscription or its billing grace period is due to end. It also contacts Apple when you buy something, when you restore purchases (which can ask you to sign in to your Apple Account), when you open subscription management, and, for weekly subscribers or during a billing grace period, to read the subscription’s renewal status.</p>
         <p>The app also reads Apple’s signed original app-download date to determine launch-offer eligibility, and the App Store environment to show purchase-testing controls only in sandbox installs.</p>
         <p>From Apple, the app reads each transaction’s identifier and original identifier, the product and product type, the subscription group, the purchase, expiration and revocation dates, whether the purchase was upgraded, and the subscription’s next product and grace period end. It uses these on your device to decide whether Pro is active and how many purchased analyses you have. It stores only what is listed in the next section, and it attaches no account token or other account-linking value to purchases. Family Sharing is turned off for all purchases.</p>
       </section>
@@ -160,14 +160,14 @@
         <ul>
           <li>The number of free analyses left, from 0 to 3.</li>
           <li>Up to 20 analyzed boards: the piece placement of each position an analysis was used on, or that was analyzed while Pro was active, stored as 64 characters of text. No image is stored.</li>
-          <li>When the offer for 15 Analyses was last closed without buying.</li>
+          <li>When a purchase offer was last closed without buying.</li>
           <li>A random device identifier that the app generates. It is not a hardware identifier or an advertising identifier.</li>
           <li>This device’s copy of the purchased-analyses record described next.</li>
         </ul>
         <p>This item is kept in the Keychain so that deleting and reinstalling the app does not reset the free analyses.</p>
 
         <h3 id="keychain-icloud">Keychain Item Synced through iCloud Keychain</h3>
-        <p>If you buy 15 Analyses, a second Keychain item is created and marked for syncing. If you never buy it, this item does not exist. If you have iCloud Keychain turned on, Apple syncs it to your other devices signed in to the same Apple Account, so 15 Analyses bought on one device can be used on all of them. It holds:</p>
+        <p>If you buy individual analyses, a second Keychain item is created and marked for syncing. If you never buy them, this item does not exist. If you have iCloud Keychain turned on, Apple syncs it to your other devices signed in to the same Apple Account, so analyses bought on one device can be used on all of them. It holds:</p>
         <ul>
           <li>A format version number.</li>
           <li>The number of pack analyses used on each device, listed by the random device identifier.</li>
@@ -219,7 +219,7 @@
           <li>Photo library access is used for Use latest screenshot and widgets that request the latest saved screenshot. Choose from Photos, Paste and drag and drop work without it, and you can change photo access at any time in the Settings app.</li>
           <li>Whether purchased analyses and launch eligibility sync depends on your iCloud Keychain setting.</li>
           <li>Deleting the app removes everything in its storage: the preferences listed above (think time, photo identifiers, saved Pro status and any position saved while a purchase is pending) and anything iOS cached for the app. Backups made before you deleted the app keep their copies.</li>
-          <li>The Keychain items remain after the app is deleted. The purchased-analyses record is created only if you buy 15 Analyses; launch eligibility is stored separately. This is intended, so that reinstalling does not reset the free analyses or the record of analyzed boards. Synced records can also remain in iCloud Keychain and on your other devices. The app has no setting that erases the Keychain items. Erasing your device removes the device-only item.</li>
+          <li>The Keychain items remain after the app is deleted. The purchased-analyses record is created only if you buy individual analyses; launch eligibility is stored separately. This is intended, so that reinstalling does not reset the free analyses or the record of analyzed boards. Synced records can also remain in iCloud Keychain and on your other devices. The app has no setting that erases the Keychain items. Erasing your device removes the device-only item.</li>
           <li>The app never changes your photos. Your purchases and transaction history stay with Apple.</li>
           <li>The app sends nothing to Motomatic LLC, so there is no app data to delete on our side. Apple gives developers App Store sales reports and, only if you chose to share analytics with app developers, crash logs and App Analytics. Apple does not include your name or Apple Account in them.</li>
           <li>To have your support emails deleted, email <a href="mailto:support@motomatic.com">support@motomatic.com</a>.</li>
