@@ -34,7 +34,7 @@ The site is plain HTML, one stylesheet and one small script. Localized HTML is g
 │   ├── apple-touch-icon-180.png  # what iOS and iPadOS use for a web clip, cut from that export
 │   ├── favicon.svg               # the favicon, drawn for small sizes rather than resized
 │   ├── favicon-{16,32,48}.png    # the same drawing, for browsers that do not take an SVG favicon
-│   └── screens/                  # the App Store screenshots, shrunk for the web
+│   └── screens/<language>/       # localized App Store screenshots, shrunk for the web
 │       ├── <screen>-thumb.webp   # 560 px wide, what the home page loads
 │       └── <screen>.webp         # 1500 px on the long edge, what opens when one is clicked
 └── scripts/
@@ -72,11 +72,11 @@ reuse a previous stylesheet from the browser cache.
 
 1. Edit English HTML in `localization/en/`, then run `python3 scripts/localization/website.py extract`. Review translations in `localization/reviewed/<language>.json` and run `python3 scripts/localization/website.py build`. Root HTML and language folders are generated; do not edit them directly. Update repeated navigation and footer markup in all seven English source pages. The builder generates language menus, canonical links, alternate-language links, and the sitemap. It validates every translation before replacing any output.
 2. The header menu. Below 560 px the four header links collapse behind a Menu button. The links themselves are ordinary markup: `menu.js` puts the class `js-menu` on `<html>` as its first statement, and only then does `site.css` hide the row of links and show the button, so with JavaScript turned off, or if the file never arrives, the header keeps the four links it has always had. Keep it that way, and load `menu.js` from `<head>` without `defer` so the class is set before the first paint. The button carries `aria-expanded` and `aria-controls="site-menu"`, which is the `<ul>` of links, so a new header link is only a new `<li>` in that list.
-3. The screenshots on the home page. After capturing a new set of App Store screenshots, run `python3 scripts/import_screenshots.py <folder of framed screenshots>`. It needs only Pillow. It empties `images/screens/` and writes a 560 px thumbnail and a 1500 px full-size copy of each screen into it, both as WebP. The list of screens it imports is `IPHONE` and `IPAD` at the top of the script; the committed images are build products of the capture, never edited by hand.
+3. The screenshots on the home page. After reviewing a new Koubou release set, run `python3 scripts/import_screenshots.py RELEASE_DIRECTORY --source-tag vVERSION`. The directory contains `screenshot-review/manifest.json` and the seven `koubou-preview` folders. The importer checks the reviewed hashes and app source, then writes a 560 px thumbnail and a full-size copy with a 1500 px long edge into `images/screens/<language>/`, both as WebP. It validates and stages every source before replacing the old assets. `images/screens/manifest.json` records the source tag, capture times, and hashes. The committed images are build products, never edited by hand.
 
-   WebP rather than PNG, because these pictures have a soft shadow under the device frame and shaded board squares, which a palette of 256 entries cannot hold: on this set a 256 color PNG thumbnail is about twice the size of the WebP and further from the full color original. The eight thumbnails on the home page total about 337 kB. Every browser that can run these pages has read WebP since 2020, and GitHub Pages picks the media type from the file name, so there is no fallback copy and no `<picture>` element to keep in step.
+   WebP rather than PNG keeps the screenshot captions, shaded boards, and device shadows clear at a smaller download size. Every browser that can run these pages has read WebP since 2020, and GitHub Pages picks the media type from the file name, so there is no fallback copy and no `<picture>` element to keep in step.
 
-   Six iPhone screens make the grid, two across on a phone and three from 40rem. Two iPad screens follow in their own "On iPad" section to show the wide layout. They use the result and forced-mate views; the editor slide is no longer included.
+   Five iPhone screens make the grid, two across on a phone and three from 40rem. They follow the reviewed App Store order: Result, Mate, Readout, Home, and Settings. Two iPad screens follow in their own "On iPad" section to show the result and forced-mate layouts. Retired Check and editor slides are omitted. Every language uses its matching localized artwork and full-size links. Generated screenshot URLs include a content hash so a new capture cannot reuse old cached image bytes.
 
    Each screenshot already carries its caption drawn into the picture by the capture step, which means a screen reader cannot see the caption at all. The `alt` text of each picture therefore has to say what the caption says as well as what is on the screen, and that applies to the two iPad pictures too, whose captions are the repeated ones. Keep that rule when the screenshots change. There is no `figcaption`: it would repeat the caption that is already in the picture.
 
@@ -108,9 +108,13 @@ The Watch requests work from iPhone; it does not continuously monitor screenshot
 locally synchronized Move Format preference. Earlier Watch builds used a 30-second image window.
 
 Use `python3 scripts/import_watch_screenshots.py CAPTURE_FOLDER --source-tag vVERSION`
-to import the app's seven verified native 416 × 496 Watch captures. It validates input
-checksums and records the public source tag, capture time and image hashes in
-`images/watch/manifest.json`. The website uses WebP derivatives with no resized canvas.
+to import the app's seven verified native 416 × 496 Watch captures. It requires passed
+app-readiness UI test evidence and validates the input checksums. Koubou composes each unchanged
+native screen inside its Apple Watch case and band, using the source-controlled
+`scripts/koubou-watch.yml` layout and a verified installed frame asset. The 560 × 880 WebP
+derivatives preserve transparency around the device; the central display pixels are checked
+before encoding. The source tag, app source, capture time, frame identity and image hashes
+are recorded in `images/watch/manifest.json`. Install Koubou and its frames before importing.
 English source images can declare `data-localized-src="images/watch/{locale}.webp"`;
 the page generator chooses the matching language and removes that build-only attribute.
 Edit Watch copy in the English templates and reviewed translation records, then regenerate.
@@ -128,7 +132,14 @@ App Review is pending. Earlier versions continue using the manual screenshot but
 
 ## Current release and content
 
-Updated October 9, 2026 against app version 1.0.12, build 13. The home page uses the six current iPhone screenshots and two iPad screenshots (result and forced mate), generated by StoreScreens from the committed app release. The retired editor slide is omitted. Re-import a new set with `scripts/import_screenshots.py` when the app changes, and keep each image’s alt text aligned with its caption and visible interface.
+Updated October 22, 2026 against the reviewed 1.0.27 (1) captures. All seven languages use five
+current iPhone screenshots and two iPad screenshots (result and forced mate), captured with
+StoreScreens and rendered with Koubou. The Watch section is titled "Apple Watch" and uses the
+matching 1.0.27 native launch capture inside a Koubou case and band. This release is awaiting
+App Review; version-qualified instructions distinguish it from earlier app versions. Re-import
+the reviewed sets when the app changes, and keep each image's alt text aligned with its caption
+and visible interface. The local checker verifies image dimensions, locale, content hashes,
+and consistent phone/tablet/Watch app sources.
 
 The app is available on the App Store. The October offer ended for new users on October 13, 2026. Version 1.0.17 preserves earned free unlimited access and paid purchases; new users receive three free analyses before optional purchases. Existing stored grants remain valid, and verified production downloads before 2026-10-13T17:43:38Z can recover access on another device. Keep Home, Support and Terms aligned with the app’s signed-download-date rule. The three-second delay belongs only to the Control Center shortcut copy. Siri, the Action button and Back Tap use the shortcut without Wait. Widgets analyze an already-saved screenshot.
 
@@ -172,6 +183,5 @@ paths, revision, and hashes, and `images/flags/LICENSE.txt` retains the license.
 scripts and external resources. The existing GFS Didot font includes all characters needed by
 these six translations, including Turkish dotted and dotless I.
 
-The app icon and wordmark share the top title row. Screenshot images remain the existing English
-App Store captures; their alternative text is translated. Fresh localized store artwork is a
-separate release task.
+The app icon and wordmark share the top title row. Screenshot artwork, alternative text, and
+full-size image links all follow the selected language.

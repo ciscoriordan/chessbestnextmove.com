@@ -6,6 +6,7 @@ from pathlib import Path
 from urllib.parse import unquote, urlsplit
 import xml.etree.ElementTree as ET
 from bs4 import BeautifulSoup
+from PIL import Image
 import website
 
 root=website.ROOT
@@ -40,6 +41,26 @@ for language in website.LANGUAGES:
                     target=BeautifulSoup(local.read_text(),'html.parser')
                     check(target.find(id=unquote(parts.fragment)) is not None,'missing fragment '+value)
         if page=='index.html':
+            check(soup.select_one('#watch-title').get_text(strip=True)=='Apple Watch', 'Watch heading must be Apple Watch')
+            check(len(soup.select('.shots-section .shot'))==5, 'expected five current iPhone screenshots')
+            check(len(soup.select('.shots-wide .shot'))==2, 'expected two current iPad screenshots')
+            for image in soup.select('.shot img, .watch-screen'):
+                asset=urlsplit(image['src'])
+                local=(path.parent/asset.path).resolve()
+                check((f'images/watch/{language}.webp' if 'watch-screen' in image.get('class',[]) else f'images/screens/{language}/') in asset.path,
+                      'screenshot uses another language')
+                if local.exists():
+                    checksum=hashlib.sha256(local.read_bytes()).hexdigest()[:12]
+                    check(asset.query=='v='+checksum, 'screenshot cache key is stale')
+                    with Image.open(local) as pixels:
+                        check(pixels.size==(int(image['width']),int(image['height'])), 'screenshot dimensions differ from markup')
+            for anchor in soup.select('.shot'):
+                asset=urlsplit(anchor['href'])
+                file=path.parent/asset.path
+                check(f'images/screens/{language}/' in asset.path, 'full-size screenshot uses another language')
+                if file.exists():
+                    check(asset.query=='v='+hashlib.sha256(file.read_bytes()).hexdigest()[:12],
+                          'full-size screenshot cache key is stale')
             check(len(soup.select('.opening .display img'))==2,'icon and wordmark must share title row')
             badge=soup.select_one('.app-store-link')
             check(badge is not None and bool(badge.get('aria-label')), 'App Store badge needs an accessible link name')
@@ -55,6 +76,21 @@ for flag in (root/'images/flags').glob('*.svg'):
     for element in tree.iter():
         if element.tag.split('}')[-1] in {'script','foreignObject','image'}:problems.append('unsafe flag '+flag.name)
 badge_manifest=json.loads((root/'images/app-store-badges/manifest.json').read_text())
+screens=json.loads((root/'images/screens/manifest.json').read_text())
+watch=json.loads((root/'images/watch/manifest.json').read_text())
+if screens['sourceTag']!=watch['sourceTag'] or screens['sourceCommit']!=watch['sourceCommit']:
+    problems.append('phone/tablet and Watch screenshots use different app sources')
+for language in website.LANGUAGES:
+    if len(screens['locales'].get(language,{}))!=7:
+        problems.append('missing reviewed screenshots '+language)
+    for scene in screens['locales'].get(language,{}).values():
+        for asset in scene['images'].values():
+            file=root/'images/screens'/asset['image']
+            if not file.exists() or hashlib.sha256(file.read_bytes()).hexdigest()!=asset['sha256']:
+                problems.append('changed screenshot '+asset['image'])
+    file=root/'images/watch'/watch['locales'][language]['image']
+    if hashlib.sha256(file.read_bytes()).hexdigest()!=watch['locales'][language]['webSHA256']:
+        problems.append('changed Watch screenshot '+language)
 for language in website.LANGUAGES:
     badge=root/f'images/app-store-badges/{language}.svg'
     if not badge.exists() or hashlib.sha256(badge.read_bytes()).hexdigest()!=badge_manifest['files'][language]['sha256']:

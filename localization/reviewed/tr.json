@@ -3894,5 +3894,61 @@
     "origin": "manual-reviewed",
     "reviewedAt": "2026-10-22T20:50:03.660099+00:00",
     "reason": "Version-qualified Watch age-limit removal, latest-image retry behavior, and local Move Format preference; checked against the app and reviewed interface labels."
+  },
+  "35ec8df02c2572301bab": {
+    "source": "Automatically find your next best move from your last screenshot. On iPad, the chessboard and analysis appear side by side.",
+    "translation": "Son ekran görüntünüzden en iyi hamlenizi otomatik olarak bulun. iPad’de satranç tahtası ve analiz yan yana gösterilir.",
+    "origin": "editorial",
+    "reason": "Matched the reviewed 1.0.27 screenshot captions, current interface, and Watch case/band artwork.",
+    "reviewedAt": "2026-10-23T01:46:34.532239+00:00"
+  },
+  "3bc4c6922f7d98bdad02": {
+    "source": "Choose from 1 to 30 seconds of think time. Settings includes think time, Move Format, and board appearance.",
+    "translation": "Düşünme süresini 1 ile 30 saniye arasında seçin. Ayarlar; düşünme süresini, hamle biçimini ve tahta görünümünü içerir.",
+    "origin": "editorial",
+    "reason": "Matched the reviewed 1.0.27 screenshot captions, current interface, and Watch case/band artwork.",
+    "reviewedAt": "2026-10-23T01:46:34.532239+00:00"
+  },
+  "552293c192afd9dfaeeb": {
+    "source": "Open with Siri, a shortcut, or a widget. The Home screen offers screenshot import and shortcut setup.",
+    "translation": "Siri, bir kestirme veya bir araç takımı ile açın. Ana ekran, ekran görüntüsü içe aktarma ve kestirme kurulumunu sunar.",
+    "origin": "editorial",
+    "reason": "Matched the reviewed 1.0.27 screenshot captions, current interface, and Watch case/band artwork.",
+    "reviewedAt": "2026-10-23T01:46:34.532239+00:00"
+  },
+  "66d4b447c608a794db54": {
+    "source": "100% on device. No server back-and-forth. The analysis screen shows a forced mate and a red-tinted chessboard.",
+    "translation": "%100 aygıtınızda. Sunucuyla veri alışverişi yok. Analiz ekranı zorunlu matı ve kırmızı tonlu bir satranç tahtasını gösterir.",
+    "origin": "editorial",
+    "reason": "Matched the reviewed 1.0.27 screenshot captions, current interface, and Watch case/band artwork.",
+    "reviewedAt": "2026-10-23T01:46:34.532239+00:00"
+  },
+  "a00788d9c6e60e094faa": {
+    "source": "Automatically find your next best move from your last screenshot. The analysis screen shows a chessboard, the recommended move, and the evaluation.",
+    "translation": "Son ekran görüntünüzden en iyi hamlenizi otomatik olarak bulun. Analiz ekranı satranç tahtasını, önerilen hamleyi ve değerlendirmeyi gösterir.",
+    "origin": "editorial",
+    "reason": "Matched the reviewed 1.0.27 screenshot captions, current interface, and Watch case/band artwork.",
+    "reviewedAt": "2026-10-23T01:46:34.532239+00:00"
+  },
+  "ca4eb93cee1535af9e7f": {
+    "source": "100% on device. No server back-and-forth. The iPad layout shows a forced mate beside the red-tinted chessboard.",
+    "translation": "%100 aygıtınızda. Sunucuyla veri alışverişi yok. iPad düzeni, kırmızı tonlu satranç tahtasının yanında zorunlu matı gösterir.",
+    "origin": "editorial",
+    "reason": "Matched the reviewed 1.0.27 screenshot captions, current interface, and Watch case/band artwork.",
+    "reviewedAt": "2026-10-23T01:46:34.532239+00:00"
+  },
+  "d76e3f6c68a199098b9d": {
+    "source": "See your next best move in 3 seconds. The result includes the move, evaluation, engine line, and think-time choices.",
+    "translation": "En iyi hamlenizi görün: 3 saniyede. Sonuç, hamleyi, değerlendirmeyi, motorun varyantını ve düşünme süresi seçeneklerini içerir.",
+    "origin": "editorial",
+    "reason": "Matched the reviewed 1.0.27 screenshot captions, current interface, and Watch case/band artwork.",
+    "reviewedAt": "2026-10-23T01:46:34.532239+00:00"
+  },
+  "ef3713e9b5cd076a28c7": {
+    "source": "Apple Watch in a device frame with the Analyze latest screenshot button.",
+    "translation": "Kasası ve kayışıyla gösterilen Apple Watch ve Son ekran görüntüsünü analiz et düğmesi.",
+    "origin": "editorial",
+    "reason": "Matched the reviewed 1.0.27 screenshot captions, current interface, and Watch case/band artwork.",
+    "reviewedAt": "2026-10-23T01:46:34.532239+00:00"
   }
 }

@@ -178,6 +178,16 @@ def build(source, draft=False):
             for image in soup.select('img[data-localized-src]'):
                 image['src'] = image['data-localized-src'].replace('{locale}', locale)
                 del image['data-localized-src']
+            for anchor in soup.select('a[data-localized-href]'):
+                anchor['href'] = anchor['data-localized-href'].replace('{locale}', locale)
+                del anchor['data-localized-href']
+            # Screenshot updates must not reuse old image bytes from a browser cache.
+            for tag in soup.select('img[src], a[href]'):
+                attribute = 'src' if tag.name == 'img' else 'href'
+                asset = tag[attribute]
+                if asset.startswith(('images/screens/', 'images/watch/')) and asset.endswith('.webp'):
+                    checksum = hashlib.sha256((ROOT / asset).read_bytes()).hexdigest()[:12]
+                    tag[attribute] = asset + '?v=' + checksum
             if locale!='en':
                 for tag,attribute,text in [item for item in entries(soup) if item[1] is None]:
                     k=key(text)

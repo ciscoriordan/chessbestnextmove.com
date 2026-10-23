@@ -135,10 +135,12 @@
       "index.html"
     ]
   },
-  "99bc23d6a1e75129b589": {
-    "source": "On Apple Watch",
+  "9371bab2ce8d97650539": {
+    "source": "Apple Watch",
     "pages": [
-      "index.html"
+      "index.html",
+      "support.html",
+      "privacy.html"
     ]
   },
   "0a0153eefa5f15375fa6": {
@@ -557,56 +559,50 @@
       "index.html"
     ]
   },
-  "2446c2417acb5bb20f6f": {
-    "source": "Your best move, in 3 seconds. Automatic analysis, right on your device. A green chessboard shows the knight move Nf6+ with an arrow and a Check banner. Analyze new screenshot is the main button.",
+  "a00788d9c6e60e094faa": {
+    "source": "Automatically find your next best move from your last screenshot. The analysis screen shows a chessboard, the recommended move, and the evaluation.",
     "pages": [
       "index.html"
     ]
   },
-  "3f3e4989d500da874168": {
-    "source": "Start with a screenshot. Use your latest screenshot or choose one from Photos. The Home screen has the Chess Best Move wordmark beside Settings, a screenshot thumbnail, and the Shortcut setup link.",
+  "66d4b447c608a794db54": {
+    "source": "100% on device. No server back-and-forth. The analysis screen shows a forced mate and a red-tinted chessboard.",
     "pages": [
       "index.html"
     ]
   },
-  "eb4fd1d37083377cf78c": {
-    "source": "See what happens next. Follow the best line, move by move. The analysis readout shows Nf6+, a Check banner, the engine line, evaluation, and a choice of think times.",
+  "d76e3f6c68a199098b9d": {
+    "source": "See your next best move in 3 seconds. The result includes the move, evaluation, engine line, and think-time choices.",
     "pages": [
       "index.html"
     ]
   },
-  "4df63a9535b2e5e3e0bd": {
-    "source": "See checkmate coming. Find a forced mate and see how many moves it takes. The puzzle’s first move is Qg8+, shown with a queen arrow and a Check banner.",
+  "552293c192afd9dfaeeb": {
+    "source": "Open with Siri, a shortcut, or a widget. The Home screen offers screenshot import and shortcut setup.",
     "pages": [
       "index.html"
     ]
   },
-  "6f999b73c55b59c778c9": {
-    "source": "Check the board before you start. Review any squares the app couldn’t read clearly. Three squares are marked on the green board, with Analyze and Edit controls below.",
+  "3bc4c6922f7d98bdad02": {
+    "source": "Choose from 1 to 30 seconds of think time. Settings includes think time, Move Format, and board appearance.",
     "pages": [
       "index.html"
     ]
   },
-  "da2d855cad7cb660e1f4": {
-    "source": "Take a closer look. Give Stockfish more time to search when you want more detail. Settings offers think times, continued search, automatic move updates, and Classic green board appearance.",
+  "ef3713e9b5cd076a28c7": {
+    "source": "Apple Watch in a device frame with the Analyze latest screenshot button.",
     "pages": [
       "index.html"
     ]
   },
-  "bf9bff0c127a7545a74d": {
-    "source": "Apple Watch with the Analyze latest screenshot button and instructions to take a new screenshot on iPhone.",
+  "35ec8df02c2572301bab": {
+    "source": "Automatically find your next best move from your last screenshot. On iPad, the chessboard and analysis appear side by side.",
     "pages": [
       "index.html"
     ]
   },
-  "bfda5b5f5960034db5de": {
-    "source": "Your best move, in 3 seconds. Automatic analysis, right on your device. On iPad, the green board and the analysis appear side by side, with a Check banner above Nf6+.",
-    "pages": [
-      "index.html"
-    ]
-  },
-  "3782fe1691adf1838afb": {
-    "source": "See checkmate coming. Find a forced mate and see how many moves it takes. The iPad result shows the queen move Qg8+, a Check banner, and M2 for mate in two.",
+  "ca4eb93cee1535af9e7f": {
+    "source": "100% on device. No server back-and-forth. The iPad layout shows a forced mate beside the red-tinted chessboard.",
     "pages": [
       "index.html"
     ]
@@ -721,13 +717,6 @@
   },
   "5432ce93786e8e2fbc77": {
     "source": "<a href=\"#contact\">Contact</a>",
-    "pages": [
-      "support.html",
-      "privacy.html"
-    ]
-  },
-  "9371bab2ce8d97650539": {
-    "source": "Apple Watch",
     "pages": [
       "support.html",
       "privacy.html"

@@ -1,0 +1,18 @@
+# Koubou layers preserve the native capture without automatic screen-bound detection.
+# The case and band are Koubou's installed device asset, never fabricated app content.
+device: Apple Watch S11 - 46mm - Titanium Natural + Sport Band Stone Gray
+frame_sha256: b917a8d6a77e5bef3fba3554285abd7f0fa488d558cccaa5e86653b3c92c81f6
+output_size: [560, 880]
+screen_bounds: {x: 72, y: 192, width: 416, height: 496}
+background: {type: transparent}
+content:
+  - type: image
+    asset: SCREEN
+    position: [50%, 50%]
+    scale: 1.0
+    frame: false
+  - type: image
+    asset: BEZEL
+    position: [50%, 50%]
+    scale: 1.0
+    frame: false

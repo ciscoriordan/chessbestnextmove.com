@@ -1,135 +1,91 @@
 #!/usr/bin/env python3
-"""Make the home page's screenshot images from the App Store screenshot set.
-
-Usage:
-    python3 scripts/import_screenshots.py <folder of framed App Store screenshots>
-
-The folder is the output of the app's screenshot capture step: one PNG per
-screen, already drawn inside a device frame and already carrying its caption
-rendered into the picture. Those files are about 1300 by 2900 pixels and over a
-megabyte each, which is right for the App Store and far too heavy for a web
-page, so this script writes two smaller copies of each one into images/screens/:
-
-- <name>-thumb.webp, THUMB_WIDTH pixels wide, which is what the grid on the home
-  page loads. It is about twice the width the picture is drawn at, so it stays
-  sharp on a high-density display.
-- <name>.webp, FULL_LONG_EDGE pixels on its long edge, which is what opens when
-  the picture is clicked.
-
-Both copies are WebP at QUALITY. WebP was measured against PNG on this exact
-set: a 256 color PNG of the same thumbnail is about twice the size of the WebP
-and further from the full color original, because a palette of 256 entries
-cannot hold the soft shadow under the device frame or the shading of the board
-squares. Every browser that can run the pages has read WebP since 2020, and
-GitHub Pages serves it with the right media type from the file name alone, so
-there is no fallback copy and no <picture> element to keep in step.
-
-Only the screens listed in IPHONE and IPAD are imported. The remaining iPad
-screens of the set repeat the captions of their iPhone twins and show nothing
-the iPhone grid does not, so they are left out rather than committed unused.
-The two that are imported repeat their captions too, but they are the only
-pictures of the wide layout, where the board and the analysis sit side by side.
-
-Re-run this after every screenshot capture. The committed images are build
-products of the capture output; nothing here is edited by hand. The script
-prints the pixel size of every file it writes, which is what the width and
-height attributes in index.html have to say.
-
-Requirements: Pillow (python3 -m pip install pillow).
-"""
-
+"""Import reviewed Koubou artwork from a release directory in all seven languages."""
+import argparse
 import hashlib
-import sys
+import json
 from pathlib import Path
+import shutil
+import subprocess
+import tempfile
 
 from PIL import Image
 
-SITE = Path(__file__).resolve().parent.parent
-OUT = SITE / "images/screens"
-
-# Source file name (without .png) -> the name used in images/screens/ and in the markup.
-IPHONE = [
-    ("iPhone_6.9_Home", "home"),
-    ("iPhone_6.9_Check", "check"),
-    ("iPhone_6.9_Result", "result"),
-    ("iPhone_6.9_Readout", "readout"),
-    ("iPhone_6.9_Mate", "mate"),
-    ("iPhone_6.9_Settings", "settings"),
-]
-
-IPAD = [
-    ("iPad_Pro_13_Result", "ipad-result"),
-    ("iPad_Pro_13_Mate", "ipad-mate"),
-]
-
-# The grid draws a picture at most about 280 pixels wide, so twice that covers a
-# two and a three times display without carrying a file nobody needs.
+SITE = Path(__file__).resolve().parents[1]
+OUT = SITE / 'images/screens'
+LOCALES = {'en-US': 'en', 'es-ES': 'es', 'pt-BR': 'pt-BR', 'fr-FR': 'fr',
+           'de-DE': 'de', 'it': 'it', 'tr': 'tr'}
+IPHONE = [('Result', 'result'), ('Mate', 'mate'), ('Readout', 'readout'),
+          ('Home', 'home'), ('Settings', 'settings')]
+IPAD = [('Result', 'ipad-result'), ('Mate', 'ipad-mate')]
 THUMB_WIDTH = 560
-
-# The full size picture is opened on its own, where the limit is the height of a
-# browser window rather than a column width.
 FULL_LONG_EDGE = 1500
 
-# High enough that the interface text in the pictures stays crisp: at this
-# setting each thumbnail is measurably closer to the full color original than
-# the 256 color PNG it replaces, at about half the bytes.
-QUALITY = 90
 
-# Slowest and smallest of the WebP encoder's settings. These files are written
-# once per capture and served to everyone, so the encoder's time is worth it.
-METHOD = 6
+def digest(path):
+    return hashlib.sha256(path.read_bytes()).hexdigest()
 
 
-def write(source: Path, stem: str) -> list:
-    """Write the thumbnail and the full size copy of one screenshot."""
-    with Image.open(source) as shot:
-        # The frames are saved with an alpha channel that is opaque everywhere; dropping it
-        # avoids carrying a channel of solid 255s into every copy.
-        picture = shot.convert("RGB")
-        written = []
-        for name, width, height in (
-            (f"{stem}-thumb.webp", THUMB_WIDTH, round(picture.height * THUMB_WIDTH / picture.width)),
-            (f"{stem}.webp", round(picture.width * FULL_LONG_EDGE / picture.height), FULL_LONG_EDGE),
-        ):
-            target = OUT / name
-            resized = picture.resize((width, height), Image.Resampling.LANCZOS)
-            resized.save(target, "WEBP", quality=QUALITY, method=METHOD)
-            written.append((target, width, height))
-        return written
+def public_source_commit(tag):
+    """Record the public corresponding-source tag, not an internal capture checkout."""
+    reference = 'refs/tags/' + tag
+    response = subprocess.check_output([
+        'git', 'ls-remote', 'https://github.com/ciscoriordan/chess-best-move.git',
+        reference, reference + '^{}'], text=True)
+    refs = {name: commit for commit, name in (row.split() for row in response.splitlines())}
+    assert reference in refs, 'Publish the corresponding-source tag before importing screenshots'
+    return refs.get(reference + '^{}', refs[reference])
 
 
-def main() -> None:
-    if len(sys.argv) != 2:
-        raise SystemExit(__doc__)
-    captured = Path(sys.argv[1]).expanduser().resolve()
-    if not captured.is_dir():
-        raise SystemExit(f"Not a folder of captured screenshots: {captured}")
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('release', type=Path, help='Contains screenshot-review and koubou-preview folders')
+    parser.add_argument('--source-tag', required=True)
+    args = parser.parse_args()
+    audit = json.loads((args.release / 'screenshot-review/manifest.json').read_text())
+    assert args.source_tag == 'v' + audit['version']
+    assert set(audit['locales']) == set(LOCALES)
+    plans = []
+    record = {'appVersion': audit['version'], 'sourceTag': args.source_tag,
+              'sourceCommit': public_source_commit(args.source_tag), 'renderer': 'Koubou', 'locales': {}}
+    for store_locale, locale in LOCALES.items():
+        folder = args.release / ('koubou-preview' + ('' if store_locale == 'en-US' else '-' + store_locale))
+        manifest = json.loads((folder / 'manifest.json').read_text())
+        assert manifest['sourceCommit'] == audit['sourceCommit'] and manifest['renderer'] == 'koubou'
+        reviewed = {row['file']: row['sha256'] for row in audit['locales'][store_locale]}
+        for family, screens in [('iPhone', IPHONE), ('iPad', IPAD)]:
+            device = next(row for row in manifest['devices'] if family in row['deviceType'])
+            for name, stem in screens:
+                shot = next(row for row in device['screenshots'] if row['name'] == name)
+                source = folder / shot['filename']
+                checksum = digest(source)
+                assert checksum == shot['renderedSHA256'] == reviewed[str(source.relative_to(args.release))]
+                plans.append((locale, stem, source, shot))
+    # Validate all sources before replacing generated assets. Failed imports leave
+    # the previous published set intact.
+    with tempfile.TemporaryDirectory(prefix='cbm-web-screens-') as temporary:
+        staged = Path(temporary) / 'screens'
+        for locale, stem, source, shot in plans:
+            folder = staged / locale
+            folder.mkdir(parents=True, exist_ok=True)
+            images = {}
+            with Image.open(source) as original:
+                picture = original.convert('RGB')
+                sizes = [(stem + '-thumb', (THUMB_WIDTH, round(picture.height * THUMB_WIDTH / picture.width))),
+                         (stem, (round(picture.width * FULL_LONG_EDGE / picture.height), FULL_LONG_EDGE))]
+                for name, dimensions in sizes:
+                    destination = folder / (name + '.webp')
+                    picture.resize(dimensions, Image.Resampling.LANCZOS).save(destination, 'WEBP', quality=90, method=6)
+                    images[name] = {'image': str(destination.relative_to(staged)),
+                                    'dimensions': list(dimensions), 'sha256': digest(destination)}
+            record['locales'].setdefault(locale, {})[stem] = {
+                'sourceImage': source.name, 'sourceSHA256': shot['renderedSHA256'],
+                'capturedAt': shot['capturedAt'], 'images': images}
+        (staged / 'manifest.json').write_text(json.dumps(record, indent=2) + '\n')
+        if OUT.exists():
+            shutil.rmtree(OUT)
+        shutil.copytree(staged, OUT)
+    print(f'Imported {len(plans)} reviewed screenshots, with thumbnails and full-size images in seven languages')
 
-    OUT.mkdir(parents=True, exist_ok=True)
 
-    # Anything left from an earlier run under a different name or format would sit in the
-    # repository unreferenced, so the folder is emptied first and rewritten from the capture.
-    for stale in sorted(OUT.iterdir()):
-        if stale.is_file():
-            stale.unlink()
-
-    written = []
-    for source_stem, stem in IPHONE + IPAD:
-        source = captured / f"{source_stem}.png"
-        if not source.is_file():
-            raise SystemExit(f"{source} is missing. Capture the screenshots again before running this.")
-        written += write(source, stem)
-
-    total = 0
-    for path, width, height in written:
-        size = path.stat().st_size
-        total += size
-        digest = hashlib.sha256(path.read_bytes()).hexdigest()[:16]
-        print(f"{str(path.relative_to(SITE)):36} {width:>5} x {height:<5} {size:>8} bytes  sha256 {digest}")
-    print(f"\n{len(written)} files, {total / 1024:.0f} kB in total.")
-    print("The width and height attributes in index.html are the thumbnail sizes above; "
-          "update them if THUMB_WIDTH changes.")
-
-
-if __name__ == "__main__":
+if __name__ == '__main__':
     main()

@@ -3870,5 +3870,61 @@
     "origin": "manual-reviewed",
     "reviewedAt": "2026-10-22T20:50:03.647404+00:00",
     "reason": "Version-qualified Watch age-limit removal, latest-image retry behavior, and local Move Format preference; checked against the app and reviewed interface labels."
+  },
+  "35ec8df02c2572301bab": {
+    "source": "Automatically find your next best move from your last screenshot. On iPad, the chessboard and analysis appear side by side.",
+    "translation": "Finde automatisch den besten Zug aus deinem letzten Screenshot. Auf dem iPad stehen Schachbrett und Analyse nebeneinander.",
+    "origin": "editorial",
+    "reason": "Matched the reviewed 1.0.27 screenshot captions, current interface, and Watch case/band artwork.",
+    "reviewedAt": "2026-10-23T01:46:34.532239+00:00"
+  },
+  "3bc4c6922f7d98bdad02": {
+    "source": "Choose from 1 to 30 seconds of think time. Settings includes think time, Move Format, and board appearance.",
+    "translation": "Wähle 1 bis 30 Sekunden Bedenkzeit. Die Einstellungen enthalten Bedenkzeit, Zugformat und Brettdarstellung.",
+    "origin": "editorial",
+    "reason": "Matched the reviewed 1.0.27 screenshot captions, current interface, and Watch case/band artwork.",
+    "reviewedAt": "2026-10-23T01:46:34.532239+00:00"
+  },
+  "552293c192afd9dfaeeb": {
+    "source": "Open with Siri, a shortcut, or a widget. The Home screen offers screenshot import and shortcut setup.",
+    "translation": "Öffne die App mit Siri, einem Kurzbefehl oder einem Widget. Der Startbildschirm bietet den Screenshot-Import und die Einrichtung von Kurzbefehlen.",
+    "origin": "editorial",
+    "reason": "Matched the reviewed 1.0.27 screenshot captions, current interface, and Watch case/band artwork.",
+    "reviewedAt": "2026-10-23T01:46:34.532239+00:00"
+  },
+  "66d4b447c608a794db54": {
+    "source": "100% on device. No server back-and-forth. The analysis screen shows a forced mate and a red-tinted chessboard.",
+    "translation": "100 % auf deinem Gerät. Ohne Umweg über Server. Die Analyse zeigt ein erzwungenes Matt und ein rot getöntes Schachbrett.",
+    "origin": "editorial",
+    "reason": "Matched the reviewed 1.0.27 screenshot captions, current interface, and Watch case/band artwork.",
+    "reviewedAt": "2026-10-23T01:46:34.532239+00:00"
+  },
+  "a00788d9c6e60e094faa": {
+    "source": "Automatically find your next best move from your last screenshot. The analysis screen shows a chessboard, the recommended move, and the evaluation.",
+    "translation": "Finde automatisch den besten Zug aus deinem letzten Screenshot. Die Analyse zeigt ein Schachbrett, den empfohlenen Zug und die Bewertung.",
+    "origin": "editorial",
+    "reason": "Matched the reviewed 1.0.27 screenshot captions, current interface, and Watch case/band artwork.",
+    "reviewedAt": "2026-10-23T01:46:34.532239+00:00"
+  },
+  "ca4eb93cee1535af9e7f": {
+    "source": "100% on device. No server back-and-forth. The iPad layout shows a forced mate beside the red-tinted chessboard.",
+    "translation": "100 % auf deinem Gerät. Ohne Umweg über Server. Die iPad-Ansicht zeigt ein erzwungenes Matt neben dem rot getönten Schachbrett.",
+    "origin": "editorial",
+    "reason": "Matched the reviewed 1.0.27 screenshot captions, current interface, and Watch case/band artwork.",
+    "reviewedAt": "2026-10-23T01:46:34.532239+00:00"
+  },
+  "d76e3f6c68a199098b9d": {
+    "source": "See your next best move in 3 seconds. The result includes the move, evaluation, engine line, and think-time choices.",
+    "translation": "Finde deinen nächsten besten Zug in 3 Sekunden. Das Ergebnis enthält den Zug, die Bewertung, die Engine-Variante und die Auswahl der Bedenkzeit.",
+    "origin": "editorial",
+    "reason": "Matched the reviewed 1.0.27 screenshot captions, current interface, and Watch case/band artwork.",
+    "reviewedAt": "2026-10-23T01:46:34.532239+00:00"
+  },
+  "ef3713e9b5cd076a28c7": {
+    "source": "Apple Watch in a device frame with the Analyze latest screenshot button.",
+    "translation": "Apple Watch mit Gehäuse und Armband und der Taste „Neuesten Screenshot analysieren“.",
+    "origin": "editorial",
+    "reason": "Matched the reviewed 1.0.27 screenshot captions, current interface, and Watch case/band artwork.",
+    "reviewedAt": "2026-10-23T01:46:34.532239+00:00"
   }
 }
