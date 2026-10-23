@@ -4315,5 +4315,12 @@
     "origin": "editorial",
     "reason": "Aligned alternative text with caption-free native iPhone captures.",
     "reviewedAt": "2026-10-23T05:05:44.557476+00:00"
+  },
+  "09690cef6e98579dfbcf": {
+    "source": "Reopen the app or tap Analyze on your iPhone, iPad, or Apple Watch to see your next best move.",
+    "translation": "Abra o app novamente ou toque em Analisar no iPhone, iPad ou Apple Watch para ver sua próxima melhor jogada.",
+    "origin": "editorial",
+    "reason": "Keep Apple Watch together with a nonbreaking space in the homepage introduction.",
+    "reviewedAt": "2026-10-23T05:35:05.255900+00:00"
   }
 }
