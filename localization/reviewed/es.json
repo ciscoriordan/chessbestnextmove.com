@@ -4283,5 +4283,26 @@
     "origin": "editorial",
     "reason": "Updated the Watch setup link label to Setup Instructions.",
     "reviewedAt": "2026-10-23T04:15:44.619779+00:00"
+  },
+  "23cbcfc3e80a6fe5d4f3": {
+    "source": "iPad",
+    "translation": "iPad",
+    "origin": "editorial",
+    "reason": "Renamed the iPad section and aligned descriptions with caption-free native captures.",
+    "reviewedAt": "2026-10-23T04:17:31.807203+00:00"
+  },
+  "509027754dab2a9d8fe5": {
+    "source": "The iPad analysis screen shows the chessboard and recommended move side by side.",
+    "translation": "La pantalla de análisis del iPad muestra el tablero junto a la jugada recomendada.",
+    "origin": "editorial",
+    "reason": "Renamed the iPad section and aligned descriptions with caption-free native captures.",
+    "reviewedAt": "2026-10-23T04:17:31.807395+00:00"
+  },
+  "7af9c9879fa9379ecdb5": {
+    "source": "The iPad analysis screen shows a forced mate beside the red-tinted chessboard.",
+    "translation": "La pantalla de análisis del iPad muestra un mate forzado junto al tablero teñido de rojo.",
+    "origin": "editorial",
+    "reason": "Renamed the iPad section and aligned descriptions with caption-free native captures.",
+    "reviewedAt": "2026-10-23T04:17:31.807398+00:00"
   }
 }

@@ -119,8 +119,8 @@
       "index.html"
     ]
   },
-  "b2e6852c0e3ba4152eaf": {
-    "source": "On iPad",
+  "23cbcfc3e80a6fe5d4f3": {
+    "source": "iPad",
     "pages": [
       "index.html"
     ]
@@ -139,12 +139,6 @@
   },
   "38abacb61c065ff62850": {
     "source": "Choose a screenshot and the app reads the board. It asks you to check any pieces it isn't sure about. With unlimited access, analysis starts automatically; otherwise, tap Analyze.",
-    "pages": [
-      "index.html"
-    ]
-  },
-  "38178a20b470cfd18299": {
-    "source": "No.",
     "pages": [
       "index.html"
     ]
@@ -498,14 +492,14 @@
       "index.html"
     ]
   },
-  "35ec8df02c2572301bab": {
-    "source": "Automatically find your next best move from your last screenshot. On iPad, the chessboard and analysis appear side by side.",
+  "509027754dab2a9d8fe5": {
+    "source": "The iPad analysis screen shows the chessboard and recommended move side by side.",
     "pages": [
       "index.html"
     ]
   },
-  "ca4eb93cee1535af9e7f": {
-    "source": "100% on device. No server back-and-forth. The iPad layout shows a forced mate beside the red-tinted chessboard.",
+  "7af9c9879fa9379ecdb5": {
+    "source": "The iPad analysis screen shows a forced mate beside the red-tinted chessboard.",
     "pages": [
       "index.html"
     ]

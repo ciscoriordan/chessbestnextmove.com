@@ -42,6 +42,7 @@ for language in website.LANGUAGES:
                     check(target.find(id=unquote(parts.fragment)) is not None,'missing fragment '+value)
         if page=='index.html':
             check(soup.select_one('#watch-title').get_text(strip=True)=='Apple Watch', 'Watch heading must be Apple Watch')
+            check(soup.select_one('#ipad-title').get_text(strip=True)=='iPad', 'iPad heading must be iPad')
             check(len(soup.select('.shots-section .shot'))==5, 'expected five current iPhone screenshots')
             check(len(soup.select('.shots-wide .shot'))==2, 'expected two current iPad screenshots')
             for image in soup.select('.shot img, .watch-screen'):
@@ -88,6 +89,9 @@ for language in website.LANGUAGES:
     if len(screens['locales'].get(language,{}))!=7:
         problems.append('missing reviewed screenshots '+language)
     for scene in screens['locales'].get(language,{}).values():
+        if scene['sourceImage'].startswith('iPad_'):
+            if scene.get('presentation')!='native-capture':
+                problems.append('iPad image must use the native capture '+language)
         for asset in scene['images'].values():
             file=root/'images/screens'/asset['image']
             if not file.exists() or hashlib.sha256(file.read_bytes()).hexdigest()!=asset['sha256']:
