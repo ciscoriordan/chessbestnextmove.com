@@ -94,7 +94,7 @@ Keep these rules when editing text:
   the Watch setup answer uses a numbered HTML list, followed by separate retry and settings
   notes. Match button names to the app's localized interface. Keep version requirements,
   purchase rules, privacy statements, and license terms precise when shortening copy.
-- The app is presented as a tool for analyzing positions, reviewing games and puzzles, never as help in a game being played, and the fair-play note ("Most chess sites do not allow engine help in games you are playing.") stays on the home page and the support page.
+- The app is presented as a tool for analyzing positions, reviewing games and puzzles, never as help in a game being played. Keep the Fair Play guidance on the support page.
 - Never name or show another chess site, its logo, board or piece art. Diagrams are drawn with the Noto Sans Symbols 2 pieces, never taken from screenshots.
 - Follow the app's copy rules for positioning: never "your game", "in your chess app", "from a chess app", "without switching apps" or "the best move on your board". Say what to screenshot, not where the user is playing.
 - Use the App Store display names of the purchases: Pro Weekly, Pro Yearly, Pro Lifetime and 15 Analyses. 15 Analyses is offered only when the purchase screen is closed after the free analyses run out, so do not present it as an ordinary option.

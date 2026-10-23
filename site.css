@@ -197,7 +197,6 @@ code,
 }
 
 /* Figures of the same width, for the numbers that sit in columns or in rules. */
-.facts dd,
 .doc-head .meta,
 .doc h2 .n,
 .steps .num,
@@ -570,53 +569,6 @@ main {
   font-size: clamp(1.0625rem, 1rem + 0.35vw, 1.25rem);
   line-height: 1.5;
   color: var(--ink2);
-}
-
-/* Four short facts, side by side under the sentence, each one a label over a value. */
-.facts {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  gap: 4px 0;
-  width: 100%;
-  max-width: 44rem;
-  margin-top: 4px;
-}
-
-.facts div {
-  flex: 1 1 10rem;
-  display: grid;
-  gap: 4px;
-  align-content: start;
-  padding: 14px 12px 16px;
-  border-top: 1px solid var(--rule);
-}
-
-.facts dt {
-  font-size: 0.75rem;
-  font-weight: 600;
-  letter-spacing: 0.07em;
-  text-transform: uppercase;
-  color: var(--ink3);
-}
-
-.facts dd {
-  font-size: 0.9375rem;
-  line-height: 1.35;
-  color: var(--ink);
-}
-
-.fair-play {
-  max-width: 34rem;
-  font-size: 0.9375rem;
-  line-height: 1.45;
-  color: var(--ink2);
-}
-
-.fair-play strong {
-  display: block;
-  color: var(--ink);
-  font-weight: 600;
 }
 
 @media (min-width: 720px) {
