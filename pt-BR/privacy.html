@@ -5,11 +5,11 @@
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1" name="viewport"/>
 <title>Política de Privacidade · Chess Best Move</title>
-<meta content="Política de privacidade do Chess Best Move para iOS. O app não tem servidor, contas, coleta de estatísticas de uso nem anúncios. As capturas de tela são analisadas no dispositivo." name="description"/>
+<meta content="Política de privacidade do Chess Best Move para iOS. As capturas de tela são analisadas no dispositivo e nunca são enviadas. A partir da versão 1.0.46, as instalações da App Store enviam à Motomatic LLC um identificador aleatório, registros de compra e a atribuição do Apple Ads para medir quais anúncios levam a compras." name="description"/>
 <link href="https://chessbestmove.app/pt-BR/privacy.html" rel="canonical"/>
 <meta content="website" property="og:type"/>
 <meta content="Política de Privacidade · Chess Best Move" property="og:title"/>
-<meta content="Política de privacidade do Chess Best Move para iOS. O app não tem servidor, contas, coleta de estatísticas de uso nem anúncios. As capturas de tela são analisadas no dispositivo." property="og:description"/>
+<meta content="Política de privacidade do Chess Best Move para iOS. As capturas de tela são analisadas no dispositivo e nunca são enviadas. A partir da versão 1.0.46, as instalações da App Store enviam à Motomatic LLC um identificador aleatório, registros de compra e a atribuição do Apple Ads para medir quais anúncios levam a compras." property="og:description"/>
 <meta content="https://chessbestmove.app/pt-BR/privacy.html" property="og:url"/>
 <meta content="https://chessbestmove.app/images/app-icon-1024.png" property="og:image"/>
 <meta content="dark" name="color-scheme"/>
@@ -49,13 +49,14 @@
 <div class="doc-head">
 <p class="label">Privacidade</p>
 <h1>Política de Privacidade</h1>
-<p class="meta">Última atualização: 22 de outubro de 2026</p>
+<p class="meta">Última atualização: 21 de novembro de 2026</p>
 </div>
 <div class="doc-layout">
 <nav aria-labelledby="toc-title" class="toc">
 <span class="label" id="toc-title">Nesta página</span>
 <ol>
 <li><a href="#summary">Resumo</a></li>
+<li><a href="#measurement">Medição de compras</a></li>
 <li><a href="#not-collected">O que não coletamos</a></li>
 <li><a href="#photos">Fotos e Capturas de tela</a></li>
 <li><a href="#purchases">Compras</a></li>
@@ -73,17 +74,35 @@
 <article class="doc">
 <section aria-labelledby="summary-title" id="summary">
 <h2 id="summary-title">Resumo</h2>
-<p class="summary">O Chess Best Move não coleta dados. O app não tem servidor próprio, contas, coleta de estatísticas de uso nem anúncios, e não envia nada à Motomatic LLC. As capturas são analisadas no iPhone ou iPad e nunca são enviadas. Os únicos terceiros envolvidos são os serviços da Apple usados pelo iOS: App Store para compras, Fotos do iCloud e Chaves do iCloud, se você os utiliza, além de Atalhos e Siri.</p>
+<p class="summary">As capturas e as posições de xadrez são analisadas no seu iPhone ou iPad e nunca são enviadas. O app não tem contas nem anúncios e não rastreia você. A partir da versão 1.0.46, as cópias instaladas pela App Store enviam ao servidor próprio da Motomatic LLC, hospedado na Cloudflare, um identificador aleatório criado pelo app, os registros assinados pela Apple do download do app e das suas compras dentro do app, e a atribuição do Apple Ads, para que possamos medir quais campanhas e palavras-chave do Apple Ads levam a compras. Isso está descrito em <a href="#measurement">Medição de compras</a>. Os demais terceiros são os serviços da Apple usados pelo iOS: App Store para compras, AdServices para a atribuição do Apple Ads, Fotos do iCloud e Chaves do iCloud, se você os utiliza, além de Atalhos e Siri.</p>
+</section>
+<section aria-labelledby="measurement-title" id="measurement">
+<h2 id="measurement-title">Medição de compras</h2>
+<p>A partir da versão 1.0.46, o Chess Best Move mede quais campanhas e palavras-chave do Apple Ads levam a compras. Somente as cópias instaladas pela App Store participam. Cópias instaladas pelo TestFlight, a cópia que a Apple usa no App Review, o simulador e cópias compiladas com o Xcode não enviam nada, e as versões anteriores do app também não enviam nada.</p>
+<p>As cópias da App Store enviam o seguinte ao servidor próprio da Motomatic LLC, que funciona no Cloudflare Workers e guarda seus registros em um banco de dados Cloudflare D1:</p>
+<ul>
+<li>Um identificador aleatório. Na primeira vez que é aberto, o app cria um UUID aleatório e um segredo aleatório e os guarda em um item nas Chaves do seu dispositivo. O identificador não é derivado do seu dispositivo, da sua Conta Apple nem do identificador de publicidade, e não contém nome nem endereço de e-mail. O servidor guarda o identificador e um hash unidirecional do segredo, que mostra que as solicitações seguintes vêm da mesma instalação. Quando você compra algo no app, o identificador é anexado à compra como token de conta do app da Apple (app account token), então os registros dessa compra assinados pela Apple o incluem.</li>
+<li>O registro assinado pela Apple do download do app, chamado de transação do app. O servidor verifica a assinatura da Apple e guarda a data original do download, um hash unidirecional do identificador de transação do download e o horário em que o app entrou em contato com o servidor pela primeira vez. Ele não guarda o próprio registro assinado.</li>
+<li>O registro assinado pela Apple de cada compra dentro do app feita com o identificador. O app o envia após a compra e tenta de novo mais tarde se não for possível enviá-lo. O servidor verifica a assinatura da Apple e guarda, junto com o identificador aleatório, o identificador da transação e o identificador da transação original, o produto, a data da compra, o preço e a moeda, se foi uma compra ou uma renovação e qualquer reembolso ou revogação. A Apple também envia diretamente ao servidor notificações de renovações, reembolsos e eventos semelhantes das compras do app (App Store Server Notifications versão 2), mesmo quando o app não está aberto. Essas notificações também abrangem compras feitas em versões anteriores do app; elas não têm identificador aleatório e não são vinculadas a nenhuma instalação nem a nenhuma atribuição do Apple Ads.</li>
+<li>Atribuição do Apple Ads. O app pede ao framework AdServices da Apple um token de atribuição e o envia ao servidor, que o troca com a Apple. O servidor guarda se a instalação veio do Apple Ads e, nesse caso, a campanha, o grupo de anúncios, a palavra-chave e seu tipo de correspondência, e se o download ocorreu depois de um toque ou de uma visualização do anúncio. Ele não guarda o token, apenas um hash unidirecional que permite reconhecer um token já recebido.</li>
+</ul>
+<p>Usamos esses dados apenas para fins estatísticos: para ver quais campanhas e palavras-chave do Apple Ads levam a compras. Eles nunca decidem se você tem Pro ou análises, e as compras e o acesso funcionam da mesma forma quando nada pode ser enviado.</p>
+<p>Isso não é rastreamento. Nada é combinado com dados de apps ou sites de outras empresas nem de corretores de dados, nada é vendido ou compartilhado para publicidade e nada é usado para direcionar anúncios a você. O app não lê o identificador de publicidade (IDFA) e não mostra nenhuma solicitação de “Transparência no Rastreamento de Aplicativos”.</p>
+<p>Nunca são enviados: capturas de tela, fotos, posições de xadrez, jogadas, resultados de análises, nomes, endereços de e-mail, o identificador de publicidade, localização, contatos e impressões digitais do dispositivo. O reconhecimento, o motor de xadrez, o app do Apple Watch, os widgets e a extensão de compartilhamento não fazem solicitações de rede.</p>
+<p>Como qualquer solicitação pela internet, essas solicitações chegam à Cloudflare com o endereço IP do seu dispositivo. Nosso servidor o usa apenas para limitar quantas solicitações podem ser feitas em pouco tempo e não o guarda em seus registros.</p>
+<p>Os registros de compras, downloads e atribuição são excluídos 24 meses após a coleta; o servidor os remove automaticamente de forma programada. Os relatórios diários de palavras-chave do Apple Ads, que contêm totais como gastos, toques e instalações por palavra-chave e nada sobre pessoas específicas, podem ser mantidos por mais tempo.</p>
+<p>Os registros excluídos, seja por essa programação ou a seu pedido, podem permanecer por até 30 dias no histórico de recuperação automática do nosso provedor de banco de dados antes de serem apagados definitivamente.</p>
+<p>Como as compras levam o identificador aleatório, o servidor pode vincular entre si o seu download, as suas compras e a sua atribuição do Apple Ads. Os registros não contêm nome, endereço de e-mail nem identificador da Conta Apple, e não podemos associá-los a você, a menos que você nos informe um dado de compra, como um ID do pedido. Na App Store, os detalhes de privacidade do app listam esses dados como dados vinculados a você: ID do usuário, histórico de compras e dados de publicidade, usados para fins analíticos e não para rastreamento. Para consultar ou excluir esses registros, leia <a href="#choices">Suas opções e exclusão de dados</a>.</p>
 </section>
 <section aria-labelledby="not-collected-title" id="not-collected">
 <h2 id="not-collected-title">O que não coletamos</h2>
 <ul>
 <li>Sem conta e sem login, portanto, sem nome ou endereço de e-mail.</li>
-<li>Sem software de estatísticas de uso, relatórios de falhas ou publicidade, e sem serviços ou kits de desenvolvimento de terceiros. Os únicos componentes de terceiros do app são o motor de xadrez Stockfish, sua rede neural e as fontes incluídas, todos creditados na página <a href="source.html">Código-fonte</a>. Nenhum deles faz conexões de rede.</li>
-<li>Sem identificador de publicidade, sem identificador de fornecedor, sem solicitação de “Transparência no Rastreamento de Aplicativos” e sem rastreamento. O manifesto de privacidade do aplicativo declara que não há rastreamento nem coleta de dados.</li>
+<li>Sem software de terceiros de estatísticas de uso, relatórios de falhas ou publicidade, e sem kits de desenvolvimento de terceiros. Os únicos componentes de terceiros do app são o motor de xadrez Stockfish, sua rede neural e as fontes incluídas, todos creditados na página <a href="source.html">Código-fonte</a>. Nenhum deles faz conexões de rede. A medição de compras é código próprio da Motomatic LLC, descrito <a href="#measurement">acima</a>.</li>
+<li>Sem identificador de publicidade, sem identificador de fornecedor, sem solicitação de “Transparência no Rastreamento de Aplicativos” e sem rastreamento. O manifesto de privacidade do aplicativo declara que não há rastreamento e lista apenas os três tipos de dados descritos em <a href="#measurement">Medição de compras</a>.</li>
 <li>Sem localização. Quando o aplicativo abre uma imagem, ele lê apenas o tamanho em pixels e a orientação da imagem a partir do arquivo, não sua localização ou outros metadados incorporados. Para a função “Usar captura mais recente”, ele também lê a data de criação da captura de tela a partir da sua biblioteca de fotos, conforme descrito <a href="#latest-screenshot">abaixo</a>.</li>
-<li>Nenhum envio a servidores. Capturas de tela, posições e identificadores de fotos nunca são enviados à Motomatic LLC nem a outro servidor. Um Watch emparelhado pode receber o resultado local, conforme descrito abaixo. Alguns valores armazenados são incluídos nos seus backups, conforme descrito em <a href="#backups">Backups</a>.</li>
-<li>Sem compartilhamento. O aplicativo não compartilha dados com nenhuma empresa. Os serviços da Apple que ele utiliza estão descritos abaixo.</li>
+<li>Nenhum envio de capturas. Capturas de tela, posições, resultados de análises e identificadores de fotos nunca são enviados à Motomatic LLC nem a outro servidor. Um Watch emparelhado pode receber o resultado local, conforme descrito abaixo. Alguns valores armazenados são incluídos nos seus backups, conforme descrito em <a href="#backups">Backups</a>.</li>
+<li>Sem venda e sem compartilhamento. Não vendemos dados nem os compartilhamos com anunciantes ou corretores de dados. A Cloudflare hospeda nosso servidor em nosso nome, e os serviços da Apple que o aplicativo utiliza estão descritos abaixo.</li>
 </ul>
 </section>
 <section aria-labelledby="photos-title" id="photos">
@@ -120,7 +139,7 @@
 <p>As compras são realizadas pela App Store da Apple usando o StoreKit, que é gerenciado pelo iOS. A Apple processa os pagamentos, e o aplicativo nunca tem acesso aos seus dados de pagamento. O tratamento desses dados pela Apple é regido pela <a href="https://www.apple.com/legal/privacy/">Política de Privacidade da Apple</a>.</p>
 <p>O aplicativo se conecta à App Store mesmo que você nunca compre nada. A cada inicialização, ele lê transações não concluídas, suas compras atuais, seu histórico de transações e a lista de produtos. Ele verifica suas compras novamente sempre que o aplicativo fica ativo e carrega os produtos quando a tela de compra ou uma oferta de compra é aberta, ou quando aparece o cartão que oferece a mudança para o plano anual. Enquanto o aplicativo estiver aberto, ele verifica suas compras mais uma vez quando uma assinatura ativa ou seu período de carência de cobrança estiver prestes a terminar. Ele também entra em contato com a Apple quando você compra algo, quando restaura compras (o que pode solicitar que você faça login na sua Conta Apple), quando abre o gerenciamento de assinaturas e, para assinantes semanais ou durante um período de carência de cobrança, para verificar o status de renovação da assinatura.</p>
 <p>O aplicativo também lê a data original de download do aplicativo assinada pela Apple para determinar a elegibilidade à oferta de lançamento e analisa o ambiente da App Store para exibir controles de teste de compra apenas em instalações em sandbox.</p>
-<p>A partir da Apple, o aplicativo lê o identificador e o identificador original de cada transação, o produto e o tipo de produto, o grupo de assinatura, as datas de compra, validade e revogação, se a compra foi atualizada e o próximo produto da assinatura e o fim do período de carência. Ele usa essas informações no seu dispositivo para determinar se a versão Pro está ativa e quantas análises compradas você possui. Ele armazena apenas o que está listado na próxima seção e não associa nenhum token de conta ou outro valor de vinculação de conta às compras. O Compartilhamento Familiar está desativado para todas as compras.</p>
+<p>O aplicativo lê da Apple o identificador e o identificador original de cada transação, o produto e o tipo de produto, o grupo de assinatura, as datas de compra, validade e revogação, se a compra foi atualizada, o próximo produto da assinatura e o fim do período de carência. Ele usa essas informações no seu dispositivo para determinar se a versão Pro está ativa e quantas análises compradas você possui. Ele armazena apenas o que está listado em <a href="#stored-data">Dados armazenados no seu dispositivo e nas Chaves do iCloud</a>. A partir da versão 1.0.46, ele anexa às compras seu identificador aleatório como token de conta do app da Apple e envia ao nosso servidor os registros de compra assinados pela Apple, conforme descrito em <a href="#measurement">Medição de compras</a>. O Compartilhamento Familiar está desativado para todas as compras.</p>
 </section>
 <section aria-labelledby="stored-data-title" id="stored-data">
 <h2 id="stored-data-title">Dados armazenados no seu dispositivo e nas Chaves do iCloud</h2>
@@ -137,6 +156,7 @@
 <li>Se você fechou ou tocou no cartão que oferece a mudança para o plano anual.</li>
 <li>Uma cópia salva do seu status Pro, para que um assinante não seja tratado como usuário gratuito enquanto a App Store carrega: se possui o Pro vitalício, o produto da assinatura ativa e a data de validade, além do fim de qualquer período de carência de cobrança.</li>
 <li>Apenas enquanto uma compra estiver pendente, por exemplo, enquanto aguarda aprovação por meio do “Pedir para comprar”: a posição como texto, a orientação do tabuleiro, como o lado que deve jogar foi escolhido, como o tabuleiro foi inserido (reconhecido a partir de uma captura de tela, alterado no editor, configurado manualmente ou enviado pelo atalho), o último lance, os direitos de roque presumidos e a hora em que foi salva. Nenhuma imagem é salva. A posição é utilizada por até 24 horas. Ela é removida na próxima vez que você importar uma imagem ou voltar à Página Inicial, quando a análise for iniciada após a conclusão da compra, quando uma atualização da compra chegar mais de 24 horas após o salvamento ou quando você excluir o aplicativo. Se a compra for recusada ou nunca for concluída, ela pode permanecer nas preferências por mais de 24 horas até que uma dessas situações ocorra.</li>
+<li>A partir da versão 1.0.46, a fila da medição de compras: se esta instalação já se registrou no nosso servidor, os registros de compra assinados pela Apple que aguardam envio e os identificadores de transação e as datas de assinatura dos registros já enviados, mantidos por até 24 meses para que nenhum registro seja enviado duas vezes.</li>
 </ul>
 <h3 id="keychain-device">Item nas Chaves deste dispositivo</h3>
 <p>Um item nas Chaves não é sincronizado e permanece no dispositivo, exceto nos backups. Ele contém:</p>
@@ -159,8 +179,10 @@
 <p>Não contém nome, endereço de e-mail, identificador da Conta Apple nem informações de pagamento. A Motomatic LLC não pode ler suas Chaves do iCloud.</p>
 <h3 id="launch-access">Acesso da oferta de lançamento nas Chaves do iCloud</h3>
 <p>Um item separado nas Chaves armazena sua elegibilidade à oferta de lançamento, a data original de download verificada pela Apple e a data de encerramento da oferta. Ele é marcado para sincronização pelas Chaves do iCloud para que o acesso acompanhe a mesma Conta Apple e para que um download elegível mantenha o acesso ilimitado offline. A Motomatic LLC não pode ler esse item.</p>
+<h3 id="keychain-measurement">Identificador de medição nas Chaves</h3>
+<p>A partir da versão 1.0.46, um item separado nas Chaves guarda o identificador aleatório e o segredo usados na <a href="#measurement">medição de compras</a>. Ele não é sincronizado pelas Chaves do iCloud e permanece no dispositivo, exceto nos backups. Assim como os outros itens nas Chaves, ele permanece após excluir o app, então reinstalar o app no mesmo dispositivo mantém o mesmo identificador.</p>
 <h3 id="backups">Backups</h3>
-<p>As preferências do aplicativo, incluindo os identificadores de fotos e qualquer posição salva enquanto uma compra estiver pendente, são incluídas nos backups do iCloud e do computador por padrão. O item das Chaves exclusivo do dispositivo, incluindo seus tabuleiros analisados, está incluído nos backups do iCloud e nos backups criptografados do computador, e pode ser transferido para um novo dispositivo por meio deles ou por meio de uma transferência de dispositivo para dispositivo. Esses backups pertencem a você. Nada disso é enviado para a Motomatic LLC.</p>
+<p>As preferências do aplicativo, incluindo os identificadores de fotos, qualquer posição salva enquanto uma compra estiver pendente e a fila da medição de compras, são incluídas nos backups do iCloud e do computador por padrão. Os itens das Chaves exclusivos do dispositivo, incluindo os tabuleiros analisados e o identificador de medição, estão incluídos nos backups do iCloud e nos backups criptografados do computador, e podem ser transferidos para um novo dispositivo por meio deles ou por meio de uma transferência de dispositivo para dispositivo. Esses backups pertencem a você. Exceto pela medição de compras descrita <a href="#measurement">acima</a>, nada disso é enviado para a Motomatic LLC.</p>
 </section>
 <section aria-labelledby="shortcuts-title" id="shortcuts">
 <h2 id="shortcuts-title">Atalhos do aplicativo</h2>
@@ -168,14 +190,15 @@
 </section>
 <section aria-labelledby="connections-title" id="connections">
 <h2 id="connections-title">Serviços e links da Apple</h2>
-<p>O aplicativo não contém nenhum código de rede próprio. Os únicos serviços externos são os da Apple, utilizados por meio do iOS:</p>
+<p>Além das solicitações de medição de compras ao nosso servidor descritas <a href="#measurement">acima</a>, os únicos serviços externos do aplicativo são os da Apple, utilizados por meio do iOS:</p>
 <ul>
 <li>A App Store e o StoreKit, para compras, restauração de compras e status da assinatura.</li>
+<li>O framework AdServices da Apple, que fornece o token de atribuição do Apple Ads, a partir da versão 1.0.46.</li>
 <li>Fotos do iCloud, para baixar a imagem original de uma captura de tela quando apenas uma cópia otimizada estiver no seu dispositivo.</li>
 <li>Chaves do iCloud, para sincronizar as análises compradas e a elegibilidade à oferta de lançamento quando as Chaves do iCloud estão ativadas.</li>
 <li>Atalhos e Siri, para executar o atalho do aplicativo e anunciar seu resultado.</li>
 </ul>
-<p>Os dados tratados por esses serviços estão sujeitos à <a href="https://www.apple.com/legal/privacy/">Política de Privacidade da Apple</a>. O aplicativo não compartilha dados com nenhuma outra empresa.</p>
+<p>Os dados tratados por esses serviços estão sujeitos à <a href="https://www.apple.com/legal/privacy/">Política de Privacidade da Apple</a>. A Cloudflare hospeda nosso servidor e processa as solicitações dele em nosso nome. O aplicativo não compartilha dados com nenhuma outra empresa.</p>
 <p>Alguns botões abrem uma página da web no seu navegador ou abrem um aplicativo do sistema. O aplicativo em si não carrega essas páginas. São elas: esta política de privacidade, os termos de uso, o código-fonte do Stockfish no GitHub, o código-fonte do aplicativo, a página de dados de treinamento do Leela Chess Zero e o texto da Licença de Banco de Dados Aberto. O aplicativo também abre o aplicativo “Ajustes”, para alterar o acesso às fotos, e o aplicativo “Atalhos”.</p>
 </section>
 <section aria-labelledby="logs-title" id="logs">
@@ -186,17 +209,19 @@
 </section>
 <section aria-labelledby="children-title" id="children">
 <h2 id="children-title">Crianças</h2>
-<p>O aplicativo não possui contas, não coleta informações pessoais e não possui recursos voltados para crianças. Quando uma compra precisa de aprovação, por exemplo, por meio do “Pedir para comprar”, o aplicativo mantém apenas a posição em suas preferências enquanto aguarda, conforme descrito na seção <a href="#preferences">“Preferências do aplicativo</a>”.</p>
+<p>O aplicativo não possui contas nem recursos voltados para crianças e nunca pede nome, endereço de e-mail ou outros dados de contato. A medição de compras descrita <a href="#measurement">acima</a> funciona da mesma forma em todas as instalações da App Store. Quando uma compra precisa de aprovação, por exemplo, por meio do “Pedir para comprar”, o aplicativo mantém apenas a posição em suas preferências enquanto aguarda, conforme descrito em <a href="#preferences">Preferências do aplicativo</a>.</p>
 </section>
 <section aria-labelledby="choices-title" id="choices">
 <h2 id="choices-title">Suas opções e exclusão de dados</h2>
 <ul>
 <li>O acesso à fototeca é usado por Usar captura mais recente e pelos widgets que pedem a captura salva mais recente. Escolher em Fotos, Colar e arrastar e soltar funcionam sem esse acesso, que pode ser alterado a qualquer momento em Ajustes.</li>
 <li>A sincronização das análises compradas e da elegibilidade à oferta de lançamento depende dos ajustes das Chaves do iCloud.</li>
+<li>A medição de compras não tem ajuste no app. As compras, o Pro e as análises funcionam da mesma forma, quer o app consiga acessar nosso servidor, quer não.</li>
 <li>A exclusão do aplicativo remove tudo do seu armazenamento: as preferências listadas acima (tempo de análise, identificadores de fotos, status Pro salvo e qualquer posição salva enquanto uma compra estiver pendente) e tudo o que o iOS armazenou em cache para o aplicativo. Os backups feitos antes da exclusão do aplicativo mantêm suas cópias.</li>
 <li>Os itens nas Chaves permanecem após excluir o app. O registro de análises compradas só é criado se você comprar análises individuais; a elegibilidade à oferta de lançamento fica em um item separado. Isso é intencional, para que reinstalar o app não restaure as análises gratuitas nem apague o registro de tabuleiros já analisados. Os registros sincronizados também podem permanecer nas Chaves do iCloud e nos outros dispositivos. O app não oferece um ajuste para apagar esses itens. Apagar o dispositivo remove o item exclusivo dele.</li>
 <li>O aplicativo nunca altera suas fotos. Suas compras e seu histórico de transações permanecem com a Apple.</li>
-<li>O aplicativo não envia nada para a Motomatic LLC, portanto, não há dados do aplicativo a serem excluídos por nossa parte. A Apple fornece aos desenvolvedores relatórios de vendas da App Store e, somente se você optar por compartilhar dados de uso com os desenvolvedores do aplicativo, registros de falhas e App Analytics. A Apple não inclui seu nome nem sua Conta Apple nesses relatórios.</li>
+<li>Para consultar ou excluir os registros de medição de compras sobre você, envie um e-mail para <a href="mailto:support@motomatic.com">support@motomatic.com</a>. O identificador aleatório não está ligado ao seu nome nem ao seu endereço de e-mail, então precisamos de um dado que nos permita encontrar seus registros: o ID do pedido no recibo que a Apple envia por e-mail após uma compra, ou um ID da transação. Um registro de download sem compra não pode ser associado a você dessa forma; como qualquer outro registro, ele é excluído automaticamente após 24 meses. Se você continuar usando o app, as compras e renovações posteriores serão registradas novamente, conforme descrito acima.</li>
+<li>A Apple fornece aos desenvolvedores relatórios de vendas da App Store e, somente se você optar por compartilhar dados de uso com os desenvolvedores do aplicativo, registros de falhas e App Analytics. A Apple não inclui seu nome nem sua Conta Apple nesses relatórios.</li>
 <li>Para que seus e-mails de suporte sejam excluídos, envie um e-mail para <a href="mailto:support@motomatic.com">support@motomatic.com</a>.</li>
 </ul>
 </section>
@@ -211,7 +236,7 @@
 </section>
 <section aria-labelledby="contact-title" id="contact">
 <h2 id="contact-title">Contato</h2>
-<p>Dúvidas sobre esta política ou sobre como o aplicativo lida com dados? Envie um e-mail para <a href="mailto:support@motomatic.com">support@motomatic.com</a>. O Chess Best Move é desenvolvido pela Motomatic LLC.</p>
+<p>Dúvidas sobre esta política ou sobre como o aplicativo lida com dados, ou um pedido para consultar ou excluir seus registros de medição de compras? Envie um e-mail para <a href="mailto:support@motomatic.com">support@motomatic.com</a>. O Chess Best Move é desenvolvido pela Motomatic LLC.</p>
 </section>
 </article>
 </div>

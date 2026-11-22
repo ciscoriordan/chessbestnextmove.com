@@ -263,8 +263,8 @@
       "index.html"
     ]
   },
-  "44fee8296e6421f25ac1": {
-    "source": "No account, no analytics and no ads. Screenshots and positions are analyzed on the device and never uploaded. <a href=\"privacy.html\">Privacy policy</a>",
+  "824cbf16d7d574fbc819": {
+    "source": "No account, no ads and no tracking. Screenshots and positions are analyzed on the device and never uploaded. From version 1.0.46, App Store installs send Motomatic LLC a random identifier, purchase records and Apple Ads attribution to measure which ads lead to purchases. <a href=\"privacy.html\">Privacy policy</a>",
     "pages": [
       "index.html"
     ]
@@ -1135,8 +1135,8 @@
       "support.html"
     ]
   },
-  "488ffa52de426323985e": {
-    "source": "Not for recognition or analysis: both run entirely on your device, and nothing is uploaded. You need a connection only to load purchase options, buy, restore purchases, and open web links such as this page.",
+  "976ab94d2ff231c2ac5c": {
+    "source": "Not for recognition or analysis: both run entirely on your device, and no screenshot or position is uploaded. You need a connection only to load purchase options, buy, restore purchases, and open web links such as this page. From version 1.0.46, App Store installs also send <a href=\"privacy.html#measurement\">purchase measurement</a> data when a connection is available.",
     "pages": [
       "support.html"
     ]
@@ -1520,8 +1520,8 @@
       "privacy.html"
     ]
   },
-  "dd20302c202ed81fc0a6": {
-    "source": "Screenshots are analyzed on your device and never uploaded. There is no account, no analytics and no ads, and the app sends nothing to Motomatic LLC. Read the <a href=\"privacy.html\">privacy policy</a> for the details.",
+  "c5b043e25dbc54a8b686": {
+    "source": "Screenshots and positions are analyzed on your device and never uploaded. There is no account, no ads and no tracking. From version 1.0.46, App Store installs send Motomatic LLC a random identifier, Apple’s signed purchase records and Apple Ads attribution, so that we can measure which ads lead to purchases. Read the <a href=\"privacy.html\">privacy policy</a> for the details.",
     "pages": [
       "support.html"
     ]
@@ -1582,8 +1582,8 @@
       "privacy.html"
     ]
   },
-  "cc41ea0afed0415297ec": {
-    "source": "Last updated: October 22, 2026",
+  "124fa75d914eb62c2b75": {
+    "source": "Last updated: November 21, 2026",
     "pages": [
       "privacy.html"
     ]
@@ -1597,6 +1597,12 @@
   },
   "5fe016487670c13db154": {
     "source": "<a href=\"#summary\">Summary</a>",
+    "pages": [
+      "privacy.html"
+    ]
+  },
+  "0ce8ac40afe2269ee66b": {
+    "source": "<a href=\"#measurement\">Purchase Measurement</a>",
     "pages": [
       "privacy.html"
     ]
@@ -1673,8 +1679,92 @@
       "privacy.html"
     ]
   },
-  "03c30e18f07db309ae3c": {
-    "source": "Chess Best Move does not collect data. The app has no server of its own, no accounts, no analytics and no ads, and it sends nothing to Motomatic LLC. Screenshots are analyzed on your iPhone or iPad and are never uploaded. The only outside parties involved are Apple services that the app uses through iOS: the App Store for purchases, iCloud Photos and iCloud Keychain if you use them, and Shortcuts and Siri.",
+  "9f1ab8d102091b4c9c26": {
+    "source": "Screenshots and chess positions are analyzed on your iPhone or iPad and are never uploaded. The app has no accounts and no ads, and it does not track you. From version 1.0.46, copies installed from the App Store send Motomatic LLC’s own server, hosted on Cloudflare, a random identifier that the app creates, Apple’s signed records of the app download and of your in-app purchases, and Apple Ads attribution, so that we can measure which Apple Ads campaigns and keywords lead to purchases. This is described under <a href=\"#measurement\">Purchase Measurement</a>. The other outside parties are Apple services that the app uses through iOS: the App Store for purchases, AdServices for Apple Ads attribution, iCloud Photos and iCloud Keychain if you use them, and Shortcuts and Siri.",
+    "pages": [
+      "privacy.html"
+    ]
+  },
+  "dc858b4899adf8b8f770": {
+    "source": "Purchase Measurement",
+    "pages": [
+      "privacy.html"
+    ]
+  },
+  "6181d4f7187448431a0c": {
+    "source": "From version 1.0.46, Chess Best Move measures which Apple Ads campaigns and keywords lead to purchases. Only copies installed from the App Store take part. Copies installed through TestFlight, the copy Apple uses for App Review, the simulator and copies built with Xcode send nothing, and earlier versions of the app send nothing.",
+    "pages": [
+      "privacy.html"
+    ]
+  },
+  "0432f83f5fcb532ec9be": {
+    "source": "App Store copies send the following to Motomatic LLC’s own server, which runs on Cloudflare Workers and keeps its records in a Cloudflare D1 database:",
+    "pages": [
+      "privacy.html"
+    ]
+  },
+  "70adbe70c255b773b6ab": {
+    "source": "A random identifier. When the app first opens, it creates a random UUID and a random secret and keeps them in a Keychain item on your device. The identifier is not derived from your device, your Apple Account or the advertising identifier, and it contains no name or email address. The server keeps the identifier and a one-way hash of the secret, which shows that later requests come from the same install. When you buy something in the app, the identifier is attached to the purchase as Apple’s app account token, so Apple’s signed records of that purchase include it.",
+    "pages": [
+      "privacy.html"
+    ]
+  },
+  "3af2ef4f7ea2c652572f": {
+    "source": "Apple’s signed record of the app download, called the app transaction. The server checks Apple’s signature and keeps the original download date, a one-way hash of the download’s transaction identifier and the time the app first contacted the server. It does not keep the signed record itself.",
+    "pages": [
+      "privacy.html"
+    ]
+  },
+  "4d56839a0cd4ae261c66": {
+    "source": "Apple’s signed record of each in-app purchase made with the identifier. The app sends it after the purchase and tries again later if it could not be sent. The server checks Apple’s signature and keeps the transaction identifier and original transaction identifier, the product, the purchase date, the price and currency, whether it was a purchase or a renewal, and any refund or revocation, together with the random identifier. Apple also sends renewal, refund and similar notifications for the app’s purchases directly to the server (App Store Server Notifications version 2), even when the app is not open. These notifications also cover purchases made in earlier versions of the app; those carry no random identifier and are not linked to any install or to Apple Ads attribution.",
+    "pages": [
+      "privacy.html"
+    ]
+  },
+  "c3734effae31278811fc": {
+    "source": "Apple Ads attribution. The app asks Apple’s AdServices framework for an attribution token and sends it to the server, which exchanges it with Apple. The server keeps whether the install came from Apple Ads and, if it did, the campaign, ad group, keyword and keyword match type, and whether the download followed a tap or a view of the ad. It does not keep the token, only a one-way hash that lets it recognize a token it has already received.",
+    "pages": [
+      "privacy.html"
+    ]
+  },
+  "2e8ae272294ee1576f0b": {
+    "source": "We use this only for analytics: to see which Apple Ads campaigns and keywords lead to purchases. It never decides whether you have Pro or analyses, and purchases and access work the same when nothing can be sent.",
+    "pages": [
+      "privacy.html"
+    ]
+  },
+  "f045415c3608a443a525": {
+    "source": "This is not tracking. Nothing is combined with data from other companies’ apps or websites or from data brokers, nothing is sold or shared for advertising, and nothing is used to target ads at you. The app does not read the advertising identifier (IDFA) and shows no App Tracking Transparency prompt.",
+    "pages": [
+      "privacy.html"
+    ]
+  },
+  "04f4a17aa360e5009a24": {
+    "source": "Never sent: screenshots, photos, chess positions, moves, analysis results, names, email addresses, the advertising identifier, location, contacts and device fingerprints. Recognition, the chess engine, the Apple Watch app, the widgets and the share extension make no network requests.",
+    "pages": [
+      "privacy.html"
+    ]
+  },
+  "a0e3c4609800bca379dc": {
+    "source": "Like any internet request, these requests reach Cloudflare with your device’s IP address. Our server uses it only to limit how many requests can be made in a short time and does not keep it in its records.",
+    "pages": [
+      "privacy.html"
+    ]
+  },
+  "d102350c805e1c19af0d": {
+    "source": "Purchase, download and attribution records are deleted 24 months after they are collected; the server removes them automatically on a schedule. Daily Apple Ads keyword reports, which hold totals such as spend, taps and installs for each keyword and nothing about individual people, may be kept longer.",
+    "pages": [
+      "privacy.html"
+    ]
+  },
+  "4a31fd2dba2e9ce18576": {
+    "source": "Deleted records, whether removed on this schedule or at your request, can remain in our database provider’s automatic recovery history for up to 30 days before they are gone.",
+    "pages": [
+      "privacy.html"
+    ]
+  },
+  "cd3411969ea790d11c40": {
+    "source": "Because purchases carry the random identifier, the server can link your download, your purchases and your Apple Ads attribution to one another. The records hold no name, email address or Apple Account identifier, and we cannot connect them to you unless you give us a purchase detail such as an order ID. On the App Store, the app’s privacy details list this data as Data Linked to You: User ID, Purchase History and Advertising Data, used for analytics and not for tracking. To see or delete these records, read <a href=\"#choices\">Your Choices and Deleting Data</a>.",
     "pages": [
       "privacy.html"
     ]
@@ -1691,14 +1781,14 @@
       "privacy.html"
     ]
   },
-  "a173d07bf5b566555fde": {
-    "source": "No analytics, crash-reporting or advertising software, and no third-party services or software development kits. The app’s only third-party components are the Stockfish chess engine with its neural network and bundled fonts, all credited on the <a href=\"source.html\">Source Code</a> page. None of them makes network connections.",
+  "c84ef57d3535c36a3162": {
+    "source": "No third-party analytics, crash-reporting or advertising software, and no third-party software development kits. The app’s only third-party components are the Stockfish chess engine with its neural network and bundled fonts, all credited on the <a href=\"source.html\">Source Code</a> page. None of them makes network connections. Purchase measurement is Motomatic LLC’s own code, described <a href=\"#measurement\">above</a>.",
     "pages": [
       "privacy.html"
     ]
   },
-  "5828f41570f2e05f2648": {
-    "source": "No advertising identifier, no vendor identifier, no App Tracking Transparency prompt and no tracking. The app’s privacy manifest declares no tracking and no collected data.",
+  "e4163aaee097d3ef3690": {
+    "source": "No advertising identifier, no vendor identifier, no App Tracking Transparency prompt and no tracking. The app’s privacy manifest declares no tracking and lists only the three kinds of data described under <a href=\"#measurement\">Purchase Measurement</a>.",
     "pages": [
       "privacy.html"
     ]
@@ -1709,14 +1799,14 @@
       "privacy.html"
     ]
   },
-  "d7fd37b3038676173a7a": {
-    "source": "No server uploads. Screenshots, positions and photo identifiers are never sent to Motomatic LLC or another server. A paired Watch can receive the local result as described below. Some stored values enter your own device backups, as described under <a href=\"#backups\">Backups</a>.",
+  "eab0f8ea0c4e21bca899": {
+    "source": "No screenshot uploads. Screenshots, positions, analysis results and photo identifiers are never sent to Motomatic LLC or another server. A paired Watch can receive the local result as described below. Some stored values enter your own device backups, as described under <a href=\"#backups\">Backups</a>.",
     "pages": [
       "privacy.html"
     ]
   },
-  "7c6bc112bd55872964a3": {
-    "source": "No sharing. The app shares data with no company. The Apple services it uses are described below.",
+  "f8a48cb07897c235c2c4": {
+    "source": "No sale and no sharing. We do not sell data or share it with advertisers or data brokers. Cloudflare hosts our server on our behalf, and the Apple services the app uses are described below.",
     "pages": [
       "privacy.html"
     ]
@@ -1889,8 +1979,8 @@
       "privacy.html"
     ]
   },
-  "0b346cca9c8f52eec00d": {
-    "source": "From Apple, the app reads each transaction’s identifier and original identifier, the product and product type, the subscription group, the purchase, expiration and revocation dates, whether the purchase was upgraded, and the subscription’s next product and grace period end. It uses these on your device to decide whether Pro is active and how many purchased analyses you have. It stores only what is listed in the next section, and it attaches no account token or other account-linking value to purchases. Family Sharing is turned off for all purchases.",
+  "afd4ad975f082ac70e1b": {
+    "source": "From Apple, the app reads each transaction’s identifier and original identifier, the product and product type, the subscription group, the purchase, expiration and revocation dates, whether the purchase was upgraded, and the subscription’s next product and grace period end. It uses these on your device to decide whether Pro is active and how many purchased analyses you have. It stores only what is listed under <a href=\"#stored-data\">Data Stored on Your Device and in iCloud Keychain</a>. From version 1.0.46, it attaches its random measurement identifier to purchases as Apple’s app account token and sends Apple’s signed purchase records to our server, as described under <a href=\"#measurement\">Purchase Measurement</a>. Family Sharing is turned off for all purchases.",
     "pages": [
       "privacy.html"
     ]
@@ -1969,6 +2059,12 @@
   },
   "415c1ae83eb2a2bb8dac": {
     "source": "Only while a purchase is pending, for example while it waits for approval through Ask to Buy: the position as text, the board orientation, how the side to move was chosen, how the board was brought in (recognized from a screenshot, changed in the editor, set up by hand or sent by the shortcut), the last move, the assumed castling rights and the time it was saved. No image is saved. The position is used for up to 24 hours. It is removed the next time you import an image or go back to Home, when its analysis starts after the purchase goes through, when a purchase update arrives more than 24 hours after it was saved, or when you delete the app. If the purchase is declined or never completes, it can stay in preferences past 24 hours until one of those happens.",
+    "pages": [
+      "privacy.html"
+    ]
+  },
+  "7b24ffb1c6dbbda12304": {
+    "source": "From version 1.0.46, the purchase measurement queue: whether this install has registered with our server, Apple’s signed purchase records that are waiting to be sent, and the transaction identifiers and signing dates of records already sent, which are kept for up to 24 months so that a record is not sent twice.",
     "pages": [
       "privacy.html"
     ]
@@ -2075,14 +2171,26 @@
       "privacy.html"
     ]
   },
+  "33fa2045d9ef2748481f": {
+    "source": "Measurement Identifier in the Keychain",
+    "pages": [
+      "privacy.html"
+    ]
+  },
+  "e664fceb909c9fc3f712": {
+    "source": "From version 1.0.46, a separate Keychain item holds the random identifier and secret used for <a href=\"#measurement\">purchase measurement</a>. It is not synced through iCloud Keychain and stays on your device, apart from backups. Like the other Keychain items, it remains after the app is deleted, so reinstalling the app on the same device keeps the same identifier.",
+    "pages": [
+      "privacy.html"
+    ]
+  },
   "3334fee2c77fef827371": {
     "source": "Backups",
     "pages": [
       "privacy.html"
     ]
   },
-  "12d120b18bd85a1178a3": {
-    "source": "The app’s preferences, including the photo identifiers and any position saved while a purchase is pending, are included in iCloud and computer backups by default. The device-only Keychain item, including its analyzed boards, is included in iCloud backups and encrypted computer backups, and can move to a new device through them or through a device-to-device transfer. These backups belong to you. None of this is sent to Motomatic LLC.",
+  "fc4b7cbc14e95c82aca7": {
+    "source": "The app’s preferences, including the photo identifiers, any position saved while a purchase is pending and the purchase measurement queue, are included in iCloud and computer backups by default. The device-only Keychain items, including the analyzed boards and the measurement identifier, are included in iCloud backups and encrypted computer backups, and can move to a new device through them or through a device-to-device transfer. These backups belong to you. Apart from the purchase measurement described <a href=\"#measurement\">above</a>, none of this is sent to Motomatic LLC.",
     "pages": [
       "privacy.html"
     ]
@@ -2105,14 +2213,20 @@
       "privacy.html"
     ]
   },
-  "52bb6edd9ac416140749": {
-    "source": "The app contains no networking code of its own. The only outside parties are Apple services, used through iOS:",
+  "a01eb5843f146ee9292f": {
+    "source": "Apart from the purchase measurement requests to our server described <a href=\"#measurement\">above</a>, the app’s only outside parties are Apple services, used through iOS:",
     "pages": [
       "privacy.html"
     ]
   },
   "2b97f2797728e0cb1383": {
     "source": "The App Store and StoreKit, for purchases, restoring purchases and subscription status.",
+    "pages": [
+      "privacy.html"
+    ]
+  },
+  "d53dcc2aa94568b92fde": {
+    "source": "Apple’s AdServices framework, which provides the Apple Ads attribution token, from version 1.0.46.",
     "pages": [
       "privacy.html"
     ]
@@ -2135,8 +2249,8 @@
       "privacy.html"
     ]
   },
-  "91dfa022fbe732ab0891": {
-    "source": "Data handled by these services is covered by <a href=\"https://www.apple.com/legal/privacy/\">Apple’s Privacy Policy</a>. The app shares data with no other company.",
+  "5cc010aa2ca92b8d65ed": {
+    "source": "Data handled by these services is covered by <a href=\"https://www.apple.com/legal/privacy/\">Apple’s Privacy Policy</a>. Cloudflare hosts our server and handles its requests on our behalf. The app shares data with no other company.",
     "pages": [
       "privacy.html"
     ]
@@ -2177,8 +2291,8 @@
       "privacy.html"
     ]
   },
-  "dbf49a35e0af44b88a5e": {
-    "source": "The app has no accounts, collects no personal information and has no features aimed at children. When a purchase needs approval, for example through Ask to Buy, the app keeps only the position in its preferences while it waits, as described under <a href=\"#preferences\">App preferences</a>.",
+  "89a9cb45841d19d4bdd5": {
+    "source": "The app has no accounts and no features aimed at children, and it never asks for a name, an email address or other contact details. The purchase measurement described <a href=\"#measurement\">above</a> works the same way for every App Store install. When a purchase needs approval, for example through Ask to Buy, the app keeps only the position in its preferences while it waits, as described under <a href=\"#preferences\">App preferences</a>.",
     "pages": [
       "privacy.html"
     ]
@@ -2201,6 +2315,12 @@
       "privacy.html"
     ]
   },
+  "390ef0083c3487a4aecb": {
+    "source": "Purchase measurement has no setting in the app. Purchases, Pro and analyses work the same whether or not the app can reach our server.",
+    "pages": [
+      "privacy.html"
+    ]
+  },
   "cc0b35c8fd80913fc2cb": {
     "source": "Deleting the app removes everything in its storage: the preferences listed above (think time, photo identifiers, saved Pro status and any position saved while a purchase is pending) and anything iOS cached for the app. Backups made before you deleted the app keep their copies.",
     "pages": [
@@ -2219,8 +2339,14 @@
       "privacy.html"
     ]
   },
-  "082a0988a53be75f368b": {
-    "source": "The app sends nothing to Motomatic LLC, so there is no app data to delete on our side. Apple gives developers App Store sales reports and, only if you chose to share analytics with app developers, crash logs and App Analytics. Apple does not include your name or Apple Account in them.",
+  "6b9a77cdb177f4ce6e4b": {
+    "source": "To see or delete the purchase measurement records about you, email <a href=\"mailto:support@motomatic.com\">support@motomatic.com</a>. The random identifier is not tied to your name or email address, so we need a detail that lets us find your records: the order ID from Apple’s receipt email for a purchase, or a transaction ID. A download record with no purchase cannot be connected to you this way; like every other record, it is deleted automatically after 24 months. If you keep using the app, later purchases and renewals are recorded again as described above.",
+    "pages": [
+      "privacy.html"
+    ]
+  },
+  "76e804e2d73e52192bdb": {
+    "source": "Apple gives developers App Store sales reports and, only if you chose to share analytics with app developers, crash logs and App Analytics. Apple does not include your name or Apple Account in them.",
     "pages": [
       "privacy.html"
     ]
@@ -2261,14 +2387,14 @@
       "privacy.html"
     ]
   },
-  "b4457c5b1da6af485b01": {
-    "source": "Questions about this policy or about how the app handles data? Email <a href=\"mailto:support@motomatic.com\">support@motomatic.com</a>. Chess Best Move is made by Motomatic LLC.",
+  "55384f8f7cbe00c65911": {
+    "source": "Questions about this policy or about how the app handles data, or a request to see or delete your purchase measurement records? Email <a href=\"mailto:support@motomatic.com\">support@motomatic.com</a>. Chess Best Move is made by Motomatic LLC.",
     "pages": [
       "privacy.html"
     ]
   },
-  "d0a30271cd1676952fa0": {
-    "source": "Privacy policy for the Chess Best Move iOS app. The app has no server, no accounts, no analytics and no ads, and screenshots are analyzed on your device.",
+  "463b37f26f0fd2f098f6": {
+    "source": "Privacy policy for the Chess Best Move iOS app. Screenshots are analyzed on your device and never uploaded. From version 1.0.46, App Store installs send Motomatic LLC a random identifier, purchase records and Apple Ads attribution to measure which ads lead to purchases.",
     "pages": [
       "privacy.html"
     ]
@@ -2297,8 +2423,8 @@
       "terms.html"
     ]
   },
-  "0ef769cac22e0f1c611d": {
-    "source": "Effective date: October 22, 2026",
+  "9647ddc4efe129c0c1e8": {
+    "source": "Effective date: November 21, 2026",
     "pages": [
       "terms.html"
     ]
@@ -2759,8 +2885,8 @@
       "terms.html"
     ]
   },
-  "7218ca53e63bdba3d39b": {
-    "source": "The <a href=\"privacy.html\">privacy policy</a> explains how the app handles data. In short, the app does not collect data and sends nothing to Motomatic LLC.",
+  "fccc9b659e70805b2683": {
+    "source": "The <a href=\"privacy.html\">privacy policy</a> explains how the app handles data. In short, screenshots and positions stay on your device. From version 1.0.46, App Store installs send Motomatic LLC a random identifier, Apple’s signed purchase records and Apple Ads attribution, used only to measure which ads lead to purchases.",
     "pages": [
       "terms.html"
     ]
@@ -3257,8 +3383,8 @@
       "404.html"
     ]
   },
-  "065573cbd7cd2f0f4eab": {
-    "source": "<a href=\"privacy.html\">Privacy Policy <span>No data collected</span></a>",
+  "d18bcac04c9f1cd320f8": {
+    "source": "<a href=\"privacy.html\">Privacy Policy <span>How the app handles data</span></a>",
     "pages": [
       "404.html"
     ]

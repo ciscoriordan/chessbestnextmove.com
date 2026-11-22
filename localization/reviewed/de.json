@@ -4353,5 +4353,292 @@
     "reviewedAt": "2026-10-23T16:04:00.220016+00:00",
     "source": "Unlimited",
     "translation": "Unbegrenzt"
+  },
+  "824cbf16d7d574fbc819": {
+    "origin": "manual",
+    "reason": "Authored for the version 1.0.46 purchase measurement disclosure (owner decision, 2026-11-21). Reviewed against the English source, the app client and the analytics backend, using the terminology already reviewed for this locale.",
+    "reviewedAt": "2026-11-22T03:23:47.683028+00:00",
+    "source": "No account, no ads and no tracking. Screenshots and positions are analyzed on the device and never uploaded. From version 1.0.46, App Store installs send Motomatic LLC a random identifier, purchase records and Apple Ads attribution to measure which ads lead to purchases. <a href=\"privacy.html\">Privacy policy</a>",
+    "translation": "Kein Konto, keine Werbung und kein Tracking. Screenshots und Stellungen werden auf dem Gerät analysiert und niemals hochgeladen. Ab Version 1.0.46 senden Installationen aus dem App Store eine zufällige Kennung, Kaufdatensätze und die Apple-Ads-Attribution an Motomatic LLC, um zu messen, welche Anzeigen zu Käufen führen. <a href=\"privacy.html\">Datenschutzerklärung</a>"
+  },
+  "976ab94d2ff231c2ac5c": {
+    "origin": "manual",
+    "reason": "Authored for the version 1.0.46 purchase measurement disclosure (owner decision, 2026-11-21). Reviewed against the English source, the app client and the analytics backend, using the terminology already reviewed for this locale.",
+    "reviewedAt": "2026-11-22T03:23:47.683028+00:00",
+    "source": "Not for recognition or analysis: both run entirely on your device, and no screenshot or position is uploaded. You need a connection only to load purchase options, buy, restore purchases, and open web links such as this page. From version 1.0.46, App Store installs also send <a href=\"privacy.html#measurement\">purchase measurement</a> data when a connection is available.",
+    "translation": "Für Erkennung und Analyse nicht: Beides läuft vollständig auf deinem Gerät, und weder Screenshots noch Stellungen werden hochgeladen. Eine Verbindung brauchst du nur, um Kaufoptionen zu laden, Käufe zu tätigen oder wiederherzustellen und Weblinks wie diese Seite zu öffnen. Ab Version 1.0.46 senden Installationen aus dem App Store außerdem Daten zur <a href=\"privacy.html#measurement\">Kaufauswertung</a>, sobald eine Verbindung besteht."
+  },
+  "c5b043e25dbc54a8b686": {
+    "origin": "manual",
+    "reason": "Authored for the version 1.0.46 purchase measurement disclosure (owner decision, 2026-11-21). Reviewed against the English source, the app client and the analytics backend, using the terminology already reviewed for this locale.",
+    "reviewedAt": "2026-11-22T03:23:47.683028+00:00",
+    "source": "Screenshots and positions are analyzed on your device and never uploaded. There is no account, no ads and no tracking. From version 1.0.46, App Store installs send Motomatic LLC a random identifier, Apple’s signed purchase records and Apple Ads attribution, so that we can measure which ads lead to purchases. Read the <a href=\"privacy.html\">privacy policy</a> for the details.",
+    "translation": "Screenshots und Stellungen werden auf deinem Gerät analysiert und niemals hochgeladen. Es gibt kein Konto, keine Werbung und kein Tracking. Ab Version 1.0.46 senden Installationen aus dem App Store eine zufällige Kennung, Apples signierte Kaufdatensätze und die Apple-Ads-Attribution an Motomatic LLC, damit wir messen können, welche Anzeigen zu Käufen führen. Einzelheiten findest du in der <a href=\"privacy.html\">Datenschutzerklärung</a>."
+  },
+  "124fa75d914eb62c2b75": {
+    "origin": "manual",
+    "reason": "Authored for the version 1.0.46 purchase measurement disclosure (owner decision, 2026-11-21). Reviewed against the English source, the app client and the analytics backend, using the terminology already reviewed for this locale.",
+    "reviewedAt": "2026-11-22T03:23:47.683028+00:00",
+    "source": "Last updated: November 21, 2026",
+    "translation": "Zuletzt aktualisiert: 21. November 2026"
+  },
+  "0ce8ac40afe2269ee66b": {
+    "origin": "manual",
+    "reason": "Authored for the version 1.0.46 purchase measurement disclosure (owner decision, 2026-11-21). Reviewed against the English source, the app client and the analytics backend, using the terminology already reviewed for this locale.",
+    "reviewedAt": "2026-11-22T03:23:47.683028+00:00",
+    "source": "<a href=\"#measurement\">Purchase Measurement</a>",
+    "translation": "<a href=\"#measurement\">Kaufauswertung</a>"
+  },
+  "dc858b4899adf8b8f770": {
+    "origin": "manual",
+    "reason": "Authored for the version 1.0.46 purchase measurement disclosure (owner decision, 2026-11-21). Reviewed against the English source, the app client and the analytics backend, using the terminology already reviewed for this locale.",
+    "reviewedAt": "2026-11-22T03:23:47.683028+00:00",
+    "source": "Purchase Measurement",
+    "translation": "Kaufauswertung"
+  },
+  "9f1ab8d102091b4c9c26": {
+    "origin": "manual",
+    "reason": "Authored for the version 1.0.46 purchase measurement disclosure (owner decision, 2026-11-21). Reviewed against the English source, the app client and the analytics backend, using the terminology already reviewed for this locale.",
+    "reviewedAt": "2026-11-22T03:23:47.683028+00:00",
+    "source": "Screenshots and chess positions are analyzed on your iPhone or iPad and are never uploaded. The app has no accounts and no ads, and it does not track you. From version 1.0.46, copies installed from the App Store send Motomatic LLC’s own server, hosted on Cloudflare, a random identifier that the app creates, Apple’s signed records of the app download and of your in-app purchases, and Apple Ads attribution, so that we can measure which Apple Ads campaigns and keywords lead to purchases. This is described under <a href=\"#measurement\">Purchase Measurement</a>. The other outside parties are Apple services that the app uses through iOS: the App Store for purchases, AdServices for Apple Ads attribution, iCloud Photos and iCloud Keychain if you use them, and Shortcuts and Siri.",
+    "translation": "Screenshots und Schachstellungen werden auf deinem iPhone oder iPad analysiert und niemals hochgeladen. Die App hat keine Konten und keine Werbung, und sie trackt dich nicht. Ab Version 1.0.46 senden Kopien aus dem App Store an den eigenen Server von Motomatic LLC, der bei Cloudflare gehostet wird, eine zufällige Kennung, die die App erstellt, Apples signierte Datensätze zum App-Download und zu deinen In-App-Käufen sowie die Apple-Ads-Attribution, damit wir messen können, welche Apple-Ads-Kampagnen und Keywords zu Käufen führen. Das ist unter <a href=\"#measurement\">Kaufauswertung</a> beschrieben. Die übrigen externen Beteiligten sind Apple-Dienste, die die App über iOS nutzt: der App Store für Käufe, AdServices für die Apple-Ads-Attribution, iCloud-Fotos und iCloud-Schlüsselbund, falls du sie nutzt, sowie Kurzbefehle und Siri."
+  },
+  "6181d4f7187448431a0c": {
+    "origin": "manual",
+    "reason": "Authored for the version 1.0.46 purchase measurement disclosure (owner decision, 2026-11-21). Reviewed against the English source, the app client and the analytics backend, using the terminology already reviewed for this locale.",
+    "reviewedAt": "2026-11-22T03:23:47.683028+00:00",
+    "source": "From version 1.0.46, Chess Best Move measures which Apple Ads campaigns and keywords lead to purchases. Only copies installed from the App Store take part. Copies installed through TestFlight, the copy Apple uses for App Review, the simulator and copies built with Xcode send nothing, and earlier versions of the app send nothing.",
+    "translation": "Ab Version 1.0.46 misst Chess Best Move, welche Apple-Ads-Kampagnen und Keywords zu Käufen führen. Nur Kopien aus dem App Store nehmen daran teil. Über TestFlight installierte Kopien, die Kopie, die Apple für App Review verwendet, der Simulator und mit Xcode erstellte Kopien senden nichts, und frühere Versionen der App senden ebenfalls nichts."
+  },
+  "0432f83f5fcb532ec9be": {
+    "origin": "manual",
+    "reason": "Authored for the version 1.0.46 purchase measurement disclosure (owner decision, 2026-11-21). Reviewed against the English source, the app client and the analytics backend, using the terminology already reviewed for this locale.",
+    "reviewedAt": "2026-11-22T03:23:47.683028+00:00",
+    "source": "App Store copies send the following to Motomatic LLC’s own server, which runs on Cloudflare Workers and keeps its records in a Cloudflare D1 database:",
+    "translation": "Kopien aus dem App Store senden Folgendes an den eigenen Server von Motomatic LLC, der auf Cloudflare Workers läuft und seine Datensätze in einer Cloudflare-D1-Datenbank speichert:"
+  },
+  "70adbe70c255b773b6ab": {
+    "origin": "manual",
+    "reason": "Authored for the version 1.0.46 purchase measurement disclosure (owner decision, 2026-11-21). Reviewed against the English source, the app client and the analytics backend, using the terminology already reviewed for this locale.",
+    "reviewedAt": "2026-11-22T03:23:47.683028+00:00",
+    "source": "A random identifier. When the app first opens, it creates a random UUID and a random secret and keeps them in a Keychain item on your device. The identifier is not derived from your device, your Apple Account or the advertising identifier, and it contains no name or email address. The server keeps the identifier and a one-way hash of the secret, which shows that later requests come from the same install. When you buy something in the app, the identifier is attached to the purchase as Apple’s app account token, so Apple’s signed records of that purchase include it.",
+    "translation": "Eine zufällige Kennung. Beim ersten Öffnen erstellt die App eine zufällige UUID und ein zufälliges Geheimnis und speichert beides in einem Schlüsselbund-Eintrag auf deinem Gerät. Die Kennung wird weder von deinem Gerät noch von deinem Apple Account oder der Werbe-ID abgeleitet und enthält weder Namen noch E-Mail-Adresse. Der Server speichert die Kennung und einen Einweg-Hash des Geheimnisses, der zeigt, dass spätere Anfragen von derselben Installation stammen. Wenn du in der App etwas kaufst, wird die Kennung dem Kauf als App-Account-Token von Apple (app account token) beigefügt, sodass Apples signierte Datensätze zu diesem Kauf sie enthalten."
+  },
+  "3af2ef4f7ea2c652572f": {
+    "origin": "manual",
+    "reason": "Authored for the version 1.0.46 purchase measurement disclosure (owner decision, 2026-11-21). Reviewed against the English source, the app client and the analytics backend, using the terminology already reviewed for this locale.",
+    "reviewedAt": "2026-11-22T03:23:47.683028+00:00",
+    "source": "Apple’s signed record of the app download, called the app transaction. The server checks Apple’s signature and keeps the original download date, a one-way hash of the download’s transaction identifier and the time the app first contacted the server. It does not keep the signed record itself.",
+    "translation": "Apples signierter Datensatz zum App-Download, die sogenannte App-Transaktion. Der Server prüft Apples Signatur und speichert das ursprüngliche Download-Datum, einen Einweg-Hash der Transaktions-ID des Downloads und den Zeitpunkt, zu dem sich die App zum ersten Mal beim Server gemeldet hat. Den signierten Datensatz selbst speichert er nicht."
+  },
+  "4d56839a0cd4ae261c66": {
+    "origin": "manual",
+    "reason": "Authored for the version 1.0.46 purchase measurement disclosure (owner decision, 2026-11-21). Reviewed against the English source, the app client and the analytics backend, using the terminology already reviewed for this locale.",
+    "reviewedAt": "2026-11-22T03:23:47.683028+00:00",
+    "source": "Apple’s signed record of each in-app purchase made with the identifier. The app sends it after the purchase and tries again later if it could not be sent. The server checks Apple’s signature and keeps the transaction identifier and original transaction identifier, the product, the purchase date, the price and currency, whether it was a purchase or a renewal, and any refund or revocation, together with the random identifier. Apple also sends renewal, refund and similar notifications for the app’s purchases directly to the server (App Store Server Notifications version 2), even when the app is not open. These notifications also cover purchases made in earlier versions of the app; those carry no random identifier and are not linked to any install or to Apple Ads attribution.",
+    "translation": "Apples signierter Datensatz zu jedem In-App-Kauf, der mit der Kennung getätigt wurde. Die App sendet ihn nach dem Kauf und versucht es später erneut, falls das Senden nicht geklappt hat. Der Server prüft Apples Signatur und speichert zusammen mit der zufälligen Kennung die Transaktions-ID und die ursprüngliche Transaktions-ID, das Produkt, das Kaufdatum, Preis und Währung, ob es ein Kauf oder eine Verlängerung war, sowie eine eventuelle Erstattung oder einen Widerruf. Apple sendet außerdem Benachrichtigungen zu Verlängerungen, Erstattungen und ähnlichen Ereignissen bei den Käufen der App direkt an den Server (App Store Server Notifications Version 2), auch wenn die App nicht geöffnet ist. Diese Benachrichtigungen betreffen auch Käufe aus früheren Versionen der App; sie enthalten keine zufällige Kennung und werden weder mit einer Installation noch mit einer Apple-Ads-Attribution verknüpft."
+  },
+  "2e8ae272294ee1576f0b": {
+    "origin": "manual",
+    "reason": "Authored for the version 1.0.46 purchase measurement disclosure (owner decision, 2026-11-21). Reviewed against the English source, the app client and the analytics backend, using the terminology already reviewed for this locale.",
+    "reviewedAt": "2026-11-22T03:23:47.683028+00:00",
+    "source": "We use this only for analytics: to see which Apple Ads campaigns and keywords lead to purchases. It never decides whether you have Pro or analyses, and purchases and access work the same when nothing can be sent.",
+    "translation": "Wir verwenden diese Daten nur zur Auswertung: um zu sehen, welche Apple-Ads-Kampagnen und Keywords zu Käufen führen. Sie entscheiden nie darüber, ob du Pro oder Analysen hast, und Käufe und Zugang funktionieren genauso, wenn nichts gesendet werden kann."
+  },
+  "f045415c3608a443a525": {
+    "origin": "manual",
+    "reason": "Authored for the version 1.0.46 purchase measurement disclosure (owner decision, 2026-11-21). Reviewed against the English source, the app client and the analytics backend, using the terminology already reviewed for this locale.",
+    "reviewedAt": "2026-11-22T03:23:47.683028+00:00",
+    "source": "This is not tracking. Nothing is combined with data from other companies’ apps or websites or from data brokers, nothing is sold or shared for advertising, and nothing is used to target ads at you. The app does not read the advertising identifier (IDFA) and shows no App Tracking Transparency prompt.",
+    "translation": "Das ist kein Tracking. Nichts wird mit Daten aus Apps oder Websites anderer Unternehmen oder von Datenhändlern zusammengeführt, nichts wird verkauft oder für Werbung weitergegeben, und nichts wird verwendet, um dir gezielt Werbung zu zeigen. Die App liest die Werbe-ID (IDFA) nicht und zeigt keine Aufforderung zur „App Tracking Transparency“."
+  },
+  "04f4a17aa360e5009a24": {
+    "origin": "manual",
+    "reason": "Authored for the version 1.0.46 purchase measurement disclosure (owner decision, 2026-11-21). Reviewed against the English source, the app client and the analytics backend, using the terminology already reviewed for this locale.",
+    "reviewedAt": "2026-11-22T03:23:47.683028+00:00",
+    "source": "Never sent: screenshots, photos, chess positions, moves, analysis results, names, email addresses, the advertising identifier, location, contacts and device fingerprints. Recognition, the chess engine, the Apple Watch app, the widgets and the share extension make no network requests.",
+    "translation": "Nie gesendet werden: Screenshots, Fotos, Schachstellungen, Züge, Analyseergebnisse, Namen, E-Mail-Adressen, die Werbe-ID, Standortdaten, Kontakte und Geräte-Fingerabdrücke. Die Erkennung, die Schachengine, die App für die Apple Watch, die Widgets und die Teilen-Erweiterung stellen keine Netzwerkanfragen."
+  },
+  "a0e3c4609800bca379dc": {
+    "origin": "manual",
+    "reason": "Authored for the version 1.0.46 purchase measurement disclosure (owner decision, 2026-11-21). Reviewed against the English source, the app client and the analytics backend, using the terminology already reviewed for this locale.",
+    "reviewedAt": "2026-11-22T03:23:47.683028+00:00",
+    "source": "Like any internet request, these requests reach Cloudflare with your device’s IP address. Our server uses it only to limit how many requests can be made in a short time and does not keep it in its records.",
+    "translation": "Wie jede Internetanfrage erreichen diese Anfragen Cloudflare mit der IP-Adresse deines Geräts. Unser Server verwendet sie nur, um zu begrenzen, wie viele Anfragen in kurzer Zeit gestellt werden können, und speichert sie nicht in seinen Datensätzen."
+  },
+  "d102350c805e1c19af0d": {
+    "origin": "manual",
+    "reason": "Authored for the version 1.0.46 purchase measurement disclosure (owner decision, 2026-11-21). Reviewed against the English source, the app client and the analytics backend, using the terminology already reviewed for this locale.",
+    "reviewedAt": "2026-11-22T03:23:47.683028+00:00",
+    "source": "Purchase, download and attribution records are deleted 24 months after they are collected; the server removes them automatically on a schedule. Daily Apple Ads keyword reports, which hold totals such as spend, taps and installs for each keyword and nothing about individual people, may be kept longer.",
+    "translation": "Kauf-, Download- und Attributionsdatensätze werden 24 Monate nach ihrer Erfassung gelöscht; der Server entfernt sie automatisch nach einem Zeitplan. Tägliche Keyword-Berichte von Apple Ads, die nur Summen wie Ausgaben, Tippen und Installationen pro Keyword und nichts über einzelne Personen enthalten, können länger aufbewahrt werden."
+  },
+  "cd3411969ea790d11c40": {
+    "origin": "manual",
+    "reason": "Authored for the version 1.0.46 purchase measurement disclosure (owner decision, 2026-11-21). Reviewed against the English source, the app client and the analytics backend, using the terminology already reviewed for this locale.",
+    "reviewedAt": "2026-11-22T03:23:47.683028+00:00",
+    "source": "Because purchases carry the random identifier, the server can link your download, your purchases and your Apple Ads attribution to one another. The records hold no name, email address or Apple Account identifier, and we cannot connect them to you unless you give us a purchase detail such as an order ID. On the App Store, the app’s privacy details list this data as Data Linked to You: User ID, Purchase History and Advertising Data, used for analytics and not for tracking. To see or delete these records, read <a href=\"#choices\">Your Choices and Deleting Data</a>.",
+    "translation": "Da Käufe die zufällige Kennung tragen, kann der Server deinen Download, deine Käufe und deine Apple-Ads-Attribution miteinander verknüpfen. Die Datensätze enthalten weder Namen noch E-Mail-Adresse noch Apple-Account-ID, und wir können sie dir nur zuordnen, wenn du uns eine Kaufangabe wie eine Bestellnummer nennst. Im App Store führen die Datenschutzangaben der App diese Daten als mit dir verknüpfte Daten auf: Benutzer-ID, Kaufverlauf und Werbedaten, genutzt zu Analysezwecken und nicht für Tracking. Wie du diese Datensätze einsehen oder löschen lassen kannst, steht unter <a href=\"#choices\">Deine Möglichkeiten und Löschen von Daten</a>."
+  },
+  "c84ef57d3535c36a3162": {
+    "origin": "manual",
+    "reason": "Authored for the version 1.0.46 purchase measurement disclosure (owner decision, 2026-11-21). Reviewed against the English source, the app client and the analytics backend, using the terminology already reviewed for this locale.",
+    "reviewedAt": "2026-11-22T03:23:47.683028+00:00",
+    "source": "No third-party analytics, crash-reporting or advertising software, and no third-party software development kits. The app’s only third-party components are the Stockfish chess engine with its neural network and bundled fonts, all credited on the <a href=\"source.html\">Source Code</a> page. None of them makes network connections. Purchase measurement is Motomatic LLC’s own code, described <a href=\"#measurement\">above</a>.",
+    "translation": "Keine Software von Drittanbietern für Nutzungsstatistiken, Absturzberichte oder Werbung und keine SDKs von Drittanbietern. Die einzigen Komponenten von Drittanbietern sind die Schachengine Stockfish mit ihrem neuronalen Netz sowie die mitgelieferten Schriften. Alle sind auf der Seite <a href=\"source.html\">Quellcode</a> genannt. Keine davon stellt Netzwerkverbindungen her. Die Kaufauswertung ist eigener Code von Motomatic LLC und wird <a href=\"#measurement\">oben</a> beschrieben."
+  },
+  "e4163aaee097d3ef3690": {
+    "origin": "manual",
+    "reason": "Authored for the version 1.0.46 purchase measurement disclosure (owner decision, 2026-11-21). Reviewed against the English source, the app client and the analytics backend, using the terminology already reviewed for this locale.",
+    "reviewedAt": "2026-11-22T03:23:47.683028+00:00",
+    "source": "No advertising identifier, no vendor identifier, no App Tracking Transparency prompt and no tracking. The app’s privacy manifest declares no tracking and lists only the three kinds of data described under <a href=\"#measurement\">Purchase Measurement</a>.",
+    "translation": "Keine Werbe-ID, keine Anbieterkennung, keine Aufforderung zur „App Tracking Transparency“ und kein Tracking. Das Datenschutzmanifest der App erklärt, dass kein Tracking stattfindet, und führt nur die drei Datenarten auf, die unter <a href=\"#measurement\">Kaufauswertung</a> beschrieben sind."
+  },
+  "eab0f8ea0c4e21bca899": {
+    "origin": "manual",
+    "reason": "Authored for the version 1.0.46 purchase measurement disclosure (owner decision, 2026-11-21). Reviewed against the English source, the app client and the analytics backend, using the terminology already reviewed for this locale.",
+    "reviewedAt": "2026-11-22T03:23:47.683028+00:00",
+    "source": "No screenshot uploads. Screenshots, positions, analysis results and photo identifiers are never sent to Motomatic LLC or another server. A paired Watch can receive the local result as described below. Some stored values enter your own device backups, as described under <a href=\"#backups\">Backups</a>.",
+    "translation": "Keine Uploads von Screenshots. Screenshots, Stellungen, Analyseergebnisse und Foto-IDs werden niemals an Motomatic LLC oder einen anderen Server gesendet. Eine gekoppelte Watch kann das lokale Ergebnis empfangen, wie unten beschrieben. Einige gespeicherte Werte sind in deinen eigenen Gerätesicherungen enthalten, wie unter <a href=\"#backups\">Backups</a> beschrieben."
+  },
+  "f8a48cb07897c235c2c4": {
+    "origin": "manual",
+    "reason": "Authored for the version 1.0.46 purchase measurement disclosure (owner decision, 2026-11-21). Reviewed against the English source, the app client and the analytics backend, using the terminology already reviewed for this locale.",
+    "reviewedAt": "2026-11-22T03:23:47.683028+00:00",
+    "source": "No sale and no sharing. We do not sell data or share it with advertisers or data brokers. Cloudflare hosts our server on our behalf, and the Apple services the app uses are described below.",
+    "translation": "Kein Verkauf und keine Weitergabe. Wir verkaufen keine Daten und geben sie nicht an Werbetreibende oder Datenhändler weiter. Cloudflare hostet unseren Server in unserem Auftrag; die von der App genutzten Apple-Dienste werden im Folgenden beschrieben."
+  },
+  "afd4ad975f082ac70e1b": {
+    "origin": "manual",
+    "reason": "Authored for the version 1.0.46 purchase measurement disclosure (owner decision, 2026-11-21). Reviewed against the English source, the app client and the analytics backend, using the terminology already reviewed for this locale.",
+    "reviewedAt": "2026-11-22T03:23:47.683028+00:00",
+    "source": "From Apple, the app reads each transaction’s identifier and original identifier, the product and product type, the subscription group, the purchase, expiration and revocation dates, whether the purchase was upgraded, and the subscription’s next product and grace period end. It uses these on your device to decide whether Pro is active and how many purchased analyses you have. It stores only what is listed under <a href=\"#stored-data\">Data Stored on Your Device and in iCloud Keychain</a>. From version 1.0.46, it attaches its random measurement identifier to purchases as Apple’s app account token and sends Apple’s signed purchase records to our server, as described under <a href=\"#measurement\">Purchase Measurement</a>. Family Sharing is turned off for all purchases.",
+    "translation": "Von Apple liest die App die ID und ursprüngliche ID jeder Transaktion, Produkt und Produkttyp, Abonnementgruppe, Kauf-, Ablauf- und Widerrufsdatum, ein mögliches Upgrade sowie das nächste Abonnementprodukt und das Ende einer Zahlungsfrist. Daraus bestimmt sie auf deinem Gerät, ob Pro aktiv ist und wie viele gekaufte Analysen verfügbar sind. Gespeichert werden nur die unter <a href=\"#stored-data\">Daten auf deinem Gerät und im iCloud-Schlüsselbund</a> genannten Daten. Ab Version 1.0.46 fügt sie Käufen ihre zufällige Kennung als App-Account-Token von Apple bei und sendet Apples signierte Kaufdatensätze an unseren Server, wie unter <a href=\"#measurement\">Kaufauswertung</a> beschrieben. Die Familienfreigabe ist für alle Käufe deaktiviert."
+  },
+  "7b24ffb1c6dbbda12304": {
+    "origin": "manual",
+    "reason": "Authored for the version 1.0.46 purchase measurement disclosure (owner decision, 2026-11-21). Reviewed against the English source, the app client and the analytics backend, using the terminology already reviewed for this locale.",
+    "reviewedAt": "2026-11-22T03:23:47.683028+00:00",
+    "source": "From version 1.0.46, the purchase measurement queue: whether this install has registered with our server, Apple’s signed purchase records that are waiting to be sent, and the transaction identifiers and signing dates of records already sent, which are kept for up to 24 months so that a record is not sent twice.",
+    "translation": "Ab Version 1.0.46 die Warteschlange der Kaufauswertung: ob sich diese Installation bei unserem Server registriert hat, Apples signierte Kaufdatensätze, die noch gesendet werden müssen, sowie die Transaktions-IDs und das Signierdatum bereits gesendeter Datensätze, die bis zu 24 Monate aufbewahrt werden, damit kein Datensatz doppelt gesendet wird."
+  },
+  "33fa2045d9ef2748481f": {
+    "origin": "manual",
+    "reason": "Authored for the version 1.0.46 purchase measurement disclosure (owner decision, 2026-11-21). Reviewed against the English source, the app client and the analytics backend, using the terminology already reviewed for this locale.",
+    "reviewedAt": "2026-11-22T03:23:47.683028+00:00",
+    "source": "Measurement Identifier in the Keychain",
+    "translation": "Kennung für die Kaufauswertung im Schlüsselbund"
+  },
+  "e664fceb909c9fc3f712": {
+    "origin": "manual",
+    "reason": "Authored for the version 1.0.46 purchase measurement disclosure (owner decision, 2026-11-21). Reviewed against the English source, the app client and the analytics backend, using the terminology already reviewed for this locale.",
+    "reviewedAt": "2026-11-22T03:23:47.683028+00:00",
+    "source": "From version 1.0.46, a separate Keychain item holds the random identifier and secret used for <a href=\"#measurement\">purchase measurement</a>. It is not synced through iCloud Keychain and stays on your device, apart from backups. Like the other Keychain items, it remains after the app is deleted, so reinstalling the app on the same device keeps the same identifier.",
+    "translation": "Ab Version 1.0.46 enthält ein separater Schlüsselbund-Eintrag die zufällige Kennung und das Geheimnis für die <a href=\"#measurement\">Kaufauswertung</a>. Er wird nicht über den iCloud-Schlüsselbund synchronisiert und bleibt, abgesehen von Backups, auf deinem Gerät. Wie die anderen Schlüsselbund-Einträge bleibt er nach dem Löschen der App erhalten, sodass eine Neuinstallation auf demselben Gerät dieselbe Kennung behält."
+  },
+  "fc4b7cbc14e95c82aca7": {
+    "origin": "manual",
+    "reason": "Authored for the version 1.0.46 purchase measurement disclosure (owner decision, 2026-11-21). Reviewed against the English source, the app client and the analytics backend, using the terminology already reviewed for this locale.",
+    "reviewedAt": "2026-11-22T03:23:47.683028+00:00",
+    "source": "The app’s preferences, including the photo identifiers, any position saved while a purchase is pending and the purchase measurement queue, are included in iCloud and computer backups by default. The device-only Keychain items, including the analyzed boards and the measurement identifier, are included in iCloud backups and encrypted computer backups, and can move to a new device through them or through a device-to-device transfer. These backups belong to you. Apart from the purchase measurement described <a href=\"#measurement\">above</a>, none of this is sent to Motomatic LLC.",
+    "translation": "Die App-Einstellungen, einschließlich Foto-IDs, während eines ausstehenden Kaufs gespeicherter Stellungen und der Warteschlange der Kaufauswertung, sind standardmäßig in iCloud- und Computerbackups enthalten. Die gerätegebundenen Schlüsselbund-Einträge mit den analysierten Stellungen und der Kennung für die Kaufauswertung sind in iCloud-Backups und verschlüsselten Computerbackups enthalten. Über diese Backups oder eine direkte Geräteübertragung können sie auf ein neues Gerät gelangen. Diese Backups gehören dir. Abgesehen von der <a href=\"#measurement\">oben</a> beschriebenen Kaufauswertung wird nichts davon an Motomatic LLC gesendet."
+  },
+  "a01eb5843f146ee9292f": {
+    "origin": "manual",
+    "reason": "Authored for the version 1.0.46 purchase measurement disclosure (owner decision, 2026-11-21). Reviewed against the English source, the app client and the analytics backend, using the terminology already reviewed for this locale.",
+    "reviewedAt": "2026-11-22T03:23:47.683028+00:00",
+    "source": "Apart from the purchase measurement requests to our server described <a href=\"#measurement\">above</a>, the app’s only outside parties are Apple services, used through iOS:",
+    "translation": "Abgesehen von den <a href=\"#measurement\">oben</a> beschriebenen Anfragen der Kaufauswertung an unseren Server sind die einzigen externen Beteiligten der App Apple-Dienste, die über iOS genutzt werden:"
+  },
+  "d53dcc2aa94568b92fde": {
+    "origin": "manual",
+    "reason": "Authored for the version 1.0.46 purchase measurement disclosure (owner decision, 2026-11-21). Reviewed against the English source, the app client and the analytics backend, using the terminology already reviewed for this locale.",
+    "reviewedAt": "2026-11-22T03:23:47.683028+00:00",
+    "source": "Apple’s AdServices framework, which provides the Apple Ads attribution token, from version 1.0.46.",
+    "translation": "Apples AdServices-Framework, das ab Version 1.0.46 das Attributions-Token für Apple Ads bereitstellt."
+  },
+  "5cc010aa2ca92b8d65ed": {
+    "origin": "manual",
+    "reason": "Authored for the version 1.0.46 purchase measurement disclosure (owner decision, 2026-11-21). Reviewed against the English source, the app client and the analytics backend, using the terminology already reviewed for this locale.",
+    "reviewedAt": "2026-11-22T03:23:47.683028+00:00",
+    "source": "Data handled by these services is covered by <a href=\"https://www.apple.com/legal/privacy/\">Apple’s Privacy Policy</a>. Cloudflare hosts our server and handles its requests on our behalf. The app shares data with no other company.",
+    "translation": "Für die von diesen Diensten verarbeiteten Daten gilt <a href=\"https://www.apple.com/legal/privacy/\">Apples Datenschutzrichtlinie</a>. Cloudflare hostet unseren Server und verarbeitet seine Anfragen in unserem Auftrag. Die App gibt keine Daten an andere Unternehmen weiter."
+  },
+  "89a9cb45841d19d4bdd5": {
+    "origin": "manual",
+    "reason": "Authored for the version 1.0.46 purchase measurement disclosure (owner decision, 2026-11-21). Reviewed against the English source, the app client and the analytics backend, using the terminology already reviewed for this locale.",
+    "reviewedAt": "2026-11-22T03:23:47.683028+00:00",
+    "source": "The app has no accounts and no features aimed at children, and it never asks for a name, an email address or other contact details. The purchase measurement described <a href=\"#measurement\">above</a> works the same way for every App Store install. When a purchase needs approval, for example through Ask to Buy, the app keeps only the position in its preferences while it waits, as described under <a href=\"#preferences\">App preferences</a>.",
+    "translation": "Die App hat keine Konten und keine speziell an Kinder gerichteten Funktionen und fragt nie nach Namen, E-Mail-Adresse oder anderen Kontaktdaten. Die <a href=\"#measurement\">oben</a> beschriebene Kaufauswertung funktioniert bei jeder Installation aus dem App Store gleich. Muss ein Kauf genehmigt werden, etwa über „Kaufanfrage“, speichert die App während der Wartezeit nur die Stellung in ihren Einstellungen, wie unter <a href=\"#preferences\">App-Einstellungen</a> beschrieben."
+  },
+  "390ef0083c3487a4aecb": {
+    "origin": "manual",
+    "reason": "Authored for the version 1.0.46 purchase measurement disclosure (owner decision, 2026-11-21). Reviewed against the English source, the app client and the analytics backend, using the terminology already reviewed for this locale.",
+    "reviewedAt": "2026-11-22T03:23:47.683028+00:00",
+    "source": "Purchase measurement has no setting in the app. Purchases, Pro and analyses work the same whether or not the app can reach our server.",
+    "translation": "Für die Kaufauswertung gibt es in der App keine Einstellung. Käufe, Pro und Analysen funktionieren gleich, egal ob die App unseren Server erreicht oder nicht."
+  },
+  "6b9a77cdb177f4ce6e4b": {
+    "origin": "manual",
+    "reason": "Authored for the version 1.0.46 purchase measurement disclosure (owner decision, 2026-11-21). Reviewed against the English source, the app client and the analytics backend, using the terminology already reviewed for this locale.",
+    "reviewedAt": "2026-11-22T03:23:47.683028+00:00",
+    "source": "To see or delete the purchase measurement records about you, email <a href=\"mailto:support@motomatic.com\">support@motomatic.com</a>. The random identifier is not tied to your name or email address, so we need a detail that lets us find your records: the order ID from Apple’s receipt email for a purchase, or a transaction ID. A download record with no purchase cannot be connected to you this way; like every other record, it is deleted automatically after 24 months. If you keep using the app, later purchases and renewals are recorded again as described above.",
+    "translation": "Um die Datensätze der Kaufauswertung über dich einzusehen oder löschen zu lassen, schreibe an <a href=\"mailto:support@motomatic.com\">support@motomatic.com</a>. Die zufällige Kennung ist nicht mit deinem Namen oder deiner E-Mail-Adresse verknüpft. Deshalb brauchen wir eine Angabe, mit der wir deine Datensätze finden können: die Bestellnummer aus Apples Rechnungs-E-Mail zu einem Kauf oder eine Transaktions-ID. Ein Download-Datensatz ohne Kauf lässt sich auf diese Weise nicht dir zuordnen; wie jeder andere Datensatz wird er nach 24 Monaten automatisch gelöscht. Wenn du die App weiter verwendest, werden spätere Käufe und Verlängerungen wieder wie oben beschrieben erfasst."
+  },
+  "76e804e2d73e52192bdb": {
+    "origin": "manual",
+    "reason": "Authored for the version 1.0.46 purchase measurement disclosure (owner decision, 2026-11-21). Reviewed against the English source, the app client and the analytics backend, using the terminology already reviewed for this locale.",
+    "reviewedAt": "2026-11-22T03:23:47.683028+00:00",
+    "source": "Apple gives developers App Store sales reports and, only if you chose to share analytics with app developers, crash logs and App Analytics. Apple does not include your name or Apple Account in them.",
+    "translation": "Apple stellt Entwicklern App-Store-Verkaufsberichte bereit und, nur wenn du der Weitergabe von Analysedaten zugestimmt hast, Absturzprotokolle und App-Analysen. Darin sind weder dein Name noch dein Apple Account enthalten."
+  },
+  "55384f8f7cbe00c65911": {
+    "origin": "manual",
+    "reason": "Authored for the version 1.0.46 purchase measurement disclosure (owner decision, 2026-11-21). Reviewed against the English source, the app client and the analytics backend, using the terminology already reviewed for this locale.",
+    "reviewedAt": "2026-11-22T03:23:47.683028+00:00",
+    "source": "Questions about this policy or about how the app handles data, or a request to see or delete your purchase measurement records? Email <a href=\"mailto:support@motomatic.com\">support@motomatic.com</a>. Chess Best Move is made by Motomatic LLC.",
+    "translation": "Fragen zu dieser Richtlinie oder zum Umgang der App mit Daten, oder möchtest du deine Datensätze der Kaufauswertung einsehen oder löschen lassen? Schreibe an <a href=\"mailto:support@motomatic.com\">support@motomatic.com</a>. Chess Best Move wird von Motomatic LLC entwickelt."
+  },
+  "463b37f26f0fd2f098f6": {
+    "origin": "manual",
+    "reason": "Authored for the version 1.0.46 purchase measurement disclosure (owner decision, 2026-11-21). Reviewed against the English source, the app client and the analytics backend, using the terminology already reviewed for this locale.",
+    "reviewedAt": "2026-11-22T03:23:47.683028+00:00",
+    "source": "Privacy policy for the Chess Best Move iOS app. Screenshots are analyzed on your device and never uploaded. From version 1.0.46, App Store installs send Motomatic LLC a random identifier, purchase records and Apple Ads attribution to measure which ads lead to purchases.",
+    "translation": "Datenschutzerklärung für die iOS-App Chess Best Move. Screenshots werden auf deinem Gerät analysiert und niemals hochgeladen. Ab Version 1.0.46 senden Installationen aus dem App Store eine zufällige Kennung, Kaufdatensätze und die Apple-Ads-Attribution an Motomatic LLC, um zu messen, welche Anzeigen zu Käufen führen."
+  },
+  "9647ddc4efe129c0c1e8": {
+    "origin": "manual",
+    "reason": "Authored for the version 1.0.46 purchase measurement disclosure (owner decision, 2026-11-21). Reviewed against the English source, the app client and the analytics backend, using the terminology already reviewed for this locale.",
+    "reviewedAt": "2026-11-22T03:23:47.683028+00:00",
+    "source": "Effective date: November 21, 2026",
+    "translation": "Gültig ab: 21. November 2026"
+  },
+  "fccc9b659e70805b2683": {
+    "origin": "manual",
+    "reason": "Authored for the version 1.0.46 purchase measurement disclosure (owner decision, 2026-11-21). Reviewed against the English source, the app client and the analytics backend, using the terminology already reviewed for this locale.",
+    "reviewedAt": "2026-11-22T03:23:47.683028+00:00",
+    "source": "The <a href=\"privacy.html\">privacy policy</a> explains how the app handles data. In short, screenshots and positions stay on your device. From version 1.0.46, App Store installs send Motomatic LLC a random identifier, Apple’s signed purchase records and Apple Ads attribution, used only to measure which ads lead to purchases.",
+    "translation": "In der <a href=\"privacy.html\">Datenschutzerklärung</a> wird erläutert, wie die App mit Daten umgeht. Kurz gesagt: Screenshots und Stellungen bleiben auf Ihrem Gerät. Ab Version 1.0.46 senden Installationen aus dem App Store eine zufällige Kennung, Apples signierte Kaufdatensätze und die Apple-Ads-Attribution an Motomatic LLC; diese Daten werden nur verwendet, um zu messen, welche Anzeigen zu Käufen führen."
+  },
+  "d18bcac04c9f1cd320f8": {
+    "origin": "manual",
+    "reason": "Authored for the version 1.0.46 purchase measurement disclosure (owner decision, 2026-11-21). Reviewed against the English source, the app client and the analytics backend, using the terminology already reviewed for this locale.",
+    "reviewedAt": "2026-11-22T03:23:47.683028+00:00",
+    "source": "<a href=\"privacy.html\">Privacy Policy <span>How the app handles data</span></a>",
+    "translation": "<a href=\"privacy.html\">Datenschutzerklärung <span>Wie die App mit Daten umgeht</span></a>"
+  },
+  "c3734effae31278811fc": {
+    "origin": "manual",
+    "reason": "Authored for the version 1.0.46 purchase measurement disclosure (owner decision, 2026-11-21). Reviewed against the English source, the app client and the analytics backend, using the terminology already reviewed for this locale.",
+    "reviewedAt": "2026-11-22T03:23:47.683028+00:00",
+    "source": "Apple Ads attribution. The app asks Apple’s AdServices framework for an attribution token and sends it to the server, which exchanges it with Apple. The server keeps whether the install came from Apple Ads and, if it did, the campaign, ad group, keyword and keyword match type, and whether the download followed a tap or a view of the ad. It does not keep the token, only a one-way hash that lets it recognize a token it has already received.",
+    "translation": "Apple-Ads-Attribution. Die App fordert über Apples AdServices-Framework ein Attributions-Token an und sendet es an den Server, der es bei Apple einlöst. Der Server speichert, ob die Installation über Apple Ads zustande kam, und falls ja, die Kampagne, die Anzeigengruppe, das Keyword und dessen Übereinstimmungstyp sowie, ob dem Download ein Tippen auf die Anzeige oder nur eine Ansicht vorausging. Das Token selbst speichert er nicht, nur einen Einweg-Hash, an dem er ein bereits empfangenes Token wiedererkennt."
+  },
+  "4a31fd2dba2e9ce18576": {
+    "origin": "manual",
+    "reason": "Authored for the version 1.0.46 purchase measurement disclosure (owner decision, 2026-11-21): deleted rows stay in Cloudflare D1 Time Travel for up to 30 days. Reviewed against the English source and the backend README, using the form of address already reviewed for this locale.",
+    "reviewedAt": "2026-11-22T03:45:57.256582+00:00",
+    "source": "Deleted records, whether removed on this schedule or at your request, can remain in our database provider’s automatic recovery history for up to 30 days before they are gone.",
+    "translation": "Gelöschte Datensätze, ob nach diesem Zeitplan oder auf deinen Wunsch entfernt, können bis zu 30 Tage im automatischen Wiederherstellungsverlauf unseres Datenbankanbieters verbleiben, bevor sie endgültig gelöscht sind."
   }
 }

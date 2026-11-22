@@ -137,6 +137,26 @@ including its default, Photos access, local recognition, duplicate tracking, and
 Analyze tap for finite credits. The version qualifier keeps these instructions clear while
 App Review is pending. Earlier versions continue using the manual screenshot button.
 
+## Purchase measurement
+
+From version 1.0.46, App Store installs of the app send Motomatic LLC's own analytics server
+(Cloudflare Workers with a D1 database) a random identifier kept in the Keychain, Apple's signed
+app transaction and in-app purchase records, and Apple Ads attribution. TestFlight, App Review,
+simulator and Xcode builds send nothing. The privacy policy describes this in its Purchase
+Measurement section (`privacy.html#measurement`), including what the server keeps, the
+24-month retention and the up to 30 days deleted records can remain in the database provider's
+recovery history, the IP address used only for rate limiting, Apple's server notifications
+(which also cover purchases made in earlier versions), and how to ask for records to be found or
+deleted with an order ID or transaction ID. Home, Support, Terms section 15 and the 404 page
+summarize it with the same version qualifier. The policy's "Last updated" date and the terms'
+effective date are November 21, 2026.
+
+Keep these pages matched to the app's privacy manifest and App Store privacy answers: User ID,
+Purchase History and Advertising Data, linked to the user, not used for tracking, used for
+analytics only. If the backend starts storing another field, or the retention period changes,
+update the policy in the same change. Screenshots, positions and analysis results still never
+leave the device; keep saying so.
+
 ## Current release and content
 
 Updated October 23, 2026 against the reviewed 1.0.27 (1) captures. All seven languages use five

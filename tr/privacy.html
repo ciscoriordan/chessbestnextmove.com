@@ -5,11 +5,11 @@
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1" name="viewport"/>
 <title>Gizlilik Politikası · Chess Best Move</title>
-<meta content="Chess Best Move iOS uygulaması için gizlilik politikası. Uygulamanın sunucusu, hesabı, analitik özelliği ve reklamı yoktur; ekran görüntüleri aygıtınızda analiz edilir." name="description"/>
+<meta content="Chess Best Move iOS uygulaması için gizlilik politikası. Ekran görüntüleri aygıtınızda analiz edilir ve hiçbir zaman yüklenmez. 1.0.46 sürümünden itibaren App Store’dan yüklenen kopyalar, hangi reklamların satın almaya yol açtığını ölçmek için Motomatic LLC’ye rastgele bir tanımlayıcı, satın alma kayıtları ve Apple Ads ilişkilendirme bilgisi gönderir." name="description"/>
 <link href="https://chessbestmove.app/tr/privacy.html" rel="canonical"/>
 <meta content="website" property="og:type"/>
 <meta content="Gizlilik Politikası · Chess Best Move" property="og:title"/>
-<meta content="Chess Best Move iOS uygulaması için gizlilik politikası. Uygulamanın sunucusu, hesabı, analitik özelliği ve reklamı yoktur; ekran görüntüleri aygıtınızda analiz edilir." property="og:description"/>
+<meta content="Chess Best Move iOS uygulaması için gizlilik politikası. Ekran görüntüleri aygıtınızda analiz edilir ve hiçbir zaman yüklenmez. 1.0.46 sürümünden itibaren App Store’dan yüklenen kopyalar, hangi reklamların satın almaya yol açtığını ölçmek için Motomatic LLC’ye rastgele bir tanımlayıcı, satın alma kayıtları ve Apple Ads ilişkilendirme bilgisi gönderir." property="og:description"/>
 <meta content="https://chessbestmove.app/tr/privacy.html" property="og:url"/>
 <meta content="https://chessbestmove.app/images/app-icon-1024.png" property="og:image"/>
 <meta content="dark" name="color-scheme"/>
@@ -49,13 +49,14 @@
 <div class="doc-head">
 <p class="label">Gizlilik</p>
 <h1>Gizlilik Politikası</h1>
-<p class="meta">Son güncelleme: 22 Ekim 2026</p>
+<p class="meta">Son güncelleme: 21 Kasım 2026</p>
 </div>
 <div class="doc-layout">
 <nav aria-labelledby="toc-title" class="toc">
 <span class="label" id="toc-title">Bu sayfada</span>
 <ol>
 <li><a href="#summary">Özet</a></li>
+<li><a href="#measurement">Satın Alma Ölçümü</a></li>
 <li><a href="#not-collected">Toplamadığımız Bilgiler</a></li>
 <li><a href="#photos">Fotoğraflar ve Ekran Görüntüleri</a></li>
 <li><a href="#purchases">Satın alımlar</a></li>
@@ -73,17 +74,35 @@
 <article class="doc">
 <section aria-labelledby="summary-title" id="summary">
 <h2 id="summary-title">Özet</h2>
-<p class="summary">Chess Best Move veri toplamaz. Uygulamanın kendi sunucusu, hesabı, analitik sistemi veya reklamı yoktur ve Motomatic LLC’ye hiçbir şey göndermez. Ekran görüntüleri iPhone veya iPad'inizde analiz edilir ve asla yüklenmez. İşin içinde olan tek üçüncü taraflar, uygulamanın iOS üzerinden kullandığı Apple hizmetleridir: satın alımlar için App Store, kullanıyorsanız iCloud Fotoğraflar ve iCloud Anahtar Zinciri ile Kestirmeler ve Siri.</p>
+<p class="summary">Ekran görüntüleri ve satranç konumları iPhone veya iPad’inizde analiz edilir ve asla yüklenmez. Uygulamanın hesabı ve reklamı yoktur; sizi izlemez. 1.0.46 sürümünden itibaren App Store’dan yüklenen kopyalar, hangi Apple Ads kampanyalarının ve anahtar sözcüklerinin satın almaya yol açtığını ölçebilmemiz için Motomatic LLC’nin Cloudflare üzerinde barındırılan kendi sunucusuna uygulamanın oluşturduğu rastgele bir tanımlayıcıyı, Apple’ın uygulama indirmesine ve uygulama içi satın alımlarınıza ait imzalı kayıtlarını ve Apple Ads ilişkilendirme bilgisini gönderir. Bu, <a href="#measurement">Satın Alma Ölçümü</a> bölümünde açıklanmıştır. Diğer dış taraflar, uygulamanın iOS üzerinden kullandığı Apple hizmetleridir: satın alımlar için App Store, Apple Ads ilişkilendirmesi için AdServices, kullanıyorsanız iCloud Fotoğraflar ve iCloud Anahtar Zinciri ile Kestirmeler ve Siri.</p>
+</section>
+<section aria-labelledby="measurement-title" id="measurement">
+<h2 id="measurement-title">Satın Alma Ölçümü</h2>
+<p>1.0.46 sürümünden itibaren Chess Best Move, hangi Apple Ads kampanyalarının ve anahtar sözcüklerinin satın almaya yol açtığını ölçer. Yalnızca App Store’dan yüklenen kopyalar buna katılır. TestFlight ile yüklenen kopyalar, Apple’ın App Review için kullandığı kopya, simülatör ve Xcode ile derlenen kopyalar hiçbir şey göndermez; uygulamanın önceki sürümleri de hiçbir şey göndermez.</p>
+<p>App Store kopyaları aşağıdakileri, Cloudflare Workers üzerinde çalışan ve kayıtlarını bir Cloudflare D1 veritabanında tutan Motomatic LLC’nin kendi sunucusuna gönderir:</p>
+<ul>
+<li>Rastgele bir tanımlayıcı. Uygulama ilk açıldığında rastgele bir UUID ve rastgele bir gizli değer oluşturur ve bunları aygıtınızdaki bir Anahtar Zinciri öğesinde saklar. Tanımlayıcı aygıtınızdan, Apple Hesabınızdan veya reklam tanımlayıcısından türetilmez; ad veya e-posta adresi içermez. Sunucu, tanımlayıcıyı ve sonraki isteklerin aynı kurulumdan geldiğini gösteren gizli değerin tek yönlü karma değerini saklar. Uygulamada bir şey satın aldığınızda tanımlayıcı, Apple’ın uygulama hesabı jetonu (app account token) olarak satın alıma eklenir; böylece Apple’ın bu satın alıma ait imzalı kayıtları onu içerir.</li>
+<li>Apple’ın uygulama indirmesine ait, uygulama işlemi adı verilen imzalı kaydı. Sunucu Apple’ın imzasını doğrular ve orijinal indirme tarihini, indirmenin işlem tanımlayıcısının tek yönlü karma değerini ve uygulamanın sunucuyla ilk kez iletişim kurduğu zamanı saklar. İmzalı kaydın kendisini saklamaz.</li>
+<li>Apple’ın, tanımlayıcıyla yapılan her uygulama içi satın alıma ait imzalı kaydı. Uygulama bu kaydı satın alımdan sonra gönderir; gönderilemezse daha sonra yeniden dener. Sunucu Apple’ın imzasını doğrular ve rastgele tanımlayıcıyla birlikte işlem tanımlayıcısını ve orijinal işlem tanımlayıcısını, ürünü, satın alma tarihini, fiyatı ve para birimini, bunun bir satın alma mı yoksa yenileme mi olduğunu ve varsa iadeyi veya iptali saklar. Apple ayrıca uygulamanın satın alımlarına ilişkin yenileme, iade ve benzeri bildirimleri, uygulama açık olmasa bile doğrudan sunucuya gönderir (App Store Server Notifications sürüm 2). Bu bildirimler uygulamanın önceki sürümlerinde yapılan satın alımları da kapsar; bunlar rastgele tanımlayıcı içermez ve hiçbir kurulumla veya Apple Ads ilişkilendirmesiyle bağlantılandırılmaz.</li>
+<li>Apple Ads ilişkilendirmesi. Uygulama, Apple’ın AdServices çerçevesinden bir ilişkilendirme jetonu ister ve bunu sunucuya gönderir; sunucu jetonu Apple ile takas eder. Sunucu, kurulumun Apple Ads’ten gelip gelmediğini ve geldiyse kampanyayı, reklam grubunu, anahtar sözcüğü ve eşleme türünü, ayrıca indirmenin reklama dokunulduktan sonra mı yoksa reklam yalnızca görüntülendikten sonra mı gerçekleştiğini saklar. Jetonun kendisini saklamaz; yalnızca daha önce aldığı bir jetonu tanımasını sağlayan tek yönlü bir karma değeri saklar.</li>
+</ul>
+<p>Bu verileri yalnızca istatistik amacıyla kullanırız: hangi Apple Ads kampanyalarının ve anahtar sözcüklerinin satın almaya yol açtığını görmek için. Bu veriler Pro’ya veya analizlere sahip olup olmadığınızı asla belirlemez; hiçbir şey gönderilemediğinde de satın alımlar ve erişim aynı şekilde çalışır.</p>
+<p>Bu bir izleme değildir. Hiçbir veri diğer şirketlerin uygulamalarından, web sitelerinden veya veri simsarlarından gelen verilerle birleştirilmez, satılmaz veya reklam amacıyla paylaşılmaz ve size hedefli reklam göstermek için kullanılmaz. Uygulama reklam tanımlayıcısını (IDFA) okumaz ve Uygulama İzleme Şeffaflığı uyarısı göstermez.</p>
+<p>Asla gönderilmeyenler: ekran görüntüleri, fotoğraflar, satranç konumları, hamleler, analiz sonuçları, adlar, e-posta adresleri, reklam tanımlayıcısı, konum bilgisi, kişiler ve aygıt parmak izleri. Taş tanıma, satranç motoru, Apple Watch uygulaması, araç takımları ve paylaşım uzantısı hiçbir ağ isteği yapmaz.</p>
+<p>Her internet isteği gibi bu istekler de Cloudflare’e aygıtınızın IP adresiyle ulaşır. Sunucumuz bu adresi yalnızca kısa sürede yapılabilecek istek sayısını sınırlamak için kullanır ve kayıtlarında saklamaz.</p>
+<p>Satın alma, indirme ve ilişkilendirme kayıtları toplandıktan 24 ay sonra silinir; sunucu bunları bir zamanlamaya göre otomatik olarak kaldırır. Her anahtar sözcük için harcama, dokunma ve yükleme gibi toplamları içeren ve tek tek kişiler hakkında hiçbir bilgi içermeyen günlük Apple Ads anahtar sözcük raporları daha uzun süre saklanabilir.</p>
+<p>Bu zamanlamaya göre ya da sizin isteğinizle silinen kayıtlar, tamamen ortadan kalkmadan önce veritabanı sağlayıcımızın otomatik kurtarma geçmişinde 30 güne kadar kalabilir.</p>
+<p>Satın alımlar rastgele tanımlayıcıyı taşıdığından sunucu indirmenizi, satın alımlarınızı ve Apple Ads ilişkilendirmenizi birbirine bağlayabilir. Kayıtlar ad, e-posta adresi veya Apple Hesabı tanımlayıcısı içermez ve siz bize sipariş kimliği gibi bir satın alma bilgisi vermedikçe bunları sizinle ilişkilendiremeyiz. App Store’da uygulamanın gizlilik ayrıntıları bu verileri sizinle ilişkilendirilen veriler olarak listeler: Kullanıcı Kimliği, Satın Alma Geçmişi ve Reklam Verileri; bunlar izleme için değil, analiz amacıyla kullanılır. Bu kayıtları görmek veya sildirmek için <a href="#choices">Seçenekleriniz ve Verilerin Silinmesi</a> bölümünü okuyun.</p>
 </section>
 <section aria-labelledby="not-collected-title" id="not-collected">
 <h2 id="not-collected-title">Toplamadığımız Bilgiler</h2>
 <ul>
 <li>Hesap ve oturum açma yok, dolayısıyla isim veya e-posta adresi de yok.</li>
-<li>Kullanım analitiği, çökme raporlama veya reklam yazılımı; üçüncü taraf hizmetler veya yazılım geliştirme kitleri yoktur. Uygulamanın tek üçüncü taraf bileşenleri Stockfish satranç motoru, sinir ağı ve birlikte gelen yazı tipleridir. Tümü <a href="source.html">Kaynak kodu</a> sayfasında belirtilmiştir. Hiçbiri ağ bağlantısı kurmaz.</li>
-<li>Reklam tanımlayıcısı, satıcı tanımlayıcısı, Uygulama İzleme Şeffaflığı uyarısı ve izleme yoktur. Uygulamanın gizlilik beyanında izleme yapılmadığı ve veri toplanmadığı belirtilmiştir.</li>
+<li>Üçüncü taraf kullanım analitiği, çökme raporlama veya reklam yazılımı ve üçüncü taraf yazılım geliştirme kitleri yoktur. Uygulamanın tek üçüncü taraf bileşenleri Stockfish satranç motoru, sinir ağı ve birlikte gelen yazı tipleridir. Tümü <a href="source.html">Kaynak kodu</a> sayfasında belirtilmiştir. Hiçbiri ağ bağlantısı kurmaz. Satın alma ölçümü Motomatic LLC’nin kendi kodudur ve <a href="#measurement">yukarıda</a> açıklanmıştır.</li>
+<li>Reklam tanımlayıcısı, satıcı tanımlayıcısı, Uygulama İzleme Şeffaflığı uyarısı ve izleme yoktur. Uygulamanın gizlilik beyanında izleme yapılmadığı belirtilir ve yalnızca <a href="#measurement">Satın Alma Ölçümü</a> bölümünde açıklanan üç veri türü listelenir.</li>
 <li>Konum bilgisi yoktur. Uygulama bir görüntüyü açtığında, dosyadan yalnızca görüntünün piksel boyutunu ve yönünü okur; konumunu veya diğer gömülü meta verileri okumaz. “En son ekran görüntüsünü kullan” seçeneği için ise, <a href="#latest-screenshot">aşağıda</a> açıklandığı gibi fotoğraf kitaplığınızdan ekran görüntüsünün oluşturulma tarihini de okur.</li>
-<li>Sunucuya yükleme yapılmaz. Ekran görüntüleri, konumlar ve fotoğraf kimlikleri hiçbir zaman Motomatic LLC’ye veya başka bir sunucuya gönderilmez. Eşlenmiş bir Watch, aşağıda açıklandığı gibi yerel sonucu alabilir. Saklanan bazı değerler, <a href="#backups">Yedekler</a> bölümünde açıklandığı gibi kendi aygıt yedeklerine dahil edilir.</li>
-<li>Paylaşım yapılmaz. Uygulama hiçbir şirketle veri paylaşmaz. Uygulamanın kullandığı Apple hizmetleri aşağıda açıklanmıştır.</li>
+<li>Ekran görüntüsü yüklenmez. Ekran görüntüleri, konumlar, analiz sonuçları ve fotoğraf kimlikleri hiçbir zaman Motomatic LLC’ye veya başka bir sunucuya gönderilmez. Eşlenmiş bir Watch, aşağıda açıklandığı gibi yerel sonucu alabilir. Saklanan bazı değerler, <a href="#backups">Yedekler</a> bölümünde açıklandığı gibi kendi aygıt yedeklerinize dahil edilir.</li>
+<li>Satış ve paylaşım yapılmaz. Verileri satmayız, reklamverenlerle veya veri simsarlarıyla paylaşmayız. Cloudflare sunucumuzu bizim adımıza barındırır; uygulamanın kullandığı Apple hizmetleri aşağıda açıklanmıştır.</li>
 </ul>
 </section>
 <section aria-labelledby="photos-title" id="photos">
@@ -120,7 +139,7 @@
 <p>Satın alımlar, iOS tarafından yönetilen StoreKit kullanılarak Apple’ın App Store’u üzerinden gerçekleştirilir. Ödemeler Apple tarafından işlenir ve uygulama ödeme bilgilerinizi asla görmez. Apple’ın bu verileri işleme şekli, <a href="https://www.apple.com/legal/privacy/">Apple’ın Gizlilik Politikası</a> kapsamında yer alır.</p>
 <p>Uygulama, hiçbir şey satın almamış olsanız bile App Store ile iletişim kurar. Her başlatıldığında, tamamlanmamış işlemleri, mevcut satın alımlarınızı, işlem geçmişinizi ve ürün listesini okur. Uygulama her etkinleştiğinde satın alımlarınızı yeniden kontrol eder ve satın alma ekranı veya bir satın alma teklifi açıldığında ya da yıllık plana geçişi öneren kart göründüğünde ürünleri yükler. Uygulama açıkken, aktif bir aboneliğin veya faturalandırma için tanınan ek sürenin sona erme zamanı geldiğinde satın alımlarınızı bir kez daha kontrol eder. Ayrıca, bir şey satın aldığınızda, satın alımlarınızı geri yüklediğinizde (bu işlem sırasında Apple Hesabınıza giriş yapmanız istenebilir), abonelik yönetimini açtığınızda ve haftalık aboneler için veya fatura ödemesi için ek süre sırasında aboneliğin yenileme durumunu okumak amacıyla Apple ile iletişim kurar.</p>
 <p>Uygulama ayrıca, lansman teklifine uygunluğu belirlemek için Apple’ın imzalı orijinal uygulama indirme tarihini ve satın alma testi denetimlerini yalnızca test ortamı kurulumlarında göstermek için App Store ortamını okur.</p>
-<p>Apple'dan alınan verilerle uygulama, her işlemin tanımlayıcısını ve orijinal tanımlayıcısını, ürünü ve ürün türünü, abonelik grubunu, satın alma, son kullanma ve iptal tarihlerini, satın alımın yükseltilip yükseltilmediğini ve aboneliğin bir sonraki ürününü ile ek ödeme sürenin sonunu okur. Bunları aygıtınızda kullanarak Pro sürümünün aktif olup olmadığını ve kaç adet satın alınmış analiziniz olduğunu belirler. Yalnızca bir sonraki bölümde listelenen bilgileri depolar ve satın alımlara hesap jetonu veya hesapla ilişkilendirme değeri eklemez. Tüm satın alımlar için Aile Paylaşımı devre dışıdır.</p>
+<p>Uygulama Apple’dan her işlemin tanımlayıcısını ve orijinal tanımlayıcısını, ürünü ve ürün türünü, abonelik grubunu, satın alma, son kullanma ve iptal tarihlerini, satın alımın yükseltilip yükseltilmediğini, aboneliğin bir sonraki ürününü ve ek ödeme süresinin sonunu okur. Bunları aygıtınızda kullanarak Pro sürümünün aktif olup olmadığını ve kaç adet satın alınmış analiziniz olduğunu belirler. Yalnızca <a href="#stored-data">Aygıtınızda ve iCloud Anahtar Zincirinde Depolanan Veriler</a> bölümünde listelenen bilgileri depolar. 1.0.46 sürümünden itibaren rastgele tanımlayıcısını Apple’ın uygulama hesabı jetonu olarak satın alımlara ekler ve Apple’ın imzalı satın alma kayıtlarını, <a href="#measurement">Satın Alma Ölçümü</a> bölümünde açıklandığı gibi sunucumuza gönderir. Tüm satın alımlar için Aile Paylaşımı devre dışıdır.</p>
 </section>
 <section aria-labelledby="stored-data-title" id="stored-data">
 <h2 id="stored-data-title">Aygıtınızda ve iCloud Anahtar Zincirinde Depolanan Veriler</h2>
@@ -137,6 +156,7 @@
 <li>Yıllık plana geçiş öneren kartı kapatıp kapatmadığınız veya karta dokunup dokunmadığınız bilgisi.</li>
 <li>Pro statünüzün kaydedilmiş bir kopyası; böylece App Store yüklenirken abone, ücretsiz kullanıcı olarak değerlendirilmez: Pro ömür boyu sahipliği, aktif aboneliğin ürünü ve son kullanma tarihi ile faturalandırma için tanınan ek sürenin bitiş tarihi.</li>
 <li>Yalnızca satın alma işlemi beklemede iken, örneğin Satın Alma İzni yoluyla onay beklenirken: konumun metin hali, tahtanın yönü, hamle yapacak tarafın nasıl seçildiği, tahtanın nasıl eklendiği (ekran görüntüsünden tanındı, düzenleyicide değiştirildi, elle ayarlandı veya kestirme ile gönderildi), son hamle, varsayılan rok hakları ve kaydedildiği zaman. Hiçbir resim kaydedilmez. Konum en fazla 24 saat boyunca kullanılır. Bir sonraki resim içe aktarma işleminizde veya başlangıç ekranına geri döndüğünüzde, satın alma işlemi tamamlandıktan sonra analiz başladığında, kaydedilmesinden 24 saatten fazla bir süre sonra bir satın alma güncellemesi geldiğinde veya uygulamayı sildiğinizde konum kaldırılır. Satın alma işlemi reddedilirse veya hiçbir zaman tamamlanmazsa, yukarıdakilerden biri gerçekleşene kadar 24 saatten sonra da tercihlerde kalabilir.</li>
+<li>1.0.46 sürümünden itibaren satın alma ölçümü kuyruğu: bu kurulumun sunucumuza kaydolup kaydolmadığı, gönderilmeyi bekleyen Apple imzalı satın alma kayıtları ve daha önce gönderilmiş kayıtların işlem tanımlayıcıları ile imzalanma tarihleri; bunlar bir kaydın iki kez gönderilmemesi için en fazla 24 ay saklanır.</li>
 </ul>
 <h3 id="keychain-device">Bu Aygıtdaki Anahtar Zinciri Öğesi</h3>
 <p>Bir Anahtar Zinciri öğesi eşzamanlanmaz ve yedeklemeler dışında aygıtınızda kalır. Şunları içerir:</p>
@@ -159,8 +179,10 @@
 <p>Bu öğede ad, e-posta adresi, Apple Hesabı tanımlayıcısı veya ödeme bilgisi bulunmaz. Motomatic LLC, iCloud Anahtar Zincirinizi okuyamaz.</p>
 <h3 id="launch-access">iCloud Anahtar Zinciri’nde başlangıç teklifinden kazanılan erişim</h3>
 <p>Ayrı bir Anahtar Zinciri öğesi, lansman teklifine uygunluğunuzu, Apple tarafından doğrulanmış orijinal uygulama indirme tarihinizi ve teklifin son geçerlilik tarihini saklar. Bu öğe, iCloud Anahtar Zinciri üzerinden senkronize edilmek üzere işaretlenmiştir; böylece erişiminiz aynı Apple Hesabı’nı takip edebilir ve uygun bir indirme, çevrimdışı olarak sınırsız erişim sağlar. Motomatic LLC bu bilgiyi okuyamaz.</p>
+<h3 id="keychain-measurement">Anahtar Zinciri’ndeki Ölçüm Tanımlayıcısı</h3>
+<p>1.0.46 sürümünden itibaren ayrı bir Anahtar Zinciri öğesi, <a href="#measurement">satın alma ölçümü</a> için kullanılan rastgele tanımlayıcıyı ve gizli değeri saklar. iCloud Anahtar Zinciri üzerinden eşzamanlanmaz ve yedeklemeler dışında aygıtınızda kalır. Diğer Anahtar Zinciri öğeleri gibi uygulama silindikten sonra da kalır; bu nedenle uygulamayı aynı aygıta yeniden yüklemek aynı tanımlayıcıyı korur.</p>
 <h3 id="backups">Yedeklemeler</h3>
-<p>Fotoğraf tanımlayıcıları ve satın alma işlemi beklemede iken kaydedilen tüm konumlar dahil olmak üzere uygulamanın tercihleri, varsayılan olarak iCloud ve bilgisayar yedeklemelerine dahil edilir. Analiz edilmiş tahtalar da dahil olmak üzere, yalnızca aygıta ait Anahtar Zinciri öğesi, iCloud yedeklemelerine ve şifrelenmiş bilgisayar yedeklemelerine dahil edilir ve bu yedeklemeler aracılığıyla veya aygıtdan aygıta aktarım yoluyla yeni bir aygıta taşınabilir. Bu yedeklemeler size aittir. Bunların hiçbiri Motomatic LLC’ye gönderilmez.</p>
+<p>Fotoğraf tanımlayıcıları, satın alma işlemi beklemedeyken kaydedilen tüm konumlar ve satın alma ölçümü kuyruğu dahil olmak üzere uygulamanın tercihleri, varsayılan olarak iCloud ve bilgisayar yedeklemelerine dahil edilir. Analiz edilmiş tahtalar ve ölçüm tanımlayıcısı da dahil olmak üzere yalnızca aygıta ait Anahtar Zinciri öğeleri, iCloud yedeklemelerine ve şifrelenmiş bilgisayar yedeklemelerine dahil edilir ve bu yedeklemeler aracılığıyla veya aygıttan aygıta aktarım yoluyla yeni bir aygıta taşınabilir. Bu yedeklemeler size aittir. <a href="#measurement">Yukarıda</a> açıklanan satın alma ölçümü dışında bunların hiçbiri Motomatic LLC’ye gönderilmez.</p>
 </section>
 <section aria-labelledby="shortcuts-title" id="shortcuts">
 <h2 id="shortcuts-title">Uygulama Kestirmelerı</h2>
@@ -168,14 +190,15 @@
 </section>
 <section aria-labelledby="connections-title" id="connections">
 <h2 id="connections-title">Apple Hizmetleri ve Bağlantılar</h2>
-<p>Uygulama kendi başına herhangi bir ağ kodu içermez. Tek dış taraflar, iOS aracılığıyla kullanılan Apple hizmetleridir:</p>
+<p><a href="#measurement">Yukarıda</a> açıklanan, sunucumuza yapılan satın alma ölçümü istekleri dışında uygulamanın tek dış tarafları, iOS aracılığıyla kullanılan Apple hizmetleridir:</p>
 <ul>
 <li>Satın alımlar, satın alımların geri yüklenmesi ve abonelik durumu için App Store ve StoreKit.</li>
+<li>1.0.46 sürümünden itibaren Apple Ads ilişkilendirme jetonunu sağlayan Apple’ın AdServices çerçevesi.</li>
 <li>iCloud Fotoğraflar, aygıtınızda yalnızca optimize edilmiş bir kopya varken ekran görüntüsünün orijinalini indirmek için.</li>
 <li>iCloud Anahtar Zinciri, iCloud Anahtar Zinciri açıkken satın alınan analizleri ve lansman teklifi uygunluğunu senkronize etmek için kullanılır.</li>
 <li>Kestirmeler ve Siri, uygulama kestirmeunu çalıştırmak ve sonucunu sesli olarak bildirmek için kullanılır.</li>
 </ul>
-<p>Bu hizmetler tarafından işlenen veriler, <a href="https://www.apple.com/legal/privacy/">Apple’ın Gizlilik Politikası</a> kapsamında yer alır. Uygulama, verileri başka hiçbir şirketle paylaşmaz.</p>
+<p>Bu hizmetler tarafından işlenen veriler, <a href="https://www.apple.com/legal/privacy/">Apple’ın Gizlilik Politikası</a> kapsamında yer alır. Cloudflare sunucumuzu barındırır ve isteklerini bizim adımıza işler. Uygulama, verileri başka hiçbir şirketle paylaşmaz.</p>
 <p>Bazı düğmeler tarayıcınızda bir web sayfası açar veya bir sistem uygulamasını başlatır. Uygulama kendisi bu sayfaları yüklemez. Bunlar arasında gizlilik politikası, kullanım koşulları, GitHub’daki Stockfish kaynak kodu, uygulamanın kaynak kodu, Leela Chess Zero eğitim verileri sayfası ve Açık Veritabanı Lisansı metni yer alır. Uygulama ayrıca, fotoğraf erişimini değiştirmek için Ayarlar uygulamasını ve Kestirmeler uygulamasını da açar.</p>
 </section>
 <section aria-labelledby="logs-title" id="logs">
@@ -186,17 +209,19 @@
 </section>
 <section aria-labelledby="children-title" id="children">
 <h2 id="children-title">Çocuklar</h2>
-<p>Uygulamanın hesapları yoktur; kişisel bilgi toplamaz ve çocuklara yönelik özellikler içermez. Satın Alma İzni gibi bir nedenle satın alma onay bekliyorsa uygulama, <a href="#preferences">Uygulama tercihleri</a> bölümünde açıklandığı gibi, bekleme sırasında tercihlerde yalnızca konumu saklar.</p>
+<p>Uygulamanın hesapları ve çocuklara yönelik özellikleri yoktur; ad, e-posta adresi veya başka iletişim bilgileri asla istemez. <a href="#measurement">Yukarıda</a> açıklanan satın alma ölçümü, App Store’dan yapılan her kurulumda aynı şekilde çalışır. Satın Alma İzni gibi bir nedenle satın alma onay bekliyorsa uygulama, <a href="#preferences">Uygulama tercihleri</a> bölümünde açıklandığı gibi, bekleme sırasında tercihlerde yalnızca konumu saklar.</p>
 </section>
 <section aria-labelledby="choices-title" id="choices">
 <h2 id="choices-title">Seçenekleriniz ve Verilerin Silinmesi</h2>
 <ul>
 <li>Fotoğraf arşivi erişimi, Son ekran görüntüsünü kullan seçeneği ve son kaydedilmiş ekran görüntüsünü isteyen araç takımları içindir. Fotoğraflar’dan seç, Yapıştır ve sürükleyip bırakma bu erişim olmadan çalışır. Fotoğraf erişimini istediğiniz zaman Ayarlar’dan değiştirebilirsiniz.</li>
 <li>Satın alınmış analizlerin ve başlangıç teklifinden yararlanma durumunun eşzamanlanması, iCloud Anahtar Zinciri ayarınıza bağlıdır.</li>
+<li>Satın alma ölçümünün uygulamada bir ayarı yoktur. Satın alımlar, Pro ve analizler, uygulama sunucumuza ulaşabilse de ulaşamasa da aynı şekilde çalışır.</li>
 <li>Uygulamayı silmek, depolama alanındaki her şeyi kaldırır: yukarıda listelenen tercihler (düşünme süresi, fotoğraf tanımlayıcıları, kaydedilmiş Pro durumu ve satın alma işlemi beklemede iken kaydedilmiş tüm konumlar) ve iOS’un uygulama için önbelleğe aldığı her şey. Uygulamayı silmeden önce yapılan yedeklemelerin kopyaları korunur.</li>
 <li>Uygulama silindikten sonra Anahtar Zinciri öğeleri kalır. Satın alınan analiz kaydı, yalnızca tek tek analiz satın aldığınızda oluşturulur; başlangıç teklifinden kazanılan erişim ayrı olarak saklanır. Bu, yeniden yükleme yapıldığında ücretsiz analizlerin veya analiz edilen tahtaların kaydının sıfırlanmaması için tasarlanmıştır. Senkronize edilmiş kayıtlar, iCloud Anahtar Zinciri’nde ve diğer aygıtlarınızda da kalabilir. Uygulamada Anahtar Zinciri öğelerini silen bir ayar bulunmamaktadır. Aygıtınızı silmek, yalnızca o aygıta ait öğeyi kaldırır.</li>
 <li>Uygulama fotoğraflarınızı asla değiştirmez. Satın alımlarınız ve işlem geçmişiniz Apple’da kalır.</li>
-<li>Uygulama Motomatic LLC’ye hiçbir şey göndermez, bu nedenle bizim tarafımızda silinecek uygulama verisi yoktur. Apple, geliştiricilere App Store satış raporlarını ve yalnızca analiz verilerini uygulama geliştiricileriyle paylaşmayı seçtiyseniz, çökme günlüklerini ve App Analytics verilerini sağlar. Apple, bu verilere adınızı veya Apple Hesabınızı dahil etmez.</li>
+<li>Hakkınızdaki satın alma ölçümü kayıtlarını görmek veya sildirmek için <a href="mailto:support@motomatic.com">support@motomatic.com</a> adresine e-posta gönderin. Rastgele tanımlayıcı adınıza veya e-posta adresinize bağlı değildir; bu nedenle kayıtlarınızı bulmamızı sağlayacak bir bilgiye ihtiyacımız vardır: bir satın alma için Apple’ın e-postayla gönderdiği makbuzdaki sipariş kimliği veya bir işlem kimliği. Satın alma içermeyen bir indirme kaydı bu yolla sizinle ilişkilendirilemez; diğer tüm kayıtlar gibi 24 ay sonra otomatik olarak silinir. Uygulamayı kullanmaya devam ederseniz sonraki satın alımlar ve yenilemeler yukarıda açıklandığı gibi yeniden kaydedilir.</li>
+<li>Apple, geliştiricilere App Store satış raporlarını ve yalnızca analiz verilerini uygulama geliştiricileriyle paylaşmayı seçtiyseniz çökme günlüklerini ve App Analytics verilerini sağlar. Apple, bu verilere adınızı veya Apple Hesabınızı dahil etmez.</li>
 <li>Destek e-postalarınızın silinmesini istiyorsanız, <a href="mailto:support@motomatic.com">support@motomatic.com</a> adresine e-posta gönderin.</li>
 </ul>
 </section>
@@ -211,7 +236,7 @@
 </section>
 <section aria-labelledby="contact-title" id="contact">
 <h2 id="contact-title">İletişim</h2>
-<p>Bu politika veya uygulamanın verileri nasıl işlediği hakkında sorularınız mı var? <a href="mailto:support@motomatic.com">support@motomatic.com</a> adresine e-posta gönderin. Chess Best Move, Motomatic LLC tarafından geliştirilmiştir.</p>
+<p>Bu politika veya uygulamanın verileri nasıl işlediği hakkında sorularınız mı var ya da satın alma ölçümü kayıtlarınızı görmek veya sildirmek mi istiyorsunuz? <a href="mailto:support@motomatic.com">support@motomatic.com</a> adresine e-posta gönderin. Chess Best Move, Motomatic LLC tarafından geliştirilmiştir.</p>
 </section>
 </article>
 </div>
