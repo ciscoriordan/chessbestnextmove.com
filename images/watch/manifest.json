@@ -33,44 +33,72 @@
     "en": {
       "image": "en.webp",
       "sourceSHA256": "55e814cc57f66f83383c157c1c3a012e08722c408f66d9cabdd58130d78edade",
+      "captureLocale": "en-US",
       "webSHA256": "c004e969bd218a4be406fb0ef395322aa00fc0515891920ffde9b2f611a1d16b",
       "capturedAt": "2026-12-01T03:16:15.068778+00:00"
     },
     "es": {
       "image": "es.webp",
       "sourceSHA256": "fe15da64ce2a3488aedef4ceade586d79f10795ac96ce48e066c4814b01b4eb9",
+      "captureLocale": "es-ES",
       "webSHA256": "7c20223bb7963a872e08b2f5090f4d54b70f484ca1c22386f91e3c9020ef494c",
       "capturedAt": "2026-12-01T03:54:55.137569+00:00"
+    },
+    "es-MX": {
+      "image": "es-MX.webp",
+      "sourceSHA256": "eaefec04b4a3e3d8ba4157d96de52120d98ccd2897c26641784824bc0d1ac4a6",
+      "captureLocale": "es-MX",
+      "webSHA256": "690ec31b9ce9ea9cfd554d3cb0eebb9eeb3c359091b60958880b085b5d6fceda",
+      "capturedAt": "2026-12-01T03:58:00.542372+00:00"
     },
     "pt-BR": {
       "image": "pt-BR.webp",
       "sourceSHA256": "f3c9d8d84cec0308cf9846e9b737e97e392423273c8ae68a050ac5ad51040f79",
+      "captureLocale": "pt-BR",
       "webSHA256": "c0e88c1bfd862021f5598fe356e9215f8393d684b246cb56f5416ab1465f08e8",
       "capturedAt": "2026-12-01T04:01:04.140619+00:00"
     },
     "fr": {
       "image": "fr.webp",
       "sourceSHA256": "14c09fc1bc7e81799bc8b2ef5df60f7a46a325bc0828573ee33ab29f36e4a8cf",
+      "captureLocale": "fr-FR",
       "webSHA256": "6ea2ae27980d37fd21684b473c21799f57170ec99a3e3a6ab2b730d510aeff54",
       "capturedAt": "2026-12-01T04:04:10.630266+00:00"
     },
     "de": {
       "image": "de.webp",
       "sourceSHA256": "31b489e0ccfaa7d9fa20823cb63c093f9d63e73d67f9d9d5eef26ff87a88c82a",
+      "captureLocale": "de-DE",
       "webSHA256": "a478b2e52f2ecc9c66660b4bd1fefbad594ad435d69af72f491f9986a0fee3fa",
       "capturedAt": "2026-12-01T04:07:13.777131+00:00"
     },
     "it": {
       "image": "it.webp",
       "sourceSHA256": "fcd8ada9f8ba52651232219a1cd9e31be0d12b1b19719b33ec5c5869fc780dcf",
+      "captureLocale": "it",
       "webSHA256": "493213bb9f260efc3ac3ae3949262902092e2ea7f3c656c474b8f37c69f89823",
       "capturedAt": "2026-12-01T04:10:20.052579+00:00"
     },
     "tr": {
       "image": "tr.webp",
       "sourceSHA256": "46349e77989a094d800692e587cdbd064e41ced61b1c63b31815971d095e345b",
+      "captureLocale": "tr",
       "webSHA256": "1351d655771385f93da22ed7d79cd3b45c862a59e234845e3723f67ba067920a",
       "capturedAt": "2026-12-01T04:13:26.878067+00:00"
+    },
+    "hi": {
+      "image": "hi.webp",
+      "sourceSHA256": "7d9c99e84bfdbdfa1c04e75bed45155a8e028310c7b3bfb7bfda04a7e61f8746",
+      "captureLocale": "hi",
+      "webSHA256": "74de87cddad8b1e9dd95f9fcdf2ca57873f21e65714230e34babb7d437c82f76",
+      "capturedAt": "2026-12-01T04:16:34.511306+00:00"
+    },
+    "pl": {
+      "image": "pl.webp",
+      "sourceSHA256": "55e814cc57f66f83383c157c1c3a012e08722c408f66d9cabdd58130d78edade",
+      "captureLocale": "en-US",
+      "webSHA256": "c004e969bd218a4be406fb0ef395322aa00fc0515891920ffde9b2f611a1d16b",
+      "capturedAt": "2026-12-01T03:16:15.068778+00:00"
     }
   }
 }

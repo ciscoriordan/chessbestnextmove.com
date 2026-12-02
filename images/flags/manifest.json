@@ -11,6 +11,10 @@
       "source": "circle/languages/es.svg",
       "sha256": "f0dc04a5720a537dc4b03be4e40ea422c31d50b7550c4075d64e6d7b1849f662"
     },
+    "es-MX": {
+      "source": "circle/languages/es-mx.svg",
+      "sha256": "94674630ba25629e1a3f6c043000bf46a22bc341ee42d64c647f4c66c5b76f56"
+    },
     "pt-BR": {
       "source": "circle/countries/br.svg",
       "sha256": "b8cc12a157342f00ca6175e3e21a44a72582b830452b2f38264f6b72cd7f652c"
@@ -30,6 +34,14 @@
     "tr": {
       "source": "circle/languages/tr.svg",
       "sha256": "82dd81446823b4630573cec04d329d3f8c608dd21e3efa73672599dad3256ea2"
+    },
+    "hi": {
+      "source": "circle/languages/hi.svg",
+      "sha256": "16a9a1016610029412b9c3326a187ac6ea8dff67bafd623369b060bc0a0b20d1"
+    },
+    "pl": {
+      "source": "circle/languages/pl.svg",
+      "sha256": "1f72b0d0f9df664331ca02cdacf8fedc75f092e9c3a3c1a11957593e2157e727"
     }
   }
 }

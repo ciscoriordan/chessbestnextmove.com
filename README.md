@@ -64,7 +64,7 @@ Page links stay within the selected language. Shared assets use relative links, 
 ## Updating
 
 The home page uses the same unmodified, localized Apple App Store badge as the Tonos website,
-at 56 px high. `python3 scripts/import_app_store_badges.py` refreshes all seven SVG files and
+at 56 px high. `python3 scripts/import_app_store_badges.py` refreshes all ten SVG files and
 their source/hash manifest. The localization builder selects each language's image through
 `data-localized-src`; the link has a translated accessible name and the image is decorative.
 Generated stylesheet links include the CSS content hash so published layout changes cannot
@@ -72,7 +72,7 @@ reuse a previous stylesheet from the browser cache.
 
 1. Edit English HTML in `localization/en/`, then run `python3 scripts/localization/website.py extract`. Review translations in `localization/reviewed/<language>.json` and run `python3 scripts/localization/website.py build`. Root HTML and language folders are generated; do not edit them directly. Update repeated navigation and footer markup in all seven English source pages. The builder generates language menus, canonical links, alternate-language links, and the sitemap. It validates every translation before replacing any output.
 2. The header menu. Below 560 px the four header links collapse behind a Menu button. The links themselves are ordinary markup: `menu.js` puts the class `js-menu` on `<html>` as its first statement, and only then does `site.css` hide the row of links and show the button, so with JavaScript turned off, or if the file never arrives, the header keeps the four links it has always had. Keep it that way, and load `menu.js` from `<head>` without `defer` so the class is set before the first paint. The button carries `aria-expanded` and `aria-controls="site-menu"`, which is the `<ul>` of links, so a new header link is only a new `<li>` in that list.
-3. The screenshots on the home page. After reviewing a new Koubou release set, run `python3 scripts/import_screenshots.py RELEASE_DIRECTORY --source-tag vVERSION`. The release directory contains the `koubou-preview` and `koubou-raw` folders. The review manifest defaults to `screenshot-review/manifest.json`; use `--review-dir` for a versioned review folder. The importer selects all seven website languages from the reviewed set, which may include additional App Store locales. It checks the rendered and raw-capture hashes and app source, then uses the native iPhone and iPad captures to write a 560 px thumbnail and a full-size copy with a 1500 px long edge into `images/screens/<language>/`, both as WebP. It validates and stages every source before replacing the old assets. `images/screens/manifest.json` records the source tag, presentation, capture times, and hashes. The committed images are build products, never edited by hand.
+3. The screenshots on the home page. After reviewing a new Koubou release set, run `python3 scripts/import_screenshots.py RELEASE_DIRECTORY --source-tag vVERSION`. The release directory contains the `koubou-preview` and `koubou-raw` folders. The review manifest defaults to `screenshot-review/manifest.json`. Use `--review-dir` for a versioned review folder. The importer selects the website locales from `scripts/site_locales.py`, including explicit capture fallbacks. It checks the rendered and raw-capture hashes and app source, then uses the native iPhone and iPad captures to write a 560 px thumbnail and a full-size copy with a 1500 px long edge into `images/screens/<language>/`, both as WebP. It validates and stages every source before replacing the old assets. `images/screens/manifest.json` records the source tag, presentation, capture locale, capture times, and hashes. The committed images are build products, never edited by hand.
 
    WebP rather than PNG keeps board labels and interface text clear at a smaller download size. Every browser that can run these pages has read WebP since 2020, and GitHub Pages picks the media type from the file name, so there is no fallback copy and no `<picture>` element to keep in step.
 
@@ -112,7 +112,7 @@ The Watch requests work from iPhone; it does not continuously monitor screenshot
 locally synchronized Move Format preference. Earlier Watch builds used a 30-second image window.
 
 Use `python3 scripts/import_watch_screenshots.py CAPTURE_FOLDER --source-tag vVERSION`
-to import all seven website languages from verified native 416 × 496 Watch captures. It requires passed
+to import all website locales from verified native 416 × 496 Watch captures. It requires passed
 app-readiness UI test evidence and validates the input checksums. Koubou composes each unchanged
 native screen inside its Apple Watch case, using the source-controlled
 `scripts/koubou-watch.yml` layout and a verified installed frame asset. The source-controlled
@@ -159,12 +159,19 @@ leave the device; keep saying so.
 
 ## Current release and content
 
-Updated December 2, 2026 using the reviewed 1.0.48 (1) captures. All seven languages have five
+Updated December 2, 2026 using the reviewed 1.0.48 (1) captures. All ten website locales have five
 bare iPhone screenshots, two bare iPad screenshots, and a native Apple Watch result in a Koubou
 case without a band. The Watch result shows the chessboard and pawn symbol beside the move.
 Re-import the reviewed sets when the interface changes, then rebuild the localized pages so the
 image URLs carry the new hashes. Keep image descriptions aligned with the visible interface.
 The local checker verifies image dimensions, locale, hashes, and consistent app sources.
+
+The website covers the ten App Store locales configured for version 1.0.49. Spain Spanish
+continues to use `/es/`. Latin American Spanish uses `/es-MX/` with the svg-flags
+`circle/languages/es-mx.svg` icon and regional app captures. Hindi uses `/hi/` and native Hindi
+captures. Polish uses `/pl/` with Polish site text and authentic English app captures, matching
+the shipped interface fallback. Keep the website mapping, language picker, badges, and screenshot
+sources aligned when an App Store locale is added.
 
 The app is available on the App Store. The October offer ended for new users on October 13, 2026. Version 1.0.17 preserves earned free unlimited access and paid purchases; new users receive three free analyses before optional purchases. Existing stored grants remain valid, and verified production downloads before 2026-10-13T17:43:38Z can recover access on another device. Keep Home, Support and Terms aligned with the app’s signed-download-date rule. The three-second delay belongs only to the Control Center shortcut copy. Siri, the Action button and Back Tap use the shortcut without Wait. Widgets analyze an already-saved screenshot.
 
@@ -199,7 +206,7 @@ reviews and any changed HTML tags, identifiers, or link destinations. `--draft` 
 previews only. The stored DeepL drafts are retained unchanged; later translations and corrections
 are manual. Extracting and building never make translation API requests.
 
-After building, run `python3 scripts/localization/check.py` to check all 49 pages, internal links
+After building, run `python3 scripts/localization/check.py` to check all 70 pages, internal links
 and fragments, language navigation, image alternatives, the sitemap, and flag asset hashes.
 
 Circular flags are unmodified svg-flags assets under its MIT license. Regenerate them with

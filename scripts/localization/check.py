@@ -8,6 +8,7 @@ import xml.etree.ElementTree as ET
 from bs4 import BeautifulSoup
 from PIL import Image
 import website
+from site_locales import CAPTURE_FALLBACKS, STORE_LOCALES
 
 root=website.ROOT
 problems=[]
@@ -20,8 +21,10 @@ for language in website.LANGUAGES:
         def check(condition,message):
             if not condition:problems.append(f'{path.relative_to(root)}: {message}')
         check(soup.html.get('lang')==language,'wrong html language')
-        check(len(soup.select('link[rel=alternate][hreflang]'))==8,'missing language alternatives')
-        check(len(soup.select('.language-picker a'))==7,'missing language choice')
+        check({x['hreflang'] for x in soup.select('link[rel=alternate][hreflang]')}
+              == set(website.LANGUAGES) | {'x-default'}, 'incorrect language alternatives')
+        check({x['hreflang'] for x in soup.select('.language-picker a')}
+              == set(website.LANGUAGES), 'incorrect language choices')
         check(len(soup.select('.language-picker [aria-current=page]'))==1,'missing selected language')
         for tag in soup.select('.language-picker img'):
             check(tag.get('alt')=='','flag must be decorative')
@@ -72,7 +75,8 @@ for language in website.LANGUAGES:
             check(setup is not None and len(setup.find_all('li',recursive=False))>=4,
                   'Watch setup must be an ordered list of steps')
 urls=ET.fromstring((root/'sitemap.xml').read_text())
-if len(urls)!=42:problems.append('sitemap must list 42 public pages')
+if len(urls)!=len(website.LANGUAGES)*(len(website.PAGES)-1):
+    problems.append('sitemap must list all public pages in all website locales')
 manifest=json.loads((root/'images/flags/manifest.json').read_text())
 for flag in (root/'images/flags').glob('*.svg'):
     expected=manifest['files'][flag.stem]['sha256']
@@ -85,10 +89,13 @@ screens=json.loads((root/'images/screens/manifest.json').read_text())
 watch=json.loads((root/'images/watch/manifest.json').read_text())
 if screens['sourceTag']!=watch['sourceTag'] or screens['sourceCommit']!=watch['sourceCommit']:
     problems.append('phone/tablet and Watch screenshots use different app sources')
-for language in website.LANGUAGES:
+for listing_locale, (language, _) in STORE_LOCALES.items():
+    capture_locale = CAPTURE_FALLBACKS.get(listing_locale, listing_locale)
     if len(screens['locales'].get(language,{}))!=7:
         problems.append('missing reviewed screenshots '+language)
     for scene in screens['locales'].get(language,{}).values():
+        if scene.get('captureLocale')!=capture_locale:
+            problems.append('incorrect capture language '+language+'/'+scene['sourceImage'])
         if scene.get('presentation')!='native-capture':
             problems.append('screenshot must use the native capture '+language+'/'+scene['sourceImage'])
         for asset in scene['images'].values():
@@ -96,6 +103,8 @@ for language in website.LANGUAGES:
             if not file.exists() or hashlib.sha256(file.read_bytes()).hexdigest()!=asset['sha256']:
                 problems.append('changed screenshot '+asset['image'])
     file=root/'images/watch'/watch['locales'][language]['image']
+    if watch['locales'][language].get('captureLocale') != capture_locale:
+        problems.append('incorrect Watch capture language '+language)
     if hashlib.sha256(file.read_bytes()).hexdigest()!=watch['locales'][language]['webSHA256']:
         problems.append('changed Watch screenshot '+language)
 for language in website.LANGUAGES:
@@ -103,4 +112,4 @@ for language in website.LANGUAGES:
     if not badge.exists() or hashlib.sha256(badge.read_bytes()).hexdigest()!=badge_manifest['files'][language]['sha256']:
         problems.append('missing or changed App Store badge '+language)
 if problems:raise SystemExit('\n'.join(problems))
-print(f'{count} pages: language navigation, links, fragments, images, and sitemap valid; 7 circular flags checked.')
+print(f'{count} pages: language navigation, links, fragments, images, and sitemap valid; {len(STORE_LOCALES)} circular flags checked.')

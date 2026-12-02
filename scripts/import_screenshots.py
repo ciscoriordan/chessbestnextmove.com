@@ -9,11 +9,10 @@ import subprocess
 import tempfile
 
 from PIL import Image
+from site_locales import CAPTURE_FALLBACKS, STORE_LOCALES
 
 SITE = Path(__file__).resolve().parents[1]
 OUT = SITE / 'images/screens'
-LOCALES = {'en-US': 'en', 'es-ES': 'es', 'pt-BR': 'pt-BR', 'fr-FR': 'fr',
-           'de-DE': 'de', 'it': 'it', 'tr': 'tr'}
 IPHONE = [('Result', 'result'), ('Mate', 'mate'), ('Readout', 'readout'),
           ('Home', 'home'), ('Settings', 'settings')]
 IPAD = [('Result', 'ipad-result'), ('Mate', 'ipad-mate')]
@@ -45,12 +44,14 @@ def main():
     review_dir = args.review_dir or args.release / 'screenshot-review'
     audit = json.loads((review_dir / 'manifest.json').read_text())
     assert args.source_tag == 'v' + audit['version']
-    assert set(LOCALES) <= audit['locales'].keys(), 'Missing reviewed captures for a website language'
+    required_captures = {CAPTURE_FALLBACKS.get(locale, locale) for locale in STORE_LOCALES}
+    assert required_captures <= audit['locales'].keys(), 'Missing reviewed captures for a website language'
     plans = []
     record = {'appVersion': audit['version'], 'sourceTag': args.source_tag,
               'sourceCommit': public_source_commit(args.source_tag),
               'renderer': 'native capture', 'locales': {}}
-    for store_locale, locale in LOCALES.items():
+    for listing_locale, (locale, _) in STORE_LOCALES.items():
+        store_locale = CAPTURE_FALLBACKS.get(listing_locale, listing_locale)
         folder = args.release / ('koubou-preview' + ('' if store_locale == 'en-US' else '-' + store_locale))
         manifest = json.loads((folder / 'manifest.json').read_text())
         assert manifest['sourceCommit'] == audit['sourceCommit'] and manifest['renderer'] == 'koubou'
@@ -74,12 +75,12 @@ def main():
                 checksum = digest(source)
                 assert checksum == raw_shot['rawSHA256'] == shot['rawSHA256']
                 assert raw_shot['capturedAt'] == shot['capturedAt']
-                plans.append((locale, stem, source, shot, checksum))
+                plans.append((locale, store_locale, stem, source, shot, checksum))
     # Validate all sources before replacing generated assets. Failed imports leave
     # the previous published set intact.
     with tempfile.TemporaryDirectory(prefix='cbm-web-screens-') as temporary:
         staged = Path(temporary) / 'screens'
-        for locale, stem, source, shot, checksum in plans:
+        for locale, store_locale, stem, source, shot, checksum in plans:
             folder = staged / locale
             folder.mkdir(parents=True, exist_ok=True)
             images = {}
@@ -94,13 +95,14 @@ def main():
                                     'dimensions': list(dimensions), 'sha256': digest(destination)}
             record['locales'].setdefault(locale, {})[stem] = {
                 'sourceImage': source.name, 'sourceSHA256': checksum, 'presentation': 'native-capture',
+                'captureLocale': store_locale,
                 'reviewedArtworkSHA256': shot['renderedSHA256'],
                 'capturedAt': shot['capturedAt'], 'images': images}
         (staged / 'manifest.json').write_text(json.dumps(record, indent=2) + '\n')
         if OUT.exists():
             shutil.rmtree(OUT)
         shutil.copytree(staged, OUT)
-    print(f'Imported {len(plans)} reviewed screenshots, with thumbnails and full-size images in seven languages')
+    print(f'Imported {len(plans)} reviewed screenshots in {len(STORE_LOCALES)} website locales')
 
 
 if __name__ == '__main__':

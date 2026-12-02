@@ -5,17 +5,20 @@ import json
 from pathlib import Path
 from urllib.request import urlopen
 import xml.etree.ElementTree as ET
+from site_locales import LANGUAGES
 
 ROOT = Path(__file__).resolve().parents[1]
-LANGUAGES = ('en', 'es', 'pt-BR', 'fr', 'de', 'it', 'tr')
 BASE = 'https://tonospolytonic.com/assets/app-store-badges/'
+APPLE_TEMPLATE = 'https://tools.applemediaservices.com/api/badges/download-on-the-app-store/black/{}?size=250x83'
+APPLE_LOCALES = {'hi': 'hi-in', 'pl': 'pl-pl', 'es-MX': 'es-mx'}
 
 
 def main():
     files = {}
     payloads = {}
     for language in LANGUAGES:
-        url = BASE + language.lower() + '.svg'
+        url = (APPLE_TEMPLATE.format(APPLE_LOCALES[language]) if language in APPLE_LOCALES
+               else BASE + language.lower() + '.svg')
         with urlopen(url, timeout=30) as response:
             data = response.read()
         tree = ET.fromstring(data)

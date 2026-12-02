@@ -8,6 +8,7 @@ import json
 import os
 from pathlib import Path
 import re
+import sys
 import time
 from urllib.parse import urlsplit
 
@@ -15,9 +16,12 @@ from bs4 import BeautifulSoup, Comment, NavigableString
 import requests
 
 ROOT = Path(__file__).resolve().parents[2]
+sys.path.insert(0, str(ROOT / 'scripts'))
+from site_locales import LANGUAGES
+
 DATA = ROOT / 'localization'
-LANGUAGES = {'en': 'English', 'es': 'Español', 'pt-BR': 'Português (Brasil)', 'fr': 'Français', 'de': 'Deutsch', 'it': 'Italiano', 'tr': 'Türkçe'}
-TARGETS = {'es': 'ES', 'pt-BR': 'PT-BR', 'fr': 'FR', 'de': 'DE', 'it': 'IT', 'tr': 'TR'}
+TARGETS = {'es': 'ES', 'es-MX': 'ES-419', 'pt-BR': 'PT-BR', 'fr': 'FR', 'de': 'DE',
+           'it': 'IT', 'tr': 'TR', 'hi': 'HI', 'pl': 'PL'}
 PAGES = ['index.html','support.html','privacy.html','terms.html','source.html','samples.html','404.html']
 BLOCKS = {'title','h1','h2','h3','h4','p','li','dt','dd','th','td','button','figcaption'}
 CONTEXT = 'Translate the interface and website of Chess Best Move, an iPhone and iPad app for studying chess positions from screenshots. Keep Chess Best Move, Motomatic LLC, Stockfish, App Store, Siri, VoiceOver, TestFlight, GPLv3 and URLs unchanged. Use Apple official terminology for Photos, Shortcuts, Settings, Control Center, Action button, Back Tap and Apple Account. Translate chess terms as chess, not business. Use natural, concise language and normal capitalization for the target language. Preserve all HTML tags and attributes.'

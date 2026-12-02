@@ -22,10 +22,9 @@ import yaml
 from PIL import Image, ImageChops
 from koubou.frame_manager import resolve_frames_path
 from import_screenshots import public_source_commit
+from site_locales import CAPTURE_FALLBACKS, STORE_LOCALES
 
 ROOT = Path(__file__).resolve().parents[1]
-LOCALES = {'en-US': 'en', 'es-ES': 'es', 'pt-BR': 'pt-BR', 'fr-FR': 'fr',
-           'de-DE': 'de', 'it': 'it', 'tr': 'tr'}
 
 
 def main():
@@ -34,9 +33,10 @@ def main():
     parser.add_argument('--source-tag', required=True)
     args = parser.parse_args()
     manifest = json.loads((args.captures / 'manifest.json').read_text())
-    assert set(LOCALES) <= manifest['locales'].keys(), 'Missing Watch captures for a website language'
+    required_captures = {CAPTURE_FALLBACKS.get(locale, locale) for locale in STORE_LOCALES}
+    assert required_captures <= manifest['locales'].keys(), 'Missing Watch captures for a website language'
     assert manifest.get('captureMethod') == 'xctest', 'Require app-readiness UI test captures'
-    assert len(manifest.get('testResultBundles', [])) >= len(LOCALES)
+    assert len(manifest.get('testResultBundles', [])) >= len(required_captures)
     assert args.source_tag == 'v' + manifest['version']
     configuration = yaml.safe_load((ROOT / 'scripts/koubou-watch.yml').read_text())
     frames = resolve_frames_path()
@@ -53,7 +53,8 @@ def main():
     bounds = configuration['screen_bounds']
     assert bounds == {'x': 72, 'y': 192, 'width': 416, 'height': 496}
     images = {}
-    for store_locale, locale in LOCALES.items():
+    for listing_locale, (locale, _) in STORE_LOCALES.items():
+        store_locale = CAPTURE_FALLBACKS.get(listing_locale, listing_locale)
         entry = manifest['locales'][store_locale]
         source = args.captures / entry['file']
         assert hashlib.sha256(source.read_bytes()).hexdigest() == entry['sha256']
@@ -89,7 +90,8 @@ def main():
         if result.returncode:
             raise RuntimeError('Koubou failed: ' + result.stderr[-2000:])
         staged = {}
-        for store_locale, locale in LOCALES.items():
+        for listing_locale, (locale, _) in STORE_LOCALES.items():
+            store_locale = CAPTURE_FALLBACKS.get(listing_locale, listing_locale)
             candidates = list((work / 'rendered').rglob(locale + '.png'))
             assert len(candidates) == 1
             with Image.open(candidates[0]) as image:
@@ -116,11 +118,12 @@ def main():
             staged[locale] = target.read_bytes()
             entry = manifest['locales'][store_locale]
             record['locales'][locale] = {'image': locale + '.webp', 'sourceSHA256': entry['sha256'],
-                'webSHA256': hashlib.sha256(staged[locale]).hexdigest(), 'capturedAt': entry['capturedAt']}
+                'captureLocale': store_locale, 'webSHA256': hashlib.sha256(staged[locale]).hexdigest(),
+                'capturedAt': entry['capturedAt']}
         for locale, data in staged.items():
             (output / (locale + '.webp')).write_bytes(data)
     (output / 'manifest.json').write_text(json.dumps(record, indent=2) + '\n')
-    print('Imported seven localized Watch captures with Koubou case artwork and provenance')
+    print(f'Imported Watch captures for {len(STORE_LOCALES)} website locales')
 
 
 if __name__ == '__main__':

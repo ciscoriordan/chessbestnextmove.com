@@ -12,11 +12,14 @@ ROOT = Path(__file__).resolve().parents[1]
 FILES = {
     'en': 'circle/languages/en-us.svg',
     'es': 'circle/languages/es.svg',
+    'es-MX': 'circle/languages/es-mx.svg',
     'pt-BR': 'circle/countries/br.svg',
     'fr': 'circle/languages/fr.svg',
     'de': 'circle/languages/de.svg',
     'it': 'circle/languages/it.svg',
     'tr': 'circle/languages/tr.svg',
+    'hi': 'circle/languages/hi.svg',
+    'pl': 'circle/languages/pl.svg',
 }
 
 
