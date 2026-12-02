@@ -34,7 +34,7 @@ def main():
     parser.add_argument('--source-tag', required=True)
     args = parser.parse_args()
     manifest = json.loads((args.captures / 'manifest.json').read_text())
-    assert set(manifest['locales']) == set(LOCALES)
+    assert set(LOCALES) <= manifest['locales'].keys(), 'Missing Watch captures for a website language'
     assert manifest.get('captureMethod') == 'xctest', 'Require app-readiness UI test captures'
     assert len(manifest.get('testResultBundles', [])) >= len(LOCALES)
     assert args.source_tag == 'v' + manifest['version']

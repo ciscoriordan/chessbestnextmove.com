@@ -4640,5 +4640,26 @@
     "reviewedAt": "2026-11-22T03:45:57.256582+00:00",
     "source": "Deleted records, whether removed on this schedule or at your request, can remain in our database provider’s automatic recovery history for up to 30 days before they are gone.",
     "translation": "I record eliminati, secondo questa pianificazione o su tua richiesta, possono restare fino a 30 giorni nella cronologia di ripristino automatico del nostro fornitore di database prima di essere cancellati definitivamente."
+  },
+  "46d44d8047ba2e5344f0": {
+    "source": "The analysis screen shows a knight move that gives checkmate.",
+    "translation": "La schermata di analisi mostra una mossa di cavallo che dà scacco matto.",
+    "origin": "editorial",
+    "reason": "Describe the visible 1.0.48 native capture.",
+    "reviewedAt": "2026-12-02T22:43:49.655793+00:00"
+  },
+  "c64c1e19c179122eb9db": {
+    "source": "Apple Watch shows the chessboard and a pawn symbol beside the recommended move.",
+    "translation": "L’Apple Watch mostra la scacchiera e il simbolo di un pedone accanto alla mossa consigliata.",
+    "origin": "editorial",
+    "reason": "Describe the visible 1.0.48 native capture.",
+    "reviewedAt": "2026-12-02T22:43:49.655793+00:00"
+  },
+  "5a3f3b1c64ad2d3d1b69": {
+    "source": "The iPad analysis screen shows the chessboard beside a highlighted checkmate move.",
+    "translation": "La schermata di analisi dell’iPad mostra la scacchiera accanto a una mossa di scacco matto evidenziata.",
+    "origin": "editorial",
+    "reason": "Describe the visible 1.0.48 native capture.",
+    "reviewedAt": "2026-12-02T22:43:49.655793+00:00"
   }
 }

@@ -38,12 +38,14 @@ def public_source_commit(tag):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('release', type=Path, help='Contains screenshot-review, koubou-preview, and koubou-raw folders')
+    parser.add_argument('release', type=Path, help='Contains the koubou-preview and koubou-raw folders')
+    parser.add_argument('--review-dir', type=Path, help='Review folder if it is not RELEASE/screenshot-review')
     parser.add_argument('--source-tag', required=True)
     args = parser.parse_args()
-    audit = json.loads((args.release / 'screenshot-review/manifest.json').read_text())
+    review_dir = args.review_dir or args.release / 'screenshot-review'
+    audit = json.loads((review_dir / 'manifest.json').read_text())
     assert args.source_tag == 'v' + audit['version']
-    assert set(audit['locales']) == set(LOCALES)
+    assert set(LOCALES) <= audit['locales'].keys(), 'Missing reviewed captures for a website language'
     plans = []
     record = {'appVersion': audit['version'], 'sourceTag': args.source_tag,
               'sourceCommit': public_source_commit(args.source_tag),

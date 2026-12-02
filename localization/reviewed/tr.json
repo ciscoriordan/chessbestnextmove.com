@@ -4664,5 +4664,26 @@
     "reviewedAt": "2026-11-22T03:45:57.256582+00:00",
     "source": "Deleted records, whether removed on this schedule or at your request, can remain in our database provider’s automatic recovery history for up to 30 days before they are gone.",
     "translation": "Bu zamanlamaya göre ya da sizin isteğinizle silinen kayıtlar, tamamen ortadan kalkmadan önce veritabanı sağlayıcımızın otomatik kurtarma geçmişinde 30 güne kadar kalabilir."
+  },
+  "46d44d8047ba2e5344f0": {
+    "source": "The analysis screen shows a knight move that gives checkmate.",
+    "translation": "Analiz ekranı mat eden bir at hamlesini gösteriyor.",
+    "origin": "editorial",
+    "reason": "Describe the visible 1.0.48 native capture.",
+    "reviewedAt": "2026-12-02T22:43:49.655793+00:00"
+  },
+  "c64c1e19c179122eb9db": {
+    "source": "Apple Watch shows the chessboard and a pawn symbol beside the recommended move.",
+    "translation": "Apple Watch, satranç tahtasını ve önerilen hamlenin yanında bir piyon simgesi gösteriyor.",
+    "origin": "editorial",
+    "reason": "Describe the visible 1.0.48 native capture.",
+    "reviewedAt": "2026-12-02T22:43:49.655793+00:00"
+  },
+  "5a3f3b1c64ad2d3d1b69": {
+    "source": "The iPad analysis screen shows the chessboard beside a highlighted checkmate move.",
+    "translation": "iPad analiz ekranı, satranç tahtasını vurgulanan mat hamlesinin yanında gösteriyor.",
+    "origin": "editorial",
+    "reason": "Describe the visible 1.0.48 native capture.",
+    "reviewedAt": "2026-12-02T22:43:49.655793+00:00"
   }
 }
