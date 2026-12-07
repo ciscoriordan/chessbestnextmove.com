@@ -1,17 +1,17 @@
 {
-  "appVersion": "1.0.48",
-  "sourceTag": "v1.0.48",
-  "sourceCommit": "5203f517f72aa91baff789b0cea16afdc04972ec",
+  "appVersion": "1.0.51",
+  "sourceTag": "v1.0.51",
+  "sourceCommit": "29bbea1b361c6b945fc0c2fbb42c6da6d4c16069",
   "renderer": "native capture",
   "locales": {
     "en": {
       "result": {
         "sourceImage": "iPhone_6.9_Result.png",
-        "sourceSHA256": "3b37e7b3d469357b82d8bc5cd7dabaf9d79b1a357607b3ee0337fcf735012eba",
+        "sourceSHA256": "15108f776978c1a72bf185e788d3544bc989d724b13f6bb1712c949430e2f3e9",
         "presentation": "native-capture",
         "captureLocale": "en-US",
-        "reviewedArtworkSHA256": "fca41c3ca3cfdfb595f04d2ef68422ef94e2d79db754b4ce6d73b46ce89a1c32",
-        "capturedAt": "2026-12-01T03:12:04.709824Z",
+        "reviewedArtworkSHA256": "06948db1fd5cab080b1da0fd6ac9321d306c7db5f591cf39cfc4f5b187c342e5",
+        "capturedAt": "2026-12-07T14:09:33.303625Z",
         "images": {
           "result-thumb": {
             "image": "en/result-thumb.webp",
@@ -19,7 +19,7 @@
               560,
               1217
             ],
-            "sha256": "adef5026a22d1729662d8e8183bebf3b70a9f8dbe97425a4cf692b3d525318f2"
+            "sha256": "5b763e5d44ee982696b377da41ff3d8964ce09c9eac106c53e2e839ce31d6af6"
           },
           "result": {
             "image": "en/result.webp",
@@ -27,7 +27,7 @@
               690,
               1500
             ],
-            "sha256": "83a38e026f4444d3ade5cda7cca92a6808b2306baa60154e311d6330ff874e3b"
+            "sha256": "a811c17814dfb0fec520803365ee395ce14588ec2058c24b7ed2fbeca4e8bc09"
           }
         }
       },
@@ -36,8 +36,8 @@
         "sourceSHA256": "84239f83af2a0f994a3f861362946ebaaa6b7cf33e65e99b8a6185b3e405c018",
         "presentation": "native-capture",
         "captureLocale": "en-US",
-        "reviewedArtworkSHA256": "2ad93ff1c687a7536f7a8b8a5d55fc8c1b9e1ac5935a5a46addf3b2ae607800e",
-        "capturedAt": "2026-12-01T03:12:04.708824Z",
+        "reviewedArtworkSHA256": "0f85227dac99a2505a7b399a1ce54654034f7725a0b46b1f77506102be6ae27f",
+        "capturedAt": "2026-12-07T14:09:33.302625Z",
         "images": {
           "mate-thumb": {
             "image": "en/mate-thumb.webp",
@@ -59,11 +59,11 @@
       },
       "readout": {
         "sourceImage": "iPhone_6.9_Readout.png",
-        "sourceSHA256": "855483d70037ca9e6dab62fce05e99f9f2a1e4d13a31e4045b618ac111eada6a",
+        "sourceSHA256": "e301f0e5fc991a6ead0c29448bc47b1a55724f4330662504f48fa1bf2c96a324",
         "presentation": "native-capture",
         "captureLocale": "en-US",
-        "reviewedArtworkSHA256": "5acf2c9c46be3b5e05695623f4ddf11a727975377697771100167fb48ebc0a2f",
-        "capturedAt": "2026-12-01T03:12:04.707824Z",
+        "reviewedArtworkSHA256": "3113ac0a596024378f8eb2179c12cfdfe36dc85abeaa3bb1c26b550260a01639",
+        "capturedAt": "2026-12-07T14:09:33.301625Z",
         "images": {
           "readout-thumb": {
             "image": "en/readout-thumb.webp",
@@ -71,7 +71,7 @@
               560,
               1217
             ],
-            "sha256": "16055cea4938ffa93a7b3e6cf8a623bf769053e117ce0554e5afea6eda2c2fa7"
+            "sha256": "079423f14e7532b8c78443fa7a10623e51a9f0746746a4abaea75efbd2e8ac2e"
           },
           "readout": {
             "image": "en/readout.webp",
@@ -79,17 +79,17 @@
               690,
               1500
             ],
-            "sha256": "fc49bcad1f5a4fe2fec0416b984203ec0e1c53ea63f8b6d5f657855cdd6ca960"
+            "sha256": "69316c03607c36de491448364e7311f5d25b6d93194698ebd271f59ef248cc48"
           }
         }
       },
       "home": {
         "sourceImage": "iPhone_6.9_Home.png",
-        "sourceSHA256": "9fc2a1fe8d5911c40b0843f24b8c4a97da0ff8705ac57d75edb9a2bcdc7b4f69",
+        "sourceSHA256": "9ae702ef5334ff1ac788989278465467b1453beeb69acb3e827c7fbf14e951b3",
         "presentation": "native-capture",
         "captureLocale": "en-US",
-        "reviewedArtworkSHA256": "7e4e2180c389d9933a9688e34a035f833a64c9a0db76bc287cdecf6f2f1f1ecf",
-        "capturedAt": "2026-12-01T03:12:04.706824Z",
+        "reviewedArtworkSHA256": "1ac80451fef7e64261945131092381a23b3294b8a28b6957452e622f59182d85",
+        "capturedAt": "2026-12-07T14:09:33.300625Z",
         "images": {
           "home-thumb": {
             "image": "en/home-thumb.webp",
@@ -97,7 +97,7 @@
               560,
               1217
             ],
-            "sha256": "27df439c533668a621b4f46188298458bf3b5c918f733ce1fa204d0966bb0c60"
+            "sha256": "e8fe7127fa145ca7478596a0462e2a62d04c8d00ba410fe056a318b7c7f74175"
           },
           "home": {
             "image": "en/home.webp",
@@ -105,7 +105,7 @@
               690,
               1500
             ],
-            "sha256": "19ecf48117fc819e8758e775d638820f9f1145e43a2f77841fa47ab3c75c7011"
+            "sha256": "cc7373745508ffdb53e97ea671fdb6f063b70ef4180d4bba6f7aa7b50f818131"
           }
         }
       },
@@ -114,8 +114,8 @@
         "sourceSHA256": "cb9954df0a8533de07c6545057e9b61b52d0e0284504108bf948ab23991b1449",
         "presentation": "native-capture",
         "captureLocale": "en-US",
-        "reviewedArtworkSHA256": "8b7ecdddb27dadc5f1b2f37c88c7188d65c678d3b29142e44954b3a6cf019c72",
-        "capturedAt": "2026-12-01T03:12:04.705824Z",
+        "reviewedArtworkSHA256": "769c3250b1ba5f257e3b4e0b8a5dd6fbee8aec09006b5b3e2e7f06d295eb4fdf",
+        "capturedAt": "2026-12-07T14:09:33.299625Z",
         "images": {
           "settings-thumb": {
             "image": "en/settings-thumb.webp",
@@ -137,11 +137,11 @@
       },
       "ipad-result": {
         "sourceImage": "iPad_Pro_13_Result.png",
-        "sourceSHA256": "b7299dbb16df0fd78357540618d6b673bcc735d462bf5d8db3973ca05865037e",
+        "sourceSHA256": "979a6a00ae64e6ecc5b35faa28da238b0fdef9272c3c83b515f025ed3e128742",
         "presentation": "native-capture",
         "captureLocale": "en-US",
-        "reviewedArtworkSHA256": "3954ddf52f08dff6c9c74c9a0235d5761e30ef2a57ee5d2d0a95902c71d726c4",
-        "capturedAt": "2026-12-01T03:12:04.709824Z",
+        "reviewedArtworkSHA256": "f0141ac793400ff1ed909b98570793294206d5cabbbf068736b1cd716f31d8c7",
+        "capturedAt": "2026-12-07T14:09:33.303625Z",
         "images": {
           "ipad-result-thumb": {
             "image": "en/ipad-result-thumb.webp",
@@ -149,7 +149,7 @@
               560,
               747
             ],
-            "sha256": "7d77c59dcb407a9fdd73a34b3edb3bac3c057d6e753891275fefc044261c3a97"
+            "sha256": "01bec048cea467ab49e667bf465fd4cae28ad1030bccda946933ff0ebc0f1b72"
           },
           "ipad-result": {
             "image": "en/ipad-result.webp",
@@ -157,17 +157,17 @@
               1125,
               1500
             ],
-            "sha256": "f2cf8a1209216b0745129d35750f76c5732d3139b8fa72766efe4dff79c66d52"
+            "sha256": "b21cb905e1a2b7bb7f1eabcc825431f1134942023279209c771a456000dcda38"
           }
         }
       },
       "ipad-mate": {
         "sourceImage": "iPad_Pro_13_Mate.png",
-        "sourceSHA256": "f9dfcc121e087f705da566da2250bee9daface3f64906be313afb25f49e1d2fc",
+        "sourceSHA256": "61f06a6cc0fc49fa2543dcea0fe04f0a857f2c4e8fd6076c0b8423ecb4df6afb",
         "presentation": "native-capture",
         "captureLocale": "en-US",
-        "reviewedArtworkSHA256": "31f8c349c6126e48089a6257ccbc49848e801ad2b900a37bcf0962d4bb49159e",
-        "capturedAt": "2026-12-01T03:12:04.708824Z",
+        "reviewedArtworkSHA256": "021508759680b87d503d6e4bde659605c8e22b248cb9ba2838c756a52cd2b203",
+        "capturedAt": "2026-12-07T14:09:33.302625Z",
         "images": {
           "ipad-mate-thumb": {
             "image": "en/ipad-mate-thumb.webp",
@@ -175,7 +175,7 @@
               560,
               747
             ],
-            "sha256": "51a7e6b5d0fddb9ef74c7d6f49ce02e8998ca368eb3c1e565996ec6ecf50d7f4"
+            "sha256": "467f505f040cafafd093c7c7e294dd314ecc1e51f63008c2d42cac17a2030ce6"
           },
           "ipad-mate": {
             "image": "en/ipad-mate.webp",
@@ -183,7 +183,7 @@
               1125,
               1500
             ],
-            "sha256": "2c51621a0d09fdcb544ba6b912f8e200202d65b5f726d4a24cfb93347d6296c5"
+            "sha256": "c82f5db7a8f6a4b45d1a3eaca96f79d2156d9793438c854f4c007fefe856aa97"
           }
         }
       }
@@ -191,11 +191,11 @@
     "es": {
       "result": {
         "sourceImage": "iPhone_6.9_Result.png",
-        "sourceSHA256": "4859b8be936529fc7745fc295d652288be8569a69d2646b64a7e819654e752b3",
+        "sourceSHA256": "a78a8f3a180f8c0fb1c7b8e9ac093b3c50d6be95917bd3c14af3a2d47e84abd9",
         "presentation": "native-capture",
         "captureLocale": "es-ES",
-        "reviewedArtworkSHA256": "54d7d40bff4ed7b71717669b7120f6948044acea8341a65cc18302f0bee93232",
-        "capturedAt": "2026-12-01T03:26:02.582476Z",
+        "reviewedArtworkSHA256": "1146c0d418cfce3eb84d40eba72f69f0e19c73b5744dd53e1d6bfcad18ecace0",
+        "capturedAt": "2026-12-07T14:27:53.577956Z",
         "images": {
           "result-thumb": {
             "image": "es/result-thumb.webp",
@@ -203,7 +203,7 @@
               560,
               1217
             ],
-            "sha256": "c20778a39140466a433122e4efc20bdf9fafe5355649a08d77ce780bb0520f57"
+            "sha256": "933d3c0379f4f6968531844a14bb88b56b6b2af3df8c47a96fd19d8a8b1ea667"
           },
           "result": {
             "image": "es/result.webp",
@@ -211,7 +211,7 @@
               690,
               1500
             ],
-            "sha256": "a9049d7ff76a5dcc47d5ddb64ae712b003edf7d9b6fe4f86376a9cdd583b7dfd"
+            "sha256": "9d1f63283c4a99b4a8d5f90efb94e30aef070861c5e30892aa91cd3888de43ba"
           }
         }
       },
@@ -220,8 +220,8 @@
         "sourceSHA256": "19865323c807b21f180f50c84078b3dfc004ede5cae0ce04e14bbca957b68ef9",
         "presentation": "native-capture",
         "captureLocale": "es-ES",
-        "reviewedArtworkSHA256": "fd9d6229fb549d07b97f9de1a34553dc51a131a40d35a9d4004226e0b51adf57",
-        "capturedAt": "2026-12-01T03:26:02.581476Z",
+        "reviewedArtworkSHA256": "d335edb527027ae8e9952bb52790461550786859dff63011435637ad1fcdd33e",
+        "capturedAt": "2026-12-07T14:27:53.576956Z",
         "images": {
           "mate-thumb": {
             "image": "es/mate-thumb.webp",
@@ -243,11 +243,11 @@
       },
       "readout": {
         "sourceImage": "iPhone_6.9_Readout.png",
-        "sourceSHA256": "adef566230ededb8c901cb3fd33be89d9f2efe2551b475a12b3abcc1ffe2c48e",
+        "sourceSHA256": "1596489bdfc8e2b0af3a3b0eaef9c150794f50038bd26247d6c2b122b61db943",
         "presentation": "native-capture",
         "captureLocale": "es-ES",
-        "reviewedArtworkSHA256": "eeefa463c570e84915c820b87a0f54c05377dc666b1558d538ef3546eb411b53",
-        "capturedAt": "2026-12-01T03:26:02.580476Z",
+        "reviewedArtworkSHA256": "be3b7a3b05606246a54a93b81ccf91b05c1f2d42d64ccfcc1b82dc0838f56435",
+        "capturedAt": "2026-12-07T14:27:53.575956Z",
         "images": {
           "readout-thumb": {
             "image": "es/readout-thumb.webp",
@@ -255,7 +255,7 @@
               560,
               1217
             ],
-            "sha256": "579a4f9c01ea6c8b366a2da7fa906208db24c127307a2532ae6b5ceb742e949c"
+            "sha256": "6d5043349ec75d9322e08763bb9543bcbdc6caf6fa093b08cf3cd326bd09d995"
           },
           "readout": {
             "image": "es/readout.webp",
@@ -263,7 +263,7 @@
               690,
               1500
             ],
-            "sha256": "64ef3dd51aebc48ee7c607930195cea472a8c339898f6799be484e318ee62cb1"
+            "sha256": "5326fb90f9bdbfeba8fc604217b36436060588196b5e3d4fd9348afc0982f42d"
           }
         }
       },
@@ -272,8 +272,8 @@
         "sourceSHA256": "ca8884a5a23e8c30abdcbf917c161c44e129376eb6f0a35df902e20ff43d161a",
         "presentation": "native-capture",
         "captureLocale": "es-ES",
-        "reviewedArtworkSHA256": "fb0ea9efff65c04b2314f1cce1e6b6422e75adc0e3fce83aae4cf7f25bf81abe",
-        "capturedAt": "2026-12-01T03:26:02.579476Z",
+        "reviewedArtworkSHA256": "9fbba32695cc98c003d4cbdc0e0008901d06d287d46109dd428a0c30799ee2ee",
+        "capturedAt": "2026-12-07T14:27:53.574956Z",
         "images": {
           "home-thumb": {
             "image": "es/home-thumb.webp",
@@ -298,8 +298,8 @@
         "sourceSHA256": "633df89879b2ea3221e013dd080b4256088f42ad5cb328fb1fe9c3b604df3df3",
         "presentation": "native-capture",
         "captureLocale": "es-ES",
-        "reviewedArtworkSHA256": "757da837f7e839a9dd251ec85acd25a2cceec25aac874c55f6cae562c7ee98db",
-        "capturedAt": "2026-12-01T03:26:02.578476Z",
+        "reviewedArtworkSHA256": "ebb66ddfd50f515137586a33b8b9a8dc1a7e46e79761a027d96097e98886648d",
+        "capturedAt": "2026-12-07T14:27:53.573956Z",
         "images": {
           "settings-thumb": {
             "image": "es/settings-thumb.webp",
@@ -321,11 +321,11 @@
       },
       "ipad-result": {
         "sourceImage": "iPad_Pro_13_Result.png",
-        "sourceSHA256": "213e3e336786300f8bd8e961709b9786ef19d21d15681abb96ca2274f03c3222",
+        "sourceSHA256": "6bdcc5d2edc7c9657311ec8eb42ee828af3ff997420368258baf285c6aeabd95",
         "presentation": "native-capture",
         "captureLocale": "es-ES",
-        "reviewedArtworkSHA256": "74e29a22d5a4a550075908366f27857c4f3adbe3893932e7c98fa9e592dba762",
-        "capturedAt": "2026-12-01T03:26:02.582476Z",
+        "reviewedArtworkSHA256": "3459c4b332979e41a42d6ffd3e9da4afcd0339cbf0c6fb2c633a7c2c8b2cacf7",
+        "capturedAt": "2026-12-07T14:27:53.577956Z",
         "images": {
           "ipad-result-thumb": {
             "image": "es/ipad-result-thumb.webp",
@@ -333,7 +333,7 @@
               560,
               747
             ],
-            "sha256": "562447c08515d579336dc5e978eb46c61117adece8a2e264a6b310e09f9254b2"
+            "sha256": "bde3098633918ca59a49889bf59a5f53b99b58738b238b62b8d1eef3d0898062"
           },
           "ipad-result": {
             "image": "es/ipad-result.webp",
@@ -341,17 +341,17 @@
               1125,
               1500
             ],
-            "sha256": "7f7d0188b3bd06991f1c4020aeb83df2395799c674b229cbf53ff52cecf813bf"
+            "sha256": "6df4f3a83f6308516706b512472a79c20e2f7996d1f5c1b851529b6aa83fab4d"
           }
         }
       },
       "ipad-mate": {
         "sourceImage": "iPad_Pro_13_Mate.png",
-        "sourceSHA256": "bde7d7d2cfdf651084a0dbfa1d86dfb04bf06587ed5d999c129cf5e2ebb7ce55",
+        "sourceSHA256": "0c18cbb3c7b5a3a821110bfda54fce814e7f43ddce1574d6167595420b4ecbd0",
         "presentation": "native-capture",
         "captureLocale": "es-ES",
-        "reviewedArtworkSHA256": "4db76a68992237770bf7eba8c12a0cf3aa9d07e00ef3a162e4069c07aeb2cdcb",
-        "capturedAt": "2026-12-01T03:26:02.581476Z",
+        "reviewedArtworkSHA256": "a3b5f22a0890caa82c3a805597e4f8e74f4b1c35a84596732d86e3cb5fcea39d",
+        "capturedAt": "2026-12-07T14:27:53.576956Z",
         "images": {
           "ipad-mate-thumb": {
             "image": "es/ipad-mate-thumb.webp",
@@ -359,7 +359,7 @@
               560,
               747
             ],
-            "sha256": "5cb86187ff12bfb08233a5a32f74d79b61c68cda3fddb05b188b87652aabccbb"
+            "sha256": "681a19dc925e3c50604d4933ef36121fe1d542773c343396449d4bfa43f74668"
           },
           "ipad-mate": {
             "image": "es/ipad-mate.webp",
@@ -367,7 +367,7 @@
               1125,
               1500
             ],
-            "sha256": "dccc6351c74e30af91050f3532924986a9023c8f2a09c12130d02609a7f242a0"
+            "sha256": "69b0a260810a966cc59c69ae333e9a00ab638aa0bbff62a82257af65a268b880"
           }
         }
       }
@@ -375,11 +375,11 @@
     "es-MX": {
       "result": {
         "sourceImage": "iPhone_6.9_Result.png",
-        "sourceSHA256": "9af69d7c554ad851a4ade7b3102d96fd9b63fbc9ca8890032de3bbbedcb0755f",
+        "sourceSHA256": "56623e13c63ffb6830687c8e26cfbd2f770b95cbd1462fb5d7135ca17b1eed30",
         "presentation": "native-capture",
         "captureLocale": "es-MX",
-        "reviewedArtworkSHA256": "51a2367b446b0a75f80cbab6441ea1ede579b9725ab9b6a5dd9f633d3120cdd0",
-        "capturedAt": "2026-12-01T03:29:57.716250Z",
+        "reviewedArtworkSHA256": "bf3006aff4d5f80de3a8bb8d0394598698acaf936f9ffe48ce0ab6a5a08fa404",
+        "capturedAt": "2026-12-07T14:32:07.251626Z",
         "images": {
           "result-thumb": {
             "image": "es-MX/result-thumb.webp",
@@ -387,7 +387,7 @@
               560,
               1217
             ],
-            "sha256": "991d2fafb96b52aae75e72d2049b663315678d630ef9343e5f0ae60e490a5fdd"
+            "sha256": "596d6b3e8d25dfc1debbf897a9fc97359d5950b0c36fd4c19e3c2a8160aaf392"
           },
           "result": {
             "image": "es-MX/result.webp",
@@ -395,7 +395,7 @@
               690,
               1500
             ],
-            "sha256": "903c71aff1d0fd06bcb998a300c425f7c0f21bde10ed515e7187f64102b90b80"
+            "sha256": "08adc596604761b89886e201d9daf5be4b9549e309391327bacce27898bd0856"
           }
         }
       },
@@ -404,8 +404,8 @@
         "sourceSHA256": "058e252a84203a5a53b4b0f8d36595853d0f19c66567f07c8bf46bd58f96ffc0",
         "presentation": "native-capture",
         "captureLocale": "es-MX",
-        "reviewedArtworkSHA256": "790f11d57a875bf8f35cbe2c858453ee48e3e5bc4a3a97bfd26ef7fa31cac812",
-        "capturedAt": "2026-12-01T03:29:57.715250Z",
+        "reviewedArtworkSHA256": "da38e28ae3dec5d54bee39e9f14b13625ce48ec42c286c45dbda356c4e10181f",
+        "capturedAt": "2026-12-07T14:32:07.250626Z",
         "images": {
           "mate-thumb": {
             "image": "es-MX/mate-thumb.webp",
@@ -427,11 +427,11 @@
       },
       "readout": {
         "sourceImage": "iPhone_6.9_Readout.png",
-        "sourceSHA256": "63e7f5f319f6dbfae55c89e7919ace8cdbb509dc5409798fb5d669c470b8453a",
+        "sourceSHA256": "f4ff83b08e1a53a77cd300ee3e31431baf7d792baeae930a4f3ad469885fd2c8",
         "presentation": "native-capture",
         "captureLocale": "es-MX",
-        "reviewedArtworkSHA256": "c3e2fa513285bacab679a80d7bd28191e30a5920194e088d888ab718c41b1e1e",
-        "capturedAt": "2026-12-01T03:29:57.714250Z",
+        "reviewedArtworkSHA256": "dd4c62042829e09b5a7aa6233ecba323aebf226a6c321624ce694ae4060dd96c",
+        "capturedAt": "2026-12-07T14:32:07.249626Z",
         "images": {
           "readout-thumb": {
             "image": "es-MX/readout-thumb.webp",
@@ -439,7 +439,7 @@
               560,
               1217
             ],
-            "sha256": "3651c02ab4acfde1784731844bbe1c97ed2b1c0aba99be2932da2e16b65cb4b7"
+            "sha256": "06017a7f8b7bd4ae63e38bfc8807c214d6079adc8cdf0ded32b10716a011bfd3"
           },
           "readout": {
             "image": "es-MX/readout.webp",
@@ -447,17 +447,17 @@
               690,
               1500
             ],
-            "sha256": "a71434e5555177389de5e817de27c0701e60ed5a5f9469332190c08172d12f5b"
+            "sha256": "c0886261a420e0a8d98d933bc30d6621218e34d96e4bce57db03356d8b0a69e8"
           }
         }
       },
       "home": {
         "sourceImage": "iPhone_6.9_Home.png",
-        "sourceSHA256": "c152dfc9fbe0df26e8fb737b4b410fa591898a38b865b2ed3709b77b51e6e664",
+        "sourceSHA256": "393bea3d6b4656601ce8e3288c6df259082d82ac53fcc6acd4160c06db69c703",
         "presentation": "native-capture",
         "captureLocale": "es-MX",
-        "reviewedArtworkSHA256": "1887b42b8ee4927addd7b534dca0ac231f560970471765bb077af32032e24a77",
-        "capturedAt": "2026-12-01T03:29:57.713250Z",
+        "reviewedArtworkSHA256": "7bfe2635bf17267c88c2444713a19b85f7b9f8cf0e1b992ef94bf8f8c08700df",
+        "capturedAt": "2026-12-07T14:32:07.248626Z",
         "images": {
           "home-thumb": {
             "image": "es-MX/home-thumb.webp",
@@ -465,7 +465,7 @@
               560,
               1217
             ],
-            "sha256": "58c745f0ae9f86914cdd2071d94f7e814d675add724df778cb261bcceb57dc4d"
+            "sha256": "b2330f1a79cf5b27d26b49bbd9261483d2190ffed539d06955ab7a33e32dc48e"
           },
           "home": {
             "image": "es-MX/home.webp",
@@ -473,7 +473,7 @@
               690,
               1500
             ],
-            "sha256": "8c8de39593d24670cf80bf392ca5599de0d8e4c5f01ba76b66a20055d42744b7"
+            "sha256": "82c2e9f7969abad5aebdad0f6f0c5bc7e775e0319e8ad9a106ff9fe8dbfce1c6"
           }
         }
       },
@@ -482,8 +482,8 @@
         "sourceSHA256": "c942e8385f011a50d55284e7fc44732e5669822a8ee31589dfc04c019c2c5ae3",
         "presentation": "native-capture",
         "captureLocale": "es-MX",
-        "reviewedArtworkSHA256": "6e1391f67d4440c24fa73b8a820701190c47ca2bc85f431f23f570682938126f",
-        "capturedAt": "2026-12-01T03:29:57.712250Z",
+        "reviewedArtworkSHA256": "a8d2cd6b314cea9303dba269eab642bf66523c2cf5569590b12932dfad06454e",
+        "capturedAt": "2026-12-07T14:32:07.247626Z",
         "images": {
           "settings-thumb": {
             "image": "es-MX/settings-thumb.webp",
@@ -505,11 +505,11 @@
       },
       "ipad-result": {
         "sourceImage": "iPad_Pro_13_Result.png",
-        "sourceSHA256": "48c7b084825041ab935f032c7dc3e65c68270c27a104c32b18b7a77e5daf514d",
+        "sourceSHA256": "7ac8d5c4ddd141cefc5c4bcfb94c5576bcd98a9671b46314481dfac3a6a96554",
         "presentation": "native-capture",
         "captureLocale": "es-MX",
-        "reviewedArtworkSHA256": "8e44c6821f247c09b79341462c97aed599c2ec02865e88d16753f80df54284a4",
-        "capturedAt": "2026-12-01T03:29:57.716250Z",
+        "reviewedArtworkSHA256": "91d82b791de4036a11837ec34d31e050bf232fafdacfdfd56fd0165fc57f81b6",
+        "capturedAt": "2026-12-07T14:32:07.251626Z",
         "images": {
           "ipad-result-thumb": {
             "image": "es-MX/ipad-result-thumb.webp",
@@ -517,7 +517,7 @@
               560,
               747
             ],
-            "sha256": "73bb8ee8811e085bdf4bd5cd43ac65860db8d4983391f390dd71946df9d5fab2"
+            "sha256": "fd211bd047df2955ed50ab733297c13e2756861697d8f9217d4de43a38e0f1a9"
           },
           "ipad-result": {
             "image": "es-MX/ipad-result.webp",
@@ -525,17 +525,17 @@
               1125,
               1500
             ],
-            "sha256": "a049ebfff99bb09d04c4f6a093a6954fa2469a3615e23b5d800e416c96d750ff"
+            "sha256": "1ea5f19b11fb8759ee06d27946746469677ceacc017ff5f0d11c730e2fbfda9d"
           }
         }
       },
       "ipad-mate": {
         "sourceImage": "iPad_Pro_13_Mate.png",
-        "sourceSHA256": "14cffd6a5eca38c8e5a3f113ac57234b085ad73604392c500dcb474393b0f0ee",
+        "sourceSHA256": "66890773c367ebe68fd6e09eedd746ba194093769f9c4c0cc34b64e748c38056",
         "presentation": "native-capture",
         "captureLocale": "es-MX",
-        "reviewedArtworkSHA256": "c27bddcbac20b2f601eeaa9b8a80572c7aa4f22b03606028e6d491ed7db10cca",
-        "capturedAt": "2026-12-01T03:29:57.715250Z",
+        "reviewedArtworkSHA256": "3807873e94a89c35d9c3894cd2a42c6b4884fa347f1ca1b8e6c82df74dc581b0",
+        "capturedAt": "2026-12-07T14:32:07.250626Z",
         "images": {
           "ipad-mate-thumb": {
             "image": "es-MX/ipad-mate-thumb.webp",
@@ -543,7 +543,7 @@
               560,
               747
             ],
-            "sha256": "ae0d914f4c5530e9566c71d05177191aa85308abfd8a5c7ab91486473a871056"
+            "sha256": "cfbcfe480af93cdea50e578d936fcccdce354e048c5f1a330aca48a5de5472b0"
           },
           "ipad-mate": {
             "image": "es-MX/ipad-mate.webp",
@@ -551,7 +551,7 @@
               1125,
               1500
             ],
-            "sha256": "50f551adc811dc9d7a31e768fa941c13f60f13195a324902c00106081bbaf3d6"
+            "sha256": "a7ef18d1978e2c497ad00c694348d98aecb171ed99ed8b35212cc1318013fbb3"
           }
         }
       }
@@ -559,11 +559,11 @@
     "pt-BR": {
       "result": {
         "sourceImage": "iPhone_6.9_Result.png",
-        "sourceSHA256": "6a97626c0c5f534ee85d32fe5fa9f15a74bdff6a65d72d6cd0f8204311383b2b",
+        "sourceSHA256": "c0efaa4f2849c779346bbaf7ae1623ddcc4c5449cc8ad0afa7638b7d3d9bdd77",
         "presentation": "native-capture",
         "captureLocale": "pt-BR",
-        "reviewedArtworkSHA256": "9a3ced7fe995c544a84666ddd4bf0ea8f61fba1451c469a6d1b3e7f06e0562e6",
-        "capturedAt": "2026-12-01T03:33:49.971898Z",
+        "reviewedArtworkSHA256": "689882766166e6e03f611b72baa21fc71e924b4f9d4164fac8c37708aa06669b",
+        "capturedAt": "2026-12-07T14:37:44.028409Z",
         "images": {
           "result-thumb": {
             "image": "pt-BR/result-thumb.webp",
@@ -571,7 +571,7 @@
               560,
               1217
             ],
-            "sha256": "f878419ddeaf01014b11c6730ff73ef3dfabef49fc92539940e1c42647372a48"
+            "sha256": "b963ad74566bdde37fafc66756530d484de6b860ba2b90d01c988f159e45bbd9"
           },
           "result": {
             "image": "pt-BR/result.webp",
@@ -579,7 +579,7 @@
               690,
               1500
             ],
-            "sha256": "cfd8ee4bca653a9a600b3dcd4eda7cd4167e4164c41811fd3e37f84b8de00876"
+            "sha256": "f63691949d23e0a045844c7fb5229409e33e88d7c972b86861511e43b0b75abf"
           }
         }
       },
@@ -588,8 +588,8 @@
         "sourceSHA256": "40d1e3f3354e9c43df64e283812cfe871db71b85f12e57f3b2a83e126d6b6ed9",
         "presentation": "native-capture",
         "captureLocale": "pt-BR",
-        "reviewedArtworkSHA256": "c3b1835127ace177a24a80afc112e8fa8663578343deff0eb0d2327b446a766b",
-        "capturedAt": "2026-12-01T03:33:49.970898Z",
+        "reviewedArtworkSHA256": "2f44e82e49f0873af66a3348a163f66cb10a4ea889c3796e6638abd7e81da05b",
+        "capturedAt": "2026-12-07T14:37:44.027409Z",
         "images": {
           "mate-thumb": {
             "image": "pt-BR/mate-thumb.webp",
@@ -611,11 +611,11 @@
       },
       "readout": {
         "sourceImage": "iPhone_6.9_Readout.png",
-        "sourceSHA256": "f460245e97e6a3289e3669b9e62f5d05f8c1754c03aeca1fd60585d577b4956e",
+        "sourceSHA256": "0f4b40e105646c6844a1a32d97e859c51d3a2b1475c7d0a24583486fbcb328d4",
         "presentation": "native-capture",
         "captureLocale": "pt-BR",
-        "reviewedArtworkSHA256": "d9254f681c82b1737aa63bd5ff239b981bbe82365fe74cbf1777492875815280",
-        "capturedAt": "2026-12-01T03:33:49.969898Z",
+        "reviewedArtworkSHA256": "5c5957d238f509f8140070cf53f05b2fb1ef415d5fae3faaf363a425e54b36a8",
+        "capturedAt": "2026-12-07T14:37:44.026409Z",
         "images": {
           "readout-thumb": {
             "image": "pt-BR/readout-thumb.webp",
@@ -623,7 +623,7 @@
               560,
               1217
             ],
-            "sha256": "1f8c5f72e3aa0f70ee40dc6d1523a5a9bbfb35b13c4204f0d44514b3bb02ca01"
+            "sha256": "2ab1a45e01280e5562965b75f5267dfbcf8b8409a58617712fc5e4e95ac09aeb"
           },
           "readout": {
             "image": "pt-BR/readout.webp",
@@ -631,17 +631,17 @@
               690,
               1500
             ],
-            "sha256": "5f5be8afcc79d3d5162fd87b2daff50a7f08a49a135b2d2daec843cacda1b69d"
+            "sha256": "3f331b5bcc28e725e2737c22ef3a5a1635dff9909edfd4f7409c2aa3c1bcaa57"
           }
         }
       },
       "home": {
         "sourceImage": "iPhone_6.9_Home.png",
-        "sourceSHA256": "b97093424e913f0067d381858a68a85cd03996dac16371218b69e1c8474992f7",
+        "sourceSHA256": "acf2495aa584d5a9c1d9e21879994f2443332e66d3c8e3cc739d9f916e76e613",
         "presentation": "native-capture",
         "captureLocale": "pt-BR",
-        "reviewedArtworkSHA256": "ed0d66bf8ee00c7bc215f8ea20ad3fc3aa65d7be87d7ecf5415dc5d49f031b35",
-        "capturedAt": "2026-12-01T03:33:49.968898Z",
+        "reviewedArtworkSHA256": "a9941e9fa1d26cd759e23eb22b1ecb27b1630288ca9bdc01b45a8f10c8986917",
+        "capturedAt": "2026-12-07T14:37:44.025409Z",
         "images": {
           "home-thumb": {
             "image": "pt-BR/home-thumb.webp",
@@ -649,7 +649,7 @@
               560,
               1217
             ],
-            "sha256": "ba11f0b6381db89e841609686adde6e27f854287ba2a5ef80314ea3696c43a85"
+            "sha256": "734f7be1d0010ef3c8fa2d5e4b67005a5df24e20f31bfa86302db3aa0661861e"
           },
           "home": {
             "image": "pt-BR/home.webp",
@@ -657,7 +657,7 @@
               690,
               1500
             ],
-            "sha256": "4951728bd0402da2feb0cb0666cfc8e1b8bbb5a925e9404e74480d9a7709745b"
+            "sha256": "8763d6d0253495ff57390c776d365b2e0213384f01688c39d535ba4b22ee3e51"
           }
         }
       },
@@ -666,8 +666,8 @@
         "sourceSHA256": "2f300c4fdb10fd0a652d39a5f9b746e688816dc7b4d1eccf559c461e819920c1",
         "presentation": "native-capture",
         "captureLocale": "pt-BR",
-        "reviewedArtworkSHA256": "7573af8ae8bf7195531e9d264036fb0158b362b23c034a319653b5c734a6b74a",
-        "capturedAt": "2026-12-01T03:33:49.967898Z",
+        "reviewedArtworkSHA256": "c6f0b4985ee92da04c2c16e35f2027f05d4cda8cdf146db8b489bffbc2f32c98",
+        "capturedAt": "2026-12-07T14:37:44.024409Z",
         "images": {
           "settings-thumb": {
             "image": "pt-BR/settings-thumb.webp",
@@ -689,11 +689,11 @@
       },
       "ipad-result": {
         "sourceImage": "iPad_Pro_13_Result.png",
-        "sourceSHA256": "4af474419ec3be3e17d5451b399f6486fff7e1b7884eafcba365c21686dfbf0c",
+        "sourceSHA256": "6cdd2f3772fb73d971ae6e794301429fdd1d581b6dc688726d801ccccb057199",
         "presentation": "native-capture",
         "captureLocale": "pt-BR",
-        "reviewedArtworkSHA256": "ef0affc607d8c54ce1e091fef2cb26277fe055fb9d06774a5e7c95b3603f3b6f",
-        "capturedAt": "2026-12-01T03:33:49.971898Z",
+        "reviewedArtworkSHA256": "a55009ca130e8dc714e2da02eba6f66fd66571a25d6b96b3043a89f997067d12",
+        "capturedAt": "2026-12-07T14:37:44.028409Z",
         "images": {
           "ipad-result-thumb": {
             "image": "pt-BR/ipad-result-thumb.webp",
@@ -701,7 +701,7 @@
               560,
               747
             ],
-            "sha256": "5156f9384ff4210061beac5055ddbc4fcad8794588880eab3bd6f24853d63fb6"
+            "sha256": "1b9a92bb8524f8957bcbec1bb49b0b45a419f242a38a32c48adefae64ce8a8b6"
           },
           "ipad-result": {
             "image": "pt-BR/ipad-result.webp",
@@ -709,17 +709,17 @@
               1125,
               1500
             ],
-            "sha256": "05fa4e99c1e4efd26fb62577ecaa51c6d6f0a6a2ebcd33775cfacad716d73e6d"
+            "sha256": "f6a37302f5cafe1e18d6c502e78ea8b7f225bc7ad2c8255a7f062dc6a09753ff"
           }
         }
       },
       "ipad-mate": {
         "sourceImage": "iPad_Pro_13_Mate.png",
-        "sourceSHA256": "8ddfe66deba1ac4f9502cf4d2c539f551e1b358916bdf60285af353af58f544f",
+        "sourceSHA256": "cdd12de3f3c57786e3a23a5ca8e9a9e454f45eb84c7d0a088388606e5b81f3d8",
         "presentation": "native-capture",
         "captureLocale": "pt-BR",
-        "reviewedArtworkSHA256": "3145454cc0f227fd720a8db4cedb0d7494a6f61d2147ed5fa53baead306dc106",
-        "capturedAt": "2026-12-01T03:33:49.970898Z",
+        "reviewedArtworkSHA256": "676162f22c2d21db2ddb6d31fdbd233bdd3454d797dfb166e60b45f80e1844b9",
+        "capturedAt": "2026-12-07T14:37:44.027409Z",
         "images": {
           "ipad-mate-thumb": {
             "image": "pt-BR/ipad-mate-thumb.webp",
@@ -727,7 +727,7 @@
               560,
               747
             ],
-            "sha256": "1c656a7c75988c6901497f47fcb0808c884be8f7cffc88bde0ea522113a72220"
+            "sha256": "f14ae8d7da7237066fcc27bfe8b83c325a2d108747403ee54648ee0ececf84e8"
           },
           "ipad-mate": {
             "image": "pt-BR/ipad-mate.webp",
@@ -735,7 +735,7 @@
               1125,
               1500
             ],
-            "sha256": "3f15a81258dee2cee4b365fe5d45577bf339d81b24b7173a88a3e4dccd3336a3"
+            "sha256": "2edc36f267ad021a035c3f595ec2f679907cc3fd08a310291cae271ff3245863"
           }
         }
       }
@@ -743,11 +743,11 @@
     "fr": {
       "result": {
         "sourceImage": "iPhone_6.9_Result.png",
-        "sourceSHA256": "1a19f51d4f6bbbff4bf1b1fefc2d8ac2502010fe8732c9058410979fefade0b2",
+        "sourceSHA256": "c9a97648c675404c494d46c09365d41732a8080fdb2c7c02fbb558cabac56618",
         "presentation": "native-capture",
         "captureLocale": "fr-FR",
-        "reviewedArtworkSHA256": "68b9f929ee045f096f40784f8e17f5d42eaaf1755f7698a54cc43999f9d42dc7",
-        "capturedAt": "2026-12-01T03:37:45.257357Z",
+        "reviewedArtworkSHA256": "cb6133062ff99e269bfbde164dbd6dca59f24adeb9753a91f6ad35a7cf09e43f",
+        "capturedAt": "2026-12-07T14:42:09.584382Z",
         "images": {
           "result-thumb": {
             "image": "fr/result-thumb.webp",
@@ -755,7 +755,7 @@
               560,
               1217
             ],
-            "sha256": "4fb4906c17eabf74dcc04f70ce750bd131f5c7b93115499f9572ce8711c2e278"
+            "sha256": "e57cd5cb8bdc640e30181f4a548e57dc71a34fd345ed80eaa54c21f1819fcd84"
           },
           "result": {
             "image": "fr/result.webp",
@@ -763,17 +763,17 @@
               690,
               1500
             ],
-            "sha256": "27ddd740e7cc5bdac3011c36c85d53e8a0e96a0e06abdd431de9b5031b370712"
+            "sha256": "e62439fe20fa8405257b78c1630a564c8b56c1c10ce91e7d495e4440c030df16"
           }
         }
       },
       "mate": {
         "sourceImage": "iPhone_6.9_Mate.png",
-        "sourceSHA256": "1c240f9091494beba5fff38861d557a729bdbd00eb5cbfc8f706048267bd47d8",
+        "sourceSHA256": "d867111dbefd1eeb3b9cb42bb316de30785495607d4a3681ba0c9ecc7487659f",
         "presentation": "native-capture",
         "captureLocale": "fr-FR",
-        "reviewedArtworkSHA256": "11851d021184dfae0116ce1e4be7bbc75136f31227e7fc55cf27506b0a673346",
-        "capturedAt": "2026-12-01T03:37:45.256357Z",
+        "reviewedArtworkSHA256": "58333776091ffa6f10e7cec1b259c0275f65c94b49d0f0bf95bc0bdc13c7c96e",
+        "capturedAt": "2026-12-07T14:42:09.583382Z",
         "images": {
           "mate-thumb": {
             "image": "fr/mate-thumb.webp",
@@ -781,7 +781,7 @@
               560,
               1217
             ],
-            "sha256": "0eb4a9d95943d370dea3e933e8bece7a122d4e08b95f3104859f2f7e27b2d3d6"
+            "sha256": "f87a0504eaca07c81c26aa870bb12936f5b8577c7510bf63d6cf2d5ba09608e4"
           },
           "mate": {
             "image": "fr/mate.webp",
@@ -789,17 +789,17 @@
               690,
               1500
             ],
-            "sha256": "676d7647beb56375e882aceec558c0a42120fdbc4407b0e9a94cc5292b6c43f1"
+            "sha256": "819ab1df32fd4679cdec5d67ff919a603409448eec33ce47138deaf5aa713fda"
           }
         }
       },
       "readout": {
         "sourceImage": "iPhone_6.9_Readout.png",
-        "sourceSHA256": "31aa03cfc0ca3f064969bd3865400f13b55b4d6f6e8befdd0422eb78d3f982fd",
+        "sourceSHA256": "7e9006ec26f23ed89dc2f129122f7e11eb0a6f0535f2675d125592d6997357dd",
         "presentation": "native-capture",
         "captureLocale": "fr-FR",
-        "reviewedArtworkSHA256": "e5377df9c6655a17a49b23c5f916af6298053f9bbaf79acc053dde27677a1773",
-        "capturedAt": "2026-12-01T03:37:45.255357Z",
+        "reviewedArtworkSHA256": "e2ba6c39400f17a1f3d40572e86be476747bc415723f70260a1643dc4b3e117a",
+        "capturedAt": "2026-12-07T14:42:09.582382Z",
         "images": {
           "readout-thumb": {
             "image": "fr/readout-thumb.webp",
@@ -807,7 +807,7 @@
               560,
               1217
             ],
-            "sha256": "e3d52f57c6bbd346ff7371361aa27ab8c068e138985d823fdc19e3e6f8b2c414"
+            "sha256": "f962090bebacd26a74b1f4d1a5a17f7be4257914c3de65c3248175572297762e"
           },
           "readout": {
             "image": "fr/readout.webp",
@@ -815,17 +815,17 @@
               690,
               1500
             ],
-            "sha256": "fddfeaf1e20a4bdbd87c75e72d920da7b72bee5a510636d19aa660a86add7905"
+            "sha256": "4af180bc2da2dde41665cc9df56bac935a8eede2efe6cd0e79003616fca9923d"
           }
         }
       },
       "home": {
         "sourceImage": "iPhone_6.9_Home.png",
-        "sourceSHA256": "49f3e23506cc99f9d422bb5867543698031bb0fd3ed15184040026043322b787",
+        "sourceSHA256": "3d1f3ea4b537143f9455b91391be358f3bbe64ed2e83a06f571d10845967e402",
         "presentation": "native-capture",
         "captureLocale": "fr-FR",
-        "reviewedArtworkSHA256": "a236c266f6a5bd4d64a55a80f68e21f55ea9c8356976b6359a03cb06f2838f41",
-        "capturedAt": "2026-12-01T03:37:45.254357Z",
+        "reviewedArtworkSHA256": "a319f5eabf28c2813fb418c35d7bed53cc979563f79cf21df07308f246e27063",
+        "capturedAt": "2026-12-07T14:42:09.581382Z",
         "images": {
           "home-thumb": {
             "image": "fr/home-thumb.webp",
@@ -833,7 +833,7 @@
               560,
               1217
             ],
-            "sha256": "6f28a1602255a7495940eef504db28303c8d11ad03f682c2b84d0fa5bfac266c"
+            "sha256": "6ffe091f87cee325c042dc0dd5d7c1d57757437d38626a8866165437621ba521"
           },
           "home": {
             "image": "fr/home.webp",
@@ -841,7 +841,7 @@
               690,
               1500
             ],
-            "sha256": "541afadcd6c91c607b72b2dd950217d3fcd230c924dba5990fbdb1df55aa7a1b"
+            "sha256": "c32730cdf941ce989e522c7b31e8928e545ed895227b5c1efa0d738e466824ed"
           }
         }
       },
@@ -850,8 +850,8 @@
         "sourceSHA256": "9d106ad4227e7149e32222c2114e0960b4d7dbcb92c4c0401be388977e8477f5",
         "presentation": "native-capture",
         "captureLocale": "fr-FR",
-        "reviewedArtworkSHA256": "c0ad8a9f9de411134bc6c9def915b032d03f5966eb4575910f45ff74261e237f",
-        "capturedAt": "2026-12-01T03:37:45.253357Z",
+        "reviewedArtworkSHA256": "9026b1dd655b35b34fe7e20e24780989e420eb22f1cb3d7035dbbb5c3675a52a",
+        "capturedAt": "2026-12-07T14:42:09.580382Z",
         "images": {
           "settings-thumb": {
             "image": "fr/settings-thumb.webp",
@@ -873,11 +873,11 @@
       },
       "ipad-result": {
         "sourceImage": "iPad_Pro_13_Result.png",
-        "sourceSHA256": "d81a1c034f79bf986739856efa65e52596fb8a1e160b63bc8ae984cf43f98171",
+        "sourceSHA256": "254e818063e5730453198496ff800906cc06ba6cb17c279e3752cef38c2a375c",
         "presentation": "native-capture",
         "captureLocale": "fr-FR",
-        "reviewedArtworkSHA256": "de6a3020dc3ec1c39f1db737bedff7fb20bcab7ff3eb77462e83dd82f4ffbcbf",
-        "capturedAt": "2026-12-01T03:37:45.257357Z",
+        "reviewedArtworkSHA256": "ac5cd59fa32b800a1e3f5868dcc23379b4c569b6df8e2c4d4581a7870ddba086",
+        "capturedAt": "2026-12-07T14:42:09.584382Z",
         "images": {
           "ipad-result-thumb": {
             "image": "fr/ipad-result-thumb.webp",
@@ -885,7 +885,7 @@
               560,
               747
             ],
-            "sha256": "0fe82cee2106dbdb807ec80d3a859a673fcd6b0150cca3c8235341fe5d7c749a"
+            "sha256": "8892e03055c810669d77a96088fb1205b7d1a8c8cd87388b17482ab9b288b735"
           },
           "ipad-result": {
             "image": "fr/ipad-result.webp",
@@ -893,17 +893,17 @@
               1125,
               1500
             ],
-            "sha256": "b36c9012b3847ac7766956caa4a469876291945031cd82b245809728a45fd96b"
+            "sha256": "9f4e32191eef6fe9dc0afd5f1d5da57ea7b5374a583e56f8803346a30cd65294"
           }
         }
       },
       "ipad-mate": {
         "sourceImage": "iPad_Pro_13_Mate.png",
-        "sourceSHA256": "3e297c90ce4886c13512c02e232db6027b12c17dce793f4ef2d21a3bd0c0c04d",
+        "sourceSHA256": "073b1b502df23b645f251a3e3cef215b5a647a3be28e8c96f10e60829db71c41",
         "presentation": "native-capture",
         "captureLocale": "fr-FR",
-        "reviewedArtworkSHA256": "65cbc484ce6f25886af3f732e9ad3df08edac1a67726e1f71f0d4dcb4854c5d3",
-        "capturedAt": "2026-12-01T03:37:45.256357Z",
+        "reviewedArtworkSHA256": "52902299976f6ca2397d444c36b90647aa0cdddc306a9b4e217b03bf49bcc8f4",
+        "capturedAt": "2026-12-07T14:42:09.583382Z",
         "images": {
           "ipad-mate-thumb": {
             "image": "fr/ipad-mate-thumb.webp",
@@ -911,7 +911,7 @@
               560,
               747
             ],
-            "sha256": "a321fbc7e05daac8f3859a19f3bea5ede55bd31f70b1596974c09caf2a07c19a"
+            "sha256": "5e060d0df4bfe7f0aa60aa25669e75d7f4ba031ee9ceb02fe974f5b8db1d241c"
           },
           "ipad-mate": {
             "image": "fr/ipad-mate.webp",
@@ -919,7 +919,7 @@
               1125,
               1500
             ],
-            "sha256": "e34024f83ced344861656be48c5be76b67d1fe61c5fd11b46a9a3a0231257736"
+            "sha256": "a5b632c145cb514f7247b0288a176f70926d2a5ecf7b1b61c7e7fd13d02044ca"
           }
         }
       }
@@ -927,11 +927,11 @@
     "de": {
       "result": {
         "sourceImage": "iPhone_6.9_Result.png",
-        "sourceSHA256": "26813b7fca6abaaacc2a4250449788054897073552ecfddcdf07345707431873",
+        "sourceSHA256": "b6548f1a1d330ff0074833aaa3638254417a95fc1493be8eb2c14e3adcf12d8c",
         "presentation": "native-capture",
         "captureLocale": "de-DE",
-        "reviewedArtworkSHA256": "8c8719a7b990d86cd5a30bd1414a04a913bcce334d747bd00786b19a06da7416",
-        "capturedAt": "2026-12-01T03:41:37.403534Z",
+        "reviewedArtworkSHA256": "6568970f2bfa7ac93da651ec978f2ec72642357d0b77454890d97a1f029d26d4",
+        "capturedAt": "2026-12-07T14:46:02.652518Z",
         "images": {
           "result-thumb": {
             "image": "de/result-thumb.webp",
@@ -939,7 +939,7 @@
               560,
               1217
             ],
-            "sha256": "bce477c83d5b9a9c2e70d92fafae9b40a635f83e41948dd21256e0f32582e11b"
+            "sha256": "661967e5e634b90f62fb88c39b2c7c60e94db0e5cc663440e848550dc1b503ab"
           },
           "result": {
             "image": "de/result.webp",
@@ -947,7 +947,7 @@
               690,
               1500
             ],
-            "sha256": "fd95972a7e87a52d73208793c9c9257bc3cf55798cc84ef6667b1f9df995878f"
+            "sha256": "0b10114e5aa852ba5a5adf2e435b09e283914d2e5f5c6c126c3f7532814e852f"
           }
         }
       },
@@ -956,8 +956,8 @@
         "sourceSHA256": "d3cce50b62a23dfaaefcf4cc5b6288a3238eaad460722c4927e9514dfd93d873",
         "presentation": "native-capture",
         "captureLocale": "de-DE",
-        "reviewedArtworkSHA256": "b4f70d067617d66b67f012e978f323d581eecf615f41e25ca0bd0e342a12dbbb",
-        "capturedAt": "2026-12-01T03:41:37.402534Z",
+        "reviewedArtworkSHA256": "b309bbbc42441ddc77cc3367a23333d9266e6d58a1610f85ee4fde83bd90b12f",
+        "capturedAt": "2026-12-07T14:46:02.651518Z",
         "images": {
           "mate-thumb": {
             "image": "de/mate-thumb.webp",
@@ -979,11 +979,11 @@
       },
       "readout": {
         "sourceImage": "iPhone_6.9_Readout.png",
-        "sourceSHA256": "15b8a14b05ea706e56d52cf1c37b65552b5471a4321d7465ed868d5e5fdca54c",
+        "sourceSHA256": "4feefd8b9834687eadd1605e8f987d26154f934855993dac22744b79c5cb55cb",
         "presentation": "native-capture",
         "captureLocale": "de-DE",
-        "reviewedArtworkSHA256": "53e1c49a7149502873d2488a531fb4daab7d79b1b390b99793b6f92e9ffedf97",
-        "capturedAt": "2026-12-01T03:41:37.401534Z",
+        "reviewedArtworkSHA256": "9ec7a65339583be27e834567c698ba0aac464b803c779f1e92c83d0202a8e896",
+        "capturedAt": "2026-12-07T14:46:02.650518Z",
         "images": {
           "readout-thumb": {
             "image": "de/readout-thumb.webp",
@@ -991,7 +991,7 @@
               560,
               1217
             ],
-            "sha256": "724a5b10f980d47f52b34e7850c0d2873809ca33a67b2f72be5811f29402581a"
+            "sha256": "30f9143175612147fd9acf8bf333fae4470835d743e3a650b162d7b964061302"
           },
           "readout": {
             "image": "de/readout.webp",
@@ -999,17 +999,17 @@
               690,
               1500
             ],
-            "sha256": "df5e2db0101ad9a75cea7fbfde161825d048f637979bef14019f406d63370459"
+            "sha256": "01382a4e91887cb5e95c1e1dc969210e4ca66870aab1dadf36a18acc45597b55"
           }
         }
       },
       "home": {
         "sourceImage": "iPhone_6.9_Home.png",
-        "sourceSHA256": "83c7b56639c89fb968fcaa636d6c87a64ad89778c298400bb82c94fae69df2eb",
+        "sourceSHA256": "f4d9cba7cce983452ffa54d98776c79e0ecdb9853a2167d0d81fc1dd4366877b",
         "presentation": "native-capture",
         "captureLocale": "de-DE",
-        "reviewedArtworkSHA256": "af4973a9d00ae216b55cef2a66815ce40dd9a9bbe42faef74f4f2469918e510d",
-        "capturedAt": "2026-12-01T03:41:37.400534Z",
+        "reviewedArtworkSHA256": "f45a581df63bcc67d2aa4362d9bb0e9611c6a060bdafb6fde883d288558d4f6a",
+        "capturedAt": "2026-12-07T14:46:02.649518Z",
         "images": {
           "home-thumb": {
             "image": "de/home-thumb.webp",
@@ -1017,7 +1017,7 @@
               560,
               1217
             ],
-            "sha256": "3ae07362ad062ec6a5b4de8211c195c55fa89ae1afbf96a8f03e1e4e34199d49"
+            "sha256": "f8ca9ddf9aeb402620852cbfe103d154b67da4cf4e9753c92c8798fa2f7f9176"
           },
           "home": {
             "image": "de/home.webp",
@@ -1025,7 +1025,7 @@
               690,
               1500
             ],
-            "sha256": "9d78bdf574a719ef7817a5353818264f708d3e19ccb2ebc070949466d3e27d53"
+            "sha256": "b2f4badb9fe8fc38857bb46d6401575f682551f1937ab03c889b799ff021e199"
           }
         }
       },
@@ -1034,8 +1034,8 @@
         "sourceSHA256": "945af64759c952db22f5d87376ba134cad3eeaedd72c38a09da85b5f158dc91c",
         "presentation": "native-capture",
         "captureLocale": "de-DE",
-        "reviewedArtworkSHA256": "cf31b4e82b1686ae99802fb1a84f8eb63f2d9a8f562729b94629ce7d6518e40a",
-        "capturedAt": "2026-12-01T03:41:37.399534Z",
+        "reviewedArtworkSHA256": "9765bbe116636d4aabaa6db13877555ab4c66ebb98fe107d8d30824db8d57e73",
+        "capturedAt": "2026-12-07T14:46:02.648518Z",
         "images": {
           "settings-thumb": {
             "image": "de/settings-thumb.webp",
@@ -1057,11 +1057,11 @@
       },
       "ipad-result": {
         "sourceImage": "iPad_Pro_13_Result.png",
-        "sourceSHA256": "5ecc2497af9bb45782b9dece2d0c22aeb5a7a41127b76633a9ea58ad7db7159a",
+        "sourceSHA256": "5736fd4c0d375d8af32ae4b1e11ba806ff3ae803f7e379664d172c292c1de8cf",
         "presentation": "native-capture",
         "captureLocale": "de-DE",
-        "reviewedArtworkSHA256": "5ec189ce7c53a4c7f458448ccdf95d9e0d9a10b1daef44ffac3277bd94e57127",
-        "capturedAt": "2026-12-01T03:41:37.403534Z",
+        "reviewedArtworkSHA256": "05ee034aeda4b9832129a1f7ff0357e831fb8c049987c41781dac467c0a9407f",
+        "capturedAt": "2026-12-07T14:46:02.652518Z",
         "images": {
           "ipad-result-thumb": {
             "image": "de/ipad-result-thumb.webp",
@@ -1069,7 +1069,7 @@
               560,
               747
             ],
-            "sha256": "737dff1cb00a4dabd26eb76390df275df9e600bd764a72e57b4ea0d2650d9df2"
+            "sha256": "bdb240dd8ac306fdc7ca907003bc8c60aadfd4d6608d78687efdb445ee521d25"
           },
           "ipad-result": {
             "image": "de/ipad-result.webp",
@@ -1077,17 +1077,17 @@
               1125,
               1500
             ],
-            "sha256": "3f89cd250453a57507d67fe51a5f87516443e64c4799996db5275e85f9b36f20"
+            "sha256": "55ec8d99a26666c2264326421a2eb0053cebfb1c62840e3555d3ce471dc66368"
           }
         }
       },
       "ipad-mate": {
         "sourceImage": "iPad_Pro_13_Mate.png",
-        "sourceSHA256": "ed8c4f64a071a10ed2ab7138f9391dc6cd3018d4198a62856a2e855c30edbd64",
+        "sourceSHA256": "6cff92b78895197d4158e9fe4bb92aaf9af0249f0410162e77b35cf38af5d2bb",
         "presentation": "native-capture",
         "captureLocale": "de-DE",
-        "reviewedArtworkSHA256": "59baf85ac389ef27ac80fc987a66709effdb17083ed7b86f7c412e903b0cabdc",
-        "capturedAt": "2026-12-01T03:41:37.402534Z",
+        "reviewedArtworkSHA256": "edf21fb794ddc165a78332e351c91b3c481cd7987127f65c16d587a01aa56bb0",
+        "capturedAt": "2026-12-07T14:46:02.651518Z",
         "images": {
           "ipad-mate-thumb": {
             "image": "de/ipad-mate-thumb.webp",
@@ -1095,7 +1095,7 @@
               560,
               747
             ],
-            "sha256": "735e405e4e8fe0dc18c7dbb74e917cde1da0f20c3eaebc7e88d5893830343b61"
+            "sha256": "7128d35a1a94959f0f763023e1f0a57af0419122544af0dd78ff6b6313c8e044"
           },
           "ipad-mate": {
             "image": "de/ipad-mate.webp",
@@ -1103,7 +1103,7 @@
               1125,
               1500
             ],
-            "sha256": "a0a01059ab53c312c1d986f85530cfc85dbf9be51db64a157dee27f18d375712"
+            "sha256": "b5bb5a55f524138d6a3646eb7b60101d5ab9ed49370c9a96f3358731cae70cd9"
           }
         }
       }
@@ -1111,11 +1111,11 @@
     "it": {
       "result": {
         "sourceImage": "iPhone_6.9_Result.png",
-        "sourceSHA256": "331fa4ca03bed8fcc864be4051135dba3a6dc3544290fde6fc92376c0c7431e6",
+        "sourceSHA256": "5d450eff7349d6e382f05e0ed73e5999377d71df2049547594968cd205b0f2a7",
         "presentation": "native-capture",
         "captureLocale": "it",
-        "reviewedArtworkSHA256": "bee31d6fbcd058cffcd8d307a324e1b24d9535b03574f2fa3f09f8350b1b456f",
-        "capturedAt": "2026-12-01T03:45:29.968619Z",
+        "reviewedArtworkSHA256": "82e2ae4e787cbc5aef528c4e186f83a0cf44440b6cdd8400442e1d0afe3184b3",
+        "capturedAt": "2026-12-07T14:49:46.410601Z",
         "images": {
           "result-thumb": {
             "image": "it/result-thumb.webp",
@@ -1123,7 +1123,7 @@
               560,
               1217
             ],
-            "sha256": "b2f788e6fd9e02f5f50839b29d87fd957a5f86728ea4ff521e654c99ccf9db7e"
+            "sha256": "a181b5e56198b91739c3f7020fd5881d9f625ee0385eb7cf01c0e2deed3b8ba4"
           },
           "result": {
             "image": "it/result.webp",
@@ -1131,7 +1131,7 @@
               690,
               1500
             ],
-            "sha256": "ca6e6ae45025a4ac7d9d90fe90ec7dd20cd62c54f66c1551cbac7097c7cf563e"
+            "sha256": "2e1663b35262809f121ec3548530189a3e1b6fc2e6e5b67eed39122e80e7137a"
           }
         }
       },
@@ -1140,8 +1140,8 @@
         "sourceSHA256": "1b84dfcf773b53a4372b65c35fe95dc41060060cecd83928f6f762867ca9b17a",
         "presentation": "native-capture",
         "captureLocale": "it",
-        "reviewedArtworkSHA256": "18eb43534cb33a6623fbc91de6941e88a88bc69b2125702a20a5f3f7fdc20402",
-        "capturedAt": "2026-12-01T03:45:29.967619Z",
+        "reviewedArtworkSHA256": "d85cb573f0f52a05fe3dba06359fe7c022ea72c60abace1ce03a8bc7248a84e2",
+        "capturedAt": "2026-12-07T14:49:46.409601Z",
         "images": {
           "mate-thumb": {
             "image": "it/mate-thumb.webp",
@@ -1163,11 +1163,11 @@
       },
       "readout": {
         "sourceImage": "iPhone_6.9_Readout.png",
-        "sourceSHA256": "d1d5c35787fd75e5d63910c113f1b4be0c3b0a145d5ccfb7abcd045c919500b1",
+        "sourceSHA256": "f6067606a09be5592fd9815cf0f24319422a52b77fcc6aae7474c1ded7c7d801",
         "presentation": "native-capture",
         "captureLocale": "it",
-        "reviewedArtworkSHA256": "0477c834b68cdb6ea9694a8f2287ec209553a6e34eb04aaca8beb442c74df573",
-        "capturedAt": "2026-12-01T03:45:29.966619Z",
+        "reviewedArtworkSHA256": "9404c4d9127e8936a3954a7d7a57fa3ac1984b9ede3494c6c0b5f74170d84676",
+        "capturedAt": "2026-12-07T14:49:46.408601Z",
         "images": {
           "readout-thumb": {
             "image": "it/readout-thumb.webp",
@@ -1175,7 +1175,7 @@
               560,
               1217
             ],
-            "sha256": "8e54d721ca350817b490fd22a95368b449e735f47741098c3e36c321738d5e26"
+            "sha256": "7717062e51de2abeb7edcf4993facea19b48adf718f01d978a83cc39f9c76229"
           },
           "readout": {
             "image": "it/readout.webp",
@@ -1183,17 +1183,17 @@
               690,
               1500
             ],
-            "sha256": "cd5c14a38a889d6003f59c8cdf09a71f7d8c808193ea10afbc1e8300dbe98178"
+            "sha256": "bf96417624e4c5f8e4a78ef12633f666fde05fb25120d1703a75bfb5dea3b4bc"
           }
         }
       },
       "home": {
         "sourceImage": "iPhone_6.9_Home.png",
-        "sourceSHA256": "08949bda8888081b9dc65d8b0dd3a3a3336c572fee12a5bd70eeb577d7fbb352",
+        "sourceSHA256": "61722c4086f0425548f3a17900e1e49f656806a09fe4cae1e84149b862064269",
         "presentation": "native-capture",
         "captureLocale": "it",
-        "reviewedArtworkSHA256": "b6b9e7fbe5ad296886aa23b97e8f684efa163e56c09ad04c15b0756245b4b4af",
-        "capturedAt": "2026-12-01T03:45:29.965619Z",
+        "reviewedArtworkSHA256": "b9bf69a7d7c2c07363c55c50b23eaa8ed8c5a16eb3a8a45c85724b42f20d0a3a",
+        "capturedAt": "2026-12-07T14:49:46.407601Z",
         "images": {
           "home-thumb": {
             "image": "it/home-thumb.webp",
@@ -1201,7 +1201,7 @@
               560,
               1217
             ],
-            "sha256": "a5e6994f3035604a9fcb84dcddc195500f3e3ca9eabea98de4fcab5b89dd77b1"
+            "sha256": "e77a908004f800444491d837b0cdcc7ac87e8e62dfbfd4950b96e29ee7a758ab"
           },
           "home": {
             "image": "it/home.webp",
@@ -1209,7 +1209,7 @@
               690,
               1500
             ],
-            "sha256": "024c4716a024f977e251de5ccd2b30778e087ac7e1515cd7d5b054f61f8b2314"
+            "sha256": "5e4c8d0c68e19536fe38ba2e36922b18e7164039613e0abedd8b1cc99caa9f81"
           }
         }
       },
@@ -1218,8 +1218,8 @@
         "sourceSHA256": "9707b4204fd5c4f1562e169c8c942f13aaed17c70385c413b1374d39bf44783c",
         "presentation": "native-capture",
         "captureLocale": "it",
-        "reviewedArtworkSHA256": "45c21bb721ae1dac5b3e0be3f06f89b5b423d1dc897b3d8d244be4647a06beb2",
-        "capturedAt": "2026-12-01T03:45:29.964619Z",
+        "reviewedArtworkSHA256": "4a5a6a42ca8f9425d5d047e64308593c77f9958f908b477ff65648a0d71fea1d",
+        "capturedAt": "2026-12-07T14:49:46.406601Z",
         "images": {
           "settings-thumb": {
             "image": "it/settings-thumb.webp",
@@ -1241,11 +1241,11 @@
       },
       "ipad-result": {
         "sourceImage": "iPad_Pro_13_Result.png",
-        "sourceSHA256": "3ff0450194c29ee6f3b887af90afe646291c58eed43296be82acc66bae02f9ad",
+        "sourceSHA256": "00670929c7075a073e2ce428bcc22e07a33de8862a2f53e30b85538280b923fc",
         "presentation": "native-capture",
         "captureLocale": "it",
-        "reviewedArtworkSHA256": "8013de6261696b82218c5f43294bbfdd021626bd23dbd6f32641f46e89c677d0",
-        "capturedAt": "2026-12-01T03:45:29.968619Z",
+        "reviewedArtworkSHA256": "ad567d54faeed28096492a2ce082dbb3e66dc426f07d173c14d77d2f988effa4",
+        "capturedAt": "2026-12-07T14:49:46.410601Z",
         "images": {
           "ipad-result-thumb": {
             "image": "it/ipad-result-thumb.webp",
@@ -1253,7 +1253,7 @@
               560,
               747
             ],
-            "sha256": "0d97a85f51c80b8935e2cc989d6b36bb90cad59ce135170aef6322a9ed5a6c3d"
+            "sha256": "649a7ccf33e74e106ef9b5733de1594422b6e63fc3d4343786e4e8853373ed16"
           },
           "ipad-result": {
             "image": "it/ipad-result.webp",
@@ -1261,17 +1261,17 @@
               1125,
               1500
             ],
-            "sha256": "44e614d6f4effadcf24845796b1c008451130657138da00477b1d0a261c2f7cf"
+            "sha256": "07b5429633c2de4d1717fd878e170a1b44c456722fbefe566a73a3a7fb06088a"
           }
         }
       },
       "ipad-mate": {
         "sourceImage": "iPad_Pro_13_Mate.png",
-        "sourceSHA256": "5d645a0a06c6c72e5edac6ab536b8b77aed3135323cf996678c8bbf03b1aeb1f",
+        "sourceSHA256": "c076fb790bbb8f43ff2ccf4958fa3c57b97d08559eb589ce192b864cad857f1e",
         "presentation": "native-capture",
         "captureLocale": "it",
-        "reviewedArtworkSHA256": "a0955959414e41d02dd42b9e9327d8d469974c93b20e12635a64c2e8bd1cf363",
-        "capturedAt": "2026-12-01T03:45:29.967619Z",
+        "reviewedArtworkSHA256": "7f4f0c33846891b02ad62a4e8c85886b68fd1b37f82b150e96b64dcb7ff9eabb",
+        "capturedAt": "2026-12-07T14:49:46.409601Z",
         "images": {
           "ipad-mate-thumb": {
             "image": "it/ipad-mate-thumb.webp",
@@ -1279,7 +1279,7 @@
               560,
               747
             ],
-            "sha256": "64bee370aaade6abea22fd5968648b8ff0853fceaf55247a692306c83d4f872c"
+            "sha256": "eb6f76a379ff6c3c8e2c38371582ca26bb0fdffb952d49ac2635ce0859fe9125"
           },
           "ipad-mate": {
             "image": "it/ipad-mate.webp",
@@ -1287,7 +1287,7 @@
               1125,
               1500
             ],
-            "sha256": "98536158bddcf3bf91d282a9e689441ec17a4fe8c65ace98aaaaacb31c1755a1"
+            "sha256": "385edbcc5c47dd40cf18a56a17349743b2e148341a099a3e379efe5f1ff0e8e4"
           }
         }
       }
@@ -1295,11 +1295,11 @@
     "tr": {
       "result": {
         "sourceImage": "iPhone_6.9_Result.png",
-        "sourceSHA256": "439d1040fc9214ad7ba6244d06a4dce0505d12bf86963c345c9d8626bb445e49",
+        "sourceSHA256": "29b9b6002c3f5ac018c6fc1eed005af45db2b3f2a0880a015f9f2f104bd65ffd",
         "presentation": "native-capture",
         "captureLocale": "tr",
-        "reviewedArtworkSHA256": "996e6d640c05a31db2f0027bed109976c9137aab493b91c9e5729c5086c8ac53",
-        "capturedAt": "2026-12-01T03:49:20.276803Z",
+        "reviewedArtworkSHA256": "aa7a6704eef4b8b19877c6b5ad01ea554cd77e6b8e87363e1536671783cdb2a0",
+        "capturedAt": "2026-12-07T14:53:23.315134Z",
         "images": {
           "result-thumb": {
             "image": "tr/result-thumb.webp",
@@ -1307,7 +1307,7 @@
               560,
               1217
             ],
-            "sha256": "c2a942ee2cb4fff4bea3d5f63c211b3ebd667bbee663642fc7e5786a7157d27e"
+            "sha256": "48f13d5c05adb59487b9412c31dc4bb19681b988f030f278710a980b0fecdb90"
           },
           "result": {
             "image": "tr/result.webp",
@@ -1315,7 +1315,7 @@
               690,
               1500
             ],
-            "sha256": "9c1d001a3b243f719cadb9add92db43ea3ab5272afa28d106bacce812e4e8277"
+            "sha256": "b7f4b8336de8077a3ef62e789f43890e5ec19904139defd568a1207980cbb7dc"
           }
         }
       },
@@ -1324,8 +1324,8 @@
         "sourceSHA256": "deb30baf886ffcbc61de7badb11348c391ba048ef58d7f43e799a8d5447e918c",
         "presentation": "native-capture",
         "captureLocale": "tr",
-        "reviewedArtworkSHA256": "fb7ea6ae9bc52cfef7c64333fa4691db9947e23543b9125328467d718f7bb7dd",
-        "capturedAt": "2026-12-01T03:49:20.275803Z",
+        "reviewedArtworkSHA256": "8de290caebd1c6849b859f3fa8a54013a663c7d8a1219c49669d7053911a3e0c",
+        "capturedAt": "2026-12-07T14:53:23.314134Z",
         "images": {
           "mate-thumb": {
             "image": "tr/mate-thumb.webp",
@@ -1347,11 +1347,11 @@
       },
       "readout": {
         "sourceImage": "iPhone_6.9_Readout.png",
-        "sourceSHA256": "f6d7bb8e6d04d4b0823c4855a989ffcffac2402f2fd6760bbe245178c53d13e4",
+        "sourceSHA256": "1e726b4a068808d886f3c84c1a3aa71a5bf83b352f1980ad796dadb795352ab9",
         "presentation": "native-capture",
         "captureLocale": "tr",
-        "reviewedArtworkSHA256": "edfe7593138bf57be51bc7bcf190a5724a95bd8f68764938674a92343e55b74b",
-        "capturedAt": "2026-12-01T03:49:20.274803Z",
+        "reviewedArtworkSHA256": "bb8aef14c1b56e3101bea9a55355331e087cf5ff48f2c479a13351c7fedf76fa",
+        "capturedAt": "2026-12-07T14:53:23.313134Z",
         "images": {
           "readout-thumb": {
             "image": "tr/readout-thumb.webp",
@@ -1359,7 +1359,7 @@
               560,
               1217
             ],
-            "sha256": "b08a91715c62b007033cba8dc784d8befe04c90580f0f90294c99e836df5fe5a"
+            "sha256": "acfbf188a24c4bf6d42efbddfbab315a1ae2635e2c29d3c73cfc103ea49ec6d7"
           },
           "readout": {
             "image": "tr/readout.webp",
@@ -1367,17 +1367,17 @@
               690,
               1500
             ],
-            "sha256": "002d619eb02df257a337413c4a0272b0e2e6c51c56df5d57896fc24b2dcbb069"
+            "sha256": "62f53263fce2fad3348a74028501aea9c553885b1154ccea32cdca90684916ca"
           }
         }
       },
       "home": {
         "sourceImage": "iPhone_6.9_Home.png",
-        "sourceSHA256": "092071208a24621276fd5f2553566f23a1a1296474015b6402b4ec4de4c8d6c8",
+        "sourceSHA256": "b84997bef98fd6ea9aa117e026f9651d897d7fbfdd4eb98c7bb85090260e771a",
         "presentation": "native-capture",
         "captureLocale": "tr",
-        "reviewedArtworkSHA256": "820dac703aebfebb2c295cdff1649ee88db2f7bc4a70a0fab664d25f6bfa0f9a",
-        "capturedAt": "2026-12-01T03:49:20.273803Z",
+        "reviewedArtworkSHA256": "26a1671d73cab1681460e68d963372abaa124c2bc683e04f7d3a221aa7b6d66a",
+        "capturedAt": "2026-12-07T14:53:23.312134Z",
         "images": {
           "home-thumb": {
             "image": "tr/home-thumb.webp",
@@ -1385,7 +1385,7 @@
               560,
               1217
             ],
-            "sha256": "8e9cb6fdc9dcaf1bc05c76cc38dd25e05442bc678d3e9426e3c9d8fb38f3bdc3"
+            "sha256": "fb3c05ac1bddd1c0a10740bb430e8e2d4399067d0f719e42f39d9ba61c2feeba"
           },
           "home": {
             "image": "tr/home.webp",
@@ -1393,7 +1393,7 @@
               690,
               1500
             ],
-            "sha256": "107fa262d961b3a52e60fdb9c0342432d43b275b39def88e8d466e2c3b2c41d6"
+            "sha256": "041652fbd00980e9517378f18e737766c73cd6b1343767216ceef6b3d1436f76"
           }
         }
       },
@@ -1402,8 +1402,8 @@
         "sourceSHA256": "e3f4453e7bd46f1f20088bd83917d45674436aec54ecc0625aa97160467a21be",
         "presentation": "native-capture",
         "captureLocale": "tr",
-        "reviewedArtworkSHA256": "b8eeae2eb96ac3184bda81ca9ea0e6a1619dc356e10107d1748de6d1a06d4217",
-        "capturedAt": "2026-12-01T03:49:20.272803Z",
+        "reviewedArtworkSHA256": "92c10d640d9a87c1ed3d251afedc02fdcd0be958afb517fbe982f2263026e05b",
+        "capturedAt": "2026-12-07T14:53:23.311134Z",
         "images": {
           "settings-thumb": {
             "image": "tr/settings-thumb.webp",
@@ -1425,11 +1425,11 @@
       },
       "ipad-result": {
         "sourceImage": "iPad_Pro_13_Result.png",
-        "sourceSHA256": "f6a5301598a32c51555ae5176cb6feeb512a53d79410af26bc8ff0247359b26e",
+        "sourceSHA256": "fcde99762ef8231024383ed69ea5a826c29c39cb7b92d55ce17835bbfee6b662",
         "presentation": "native-capture",
         "captureLocale": "tr",
-        "reviewedArtworkSHA256": "683f4c9fd46b18a762a0ada30d3accf55c6c2c8f2544bd5c1cc16fd66dbdf6c5",
-        "capturedAt": "2026-12-01T03:49:20.276803Z",
+        "reviewedArtworkSHA256": "3035b6e374da860dfeeef28e5665354d5a39e2287ece300a37a616d3043b945a",
+        "capturedAt": "2026-12-07T14:53:23.315134Z",
         "images": {
           "ipad-result-thumb": {
             "image": "tr/ipad-result-thumb.webp",
@@ -1437,7 +1437,7 @@
               560,
               747
             ],
-            "sha256": "58ea3b361ba7e44e4f7c7a9bae0f22ddba0b452007c2ec1c196179cee8351790"
+            "sha256": "d435b4e28c9aad4d5d46443a99df7e7cfc0b98b68d5ab3a81ac996c4939c9631"
           },
           "ipad-result": {
             "image": "tr/ipad-result.webp",
@@ -1445,17 +1445,17 @@
               1125,
               1500
             ],
-            "sha256": "dabb5c4968b18ba8e60ceb0ed5b0967e6fe2ad32e1e28e3a63bed69d9a8a2a12"
+            "sha256": "37861fca78ab4aa878482f1a37c249b0b50746e8d8036c3527b0af831ad2bec0"
           }
         }
       },
       "ipad-mate": {
         "sourceImage": "iPad_Pro_13_Mate.png",
-        "sourceSHA256": "4b5b65d2914147fbc3a29509299a72cb67b66ee096e3f7a9a90a8e724ff47157",
+        "sourceSHA256": "2889098aa21d242a3153eba58457876ab45595072da7b61266c579d81a796c71",
         "presentation": "native-capture",
         "captureLocale": "tr",
-        "reviewedArtworkSHA256": "33938affe192bfb9500b0315c52a57850cc7a39c1bc1c12dab3c7aaae6a2c3b1",
-        "capturedAt": "2026-12-01T03:49:20.275803Z",
+        "reviewedArtworkSHA256": "06a597e0a9f8c6b5b9da2547b6b37333058d825005b3b27f5cf319c3200d7e9c",
+        "capturedAt": "2026-12-07T14:53:23.314134Z",
         "images": {
           "ipad-mate-thumb": {
             "image": "tr/ipad-mate-thumb.webp",
@@ -1463,7 +1463,7 @@
               560,
               747
             ],
-            "sha256": "a20514735fe8e6e00981e7315abe91882c2001a3c59820582aed23dbbfc67bdf"
+            "sha256": "aa56677c7228fe6718ae8ddfe2100d22d56269b85cb4d1b3d8b70474fcf86b0e"
           },
           "ipad-mate": {
             "image": "tr/ipad-mate.webp",
@@ -1471,7 +1471,7 @@
               1125,
               1500
             ],
-            "sha256": "f990ca34b9116bfe6324d617c1c893230cd080eae3e45b6fc4568201c94109db"
+            "sha256": "5c2cc7397b42d95ed609ca0b68d6e9717c3248257b1da1a569a4cd3e85572bb6"
           }
         }
       }
@@ -1479,11 +1479,11 @@
     "hi": {
       "result": {
         "sourceImage": "iPhone_6.9_Result.png",
-        "sourceSHA256": "7ce3bae658547ba07e7f56840acaf8f395e60a2cca901ea1724e9573f4c7a887",
+        "sourceSHA256": "bf0a5953be67e3865edae2319e75cef95b3cf4ea8159d65fd2b9dc3343025862",
         "presentation": "native-capture",
         "captureLocale": "hi",
-        "reviewedArtworkSHA256": "7370c565342befebbc806d033233920883840a666464749b0109f21df642f6e1",
-        "capturedAt": "2026-12-01T03:53:12.098507Z",
+        "reviewedArtworkSHA256": "ea4103248be0cdd2eb5ce19b319b37c9b1029c32376a0a825bc36c52e443b05e",
+        "capturedAt": "2026-12-07T14:56:58.249443Z",
         "images": {
           "result-thumb": {
             "image": "hi/result-thumb.webp",
@@ -1491,7 +1491,7 @@
               560,
               1217
             ],
-            "sha256": "de22d0ce4312bafedf70572396f5400787c93fc534760e345dcb22bac17d0945"
+            "sha256": "c6e49d451303602004684f7532b49aa6c5fba28498d0cd47401e210ff7133899"
           },
           "result": {
             "image": "hi/result.webp",
@@ -1499,7 +1499,7 @@
               690,
               1500
             ],
-            "sha256": "2ff77e21789ef55d7bd2fa12f0a083bb1e2741a6df80bf0ea1d02514484d8897"
+            "sha256": "564ca1742e979dc3af4b349d1464cb0e69f0c605950169aad071d9a3cdd15427"
           }
         }
       },
@@ -1508,8 +1508,8 @@
         "sourceSHA256": "cf53804a47ba8f39c50450d8725907d49028778aa412e7bc51a83b6f965b2b9c",
         "presentation": "native-capture",
         "captureLocale": "hi",
-        "reviewedArtworkSHA256": "3ef6bfafa10e55dfdcf5ac34ac42a49cdac6ae8d97289d5543f17990064c8b30",
-        "capturedAt": "2026-12-01T03:53:12.097507Z",
+        "reviewedArtworkSHA256": "f7dcfeea6eccc2f82362c9ecea7a6881941fde3d689652bc30bdffeae2e2a79e",
+        "capturedAt": "2026-12-07T14:56:58.248443Z",
         "images": {
           "mate-thumb": {
             "image": "hi/mate-thumb.webp",
@@ -1531,11 +1531,11 @@
       },
       "readout": {
         "sourceImage": "iPhone_6.9_Readout.png",
-        "sourceSHA256": "cd772289cca0a036e148f4617d2cada24a720f0d1e6ceff2d4009a54832bd341",
+        "sourceSHA256": "f200b03be188d6c38cf89fd7e53a5fa9df837eb8e4d2a13d5506d7335de6d04c",
         "presentation": "native-capture",
         "captureLocale": "hi",
-        "reviewedArtworkSHA256": "f7c5ac75365ccb1d82be0ad5232a7456ea479c72e01cbe442760b8c8ae3878b3",
-        "capturedAt": "2026-12-01T03:53:12.096507Z",
+        "reviewedArtworkSHA256": "2a1e58ba5928b487dc535380a1d78cb6229200776039d90493a96da192b36d82",
+        "capturedAt": "2026-12-07T14:56:58.247443Z",
         "images": {
           "readout-thumb": {
             "image": "hi/readout-thumb.webp",
@@ -1543,7 +1543,7 @@
               560,
               1217
             ],
-            "sha256": "ee8d86c50f29d707edcb57751cfac9f40a200d7d0ce9a7ad147baddb22037e57"
+            "sha256": "e634fe1b9068db942325b956c9ac5437f38fcaeab450d1a2c022f93100d63f9f"
           },
           "readout": {
             "image": "hi/readout.webp",
@@ -1551,17 +1551,17 @@
               690,
               1500
             ],
-            "sha256": "a2d95cf5bfb4b4ff020aaf0a07d7649b2bfbbfb60b0f7d0782353d8060bb96c4"
+            "sha256": "c8978c648a22263275008e862f321007f7e946f063ce3e1582e1bb9f7e0ee373"
           }
         }
       },
       "home": {
         "sourceImage": "iPhone_6.9_Home.png",
-        "sourceSHA256": "0fdfb0f7c43afe28017334b14d5942c5d342a8fe92712225db62c3e469207def",
+        "sourceSHA256": "9d11d833dd67132f4fc288e36a4736ed23e836429dace88c6f7b1ee6c16db51f",
         "presentation": "native-capture",
         "captureLocale": "hi",
-        "reviewedArtworkSHA256": "0a584c72f8c4ca566e544f3da6b2fa39a173a6620c5efed276fbbc61a3d8d8bc",
-        "capturedAt": "2026-12-01T03:53:12.095507Z",
+        "reviewedArtworkSHA256": "7b64bf65221e401f843ac363b84977a9277333fdddc507bcc61c963289a68cd2",
+        "capturedAt": "2026-12-07T14:56:58.246443Z",
         "images": {
           "home-thumb": {
             "image": "hi/home-thumb.webp",
@@ -1569,7 +1569,7 @@
               560,
               1217
             ],
-            "sha256": "3d598338646a7752ff4aa20ff7a7ef05a038e6bc806163ca487b6e2586f16188"
+            "sha256": "ecb439990a5bb8cc21c4e647566f084f3ebf83b1e851bcefd9220e95598af082"
           },
           "home": {
             "image": "hi/home.webp",
@@ -1577,7 +1577,7 @@
               690,
               1500
             ],
-            "sha256": "b8b0619017dae36b26bbf2d417ef643042cfede72193422bc722f142f55857a0"
+            "sha256": "e558b3e52c7846292859beb94cdb03eb58f23ebda4056493a6f8923ed8768c83"
           }
         }
       },
@@ -1586,8 +1586,8 @@
         "sourceSHA256": "cfc87c9d5adfd7a7f6754599dd48283c6fe0021d7a6b6a3e26e6d4ac46d7bf8a",
         "presentation": "native-capture",
         "captureLocale": "hi",
-        "reviewedArtworkSHA256": "068070a215ffc5e32e8faa63859895639a8383425bba0c4a9976011f1dff6c31",
-        "capturedAt": "2026-12-01T03:53:12.094507Z",
+        "reviewedArtworkSHA256": "36c62678f35bd7e11f59ff873c15285990b36232e2430557852f70cccc9d6914",
+        "capturedAt": "2026-12-07T14:56:58.245443Z",
         "images": {
           "settings-thumb": {
             "image": "hi/settings-thumb.webp",
@@ -1609,11 +1609,11 @@
       },
       "ipad-result": {
         "sourceImage": "iPad_Pro_13_Result.png",
-        "sourceSHA256": "8e2c99df88e61e57f26b87e43e6ddbf9bfbde1406ff0692bd76a3d807cacccfd",
+        "sourceSHA256": "d209d338cad1208b6f20eadde55c1a1a4b6f2f5fbe0fa5165fd672f8cf1eb8ab",
         "presentation": "native-capture",
         "captureLocale": "hi",
-        "reviewedArtworkSHA256": "bffa846c08eeb7e5b59412858f2310725c9b6dbc4bbf71864e75b32dd6f62c95",
-        "capturedAt": "2026-12-01T03:53:12.098507Z",
+        "reviewedArtworkSHA256": "405e29b5830718a8f308a0ac965ea197eecb591967a20e51644e4c8882af2609",
+        "capturedAt": "2026-12-07T14:56:58.249443Z",
         "images": {
           "ipad-result-thumb": {
             "image": "hi/ipad-result-thumb.webp",
@@ -1621,7 +1621,7 @@
               560,
               747
             ],
-            "sha256": "9e96b12d297da26ad42c09907985f631ac8da0315f2553cfe4701038097ddbb9"
+            "sha256": "61fb0980cab7277a48496ae901d052442b06347ca822ae3b78e1923ecbeaba0a"
           },
           "ipad-result": {
             "image": "hi/ipad-result.webp",
@@ -1629,17 +1629,17 @@
               1125,
               1500
             ],
-            "sha256": "a5b235fda7061e8f09c0f5d3e228d7c2c6f7b27cdafdb5f66104db2ca2f6cddd"
+            "sha256": "2fbf93397bcdc89771ef99eb7b5ae97d104920189f1f29aba8e2f6dc5e9b9eee"
           }
         }
       },
       "ipad-mate": {
         "sourceImage": "iPad_Pro_13_Mate.png",
-        "sourceSHA256": "4d8fc0c91d14fb2ef2541d00c60755b9097b415b251c8f4fa987a25fff897e98",
+        "sourceSHA256": "5ae37e4d5e0a6ffe24a70c27fd7ad89fd460a9d070b5cc3ea5ddcab1f9b70a08",
         "presentation": "native-capture",
         "captureLocale": "hi",
-        "reviewedArtworkSHA256": "83d6b5d9bb64d5c0496eab01a765583dc75e236e7838f1a91082a4f55af18d01",
-        "capturedAt": "2026-12-01T03:53:12.097507Z",
+        "reviewedArtworkSHA256": "435c3c6e2241b6a707d052d59384206df87918e88d9b5c46dc264dbe00b73b14",
+        "capturedAt": "2026-12-07T14:56:58.248443Z",
         "images": {
           "ipad-mate-thumb": {
             "image": "hi/ipad-mate-thumb.webp",
@@ -1647,7 +1647,7 @@
               560,
               747
             ],
-            "sha256": "4f73360719ce9f7e4651a1cd54b176b8b16a08738682bc4ead225c9e65e021c9"
+            "sha256": "8eb78c8f7bc69068ba902636587505197a744b17d462d33fbeb356dfccf4694d"
           },
           "ipad-mate": {
             "image": "hi/ipad-mate.webp",
@@ -1655,7 +1655,7 @@
               1125,
               1500
             ],
-            "sha256": "875945269c2452ebb3c05f85d9b032272b6ea2c29dff11268924a9b65bf316f9"
+            "sha256": "505ac3ee04861a5bb8ce435eb62a2345e53e6f4e10f7566c520c50d297906fa4"
           }
         }
       }
@@ -1663,11 +1663,11 @@
     "pl": {
       "result": {
         "sourceImage": "iPhone_6.9_Result.png",
-        "sourceSHA256": "3b37e7b3d469357b82d8bc5cd7dabaf9d79b1a357607b3ee0337fcf735012eba",
+        "sourceSHA256": "15108f776978c1a72bf185e788d3544bc989d724b13f6bb1712c949430e2f3e9",
         "presentation": "native-capture",
         "captureLocale": "en-US",
-        "reviewedArtworkSHA256": "fca41c3ca3cfdfb595f04d2ef68422ef94e2d79db754b4ce6d73b46ce89a1c32",
-        "capturedAt": "2026-12-01T03:12:04.709824Z",
+        "reviewedArtworkSHA256": "06948db1fd5cab080b1da0fd6ac9321d306c7db5f591cf39cfc4f5b187c342e5",
+        "capturedAt": "2026-12-07T14:09:33.303625Z",
         "images": {
           "result-thumb": {
             "image": "pl/result-thumb.webp",
@@ -1675,7 +1675,7 @@
               560,
               1217
             ],
-            "sha256": "adef5026a22d1729662d8e8183bebf3b70a9f8dbe97425a4cf692b3d525318f2"
+            "sha256": "5b763e5d44ee982696b377da41ff3d8964ce09c9eac106c53e2e839ce31d6af6"
           },
           "result": {
             "image": "pl/result.webp",
@@ -1683,7 +1683,7 @@
               690,
               1500
             ],
-            "sha256": "83a38e026f4444d3ade5cda7cca92a6808b2306baa60154e311d6330ff874e3b"
+            "sha256": "a811c17814dfb0fec520803365ee395ce14588ec2058c24b7ed2fbeca4e8bc09"
           }
         }
       },
@@ -1692,8 +1692,8 @@
         "sourceSHA256": "84239f83af2a0f994a3f861362946ebaaa6b7cf33e65e99b8a6185b3e405c018",
         "presentation": "native-capture",
         "captureLocale": "en-US",
-        "reviewedArtworkSHA256": "2ad93ff1c687a7536f7a8b8a5d55fc8c1b9e1ac5935a5a46addf3b2ae607800e",
-        "capturedAt": "2026-12-01T03:12:04.708824Z",
+        "reviewedArtworkSHA256": "0f85227dac99a2505a7b399a1ce54654034f7725a0b46b1f77506102be6ae27f",
+        "capturedAt": "2026-12-07T14:09:33.302625Z",
         "images": {
           "mate-thumb": {
             "image": "pl/mate-thumb.webp",
@@ -1715,11 +1715,11 @@
       },
       "readout": {
         "sourceImage": "iPhone_6.9_Readout.png",
-        "sourceSHA256": "855483d70037ca9e6dab62fce05e99f9f2a1e4d13a31e4045b618ac111eada6a",
+        "sourceSHA256": "e301f0e5fc991a6ead0c29448bc47b1a55724f4330662504f48fa1bf2c96a324",
         "presentation": "native-capture",
         "captureLocale": "en-US",
-        "reviewedArtworkSHA256": "5acf2c9c46be3b5e05695623f4ddf11a727975377697771100167fb48ebc0a2f",
-        "capturedAt": "2026-12-01T03:12:04.707824Z",
+        "reviewedArtworkSHA256": "3113ac0a596024378f8eb2179c12cfdfe36dc85abeaa3bb1c26b550260a01639",
+        "capturedAt": "2026-12-07T14:09:33.301625Z",
         "images": {
           "readout-thumb": {
             "image": "pl/readout-thumb.webp",
@@ -1727,7 +1727,7 @@
               560,
               1217
             ],
-            "sha256": "16055cea4938ffa93a7b3e6cf8a623bf769053e117ce0554e5afea6eda2c2fa7"
+            "sha256": "079423f14e7532b8c78443fa7a10623e51a9f0746746a4abaea75efbd2e8ac2e"
           },
           "readout": {
             "image": "pl/readout.webp",
@@ -1735,17 +1735,17 @@
               690,
               1500
             ],
-            "sha256": "fc49bcad1f5a4fe2fec0416b984203ec0e1c53ea63f8b6d5f657855cdd6ca960"
+            "sha256": "69316c03607c36de491448364e7311f5d25b6d93194698ebd271f59ef248cc48"
           }
         }
       },
       "home": {
         "sourceImage": "iPhone_6.9_Home.png",
-        "sourceSHA256": "9fc2a1fe8d5911c40b0843f24b8c4a97da0ff8705ac57d75edb9a2bcdc7b4f69",
+        "sourceSHA256": "9ae702ef5334ff1ac788989278465467b1453beeb69acb3e827c7fbf14e951b3",
         "presentation": "native-capture",
         "captureLocale": "en-US",
-        "reviewedArtworkSHA256": "7e4e2180c389d9933a9688e34a035f833a64c9a0db76bc287cdecf6f2f1f1ecf",
-        "capturedAt": "2026-12-01T03:12:04.706824Z",
+        "reviewedArtworkSHA256": "1ac80451fef7e64261945131092381a23b3294b8a28b6957452e622f59182d85",
+        "capturedAt": "2026-12-07T14:09:33.300625Z",
         "images": {
           "home-thumb": {
             "image": "pl/home-thumb.webp",
@@ -1753,7 +1753,7 @@
               560,
               1217
             ],
-            "sha256": "27df439c533668a621b4f46188298458bf3b5c918f733ce1fa204d0966bb0c60"
+            "sha256": "e8fe7127fa145ca7478596a0462e2a62d04c8d00ba410fe056a318b7c7f74175"
           },
           "home": {
             "image": "pl/home.webp",
@@ -1761,7 +1761,7 @@
               690,
               1500
             ],
-            "sha256": "19ecf48117fc819e8758e775d638820f9f1145e43a2f77841fa47ab3c75c7011"
+            "sha256": "cc7373745508ffdb53e97ea671fdb6f063b70ef4180d4bba6f7aa7b50f818131"
           }
         }
       },
@@ -1770,8 +1770,8 @@
         "sourceSHA256": "cb9954df0a8533de07c6545057e9b61b52d0e0284504108bf948ab23991b1449",
         "presentation": "native-capture",
         "captureLocale": "en-US",
-        "reviewedArtworkSHA256": "8b7ecdddb27dadc5f1b2f37c88c7188d65c678d3b29142e44954b3a6cf019c72",
-        "capturedAt": "2026-12-01T03:12:04.705824Z",
+        "reviewedArtworkSHA256": "769c3250b1ba5f257e3b4e0b8a5dd6fbee8aec09006b5b3e2e7f06d295eb4fdf",
+        "capturedAt": "2026-12-07T14:09:33.299625Z",
         "images": {
           "settings-thumb": {
             "image": "pl/settings-thumb.webp",
@@ -1793,11 +1793,11 @@
       },
       "ipad-result": {
         "sourceImage": "iPad_Pro_13_Result.png",
-        "sourceSHA256": "b7299dbb16df0fd78357540618d6b673bcc735d462bf5d8db3973ca05865037e",
+        "sourceSHA256": "979a6a00ae64e6ecc5b35faa28da238b0fdef9272c3c83b515f025ed3e128742",
         "presentation": "native-capture",
         "captureLocale": "en-US",
-        "reviewedArtworkSHA256": "3954ddf52f08dff6c9c74c9a0235d5761e30ef2a57ee5d2d0a95902c71d726c4",
-        "capturedAt": "2026-12-01T03:12:04.709824Z",
+        "reviewedArtworkSHA256": "f0141ac793400ff1ed909b98570793294206d5cabbbf068736b1cd716f31d8c7",
+        "capturedAt": "2026-12-07T14:09:33.303625Z",
         "images": {
           "ipad-result-thumb": {
             "image": "pl/ipad-result-thumb.webp",
@@ -1805,7 +1805,7 @@
               560,
               747
             ],
-            "sha256": "7d77c59dcb407a9fdd73a34b3edb3bac3c057d6e753891275fefc044261c3a97"
+            "sha256": "01bec048cea467ab49e667bf465fd4cae28ad1030bccda946933ff0ebc0f1b72"
           },
           "ipad-result": {
             "image": "pl/ipad-result.webp",
@@ -1813,17 +1813,17 @@
               1125,
               1500
             ],
-            "sha256": "f2cf8a1209216b0745129d35750f76c5732d3139b8fa72766efe4dff79c66d52"
+            "sha256": "b21cb905e1a2b7bb7f1eabcc825431f1134942023279209c771a456000dcda38"
           }
         }
       },
       "ipad-mate": {
         "sourceImage": "iPad_Pro_13_Mate.png",
-        "sourceSHA256": "f9dfcc121e087f705da566da2250bee9daface3f64906be313afb25f49e1d2fc",
+        "sourceSHA256": "61f06a6cc0fc49fa2543dcea0fe04f0a857f2c4e8fd6076c0b8423ecb4df6afb",
         "presentation": "native-capture",
         "captureLocale": "en-US",
-        "reviewedArtworkSHA256": "31f8c349c6126e48089a6257ccbc49848e801ad2b900a37bcf0962d4bb49159e",
-        "capturedAt": "2026-12-01T03:12:04.708824Z",
+        "reviewedArtworkSHA256": "021508759680b87d503d6e4bde659605c8e22b248cb9ba2838c756a52cd2b203",
+        "capturedAt": "2026-12-07T14:09:33.302625Z",
         "images": {
           "ipad-mate-thumb": {
             "image": "pl/ipad-mate-thumb.webp",
@@ -1831,7 +1831,7 @@
               560,
               747
             ],
-            "sha256": "51a7e6b5d0fddb9ef74c7d6f49ce02e8998ca368eb3c1e565996ec6ecf50d7f4"
+            "sha256": "467f505f040cafafd093c7c7e294dd314ecc1e51f63008c2d42cac17a2030ce6"
           },
           "ipad-mate": {
             "image": "pl/ipad-mate.webp",
@@ -1839,7 +1839,7 @@
               1125,
               1500
             ],
-            "sha256": "2c51621a0d09fdcb544ba6b912f8e200202d65b5f726d4a24cfb93347d6296c5"
+            "sha256": "c82f5db7a8f6a4b45d1a3eaca96f79d2156d9793438c854f4c007fefe856aa97"
           }
         }
       }

@@ -65,11 +65,12 @@
     "origin": "editorial",
     "reviewedAt": "2026-12-02T22:56:34.063520+00:00"
   },
-  "8836948daecada3d9da9": {
-    "source": "Tap Analyze latest screenshot on your Watch. Your iPhone reads the board and spends three seconds finding a move. Older screenshots work too in version 1.0.27 or later.",
-    "translation": "Apple Watch पर नवीनतम स्क्रीनशॉट का विश्लेषण करें बटन पर टैप करें। iPhone शतरंज की स्थिति पढ़ता है और चाल खोजने के लिए तीन सेकंड तक विश्लेषण करता है। संस्करण 1.0.27 या बाद में पुराने स्क्रीनशॉट भी काम करते हैं।",
+  "b99b2a2572c24059ad75": {
     "origin": "editorial",
-    "reviewedAt": "2026-12-02T22:56:34.063520+00:00"
+    "reason": "Match the current native Watch button label.",
+    "reviewedAt": "2026-12-07T16:00:00Z",
+    "source": "Tap Analyze Latest on your Watch. Your iPhone reads the board and spends three seconds finding a move. Older screenshots work too in version 1.0.27 or later.",
+    "translation": "Apple Watch पर नवीनतम का विश्लेषण बटन पर टैप करें। iPhone शतरंज की स्थिति पढ़ता है और चाल खोजने के लिए तीन सेकंड तक विश्लेषण करता है। संस्करण 1.0.27 या बाद में पुराने स्क्रीनशॉट भी काम करते हैं।"
   },
   "cbcd4cb8ad789dc32a64": {
     "source": "The move and board appear on your Watch, and you'll feel a tap when they're ready. Add a complication to your watch face to open the app. Use the Pro access or analyses you already have.",
@@ -569,11 +570,12 @@
     "origin": "translation with terminology cleanup",
     "reviewedAt": "2026-12-02T22:56:34.063520+00:00"
   },
-  "ce4992e923d385ce37ac": {
-    "source": "Open Chess Best Move on your Watch and tap <strong>Analyze latest screenshot</strong>.",
-    "translation": "Apple Watch पर Chess Best Move खोलें और <strong>नवीनतम स्क्रीनशॉट का विश्लेषण करें</strong> पर टैप करें।",
+  "c8d47e9f03d29c46dc6d": {
     "origin": "editorial",
-    "reviewedAt": "2026-12-02T22:56:34.063520+00:00"
+    "reason": "Match the current native Watch button label.",
+    "reviewedAt": "2026-12-07T16:00:00Z",
+    "source": "Open Chess Best Move on your Watch and tap <strong>Analyze Latest</strong>.",
+    "translation": "Apple Watch पर Chess Best Move खोलें और <strong>नवीनतम का विश्लेषण</strong> पर टैप करें।"
   },
   "66d34fa0a69b9d9156f4": {
     "source": "Give it a few seconds. The move and board will appear on your Watch, with a tap to let you know they're ready.",

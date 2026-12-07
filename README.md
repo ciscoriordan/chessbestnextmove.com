@@ -110,6 +110,8 @@ existing Pro/analysis access, launch-only complications and local cropped-result
 The Watch requests work from iPhone; it does not continuously monitor screenshots. The version
 1.0.27 instructions remove the image-age cutoff, explain latest-image retries and document the
 locally synchronized Move Format preference. Earlier Watch builds used a 30-second image window.
+Starting with version 1.0.51, the Watch button reads **Analyze Latest** in English. The home and
+Support instructions use each Watch language's button label.
 
 Use `python3 scripts/import_watch_screenshots.py CAPTURE_FOLDER --source-tag vVERSION`
 to import all website locales from verified native 416 × 496 Watch captures. It requires passed
