@@ -181,14 +181,24 @@ The source repository is published at https://github.com/ciscoriordan/chess-best
 
 ## Domain and hosting
 
-GitHub Pages publishes `main` from the repository root. `CNAME` contains `chessbestmove.app`. Namecheap BasicDNS holds four apex A records:
+GitHub Pages publishes `main` from the repository root at `chessbestnextmove.com`.
+Namecheap BasicDNS holds four apex A records:
 
 - `185.199.108.153`
 - `185.199.109.153`
 - `185.199.110.153`
 - `185.199.111.153`
 
-The `www` CNAME points to `ciscoriordan.github.io`. GitHub Pages handles the redirects from `www` and from the old `ciscoriordan.github.io/chessbestmove.app/` URLs. Leave the Namecheap email records alone. HTTPS is managed by GitHub Pages; check the certificate and Enforce HTTPS after any domain change.
+The `www` CNAME points to `ciscoriordan.github.io`. Use `python3 scripts/connect_domain.py` to
+preview the DNS change and add `--apply` only after the new hostname is assigned in GitHub Pages.
+The script preserves mail settings and unrelated records. GitHub Pages manages TLS and the
+new `www` redirect. Verify the certificate and enable Enforce HTTPS.
+
+Keep `chessbestmove.app` attached to the existing HTTPS GitHub Pages site so links in installed
+apps continue to work. After verifying the new site, run
+`python3 scripts/localization/legacy_redirect.py LEGACY_CHECKOUT` to generate its page redirects.
+They preserve the language, path, query, and fragment in a browser. A meta refresh and a plain
+link provide fallback navigation. The legacy site keeps its existing DNS and email settings.
 
 The localization builder reads the hostname from `CNAME` and generates canonical URLs, language
 alternates, social-sharing URLs, `sitemap.xml`, and `robots.txt`. Relative page and asset links
