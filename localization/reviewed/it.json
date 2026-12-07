@@ -153,12 +153,12 @@
     "source": "Email: <a href=\"mailto:support@motomatic.com\">support@motomatic.com</a>",
     "translation": "E-mail: <a href=\"mailto:support@motomatic.com\">support@motomatic.com</a>"
   },
-  "0776fc620dd6fbf41b14": {
-    "origin": "deepl-reviewed",
+  "3ebff972a9009f448dce": {
+    "origin": "App name update, December 2026",
     "reason": "Reviewed full legal text against English, preserving rights and obligations; corrected acknowledgment, App Store copy, product claims, purchase names, and Apple terms.",
     "reviewedAt": "2026-10-15T02:43:35.396775+00:00",
-    "source": "For material in the app whose copyright Motomatic LLC holds, the following additional term applies, as GPLv3 section 7(e) permits: Motomatic LLC does not grant rights under trademark law to use the name “Chess Best Move” or the app icon. GPLv3 still lets you use, change and share that material as copyrighted work, and you may state accurately that a work is based on Chess Best Move.",
-    "translation": "Per il materiale contenuto nell’app di cui Motomatic LLC detiene il copyright, si applica la seguente condizione aggiuntiva, come consentito dalla sezione 7(e) della GPLv3: Motomatic LLC non concede diritti ai sensi della legge sui marchi per l’uso del nome “Chess Best Move” o dell’icona dell’app. La GPLv3 consente comunque di utilizzare, modificare e condividere tale materiale come opera protetta da copyright, ed è possibile dichiarare accuratamente che un’opera è basata su Chess Best Move."
+    "source": "For material in the app whose copyright Motomatic LLC holds, the following additional term applies, as GPLv3 section 7(e) permits: Motomatic LLC does not grant rights under trademark law to use the name “Chess Best Next Move” or the app icon. GPLv3 still lets you use, change and share that material as copyrighted work, and you may state accurately that a work is based on Chess Best Next Move.",
+    "translation": "Per il materiale contenuto nell’app di cui Motomatic LLC detiene il copyright, si applica la seguente condizione aggiuntiva, come consentito dalla sezione 7(e) della GPLv3: Motomatic LLC non concede diritti ai sensi della legge sui marchi per l’uso del nome “Chess Best Next Move” o dell’icona dell’app. La GPLv3 consente comunque di utilizzare, modificare e condividere tale materiale come opera protetta da copyright, ed è possibile dichiarare accuratamente che un’opera è basata su Chess Best Next Move."
   },
   "082a0988a53be75f368b": {
     "origin": "deepl-reviewed",
@@ -251,12 +251,12 @@
     "source": "The License",
     "translation": "La licenza"
   },
-  "1049fda2d046bcceb1df": {
-    "origin": "deepl-reviewed",
+  "00ae8ad81b31290844e1": {
+    "origin": "App name update, December 2026",
     "reason": "Reviewed against English source for meaning, natural Italian, chess terminology, and official Apple UI terms; corrected where needed.",
     "reviewedAt": "2026-10-15T02:39:19.451143+00:00",
-    "source": "Chess Best Move is an iPhone and iPad app that reads a chess position from a screenshot on your device and shows Stockfish 19's best move, for reviewing games, checking puzzles and studying positions.",
-    "translation": "Chess Best Move è un’app per iPhone e iPad che legge una posizione scacchistica da uno screenshot e mostra la mossa migliore di Stockfish 19, direttamente sul dispositivo. Serve per rivedere partite, verificare problemi e studiare posizioni."
+    "source": "Chess Best Next Move is an iPhone and iPad app that reads a chess position from a screenshot on your device and shows Stockfish 19's best move, for reviewing games, checking puzzles and studying positions.",
+    "translation": "Chess Best Next Move è un’app per iPhone e iPad che legge una posizione scacchistica da uno screenshot e mostra la mossa migliore di Stockfish 19, direttamente sul dispositivo. Serve per rivedere partite, verificare problemi e studiare posizioni."
   },
   "1085789d10c3e8504814": {
     "origin": "deepl-reviewed",
@@ -307,12 +307,12 @@
     "source": "The app’s preferences, including the photo identifiers and any position saved while a purchase is pending, are included in iCloud and computer backups by default. The device-only Keychain item, including its analyzed boards, is included in iCloud backups and encrypted computer backups, and can move to a new device through them or through a device-to-device transfer. These backups belong to you. None of this is sent to Motomatic LLC.",
     "translation": "Le preferenze dell’app, inclusi gli identificatori delle foto e qualsiasi posizione salvata mentre un acquisto è in sospeso, sono incluse di default nei backup su iCloud e sul computer. L’elemento del Portachiavi presente solo sul dispositivo, comprese le scacchiere analizzate, è incluso nei backup su iCloud e nei backup crittografati del computer, e può essere trasferito su un nuovo dispositivo tramite questi ultimi o tramite un trasferimento da dispositivo a dispositivo. Questi backup appartengono all’utente. Nulla di tutto ciò viene inviato a Motomatic LLC."
   },
-  "13313135eefc3bfc08b5": {
-    "origin": "deepl-reviewed",
+  "3c2ffeac20f39823a1aa": {
+    "origin": "App name update, December 2026",
     "reason": "Reviewed privacy text against the English source; corrected storage, launch access, purchase and Apple terminology without changing disclosures.",
     "reviewedAt": "2026-10-15T02:43:01.145757+00:00",
-    "source": "The Find Best Move App Shortcut takes an image that the Shortcuts app passes to it, usually from the Take Screenshot action. It opens Chess Best Move, decodes the image in memory and analyzes it on your device like any other import. It then returns a short text result to Shortcuts, such as “Best move: knight to f3. White is ahead by 0.4 pawns.”, which Siri may speak. The app does not store the image.",
-    "translation": "Il comando rapido Trova mossa migliore riceve un’immagine dall’app Comandi Rapidi, di solito tramite l’azione Scatta screenshot. Apre Chess Best Move, decodifica l’immagine in memoria e la analizza sul dispositivo come qualsiasi altra importazione. Restituisce a Comandi Rapidi un breve risultato testuale, per esempio “Mossa migliore: Cavallo in f3. Il Bianco è in vantaggio di 0,4 pedoni”, che Siri può leggere. L’app non salva l’immagine."
+    "source": "The Find Best Move App Shortcut takes an image that the Shortcuts app passes to it, usually from the Take Screenshot action. It opens Chess Best Next Move, decodes the image in memory and analyzes it on your device like any other import. It then returns a short text result to Shortcuts, such as “Best move: knight to f3. White is ahead by 0.4 pawns.”, which Siri may speak. The app does not store the image.",
+    "translation": "Il comando rapido Trova mossa migliore riceve un’immagine dall’app Comandi Rapidi, di solito tramite l’azione Scatta screenshot. Apre Chess Best Next Move, decodifica l’immagine in memoria e la analizza sul dispositivo come qualsiasi altra importazione. Restituisce a Comandi Rapidi un breve risultato testuale, per esempio “Mossa migliore: Cavallo in f3. Il Bianco è in vantaggio di 0,4 pedoni”, che Siri può leggere. L’app non salva l’immagine."
   },
   "143f0330d2de85b96398": {
     "origin": "deepl-reviewed",
@@ -419,12 +419,12 @@
     "source": "<a href=\"#stockfish\">Stockfish</a>",
     "translation": "<a href=\"#stockfish\">Stockfish</a>"
   },
-  "1baaa85bf870d85629a7": {
-    "origin": "deepl-reviewed",
+  "c8d7750a6200654352e7": {
+    "origin": "App name update, December 2026",
     "reason": "Reviewed full legal, source attribution and sample text against English; corrected chess/technical semantics and preserved markup and license scope.",
     "reviewedAt": "2026-10-15T02:44:08.946656+00:00",
-    "source": "<a href=\"./\">Chess Best Move <span>Home</span></a>",
-    "translation": "<a href=\"./\">Chess Best Move <span>Pagina iniziale</span></a>"
+    "source": "<a href=\"./\">Chess Best Next Move <span>Home</span></a>",
+    "translation": "<a href=\"./\">Chess Best Next Move <span>Pagina iniziale</span></a>"
   },
   "1cacf8a84b2a905392d7": {
     "origin": "deepl-reviewed",
@@ -475,12 +475,12 @@
     "source": "<span class=\"n\">12.</span>Legal Compliance",
     "translation": "<span class=\"n\">12.</span> Conformità legale"
   },
-  "213205825efa41548456": {
-    "origin": "deepl-reviewed",
+  "1d4f3e2a03a9d75fd55b": {
+    "origin": "App name update, December 2026",
     "reason": "Reviewed full legal, source attribution and sample text against English; corrected chess/technical semantics and preserved markup and license scope.",
     "reviewedAt": "2026-10-15T02:44:08.946574+00:00",
-    "source": "Chess Best Move is free software. You may run it, study how it works, change it and share it, changed or unchanged, under the terms of the <a href=\"https://www.gnu.org/licenses/gpl-3.0.html\">GNU General Public License version 3</a>. It comes without any warranty, to the extent permitted by law.",
-    "translation": "Chess Best Move è un software libero. È possibile eseguirlo, studiarne il funzionamento, modificarlo e condividerlo, modificato o inalterato, secondo i termini della <a href=\"https://www.gnu.org/licenses/gpl-3.0.html\">GNU General Public License versione 3</a>. Viene fornito senza alcuna garanzia, nella misura consentita dalla legge."
+    "source": "Chess Best Next Move is free software. You may run it, study how it works, change it and share it, changed or unchanged, under the terms of the <a href=\"https://www.gnu.org/licenses/gpl-3.0.html\">GNU General Public License version 3</a>. It comes without any warranty, to the extent permitted by law.",
+    "translation": "Chess Best Next Move è un software libero. È possibile eseguirlo, studiarne il funzionamento, modificarlo e condividerlo, modificato o inalterato, secondo i termini della <a href=\"https://www.gnu.org/licenses/gpl-3.0.html\">GNU General Public License versione 3</a>. Viene fornito senza alcuna garanzia, nella misura consentita dalla legge."
   },
   "2143a0481be8f86c11b1": {
     "origin": "deepl-reviewed",
@@ -587,12 +587,12 @@
     "source": "An opening, with the last move marked",
     "translation": "Un’apertura, con l’ultima mossa contrassegnata"
   },
-  "277878733085c10456d9": {
-    "origin": "deepl-reviewed",
+  "65085848c901de0bd162": {
+    "origin": "App name update, December 2026",
     "reason": "Reviewed against English source; corrected semantics and Apple feature/action names, and matched purchase labels to the app.",
     "reviewedAt": "2026-10-15T02:42:18.054497+00:00",
-    "source": "To manage or cancel, open the Settings app on your device, tap your name (your Apple Account), then Subscriptions. While you are subscribed, Settings &gt; Purchases in Chess Best Move also has a Manage subscription button that opens the same place. Buying Pro Lifetime does not cancel a subscription for you, so cancel it there to stop the renewals.",
-    "translation": "Per gestire o annullare l’abbonamento, apri Impostazioni sul dispositivo, tocca il tuo nome (Apple Account) e poi Abbonamenti. Se hai un abbonamento attivo, trovi anche Gestisci abbonamento in Impostazioni &gt; Acquisti di Chess Best Move: apre la stessa schermata. L’acquisto di Pro a vita non annulla automaticamente un abbonamento; annullalo lì per interrompere i rinnovi."
+    "source": "To manage or cancel, open the Settings app on your device, tap your name (your Apple Account), then Subscriptions. While you are subscribed, Settings &gt; Purchases in Chess Best Next Move also has a Manage subscription button that opens the same place. Buying Pro Lifetime does not cancel a subscription for you, so cancel it there to stop the renewals.",
+    "translation": "Per gestire o annullare l’abbonamento, apri Impostazioni sul dispositivo, tocca il tuo nome (Apple Account) e poi Abbonamenti. Se hai un abbonamento attivo, trovi anche Gestisci abbonamento in Impostazioni &gt; Acquisti di Chess Best Next Move: apre la stessa schermata. L’acquisto di Pro a vita non annulla automaticamente un abbonamento; annullalo lì per interrompere i rinnovi."
   },
   "27873f2ea0b448d973bb": {
     "origin": "deepl-reviewed",
@@ -643,12 +643,12 @@
     "source": "Available now",
     "translation": "Disponibile ora"
   },
-  "2abce5638b3edba37184": {
-    "origin": "deepl-reviewed",
+  "4641409a6d6c7bd706ef": {
+    "origin": "App name update, December 2026",
     "reason": "Reviewed privacy text against the English source; corrected storage, launch access, purchase and Apple terminology without changing disclosures.",
     "reviewedAt": "2026-10-15T02:43:01.145642+00:00",
-    "source": "When you choose Chess Best Move in the share sheet, its extension places the selected image in temporary on-device storage shared with the app for the handoff. It is not uploaded.",
-    "translation": "Quando si seleziona Chess Best Move nel foglio di condivisione, l’estensione inserisce l’immagine selezionata in una memoria temporanea sul dispositivo, condivisa con l’app per il trasferimento. L’immagine non viene caricata."
+    "source": "When you choose Chess Best Next Move in the share sheet, its extension places the selected image in temporary on-device storage shared with the app for the handoff. It is not uploaded.",
+    "translation": "Quando si seleziona Chess Best Next Move nel foglio di condivisione, l’estensione inserisce l’immagine selezionata in una memoria temporanea sul dispositivo, condivisa con l’app per il trasferimento. L’immagine non viene caricata."
   },
   "2b5c3d26721ae9c350cf": {
     "origin": "deepl-reviewed",
@@ -923,12 +923,12 @@
     "source": "Start with a screenshot. Use your latest screenshot or choose one from Photos. The Home screen has the Chess Best Move wordmark beside Settings, a screenshot thumbnail, and the Shortcut setup link.",
     "translation": "Inizia con uno screenshot. Usa l’ultimo screenshot oppure scegline uno da Foto. La schermata iniziale mostra il logo Chess Best Move accanto a Impostazioni, la miniatura di uno screenshot e il link per configurare il comando rapido."
   },
-  "3f5643d71e29d03f5691": {
-    "origin": "deepl-reviewed",
+  "fb8b37f92d0d66c90947": {
+    "origin": "App name update, December 2026",
     "reason": "Reviewed against English source for meaning, natural Italian, chess terminology, and official Apple UI terms; corrected where needed.",
     "reviewedAt": "2026-10-15T02:39:19.451156+00:00",
-    "source": "Support · Chess Best Move",
-    "translation": "Assistenza · Chess Best Move"
+    "source": "Support — Chess Best Next Move",
+    "translation": "Assistenza — Chess Best Next Move"
   },
   "3faef0e3bf191e11b058": {
     "origin": "deepl-reviewed",
@@ -1000,12 +1000,12 @@
     "source": "It contains no name, email address, Apple Account identifier or payment information. Motomatic LLC cannot read your iCloud Keychain.",
     "translation": "Non contiene nomi, indirizzi e-mail, identificativi dell’Apple Account né informazioni di pagamento. Motomatic LLC non può leggere il tuo Portachiavi iCloud."
   },
-  "4316f50245fed0418c2a": {
-    "origin": "deepl-reviewed",
+  "14cd3bf725677eed7970": {
+    "origin": "App name update, December 2026",
     "reason": "Reviewed full legal, source attribution and sample text against English; corrected chess/technical semantics and preserved markup and license scope.",
     "reviewedAt": "2026-10-15T02:44:08.946601+00:00",
-    "source": "Chess Best Move includes a small modification of Stockfish 19. On September 13, 2026, <code>src/shm.h</code> was changed so that an app embedding Stockfish can turn off its cross-process shared-memory store for the neural network. That store creates files in <code>/tmp</code>, a socket server thread and an exit handler. With the store turned off, the network is kept in ordinary app memory, which is Stockfish’s existing fallback. Without the switch, the source behaves exactly like the release. The change is documented in the <a href=\"https://github.com/ciscoriordan/chess-best-move\">repository</a>.",
-    "translation": "Chess Best Move include una piccola modifica a Stockfish 19. Il 13 settembre 2026, il file <code>src/shm.h</code> è stato modificato per permettere a un’app che incorpora Stockfish di disattivare la memoria condivisa tra processi usata per la rete neurale. Questa funzione crea file in <code>/tmp</code>, un thread server socket e un gestore di uscita. Quando è disattivata, la rete resta nella normale memoria dell’app, come già previsto dal meccanismo alternativo di Stockfish. Senza attivare questa opzione, il codice si comporta esattamente come la versione originale. La modifica è documentata nel <a href=\"https://github.com/ciscoriordan/chess-best-move\">repository</a>."
+    "source": "Chess Best Next Move includes a small modification of Stockfish 19. On September 13, 2026, <code>src/shm.h</code> was changed so that an app embedding Stockfish can turn off its cross-process shared-memory store for the neural network. That store creates files in <code>/tmp</code>, a socket server thread and an exit handler. With the store turned off, the network is kept in ordinary app memory, which is Stockfish’s existing fallback. Without the switch, the source behaves exactly like the release. The change is documented in the <a href=\"https://github.com/ciscoriordan/chess-best-move\">repository</a>.",
+    "translation": "Chess Best Next Move include una piccola modifica a Stockfish 19. Il 13 settembre 2026, il file <code>src/shm.h</code> è stato modificato per permettere a un’app che incorpora Stockfish di disattivare la memoria condivisa tra processi usata per la rete neurale. Questa funzione crea file in <code>/tmp</code>, un thread server socket e un gestore di uscita. Quando è disattivata, la rete resta nella normale memoria dell’app, come già previsto dal meccanismo alternativo di Stockfish. Senza attivare questa opzione, il codice si comporta esattamente come la versione originale. La modifica è documentata nel <a href=\"https://github.com/ciscoriordan/chess-best-move\">repository</a>."
   },
   "43abf306f1f3b4db9ff0": {
     "origin": "deepl-reviewed",
@@ -1028,12 +1028,12 @@
     "source": "Depth, time, speed",
     "translation": "Profondità, tempo, velocità"
   },
-  "4490beadb81fce662938": {
-    "origin": "deepl-reviewed",
+  "7b464264b161a0456f6e": {
+    "origin": "App name update, December 2026",
     "reason": "Reviewed against English source; corrected semantics, chess terms and labels to match the Italian app.",
     "reviewedAt": "2026-10-15T02:41:23.092586+00:00",
-    "source": "<strong>Share</strong> an image from Photos or another app and choose Chess Best Move.",
-    "translation": "<strong>Condividi</strong> un’immagine da “Foto” o da un’altra app e seleziona “Chess Best Move”."
+    "source": "<strong>Share</strong> an image from Photos or another app and choose Chess Best Next Move.",
+    "translation": "<strong>Condividi</strong> un’immagine da “Foto” o da un’altra app e seleziona “Chess Best Next Move”."
   },
   "44fee8296e6421f25ac1": {
     "origin": "deepl-reviewed",
@@ -1182,12 +1182,12 @@
     "source": "On a board you set up by hand there is nothing the app can have got wrong, so every change to it makes a new board.",
     "translation": "Su una scacchiera impostata manualmente non c’è nulla che l’app possa aver sbagliato, quindi ogni modifica apportata crea una nuova scacchiera."
   },
-  "4deac68125ea3c1bcb5a": {
-    "origin": "deepl-reviewed",
+  "0836927cc79a98e0ddba": {
+    "origin": "App name update, December 2026",
     "reason": "Reviewed against English source; corrected semantics and Apple feature/action names, and matched purchase labels to the app.",
     "reviewedAt": "2026-10-15T02:42:18.054462+00:00",
-    "source": "The shortcut saves the screenshot and opens Chess Best Move. It uses your default think time and your existing unlimited access or analysis allowance. If any squares need a look, the app asks you to check them. A screenshot with no board never uses an analysis.",
-    "translation": "Il comando rapido salva lo screenshot e apre Chess Best Move. Usa il tempo di analisi predefinito e l’accesso illimitato o le analisi che hai già a disposizione. Se alcune case sono incerte, l’app ti chiede di controllarle. Uno screenshot senza scacchiera non consuma mai un’analisi."
+    "source": "The shortcut saves the screenshot and opens Chess Best Next Move. It uses your default think time and your existing unlimited access or analysis allowance. If any squares need a look, the app asks you to check them. A screenshot with no board never uses an analysis.",
+    "translation": "Il comando rapido salva lo screenshot e apre Chess Best Next Move. Usa il tempo di analisi predefinito e l’accesso illimitato o le analisi che hai già a disposizione. Se alcune case sono incerte, l’app ti chiede di controllarle. Uno screenshot senza scacchiera non consuma mai un’analisi."
   },
   "4df63a9535b2e5e3e0bd": {
     "origin": "deepl-reviewed",
@@ -1406,12 +1406,12 @@
     "source": "The app contacts the App Store even if you never buy anything. At every launch it reads unfinished transactions, your current purchases, your transaction history and the list of products. It checks your purchases again each time the app becomes active, and it loads the products when the purchase screen or the offer for 15 Analyses opens, or when the card that offers switching to the yearly plan appears. While the app is open, it checks your purchases once more when an active subscription or its billing grace period is due to end. It also contacts Apple when you buy something, when you restore purchases (which can ask you to sign in to your Apple Account), when you open subscription management, and, for weekly subscribers or during a billing grace period, to read the subscription’s renewal status.",
     "translation": "L’app si connette all’App Store anche se non si acquista mai nulla. Ad ogni avvio legge le transazioni non completate, gli acquisti attuali, la cronologia delle transazioni e l’elenco dei prodotti. Verifica nuovamente i tuoi acquisti ogni volta che l’app diventa attiva e carica i prodotti quando si apre la schermata di acquisto o l’offerta per 15 analisi, oppure quando compare la scheda che propone il passaggio al piano annuale. Mentre l’app è aperta, verifica ancora una volta i tuoi acquisti quando sta per scadere un abbonamento attivo o il relativo periodo di tolleranza di fatturazione. Inoltre, contatta Apple quando acquisti qualcosa, quando ripristini gli acquisti (operazione che potrebbe richiederti di accedere al tuo Apple Account), quando apri la gestione degli abbonamenti e, per gli abbonati settimanali o durante un periodo di tolleranza di fatturazione, per leggere lo stato di rinnovo dell’abbonamento."
   },
-  "5b765717c22f756bdfa7": {
-    "origin": "deepl-reviewed",
+  "11cfb4ecf8573f9d94cf": {
+    "origin": "App name update, December 2026",
     "reason": "Reviewed full legal, source attribution and sample text against English; corrected chess/technical semantics and preserved markup and license scope.",
     "reviewedAt": "2026-10-15T02:44:08.946620+00:00",
-    "source": "Chess Best Move is free software under the GNU General Public License version 3. Where to get the source code of each App Store version, and credits for Stockfish, its neural network and the fonts.",
-    "translation": "Chess Best Move è un software libero distribuito sotto la GNU General Public License versione 3. Dove trovare il codice sorgente di ciascuna versione dell’App Store e i crediti relativi a Stockfish, alla sua rete neurale e ai font."
+    "source": "Chess Best Next Move is free software under the GNU General Public License version 3. Where to get the source code of each App Store version, and credits for Stockfish, its neural network and the fonts.",
+    "translation": "Chess Best Next Move è un software libero distribuito sotto la GNU General Public License versione 3. Dove trovare il codice sorgente di ciascuna versione dell’App Store e i crediti relativi a Stockfish, alla sua rete neurale e ai font."
   },
   "5bf26ceef9dbb2c4f3f8": {
     "origin": "deepl-reviewed",
@@ -1441,12 +1441,12 @@
     "source": "Recognition and analysis both run on your iPhone or iPad. There is no account to create.",
     "translation": "Sia il riconoscimento che l’analisi avvengono sul tuo iPhone o iPad. Non è necessario creare alcun account."
   },
-  "5d8d4f8eec6618dc0e4c": {
-    "origin": "deepl-reviewed",
+  "75b6aca9e9cc62de5609": {
+    "origin": "App name update, December 2026",
     "reason": "Reviewed full legal, source attribution and sample text against English; corrected chess/technical semantics and preserved markup and license scope.",
     "reviewedAt": "2026-10-15T02:44:08.946560+00:00",
-    "source": "Chess Best Move is distributed under the GNU General Public License version 3 (GPLv3), and the source code of every App Store version is public, as GPLv3 requires.",
-    "translation": "Chess Best Move è distribuito sotto la GNU General Public License versione 3 (GPLv3) e il codice sorgente di ogni versione dell’App Store è pubblico, come richiesto dalla GPLv3."
+    "source": "Chess Best Next Move is distributed under the GNU General Public License version 3 (GPLv3), and the source code of every App Store version is public, as GPLv3 requires.",
+    "translation": "Chess Best Next Move è distribuito sotto la GNU General Public License versione 3 (GPLv3) e il codice sorgente di ogni versione dell’App Store è pubblico, come richiesto dalla GPLv3."
   },
   "5dce8d4951a95806abe3": {
     "origin": "deepl-reviewed",
@@ -1462,12 +1462,12 @@
     "source": "Why Is My Watch Not Getting a Result?",
     "translation": "Perché il mio Watch non riceve un risultato?"
   },
-  "5ec4dab7833b4f5eb67c": {
-    "origin": "deepl-reviewed",
+  "5bf67a558b433f03620a": {
+    "origin": "App name update, December 2026",
     "reason": "Reviewed against English source; corrected semantics and Apple feature/action names, and matched purchase labels to the app.",
     "reviewedAt": "2026-10-15T02:42:18.054515+00:00",
-    "source": "Answers about Chess Best Move: importing a screenshot, fixing a misread position, side to move and orientation, think time, the Find Best Move shortcut, free analyses, subscriptions and restoring purchases.",
-    "translation": "Risposte su Chess Best Move: importare screenshot, correggere posizioni lette male, scegliere tratto e orientamento, impostare il tempo di analisi, usare Trova mossa migliore, analisi gratuite, abbonamenti e ripristino degli acquisti."
+    "source": "Answers about Chess Best Next Move: importing a screenshot, fixing a misread position, side to move and orientation, think time, the Find Best Move shortcut, free analyses, subscriptions and restoring purchases.",
+    "translation": "Risposte su Chess Best Next Move: importare screenshot, correggere posizioni lette male, scegliere tratto e orientamento, impostare il tempo di analisi, usare Trova mossa migliore, analisi gratuite, abbonamenti e ripristino degli acquisti."
   },
   "5f21a095b3474e82650f": {
     "origin": "deepl-reviewed",
@@ -1483,12 +1483,12 @@
     "source": "<a href=\"https://storage.lczero.org/files/training_data\">Leela Chess Zero training data</a>",
     "translation": "<a href=\"https://storage.lczero.org/files/training_data\">Dati di addestramento di Leela Chess Zero</a>"
   },
-  "5f7079d6f78cbce3b071": {
-    "origin": "deepl-reviewed",
+  "9dd5a40b8dab8741eefe": {
+    "origin": "App name update, December 2026",
     "reason": "Reviewed against English source; corrected semantics, chess terms and labels to match the Italian app.",
     "reviewedAt": "2026-10-15T02:41:23.092598+00:00",
-    "source": "Then come back to Chess Best Move. Starting with version 1.0.15, Automatically Analyze New Screenshots is on by default in Settings. With Full Access to Photos, the app recognizes your newest chess screenshot if it was taken within two minutes. Unlimited users go straight to analysis; otherwise, tap Analyze to use an individual analysis. Uncertain boards open Check Position. You can turn automatic analysis off and use the Use latest screenshot button instead.",
-    "translation": "Poi torna a Chess Best Move. Dalla versione 1.0.15, Analizza automaticamente i nuovi screenshot è attivo di default in Impostazioni. Con l’accesso completo a Foto, l’app riconosce l’ultimo screenshot di scacchi se è stato scattato da meno di due minuti. Con l’accesso illimitato, l’analisi parte subito; altrimenti, tocca Analizza per usare un’analisi singola. Le posizioni incerte si aprono in Controlla posizione. Puoi disattivare l’analisi automatica e usare invece il pulsante Usa ultimo screenshot."
+    "source": "Then come back to Chess Best Next Move. Starting with version 1.0.15, Automatically Analyze New Screenshots is on by default in Settings. With Full Access to Photos, the app recognizes your newest chess screenshot if it was taken within two minutes. Unlimited users go straight to analysis; otherwise, tap Analyze to use an individual analysis. Uncertain boards open Check Position. You can turn automatic analysis off and use the Use latest screenshot button instead.",
+    "translation": "Poi torna a Chess Best Next Move. Dalla versione 1.0.15, Analizza automaticamente i nuovi screenshot è attivo di default in Impostazioni. Con l’accesso completo a Foto, l’app riconosce l’ultimo screenshot di scacchi se è stato scattato da meno di due minuti. Con l’accesso illimitato, l’analisi parte subito; altrimenti, tocca Analizza per usare un’analisi singola. Le posizioni incerte si aprono in Controlla posizione. Puoi disattivare l’analisi automatica e usare invece il pulsante Usa ultimo screenshot."
   },
   "5fba6ffb406e07da8f34": {
     "origin": "deepl-reviewed",
@@ -1602,12 +1602,12 @@
     "source": "The best move in standard notation, for example <span class=\"mono\">Nxf7+</span>, with the words under it: “Knight takes f7, check”.",
     "translation": "La mossa migliore in notazione standard, per esempio <span class=\"mono\">Nxf7+</span>, accompagnata dalla descrizione “Cavallo cattura in f7, scacco”."
   },
-  "68cbd892e8e9926edaa2": {
-    "origin": "deepl-reviewed",
+  "126073fd5f8d274a2e6b": {
+    "origin": "App name update, December 2026",
     "reason": "Reviewed against English source; corrected semantics and Apple feature/action names, and matched purchase labels to the app.",
     "reviewedAt": "2026-10-15T02:42:18.054510+00:00",
-    "source": "Chess Best Move is made for reviewing finished games, checking puzzles and studying positions.",
-    "translation": "Chess Best Move serve per rivedere partite concluse, verificare problemi e studiare posizioni."
+    "source": "Chess Best Next Move is made for reviewing finished games, checking puzzles and studying positions.",
+    "translation": "Chess Best Next Move serve per rivedere partite concluse, verificare problemi e studiare posizioni."
   },
   "698e902e7044ef500d5c": {
     "origin": "deepl-reviewed",
@@ -1700,12 +1700,12 @@
     "source": "Development material that is not needed to build the app is left out, including the program and the images used to train the recognition model. The README describes exactly what the repository contains.",
     "translation": "Il materiale di sviluppo non necessario per la compilazione dell’app è stato omesso, compreso il programma e le immagini utilizzate per addestrare il modello di riconoscimento. Il file README descrive esattamente il contenuto del repository."
   },
-  "6ea8c99db1d51e7287bd": {
-    "origin": "deepl-reviewed",
+  "b0979a7763a91a092262": {
+    "origin": "App name update, December 2026",
     "reason": "Reviewed full legal, source attribution and sample text against English; corrected chess/technical semantics and preserved markup and license scope.",
     "reviewedAt": "2026-10-15T02:44:08.946652+00:00",
-    "source": "Page Not Found · Chess Best Move",
-    "translation": "Pagina non trovata · Chess Best Move"
+    "source": "Page Not Found — Chess Best Next Move",
+    "translation": "Pagina non trovata — Chess Best Next Move"
   },
   "6ecc3df6bffdd06c58cd": {
     "origin": "deepl-reviewed",
@@ -1742,12 +1742,12 @@
     "source": "Up to 50 screenshot identifiers checked automatically, the times of up to 20 screenshots taken inside the app, and the time of your last explicit image selection. These prevent repeated automatic imports and keep a chosen image from being replaced.",
     "translation": "Gli identificatori di un massimo di 50 screenshot controllati automaticamente, gli orari di un massimo di 20 screenshot scattati mentre l’app era aperta e l’ora dell’ultima immagine scelta esplicitamente. Questi dati evitano importazioni automatiche ripetute e impediscono che l’immagine scelta venga sostituita."
   },
-  "70ed2b81440bbd1638b9": {
-    "origin": "deepl-reviewed",
+  "ca2e842bff30846775c4": {
+    "origin": "App name update, December 2026",
     "reason": "Reviewed full legal, source attribution and sample text against English; corrected chess/technical semantics and preserved markup and license scope.",
     "reviewedAt": "2026-10-15T02:44:08.946555+00:00",
-    "source": "Source Code · Chess Best Move",
-    "translation": "Codice sorgente · Chess Best Move"
+    "source": "Source Code — Chess Best Next Move",
+    "translation": "Codice sorgente — Chess Best Next Move"
   },
   "70fbb54bd5e6ff77ad44": {
     "origin": "deepl-reviewed",
@@ -1812,19 +1812,19 @@
     "source": "Pro Lifetime is a single payment that gives unlimited analyses, with no renewal. Buying it does not cancel an existing subscription; cancel the subscription in your Apple Account settings to stop its renewals.",
     "translation": "Pro a vita offre analisi illimitate con un solo pagamento, senza rinnovo. L’acquisto non annulla un abbonamento esistente; per interrompere i rinnovi, annullalo nelle impostazioni del tuo Apple Account."
   },
-  "733a06ef5eaa4a598480": {
-    "origin": "deepl-reviewed",
+  "4656116db1f6b5b2e1e8": {
+    "origin": "App name update, December 2026",
     "reason": "Reviewed against English source; corrected semantics and Apple feature/action names, and matched purchase labels to the app.",
     "reviewedAt": "2026-10-15T02:42:18.054444+00:00",
-    "source": "Add <strong>Find Best Move</strong> from Chess Best Move. Tap its Screenshot input, choose Select Variable, and select the output of Take Screenshot. It should read <strong>Find the best move in Screenshot</strong>, with a variable token and screenshot icon. A pale placeholder or the typed word “Screenshot” is not a connected image. Do not leave it set to Ask Each Time.",
-    "translation": "Aggiungi <strong>Trova mossa migliore</strong> di Chess Best Move. Tocca il campo Screenshot, scegli Seleziona variabile e seleziona il risultato di Scatta screenshot. Dovrebbe apparire <strong>Trova la mossa migliore in Screenshot</strong>, con una variabile e l’icona dello screenshot. Un segnaposto sbiadito o la parola “Screenshot” scritta a mano non sono un’immagine collegata. Non lasciare il campo su Chiedi ogni volta."
+    "source": "Add <strong>Find Best Move</strong> from Chess Best Next Move. Tap its Screenshot input, choose Select Variable, and select the output of Take Screenshot. It should read <strong>Find the best move in Screenshot</strong>, with a variable token and screenshot icon. A pale placeholder or the typed word “Screenshot” is not a connected image. Do not leave it set to Ask Each Time.",
+    "translation": "Aggiungi <strong>Trova mossa migliore</strong> di Chess Best Next Move. Tocca il campo Screenshot, scegli Seleziona variabile e seleziona il risultato di Scatta screenshot. Dovrebbe apparire <strong>Trova la mossa migliore in Screenshot</strong>, con una variabile e l’icona dello screenshot. Un segnaposto sbiadito o la parola “Screenshot” scritta a mano non sono un’immagine collegata. Non lasciare il campo su Chiedi ogni volta."
   },
-  "734562cf47a163f2eafc": {
-    "origin": "deepl-reviewed",
+  "ff59dc3d61387b4eff40": {
+    "origin": "App name update, December 2026",
     "reason": "Reviewed full legal text against English, preserving rights and obligations; corrected acknowledgment, App Store copy, product claims, purchase names, and Apple terms.",
     "reviewedAt": "2026-10-15T02:43:35.396762+00:00",
-    "source": "Chess Best Move is free software. Motomatic LLC licenses the app’s software to you under the GNU General Public License, version 3, as published by the Free Software Foundation. The full text of the license is at <a href=\"https://www.gnu.org/licenses/gpl-3.0.html\">https://www.gnu.org/licenses/gpl-3.0.html</a>. The app includes the Stockfish chess engine, which its authors license under GPLv3 or, at your option, any later version, and the app as a whole is distributed under GPLv3.",
-    "translation": "Chess Best Move è un software libero. Motomatic LLC concede in licenza il software dell’app all’utente ai sensi della GNU General Public License, versione 3, pubblicata dalla Free Software Foundation. Il testo completo della licenza è disponibile all’indirizzo <a href=\"https://www.gnu.org/licenses/gpl-3.0.html\">https://www.gnu.org/licenses/gpl-3.0.html</a>. L’app include il motore di scacchi Stockfish, che i suoi autori concedono in licenza sotto GPLv3 o, a tua discrezione, qualsiasi versione successiva, e l’app nel suo complesso è distribuita sotto GPLv3."
+    "source": "Chess Best Next Move is free software. Motomatic LLC licenses the app’s software to you under the GNU General Public License, version 3, as published by the Free Software Foundation. The full text of the license is at <a href=\"https://www.gnu.org/licenses/gpl-3.0.html\">https://www.gnu.org/licenses/gpl-3.0.html</a>. The app includes the Stockfish chess engine, which its authors license under GPLv3 or, at your option, any later version, and the app as a whole is distributed under GPLv3.",
+    "translation": "Chess Best Next Move è un software libero. Motomatic LLC concede in licenza il software dell’app all’utente ai sensi della GNU General Public License, versione 3, pubblicata dalla Free Software Foundation. Il testo completo della licenza è disponibile all’indirizzo <a href=\"https://www.gnu.org/licenses/gpl-3.0.html\">https://www.gnu.org/licenses/gpl-3.0.html</a>. L’app include il motore di scacchi Stockfish, che i suoi autori concedono in licenza sotto GPLv3 o, a tua discrezione, qualsiasi versione successiva, e l’app nel suo complesso è distribuita sotto GPLv3."
   },
   "734dd3eb66dac6e3a7fa": {
     "origin": "deepl-reviewed",
@@ -1987,12 +1987,12 @@
     "source": "Most chess sites do not allow engine help in games you are playing.",
     "translation": "La maggior parte dei siti di scacchi non consente l’uso di motori di scacchi durante le partite in corso."
   },
-  "7d0a55b809c35e761f4e": {
-    "origin": "deepl-reviewed",
+  "f99c636f00f1c21b89e3": {
+    "origin": "App name update, December 2026",
     "reason": "Reviewed full legal, source attribution and sample text against English; corrected chess/technical semantics and preserved markup and license scope.",
     "reviewedAt": "2026-10-15T02:44:08.946645+00:00",
-    "source": "Four sample chess positions to try Chess Best Move with.",
-    "translation": "Quattro posizioni scacchistiche di esempio con cui provare Chess Best Move."
+    "source": "Four sample chess positions to try Chess Best Next Move with.",
+    "translation": "Quattro posizioni scacchistiche di esempio con cui provare Chess Best Next Move."
   },
   "7d32f39bec691685b808": {
     "origin": "deepl-reviewed",
@@ -2127,12 +2127,12 @@
     "source": "Pro Weekly",
     "translation": "Pro settimanale"
   },
-  "8661fdd89c5fd4e15529": {
-    "origin": "deepl-reviewed",
+  "62f92c26c6c6d806fa46": {
+    "origin": "App name update, December 2026",
     "reason": "Reviewed full legal, source attribution and sample text against English; corrected chess/technical semantics and preserved markup and license scope.",
     "reviewedAt": "2026-10-15T02:44:08.946589+00:00",
-    "source": "Chess Best Move analyzes positions with Stockfish 19 (release tag <code>sf_19</code>), a free and open-source chess engine by the Stockfish developers.",
-    "translation": "Chess Best Move analizza le posizioni con Stockfish 19 (tag di rilascio <code>sf_19</code>), un motore scacchistico libero e open source realizzato dagli sviluppatori di Stockfish."
+    "source": "Chess Best Next Move analyzes positions with Stockfish 19 (release tag <code>sf_19</code>), a free and open-source chess engine by the Stockfish developers.",
+    "translation": "Chess Best Next Move analizza le posizioni con Stockfish 19 (tag di rilascio <code>sf_19</code>), un motore scacchistico libero e open source realizzato dagli sviluppatori di Stockfish."
   },
   "86c2dea9218fc9e31755": {
     "origin": "deepl-reviewed",
@@ -2232,12 +2232,12 @@
     "source": "How an Image Is Analyzed",
     "translation": "Come viene analizzata un’immagine"
   },
-  "8ef167e458238cbb749c": {
-    "origin": "deepl-reviewed",
+  "114ecb620ebe7263abca": {
+    "origin": "App name update, December 2026",
     "reason": "Reviewed full legal, source attribution and sample text against English; corrected chess/technical semantics and preserved markup and license scope.",
     "reviewedAt": "2026-10-15T02:44:08.946663+00:00",
-    "source": "This page does not exist on the Chess Best Move website.",
-    "translation": "Questa pagina non esiste sul sito web di Chess Best Move."
+    "source": "This page does not exist on the Chess Best Next Move website.",
+    "translation": "Questa pagina non esiste sul sito web di Chess Best Next Move."
   },
   "8f29d31ad45b1f7ba743": {
     "origin": "deepl-reviewed",
@@ -2274,12 +2274,12 @@
     "source": "Data handled by these services is covered by <a href=\"https://www.apple.com/legal/privacy/\">Apple’s Privacy Policy</a>. The app shares data with no other company.",
     "translation": "I dati gestiti da questi servizi sono disciplinati dall’<a href=\"https://www.apple.com/legal/privacy/\">Informativa sulla privacy di Apple</a>. L’app non condivide dati con altre aziende."
   },
-  "9209782e9fd498836174": {
-    "origin": "deepl-reviewed",
+  "d0a2e3783ce67095ccce": {
+    "origin": "App name update, December 2026",
     "reason": "Reviewed against English source for meaning, natural Italian, chess terminology, and official Apple UI terms; corrected where needed.",
     "reviewedAt": "2026-10-15T02:39:19.450863+00:00",
-    "source": "Chess Best Move: analyze chess positions from screenshots",
-    "translation": "Chess Best Move: analizza posizioni scacchistiche da screenshot"
+    "source": "Chess Best Next Move: analyze chess positions from screenshots",
+    "translation": "Chess Best Next Move: analizza posizioni scacchistiche da screenshot"
   },
   "920d055072721f5aa353": {
     "origin": "deepl-reviewed",
@@ -2407,12 +2407,12 @@
     "source": "If any part of these terms conflicts with GPLv3 as applied to the app’s software, GPLv3 controls, and that part does not apply to the software.",
     "translation": "Se una qualsiasi parte di questi termini è in conflitto con la GPLv3 applicata al software dell’app, prevale la GPLv3 e tale parte non si applica al software."
   },
-  "9b32fa5dfe1054d2f191": {
-    "origin": "deepl-reviewed",
+  "4244c7e40af1b68f3a33": {
+    "origin": "App name update, December 2026",
     "reason": "Reviewed full legal, source attribution and sample text against English; corrected chess/technical semantics and preserved markup and license scope.",
     "reviewedAt": "2026-10-15T02:44:08.946580+00:00",
-    "source": "Each App Store version of Chess Best Move has its own tag in the repository, so you can get the exact source of the version on your device. A tag is named <code>v</code> followed by the version number shown in the app under Settings &gt; About &gt; Version, without the build number in parentheses: for example, <code>v1.0</code> for “1.0 (3)”. Tags are never removed, so the source of older versions stays available.",
-    "translation": "Ogni versione di Chess Best Move presente sull’App Store ha un proprio tag nel repository, in modo da poter ottenere il codice sorgente esatto della versione presente sul proprio dispositivo. Un tag è denominato <code>v</code> seguito dal numero di versione visualizzato nell’app in Impostazioni &gt; Informazioni &gt; Versione, senza il numero di build tra parentesi: ad esempio, <code>v1.0</code> per “1.0 (3)”. I tag non vengono mai rimossi, quindi il codice sorgente delle versioni precedenti rimane disponibile."
+    "source": "Each App Store version of Chess Best Next Move has its own tag in the repository, so you can get the exact source of the version on your device. A tag is named <code>v</code> followed by the version number shown in the app under Settings &gt; About &gt; Version, without the build number in parentheses: for example, <code>v1.0</code> for “1.0 (3)”. Tags are never removed, so the source of older versions stays available.",
+    "translation": "Ogni versione di Chess Best Next Move presente sull’App Store ha un proprio tag nel repository, in modo da poter ottenere il codice sorgente esatto della versione presente sul proprio dispositivo. Un tag è denominato <code>v</code> seguito dal numero di versione visualizzato nell’app in Impostazioni &gt; Informazioni &gt; Versione, senza il numero di build tra parentesi: ad esempio, <code>v1.0</code> per “1.0 (3)”. I tag non vengono mai rimossi, quindi il codice sorgente delle versioni precedenti rimane disponibile."
   },
   "9bae918add9affa51189": {
     "origin": "deepl-reviewed",
@@ -2428,12 +2428,12 @@
     "source": "On your device, offline",
     "translation": "Sul tuo dispositivo, offline"
   },
-  "9ce60fc06f15b60584a8": {
-    "origin": "deepl-reviewed",
+  "e775861a62f3e89bef8a": {
+    "origin": "App name update, December 2026",
     "reason": "Reviewed against English source for meaning, natural Italian, chess terminology, and official Apple UI terms; corrected where needed.",
     "reviewedAt": "2026-10-15T02:39:19.451115+00:00",
-    "source": "Save a screenshot, then tap the widget to open Chess Best Move and analyze it. Widgets use your latest saved screenshot; they do not take a new one. <a href=\"support.html#widgets\">Add a widget</a>.",
-    "translation": "Salva uno screenshot, quindi tocca il widget per aprire Chess Best Move e analizzarlo. I widget utilizzano l’ultimo screenshot salvato; non ne acquisiscono uno nuovo. <a href=\"support.html#widgets\">Aggiungi un widget</a>."
+    "source": "Save a screenshot, then tap the widget to open Chess Best Next Move and analyze it. Widgets use your latest saved screenshot; they do not take a new one. <a href=\"support.html#widgets\">Add a widget</a>.",
+    "translation": "Salva uno screenshot, quindi tocca il widget per aprire Chess Best Next Move e analizzarlo. I widget utilizzano l’ultimo screenshot salvato; non ne acquisiscono uno nuovo. <a href=\"support.html#widgets\">Aggiungi un widget</a>."
   },
   "9e9708df92047ceba600": {
     "origin": "deepl-reviewed",
@@ -2498,12 +2498,12 @@
     "source": "The app handles many layouts, including full-width phone boards, a board beside an evaluation bar or at the side of an iPad screen, black bars around the image, dimmed pop-ups, drawn arrows, move dots and last-move highlights in any color. Textured board themes, boards whose top-left square is dark, and unusual piece sets, such as special event pieces, are harder to read. When a board’s colors are unlike any the app was trained on, it says so and asks you to check the pieces rather than guessing. Images smaller than 64 pixels on a side cannot be used.",
     "translation": "L’app gestisce molti layout: scacchiere a tutta larghezza sul telefono, accanto a una barra di valutazione o su un lato dello schermo di iPad, bordi neri intorno all’immagine, immagini oscurate da finestre sovrapposte, frecce, punti che indicano le mosse e l’ultima mossa evidenziata in qualsiasi colore. Sono più difficili da leggere le scacchiere con texture, quelle con la casa in alto a sinistra scura e i pezzi dallo stile insolito, per esempio quelli per eventi speciali. Se i colori sono diversi da quelli usati nell’addestramento, l’app lo segnala e chiede di controllare i pezzi. Non si possono usare immagini con un lato inferiore a 64 pixel."
   },
-  "a3161d3327e122a54349": {
-    "origin": "deepl-reviewed",
+  "194eb071ff18047330ee": {
+    "origin": "App name update, December 2026",
     "reason": "Reviewed full legal, source attribution and sample text against English; corrected chess/technical semantics and preserved markup and license scope.",
     "reviewedAt": "2026-10-15T02:44:08.946621+00:00",
-    "source": "Sample Positions · Chess Best Move",
-    "translation": "Posizioni di esempio · Chess Best Move"
+    "source": "Sample Positions — Chess Best Next Move",
+    "translation": "Posizioni di esempio — Chess Best Next Move"
   },
   "a33a7a46063641de2f2b": {
     "origin": "deepl-reviewed",
@@ -2561,12 +2561,12 @@
     "source": "© 2026 Motomatic LLC",
     "translation": "© 2026 Motomatic LLC"
   },
-  "a5d9c7bd6d2e5c64f729": {
-    "origin": "deepl-reviewed",
+  "5331050584a74d15f776": {
+    "origin": "App name update, December 2026",
     "reason": "Reviewed against English source for meaning, natural Italian, chess terminology, and official Apple UI terms; corrected where needed.",
     "reviewedAt": "2026-10-15T02:39:19.451139+00:00",
-    "source": "Chess Best Move is free software under the GNU General Public License version 3.",
-    "translation": "Chess Best Move è un software libero distribuito sotto la GNU General Public License versione 3."
+    "source": "Chess Best Next Move is free software under the GNU General Public License version 3.",
+    "translation": "Chess Best Next Move è un software libero distribuito sotto la GNU General Public License versione 3."
   },
   "a6bba8b11270ad6762e1": {
     "origin": "deepl-reviewed",
@@ -2582,12 +2582,12 @@
     "source": "<a href=\"source.html\">Source Code <span>GPLv3</span></a>",
     "translation": "<a href=\"source.html\">Codice sorgente <span>GPLv3</span></a>"
   },
-  "a7297ebfc3e41239c949": {
-    "origin": "deepl-reviewed",
+  "6cb04711f5c152809f31": {
+    "origin": "App name update, December 2026",
     "reason": "Reviewed privacy text against the English source; corrected storage, launch access, purchase and Apple terminology without changing disclosures.",
     "reviewedAt": "2026-10-15T02:43:01.145609+00:00",
-    "source": "The app asks for access to your photo library when you request your latest screenshot, either with the Allow access to your screenshots button on Home or by opening the app from a widget. Simply launching the app does not ask for access. iOS then lets you choose full access, limited access or no access. The permission prompt says: “Chess Best Move reads your most recent screenshot to find the chessboard in it. Your photos stay on your device.”",
-    "translation": "L’app chiede l’accesso alla libreria foto quando richiedi l’ultimo screenshot, tramite Consenti l’accesso agli screenshot nella schermata iniziale o aprendo l’app da un widget. Il semplice avvio non richiede l’accesso. iOS permette di scegliere tra accesso completo, limitato o nessun accesso. Il messaggio dice: “Chess Best Move legge il tuo screenshot più recente per individuare la scacchiera. Le tue foto restano sul dispositivo.”"
+    "source": "The app asks for access to your photo library when you request your latest screenshot, either with the Allow access to your screenshots button on Home or by opening the app from a widget. Simply launching the app does not ask for access. iOS then lets you choose full access, limited access or no access.",
+    "translation": "L’app chiede l’accesso alla libreria foto quando richiedi l’ultimo screenshot, tramite Consenti l’accesso agli screenshot nella schermata iniziale o aprendo l’app da un widget. Il semplice avvio non richiede l’accesso. iOS permette di scegliere tra accesso completo, limitato o nessun accesso."
   },
   "a800582714f9070b392e": {
     "origin": "deepl-reviewed",
@@ -2624,12 +2624,12 @@
     "source": "Finding the board, including “No board found” and images that cannot be read.",
     "translation": "Trovare la scacchiera, compresi i casi “Scacchiera non trovata” e le immagini illeggibili."
   },
-  "ac0ddf9a7f48f992502c": {
-    "origin": "deepl-reviewed",
+  "15d5fcf98765a7fded30": {
+    "origin": "App name update, December 2026",
     "reason": "Reviewed against English source; corrected semantics and Apple feature/action names, and matched purchase labels to the app.",
     "reviewedAt": "2026-10-15T02:42:18.054467+00:00",
-    "source": "Save a screenshot first. Touch and hold the Home Screen, then choose Edit &gt; Add Widget &gt; Chess Best Move. For the Lock Screen, touch and hold it, choose Customize, then Add Widgets.",
-    "translation": "Per prima cosa, salva uno screenshot. Tocca e tieni premuta la schermata Home, quindi seleziona Modifica &gt; Aggiungi widget &gt; Chess Best Move. Per la schermata di blocco, toccala e tienila premuta, seleziona Personalizza, quindi Aggiungi widget."
+    "source": "Save a screenshot first. Touch and hold the Home Screen, then choose Edit &gt; Add Widget &gt; Chess Best Next Move. For the Lock Screen, touch and hold it, choose Customize, then Add Widgets.",
+    "translation": "Per prima cosa, salva uno screenshot. Tocca e tieni premuta la schermata Home, quindi seleziona Modifica &gt; Aggiungi widget &gt; Chess Best Next Move. Per la schermata di blocco, toccala e tienila premuta, seleziona Personalizza, quindi Aggiungi widget."
   },
   "ac476b1527f33c8e6259": {
     "origin": "deepl-reviewed",
@@ -2862,12 +2862,12 @@
     "source": "Source Code",
     "translation": "Codice sorgente"
   },
-  "bc8ec2f4ecf8c7231814": {
-    "origin": "deepl-reviewed",
+  "dfbd4b98d586ae5da9ee": {
+    "origin": "App name update, December 2026",
     "reason": "Reviewed full legal text against English, preserving rights and obligations; corrected acknowledgment, App Store copy, product claims, purchase names, and Apple terms.",
     "reviewedAt": "2026-10-15T02:43:35.396748+00:00",
-    "source": "These terms apply to Chess Best Move (“the app”), made by Motomatic LLC (“Motomatic LLC”, “we”, “us”), when you get it from Apple’s App Store. This summary is for convenience; sections 2 to 17 are the terms.",
-    "translation": "Queste condizioni si applicano a Chess Best Move (“l’app”), realizzata da Motomatic LLC (“Motomatic LLC”, “noi”), quando la scarichi dall’App Store di Apple. Questo riepilogo è fornito per comodità; le condizioni sono riportate nelle sezioni da 2 a 17."
+    "source": "These terms apply to Chess Best Next Move (“the app”), made by Motomatic LLC (“Motomatic LLC”, “we”, “us”), when you get it from Apple’s App Store. This summary is for convenience; sections 2 to 17 are the terms.",
+    "translation": "Queste condizioni si applicano a Chess Best Next Move (“l’app”), realizzata da Motomatic LLC (“Motomatic LLC”, “noi”), quando la scarichi dall’App Store di Apple. Questo riepilogo è fornito per comodità; le condizioni sono riportate nelle sezioni da 2 a 17."
   },
   "bcbe3ac2d96f825b6abc": {
     "origin": "deepl-reviewed",
@@ -2925,12 +2925,12 @@
     "source": "Your best move, in 3 seconds. Automatic analysis, right on your device. On iPad, the green board and the analysis appear side by side, with a Check banner above Nf6+.",
     "translation": "La tua mossa migliore, in 3 secondi. Analisi automatica, direttamente sul tuo dispositivo. Su iPad, la scacchiera verde e l’analisi appaiono affiancate, con un banner “Scacco” sopra Nf6+."
   },
-  "c03745b6d78e514e54d6": {
-    "origin": "deepl-reviewed",
+  "ade47ce927c6d9a384c4": {
+    "origin": "App name update, December 2026",
     "reason": "Reviewed full legal, source attribution and sample text against English; corrected chess/technical semantics and preserved markup and license scope.",
     "reviewedAt": "2026-10-15T02:44:08.946576+00:00",
-    "source": "One additional term applies, as GPLv3 section 7(e) permits: Motomatic LLC does not grant rights under trademark law to use the name “Chess Best Move” or the app icon. See section 4 of the <a href=\"terms.html#additional-terms\">Terms of Use</a>.",
-    "translation": "Si applica una condizione aggiuntiva, come consentito dalla sezione 7(e) della GPLv3: Motomatic LLC non concede diritti sui marchi per usare il nome “Chess Best Move” o l’icona dell’app. Vedi la sezione 4 delle <a href=\"terms.html#additional-terms\">Condizioni d’uso</a>."
+    "source": "One additional term applies, as GPLv3 section 7(e) permits: Motomatic LLC does not grant rights under trademark law to use the name “Chess Best Next Move” or the app icon. See section 4 of the <a href=\"terms.html#additional-terms\">Terms of Use</a>.",
+    "translation": "Si applica una condizione aggiuntiva, come consentito dalla sezione 7(e) della GPLv3: Motomatic LLC non concede diritti sui marchi per usare il nome “Chess Best Next Move” o l’icona dell’app. Vedi la sezione 4 delle <a href=\"terms.html#additional-terms\">Condizioni d’uso</a>."
   },
   "c0af241bf00f376618f9": {
     "origin": "deepl-reviewed",
@@ -3198,12 +3198,12 @@
     "source": "<span class=\"n\">9.</span>Limitation of Liability",
     "translation": "<span class=\"n\">9.</span> Limitazione di responsabilità"
   },
-  "d76cbc05237980e002c5": {
-    "origin": "deepl-reviewed",
+  "92fbed3efefe746e532d": {
+    "origin": "App name update, December 2026",
     "reason": "Reviewed against English source; corrected semantics and Apple feature/action names, and matched purchase labels to the app.",
     "reviewedAt": "2026-10-15T02:42:18.054516+00:00",
-    "source": "Privacy Policy · Chess Best Move",
-    "translation": "Informativa sulla privacy · Chess Best Move"
+    "source": "Privacy Policy — Chess Best Next Move",
+    "translation": "Informativa sulla privacy — Chess Best Next Move"
   },
   "d7852cd0d2453e8c9b71": {
     "origin": "deepl-reviewed",
@@ -3409,12 +3409,12 @@
     "source": "Screenshots stay on your device",
     "translation": "Gli screenshot rimangono sul tuo dispositivo"
   },
-  "e325ec6b5643acf2a5bb": {
-    "origin": "deepl-reviewed",
+  "515cee5a464f8f8b1451": {
+    "origin": "App name update, December 2026",
     "reason": "Reviewed full legal text against English, preserving rights and obligations; corrected acknowledgment, App Store copy, product claims, purchase names, and Apple terms.",
     "reviewedAt": "2026-10-15T02:43:35.396713+00:00",
-    "source": "Terms of Use (End User License Agreement) · Chess Best Move",
-    "translation": "Condizioni d’uso (Contratto di licenza con l’utente finale) · Chess Best Move"
+    "source": "Terms of Use (End User License Agreement) — Chess Best Next Move",
+    "translation": "Condizioni d’uso (Contratto di licenza con l’utente finale) — Chess Best Next Move"
   },
   "e36cbb5b86ec82523a3b": {
     "origin": "manual-reviewed",
@@ -3444,12 +3444,12 @@
     "source": "Free software",
     "translation": "Software libero"
   },
-  "e5b780d4f4694bfae9f0": {
-    "origin": "deepl-reviewed",
+  "1ca012197497dd55fc9c": {
+    "origin": "App name update, December 2026",
     "reason": "Reviewed full legal, source attribution and sample text against English; corrected chess/technical semantics and preserved markup and license scope.",
     "reviewedAt": "2026-10-15T02:44:08.946554+00:00",
-    "source": "Terms of use and end user license agreement for the Chess Best Move iOS app: the GNU General Public License version 3, in-app purchases and subscriptions, and the terms Apple requires.",
-    "translation": "Condizioni d’uso e contratto di licenza con l’utente finale per l’app iOS Chess Best Move: la GNU General Public License versione 3, acquisti in-app e abbonamenti, nonché i termini richiesti da Apple."
+    "source": "Terms of use and end user license agreement for the Chess Best Next Move iOS app: the GNU General Public License version 3, in-app purchases and subscriptions, and the terms Apple requires.",
+    "translation": "Condizioni d’uso e contratto di licenza con l’utente finale per l’app iOS Chess Best Next Move: la GNU General Public License versione 3, acquisti in-app e abbonamenti, nonché i termini richiesti da Apple."
   },
   "e63086c5d9c25186e26f": {
     "origin": "deepl-reviewed",
@@ -3815,12 +3815,12 @@
     "source": "Reopen the app or tap Analyze on your iPhone, iPad, or Apple Watch to see your next best move.",
     "translation": "Riapri l’app o tocca Analizza su iPhone, iPad o Apple Watch per vedere la tua prossima mossa migliore."
   },
-  "98e9bf3edd5e36f1d395": {
-    "origin": "manual-reviewed",
+  "f7ea7d44949360bc0f6c": {
+    "origin": "App name update, December 2026",
     "reason": "Owner requested concise launch instructions and the localized Apple badge used on Tonos; reviewed for natural wording and device names.",
     "reviewedAt": "2026-10-22T19:40:51.269417+00:00",
-    "source": "Get Chess Best Move on the App Store",
-    "translation": "Scarica Chess Best Move sull’App Store"
+    "source": "Get Chess Best Next Move on the App Store",
+    "translation": "Scarica Chess Best Next Move sull’App Store"
   },
   "d7fd37b3038676173a7a": {
     "origin": "manual-reviewed",
@@ -3927,10 +3927,10 @@
     "reason": "Matched the reviewed 1.0.27 screenshot captions, current interface, and Watch case/band artwork.",
     "reviewedAt": "2026-10-23T01:46:34.532239+00:00"
   },
-  "d91e6ba56dee639c9123": {
-    "source": "The Watch app is included. You'll need watchOS 26 or later and a paired iPhone with Chess Best Move installed.",
-    "translation": "L’app per Watch è inclusa. Servono watchOS 26 o successivo e un iPhone abbinato con Chess Best Move installato.",
-    "origin": "editorial",
+  "44b857ab4510c2721b48": {
+    "source": "The Watch app is included. You'll need watchOS 26 or later and a paired iPhone with Chess Best Next Move installed.",
+    "translation": "L’app per Watch è inclusa. Servono watchOS 26 o successivo e un iPhone abbinato con Chess Best Next Move installato.",
+    "origin": "App name update, December 2026",
     "reason": "Reviewed for direct instructions, natural phrasing, current result behavior, and exact localized app control names.",
     "reviewedAt": "2026-10-23T02:32:27.044431+00:00"
   },
@@ -4018,33 +4018,33 @@
     "reason": "Reviewed for direct instructions, natural phrasing, current result behavior, and exact localized app control names.",
     "reviewedAt": "2026-10-23T02:32:27.044730+00:00"
   },
-  "ccae6c76af30fcbb6fd3": {
-    "source": "Install Chess Best Move on your iPhone and Apple Watch.",
-    "translation": "Installa Chess Best Move sull’iPhone e sull’Apple Watch.",
-    "origin": "editorial",
+  "ab7a3778396c5b25f5c2": {
+    "source": "Install Chess Best Next Move on your iPhone and Apple Watch.",
+    "translation": "Installa Chess Best Next Move sull’iPhone e sull’Apple Watch.",
+    "origin": "App name update, December 2026",
     "reason": "Reviewed for direct instructions, natural phrasing, current result behavior, and exact localized app control names.",
     "reviewedAt": "2026-10-23T02:32:27.044731+00:00"
   },
-  "d8d062aa26d8e126d1b9": {
-    "source": "On your iPhone, open Chess Best Move and tap <strong>Allow access to your screenshots</strong>. Allow Full Access to Photos.",
-    "translation": "Sull’iPhone, apri Chess Best Move e tocca <strong>Consenti l’accesso agli screenshot</strong>. Consenti l’accesso completo a Foto.",
-    "origin": "editorial",
+  "946b2e0fb9c7304b81a9": {
+    "source": "On your iPhone, open Chess Best Next Move and tap <strong>Allow access to your screenshots</strong>. Allow Full Access to Photos.",
+    "translation": "Sull’iPhone, apri Chess Best Next Move e tocca <strong>Consenti l’accesso agli screenshot</strong>. Consenti l’accesso completo a Foto.",
+    "origin": "App name update, December 2026",
     "reason": "Reviewed for direct instructions, natural phrasing, current result behavior, and exact localized app control names.",
     "reviewedAt": "2026-10-23T02:32:27.044732+00:00"
   },
-  "1e232db86ef72a5e613d": {
-    "source": "Take a screenshot of the chess position you want to study. Leave Chess Best Move in the background on your iPhone.",
-    "translation": "Fai uno screenshot della posizione di scacchi che vuoi studiare. Lascia Chess Best Move in background sull’iPhone.",
-    "origin": "editorial",
+  "e2de6c8e588e2b7cee5e": {
+    "source": "Take a screenshot of the chess position you want to study. Leave Chess Best Next Move in the background on your iPhone.",
+    "translation": "Fai uno screenshot della posizione di scacchi che vuoi studiare. Lascia Chess Best Next Move in background sull’iPhone.",
+    "origin": "App name update, December 2026",
     "reason": "Reviewed for direct instructions, natural phrasing, current result behavior, and exact localized app control names.",
     "reviewedAt": "2026-10-23T02:32:27.044734+00:00"
   },
-  "c8d47e9f03d29c46dc6d": {
-    "origin": "editorial",
+  "48f1a208a7429b94730e": {
+    "origin": "App name update, December 2026",
     "reason": "Match the current native Watch button label.",
     "reviewedAt": "2026-12-07T16:00:00Z",
-    "source": "Open Chess Best Move on your Watch and tap <strong>Analyze Latest</strong>.",
-    "translation": "Apri Chess Best Move sul Watch e tocca <strong>Analizza l’ultima</strong>."
+    "source": "Open Chess Best Next Move on your Watch and tap <strong>Analyze Latest</strong>.",
+    "translation": "Apri Chess Best Next Move sul Watch e tocca <strong>Analizza l’ultima</strong>."
   },
   "66d34fa0a69b9d9156f4": {
     "source": "Give it a few seconds. The move and board will appear on your Watch, with a tap to let you know they're ready.",
@@ -4109,10 +4109,10 @@
     "reason": "Reviewed for direct instructions, natural phrasing, current result behavior, and exact localized app control names.",
     "reviewedAt": "2026-10-23T02:32:27.044748+00:00"
   },
-  "14877135ed61dd08b4c8": {
-    "source": "Try the app with one of these positions. Press and hold an image, choose Add to Photos, then open Chess Best Move and import it.",
-    "translation": "Prova l’app con una di queste posizioni. Tieni premuta un’immagine, scegli Aggiungi a Foto, poi apri Chess Best Move e importala.",
-    "origin": "editorial",
+  "8dc4303e31887308709a": {
+    "source": "Try the app with one of these positions. Press and hold an image, choose Add to Photos, then open Chess Best Next Move and import it.",
+    "translation": "Prova l’app con una di queste posizioni. Tieni premuta un’immagine, scegli Aggiungi a Foto, poi apri Chess Best Next Move e importala.",
+    "origin": "App name update, December 2026",
     "reason": "Reviewed for direct instructions, natural phrasing, current result behavior, and exact localized app control names.",
     "reviewedAt": "2026-10-23T02:32:27.044749+00:00"
   },
@@ -4137,10 +4137,10 @@
     "reason": "Reviewed for direct instructions, natural phrasing, current result behavior, and exact localized app control names.",
     "reviewedAt": "2026-10-23T02:32:27.044753+00:00"
   },
-  "2b04abd915d9e67bc66c": {
-    "source": "Open Chess Best Move on your iPhone and check that it has Full Access to Photos. Then leave it in the background, keep your iPhone nearby, and try again on the Watch. The screenshot must be saved on your phone; the Watch can't download it from iCloud Photos.",
-    "translation": "Apri Chess Best Move sull’iPhone e controlla che abbia l’accesso completo a Foto. Poi lascia l’app in background, tieni l’iPhone vicino e riprova sul Watch. Lo screenshot deve essere salvato sul telefono: il Watch non può scaricarlo da Foto di iCloud.",
-    "origin": "editorial",
+  "4c6a06982b9f8a29bcea": {
+    "source": "Open Chess Best Next Move on your iPhone and check that it has Full Access to Photos. Then leave it in the background, keep your iPhone nearby, and try again on the Watch. The screenshot must be saved on your phone; the Watch can't download it from iCloud Photos.",
+    "translation": "Apri Chess Best Next Move sull’iPhone e controlla che abbia l’accesso completo a Foto. Poi lascia l’app in background, tieni l’iPhone vicino e riprova sul Watch. Lo screenshot deve essere salvato sul telefono: il Watch non può scaricarlo da Foto di iCloud.",
+    "origin": "App name update, December 2026",
     "reason": "Clarified that the app needs Photos permission and must return to the background before retrying from Watch.",
     "reviewedAt": "2026-10-23T02:33:35.955592+00:00"
   },
@@ -4403,12 +4403,12 @@
     "source": "Screenshots and chess positions are analyzed on your iPhone or iPad and are never uploaded. The app has no accounts and no ads, and it does not track you. From version 1.0.46, copies installed from the App Store send Motomatic LLC’s own server, hosted on Cloudflare, a random identifier that the app creates, Apple’s signed records of the app download and of your in-app purchases, and Apple Ads attribution, so that we can measure which Apple Ads campaigns and keywords lead to purchases. This is described under <a href=\"#measurement\">Purchase Measurement</a>. The other outside parties are Apple services that the app uses through iOS: the App Store for purchases, AdServices for Apple Ads attribution, iCloud Photos and iCloud Keychain if you use them, and Shortcuts and Siri.",
     "translation": "Gli screenshot e le posizioni scacchistiche vengono analizzati sul tuo iPhone o iPad e non vengono mai caricati online. L’app non ha account né pubblicità e non ti traccia. Dalla versione 1.0.46, le copie installate dall’App Store inviano al server gestito da Motomatic LLC, ospitato su Cloudflare, un identificatore casuale creato dall’app, i record firmati da Apple del download dell’app e dei tuoi acquisti in-app e l’attribuzione di Apple Ads, per permetterci di misurare quali campagne e parole chiave di Apple Ads portano ad acquisti. È descritto in <a href=\"#measurement\">Misurazione degli acquisti</a>. Gli altri servizi esterni sono quelli Apple utilizzati tramite iOS: App Store per gli acquisti, AdServices per l’attribuzione di Apple Ads, Foto di iCloud e Portachiavi iCloud se li usi, Comandi Rapidi e Siri."
   },
-  "6181d4f7187448431a0c": {
-    "origin": "manual",
+  "af8dcd9d11b3a43dab20": {
+    "origin": "App name update, December 2026",
     "reason": "Authored for the version 1.0.46 purchase measurement disclosure (owner decision, 2026-11-21). Reviewed against the English source, the app client and the analytics backend, using the terminology already reviewed for this locale.",
     "reviewedAt": "2026-11-22T03:23:47.683028+00:00",
-    "source": "From version 1.0.46, Chess Best Move measures which Apple Ads campaigns and keywords lead to purchases. Only copies installed from the App Store take part. Copies installed through TestFlight, the copy Apple uses for App Review, the simulator and copies built with Xcode send nothing, and earlier versions of the app send nothing.",
-    "translation": "Dalla versione 1.0.46, Chess Best Move misura quali campagne e parole chiave di Apple Ads portano ad acquisti. Partecipano solo le copie installate dall’App Store. Le copie installate tramite TestFlight, la copia che Apple usa per App Review, il simulatore e le copie compilate con Xcode non inviano nulla, e nemmeno le versioni precedenti dell’app inviano nulla."
+    "source": "From version 1.0.46, Chess Best Next Move measures which Apple Ads campaigns and keywords lead to purchases. Only copies installed from the App Store take part. Copies installed through TestFlight, the copy Apple uses for App Review, the simulator and copies built with Xcode send nothing, and earlier versions of the app send nothing.",
+    "translation": "Dalla versione 1.0.46, Chess Best Next Move misura quali campagne e parole chiave di Apple Ads portano ad acquisti. Partecipano solo le copie installate dall’App Store. Le copie installate tramite TestFlight, la copia che Apple usa per App Review, il simulatore e le copie compilate con Xcode non inviano nulla, e nemmeno le versioni precedenti dell’app inviano nulla."
   },
   "0432f83f5fcb532ec9be": {
     "origin": "manual",
@@ -4592,19 +4592,19 @@
     "source": "Apple gives developers App Store sales reports and, only if you chose to share analytics with app developers, crash logs and App Analytics. Apple does not include your name or Apple Account in them.",
     "translation": "Apple fornisce agli sviluppatori i rapporti sulle vendite dell’App Store e, solo se hai scelto di condividere i dati analitici con gli sviluppatori dell’app, i registri degli arresti anomali e App Analytics. Apple non include il tuo nome né il tuo Apple Account in tali dati."
   },
-  "55384f8f7cbe00c65911": {
-    "origin": "manual",
+  "e8d6ac128c7601653bb6": {
+    "origin": "App name update, December 2026",
     "reason": "Authored for the version 1.0.46 purchase measurement disclosure (owner decision, 2026-11-21). Reviewed against the English source, the app client and the analytics backend, using the terminology already reviewed for this locale.",
     "reviewedAt": "2026-11-22T03:23:47.683028+00:00",
-    "source": "Questions about this policy or about how the app handles data, or a request to see or delete your purchase measurement records? Email <a href=\"mailto:support@motomatic.com\">support@motomatic.com</a>. Chess Best Move is made by Motomatic LLC.",
-    "translation": "Hai domande su questa informativa o sul trattamento dei dati nell’app, oppure vuoi consultare o eliminare i tuoi record di misurazione degli acquisti? Scrivi a <a href=\"mailto:support@motomatic.com\">support@motomatic.com</a>. Chess Best Move è realizzata da Motomatic LLC."
+    "source": "Questions about this policy or about how the app handles data, or a request to see or delete your purchase measurement records? Email <a href=\"mailto:support@motomatic.com\">support@motomatic.com</a>. Chess Best Next Move is made by Motomatic LLC.",
+    "translation": "Hai domande su questa informativa o sul trattamento dei dati nell’app, oppure vuoi consultare o eliminare i tuoi record di misurazione degli acquisti? Scrivi a <a href=\"mailto:support@motomatic.com\">support@motomatic.com</a>. Chess Best Next Move è realizzata da Motomatic LLC."
   },
-  "463b37f26f0fd2f098f6": {
-    "origin": "manual",
+  "1320cbdb261950e22d68": {
+    "origin": "App name update, December 2026",
     "reason": "Authored for the version 1.0.46 purchase measurement disclosure (owner decision, 2026-11-21). Reviewed against the English source, the app client and the analytics backend, using the terminology already reviewed for this locale.",
     "reviewedAt": "2026-11-22T03:23:47.683028+00:00",
-    "source": "Privacy policy for the Chess Best Move iOS app. Screenshots are analyzed on your device and never uploaded. From version 1.0.46, App Store installs send Motomatic LLC a random identifier, purchase records and Apple Ads attribution to measure which ads lead to purchases.",
-    "translation": "Informativa sulla privacy per l’app Chess Best Move per iOS. Gli screenshot vengono analizzati sul dispositivo e non vengono mai caricati online. Dalla versione 1.0.46, le installazioni dall’App Store inviano a Motomatic LLC un identificatore casuale, i dati degli acquisti e l’attribuzione di Apple Ads, per misurare quali annunci portano ad acquisti."
+    "source": "Privacy policy for the Chess Best Next Move iOS app. Screenshots are analyzed on your device and never uploaded. From version 1.0.46, App Store installs send Motomatic LLC a random identifier, purchase records and Apple Ads attribution to measure which ads lead to purchases.",
+    "translation": "Informativa sulla privacy per l’app Chess Best Next Move per iOS. Gli screenshot vengono analizzati sul dispositivo e non vengono mai caricati online. Dalla versione 1.0.46, le installazioni dall’App Store inviano a Motomatic LLC un identificatore casuale, i dati degli acquisti e l’attribuzione di Apple Ads, per misurare quali annunci portano ad acquisti."
   },
   "9647ddc4efe129c0c1e8": {
     "origin": "manual",

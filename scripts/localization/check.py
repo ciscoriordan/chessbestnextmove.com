@@ -13,6 +13,12 @@ from site_locales import CAPTURE_FALLBACKS, STORE_LOCALES
 root=website.ROOT
 problems=[]
 count=0
+wordmark=root/'images/wordmark.svg'
+wordmark_svg=ET.fromstring(wordmark.read_text())
+wordmark_title=wordmark_svg.find('{http://www.w3.org/2000/svg}title')
+if wordmark_title is None or wordmark_title.text != website.APP_NAME:
+    problems.append('wordmark SVG must use the current app name')
+wordmark_key='v='+hashlib.sha256(wordmark.read_bytes()).hexdigest()[:12]
 for language in website.LANGUAGES:
     for page in website.PAGES:
         path=root/page if language=='en' else root/language/page
@@ -21,8 +27,24 @@ for language in website.LANGUAGES:
         def check(condition,message):
             if not condition:problems.append(f'{path.relative_to(root)}: {message}')
         check(soup.html.get('lang')==language,'wrong html language')
-        check({x['hreflang'] for x in soup.select('link[rel=alternate][hreflang]')}
-              == set(website.LANGUAGES) | {'x-default'}, 'incorrect language alternatives')
+        check({x['hreflang']: x['href'] for x in soup.select('link[rel=alternate][hreflang]')}
+              == {code: website.page_url(code, page) for code in website.LANGUAGES}
+              | {'x-default': website.page_url('en', page)}, 'incorrect language alternatives')
+        check(website.APP_NAME in soup.title.get_text(), 'page title must use the current app name')
+        for image in soup.select('img.wordmark'):
+            check(image.get('alt')==website.APP_NAME, 'wordmark must have the current accessible name')
+            check(image.get('height')==wordmark_svg.get('height') and image.get('width')==wordmark_svg.get('width'),
+                  'wordmark dimensions differ from SVG')
+            check(urlsplit(image['src']).query==wordmark_key, 'wordmark cache key is stale')
+        if page!='404.html':
+            expected_url=website.page_url(language, page)
+            canonical=soup.select_one('link[rel=canonical]')
+            share_url=soup.select_one('meta[property="og:url"]')
+            share_image=soup.select_one('meta[property="og:image"]')
+            check(canonical is not None and canonical['href']==expected_url, 'incorrect canonical URL')
+            check(share_url is not None and share_url['content']==expected_url, 'incorrect sharing URL')
+            check(share_image is not None and share_image['content']==website.ORIGIN+'/images/app-icon-1024.png',
+                  'incorrect sharing image URL')
         check({x['hreflang'] for x in soup.select('.language-picker a')}
               == set(website.LANGUAGES), 'incorrect language choices')
         check(len(soup.select('.language-picker [aria-current=page]'))==1,'missing selected language')
@@ -74,9 +96,13 @@ for language in website.LANGUAGES:
             setup=soup.select_one('#apple-watch ol.watch-setup')
             check(setup is not None and len(setup.find_all('li',recursive=False))>=4,
                   'Watch setup must be an ordered list of steps')
-urls=ET.fromstring((root/'sitemap.xml').read_text())
-if len(urls)!=len(website.LANGUAGES)*(len(website.PAGES)-1):
+urls=ET.fromstring((root/'sitemap.xml').read_text()).findall('.//{*}loc')
+expected_urls={website.page_url(language, page) for language in website.LANGUAGES
+               for page in website.PAGES if page!='404.html'}
+if len(urls)!=len(expected_urls) or {url.text for url in urls}!=expected_urls:
     problems.append('sitemap must list all public pages in all website locales')
+if f'Sitemap: {website.ORIGIN}/sitemap.xml' not in (root/'robots.txt').read_text().splitlines():
+    problems.append('robots.txt must point to the site sitemap')
 manifest=json.loads((root/'images/flags/manifest.json').read_text())
 for flag in (root/'images/flags').glob('*.svg'):
     expected=manifest['files'][flag.stem]['sha256']

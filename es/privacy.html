@@ -4,12 +4,12 @@
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1" name="viewport"/>
-<title>Política de privacidad · Chess Best Move</title>
-<meta content="Política de privacidad de Chess Best Move para iOS. Las capturas se analizan en tu dispositivo y nunca se suben a ningún servidor. A partir de la versión 1.0.46, las instalaciones del App Store envían a Motomatic LLC un identificador aleatorio, los registros de compra y la atribución de Apple Ads para medir qué anuncios generan compras." name="description"/>
+<title>Política de privacidad — Chess Best Next Move</title>
+<meta content="Política de privacidad de Chess Best Next Move para iOS. Las capturas se analizan en tu dispositivo y nunca se suben a ningún servidor. A partir de la versión 1.0.46, las instalaciones del App Store envían a Motomatic LLC un identificador aleatorio, los registros de compra y la atribución de Apple Ads para medir qué anuncios generan compras." name="description"/>
 <link href="https://chessbestmove.app/es/privacy.html" rel="canonical"/>
 <meta content="website" property="og:type"/>
-<meta content="Política de privacidad · Chess Best Move" property="og:title"/>
-<meta content="Política de privacidad de Chess Best Move para iOS. Las capturas se analizan en tu dispositivo y nunca se suben a ningún servidor. A partir de la versión 1.0.46, las instalaciones del App Store envían a Motomatic LLC un identificador aleatorio, los registros de compra y la atribución de Apple Ads para medir qué anuncios generan compras." property="og:description"/>
+<meta content="Política de privacidad — Chess Best Next Move" property="og:title"/>
+<meta content="Política de privacidad de Chess Best Next Move para iOS. Las capturas se analizan en tu dispositivo y nunca se suben a ningún servidor. A partir de la versión 1.0.46, las instalaciones del App Store envían a Motomatic LLC un identificador aleatorio, los registros de compra y la atribución de Apple Ads para medir qué anuncios generan compras." property="og:description"/>
 <meta content="https://chessbestmove.app/es/privacy.html" property="og:url"/>
 <meta content="https://chessbestmove.app/images/app-icon-1024.png" property="og:image"/>
 <meta content="dark" name="color-scheme"/>
@@ -29,7 +29,7 @@
 <header class="site-header">
 <div class="wrap">
 <a class="brand" href="./">
-<img alt="Chess Best Move" class="wordmark" height="29" src="../images/wordmark.svg" width="224"/>
+<img alt="Chess Best Next Move" class="wordmark" height="22" src="../images/wordmark.svg?v=35d7742406cd" width="224"/>
 </a>
 <button aria-controls="site-menu" aria-expanded="false" class="nav-toggle" type="button">
 <span aria-hidden="true" class="nav-toggle-icon"></span>
@@ -78,7 +78,7 @@
 </section>
 <section aria-labelledby="measurement-title" id="measurement">
 <h2 id="measurement-title">Medición de compras</h2>
-<p>A partir de la versión 1.0.46, Chess Best Move mide qué campañas y palabras clave de Apple Ads generan compras. Solo participan las copias instaladas desde el App Store. Las copias instaladas con TestFlight, la copia que Apple usa para App Review, el simulador y las copias compiladas con Xcode no envían nada, y las versiones anteriores de la app tampoco envían nada.</p>
+<p>A partir de la versión 1.0.46, Chess Best Next Move mide qué campañas y palabras clave de Apple Ads generan compras. Solo participan las copias instaladas desde el App Store. Las copias instaladas con TestFlight, la copia que Apple usa para App Review, el simulador y las copias compiladas con Xcode no envían nada, y las versiones anteriores de la app tampoco envían nada.</p>
 <p>Las copias del App Store envían lo siguiente al servidor propio de Motomatic LLC, que funciona en Cloudflare Workers y guarda sus registros en una base de datos Cloudflare D1:</p>
 <ul>
 <li>Un identificador aleatorio. La primera vez que se abre, la app crea un UUID aleatorio y un secreto aleatorio y los guarda en un elemento del Llavero de tu dispositivo. El identificador no se deriva de tu dispositivo, de tu cuenta de Apple ni del identificador de publicidad, y no contiene ningún nombre ni dirección de correo electrónico. El servidor guarda el identificador y un hash unidireccional del secreto, que demuestra que las solicitudes posteriores proceden de la misma instalación. Cuando compras algo en la app, el identificador se adjunta a la compra como token de cuenta de la app de Apple (app account token), por lo que los registros de esa compra firmados por Apple lo incluyen.</li>
@@ -109,7 +109,7 @@
 <h2 id="photos-title">Fotos y capturas de pantalla</h2>
 <p>Puedes introducir una posición en la aplicación de varias formas. Cada una de ellas proporciona a la aplicación una única imagen, que se analiza en tu dispositivo.</p>
 <h3 id="latest-screenshot">Usar última captura</h3>
-<p>La app solicita acceso a tu fototeca cuando pides la última captura, ya sea con el botón «Permitir acceso a tus capturas» de la pantalla de inicio o al abrirla desde un widget. Abrir la app normalmente no solicita acceso. iOS te deja elegir acceso completo, limitado o ninguno. El aviso dice: «Chess Best Move lee tu captura de pantalla más reciente para encontrar el tablero de ajedrez que contiene. Tus fotos permanecen en tu dispositivo».</p>
+<p>La app solicita acceso a tu fototeca cuando pides la última captura, ya sea con el botón «Permitir acceso a tus capturas» de la pantalla de inicio o al abrirla desde un widget. Abrir la app normalmente no solicita acceso. iOS te deja elegir acceso completo, limitado o ninguno.</p>
 <p>Con acceso completo, la app busca imágenes recientes marcadas como capturas y excluye las fotos ocultas. Mientras se muestra la pantalla de inicio, al cambiar la fototeca o al activarse la app, lee el identificador de la captura, su fecha de creación (por ejemplo, para mostrar «Capturada hace 12 s») y una miniatura de unos 144 píxeles para el botón. La imagen completa se carga cuando pides un análisis con ese botón o un widget. Desde la versión 1.0.15, «Analizar automáticamente las nuevas capturas de pantalla» está activado por defecto. Al abrir o reanudar la app, también puede cargar y reconocer la última captura hecha en los dos minutos anteriores. Esto solo ocurre si ya has concedido acceso completo. El reconocimiento se ejecuta en tu dispositivo. Se ignoran las imágenes sin un tablero legible y se pide confirmación para las dudosas. Puedes desactivar el análisis automático en Ajustes. Si cambia la fototeca, la app vuelve a buscar la última captura, sin examinar qué ha cambiado.</p>
 <p>Con acceso limitado, la aplicación no lee tu biblioteca por sí misma. Abre el selector de fotos de Apple, muestra capturas de pantalla y tú eliges la imagen. Con el acceso desactivado, la aplicación ofrece un enlace a la aplicación «Ajustes».</p>
 <p>Si utilizas Fotos en iCloud y tu dispositivo solo conserva una copia optimizada, iOS puede descargar la imagen completa y su miniatura desde iCloud. Es una descarga del servicio de Apple, gestionada por el sistema. La imagen no se envía a ningún otro sitio.</p>
@@ -126,7 +126,7 @@
 <li>La función de arrastrar y soltar, por ejemplo en el iPad, solo carga la imagen que se suelta, que luego se gestiona como cualquier otra importación.</li>
 </ul>
 <h3 id="share-sheet">Compartir una imagen en la aplicación</h3>
-<p>Cuando eliges Chess Best Move en la hoja para compartir, su extensión coloca la imagen seleccionada en un almacenamiento temporal del dispositivo compartido con la aplicación para la transferencia. No se sube a ningún servidor.</p>
+<p>Cuando eliges Chess Best Next Move en la hoja para compartir, su extensión coloca la imagen seleccionada en un almacenamiento temporal del dispositivo compartido con la aplicación para la transferencia. No se sube a ningún servidor.</p>
 <h3 id="analysis">Cómo se analiza una imagen</h3>
 <p>Todo ocurre en tu dispositivo. La app encuentra el tablero con su propio código de reconocimiento de imágenes, identifica las piezas con un modelo Core ML integrado y lee las coordenadas con el reconocimiento de texto de Apple Vision, también local. Stockfish 19 se ejecuta dentro de la app y recibe la posición como texto en la memoria. El motor no establece conexiones de red ni escribe archivos.</p>
 <p>Las imágenes con un lado superior a 4096 píxeles se reducen de tamaño al descodificarlas.</p>
@@ -186,7 +186,7 @@
 </section>
 <section aria-labelledby="shortcuts-title" id="shortcuts">
 <h2 id="shortcuts-title">Atajos de la aplicación</h2>
-<p>El atajo «Encontrar la mejor jugada» recibe una imagen de Atajos, normalmente de la acción «Hacer captura de pantalla». Abre Chess Best Move, descodifica la imagen en memoria y la analiza en tu dispositivo como cualquier otra importación. Después devuelve un resultado breve a Atajos, como «Mejor jugada: caballo a f3. Las blancas tienen una ventaja de 0,4 peones», que Siri puede leer en voz alta. La app no guarda la imagen.</p>
+<p>El atajo «Encontrar la mejor jugada» recibe una imagen de Atajos, normalmente de la acción «Hacer captura de pantalla». Abre Chess Best Next Move, descodifica la imagen en memoria y la analiza en tu dispositivo como cualquier otra importación. Después devuelve un resultado breve a Atajos, como «Mejor jugada: caballo a f3. Las blancas tienen una ventaja de 0,4 peones», que Siri puede leer en voz alta. La app no guarda la imagen.</p>
 </section>
 <section aria-labelledby="connections-title" id="connections">
 <h2 id="connections-title">Servicios y enlaces de Apple</h2>
@@ -236,7 +236,7 @@
 </section>
 <section aria-labelledby="contact-title" id="contact">
 <h2 id="contact-title">Contacto</h2>
-<p>¿Tienes alguna pregunta sobre esta política o sobre cómo gestiona la aplicación los datos, o quieres consultar o eliminar tus registros de medición de compras? Envía un correo electrónico a <a href="mailto:support@motomatic.com">support@motomatic.com</a>. Chess Best Move es una aplicación desarrollada por Motomatic LLC.</p>
+<p>¿Tienes alguna pregunta sobre esta política o sobre cómo gestiona la aplicación los datos, o quieres consultar o eliminar tus registros de medición de compras? Envía un correo electrónico a <a href="mailto:support@motomatic.com">support@motomatic.com</a>. Chess Best Next Move es una aplicación desarrollada por Motomatic LLC.</p>
 </section>
 </article>
 </div>
@@ -245,7 +245,7 @@
 <div class="wrap">
 <div class="footer-meta">
 <p>© 2026 Motomatic LLC</p>
-<p>Chess Best Move es un programa libre bajo la Licencia Pública General de GNU, versión 3.</p>
+<p>Chess Best Next Move es un programa libre bajo la Licencia Pública General de GNU, versión 3.</p>
 <p><a href="mailto:support@motomatic.com">support@motomatic.com</a></p>
 </div>
 <nav aria-label="Pie de página">

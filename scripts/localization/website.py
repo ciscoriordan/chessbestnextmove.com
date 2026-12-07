@@ -20,11 +20,18 @@ sys.path.insert(0, str(ROOT / 'scripts'))
 from site_locales import LANGUAGES
 
 DATA = ROOT / 'localization'
+ORIGIN = 'https://' + (ROOT / 'CNAME').read_text().strip()
+APP_NAME = 'Chess Best Next Move'
 TARGETS = {'es': 'ES', 'es-MX': 'ES-419', 'pt-BR': 'PT-BR', 'fr': 'FR', 'de': 'DE',
            'it': 'IT', 'tr': 'TR', 'hi': 'HI', 'pl': 'PL'}
 PAGES = ['index.html','support.html','privacy.html','terms.html','source.html','samples.html','404.html']
 BLOCKS = {'title','h1','h2','h3','h4','p','li','dt','dd','th','td','button','figcaption'}
-CONTEXT = 'Translate the interface and website of Chess Best Move, an iPhone and iPad app for studying chess positions from screenshots. Keep Chess Best Move, Motomatic LLC, Stockfish, App Store, Siri, VoiceOver, TestFlight, GPLv3 and URLs unchanged. Use Apple official terminology for Photos, Shortcuts, Settings, Control Center, Action button, Back Tap and Apple Account. Translate chess terms as chess, not business. Use natural, concise language and normal capitalization for the target language. Preserve all HTML tags and attributes.'
+CONTEXT = f'Translate the interface and website of {APP_NAME}, an iPhone and iPad app for studying chess positions from screenshots. Keep {APP_NAME}, Motomatic LLC, Stockfish, App Store, Siri, VoiceOver, TestFlight, GPLv3 and URLs unchanged. Use Apple official terminology for Photos, Shortcuts, Settings, Control Center, Action button, Back Tap and Apple Account. Translate chess terms as chess, not business. Use natural, concise language and normal capitalization for the target language. Preserve all HTML tags and attributes.'
+
+
+def page_url(locale, page):
+    directory = '' if locale == 'en' else locale + '/'
+    return f"{ORIGIN}/{directory}{'' if page == 'index.html' else page}"
 
 
 def key(text):
@@ -41,14 +48,14 @@ def entries(soup):
         if any(parent in chosen for parent in tag.parents):
             continue
         text = tag.get_text(' ', strip=True)
-        if not re.search('[A-Za-z]', text) or text in {'Chess Best Move','Motomatic LLC','Stockfish 19','App Store','GPLv3','Siri','VoiceOver','TestFlight'} or text.startswith(('https://','support@')):
+        if not re.search('[A-Za-z]', text) or text in {APP_NAME,'Motomatic LLC','Stockfish 19','App Store','GPLv3','Siri','VoiceOver','TestFlight'} or text.startswith(('https://','support@')):
             continue
         chosen.append(tag)
         yield tag, None, tag.decode_contents()
     for tag in soup.find_all(True):
         for attribute in ('alt','aria-label'):
             text = tag.get(attribute)
-            if text and text != 'Chess Best Move':
+            if text and text != APP_NAME:
                 yield tag, attribute, text
         if tag.name == 'meta' and (tag.get('name') == 'description' or tag.get('property') in {'og:title','og:description'}):
             yield tag, 'content', tag['content']
@@ -174,6 +181,7 @@ def build(source, draft=False):
     urls=[]
     outputs={}
     stylesheet_version=hashlib.sha256((ROOT/'site.css').read_bytes()).hexdigest()[:12]
+    wordmark_version=hashlib.sha256((ROOT/'images/wordmark.svg').read_bytes()).hexdigest()[:12]
     for locale in LANGUAGES:
         for page in PAGES:
             soup=BeautifulSoup((DATA/'en'/page).read_text(),'html.parser')
@@ -211,17 +219,20 @@ def build(source, draft=False):
                         if value in {'./','index.html'} or value.split('#')[0] in PAGES: continue
                         tag[attribute]='../'+value
             soup.html['lang']=locale
-            page_path=('' if locale=='en' else locale+'/')+('' if page=='index.html' else page)
-            canonical='https://chessbestmove.app/'+page_path
+            for wordmark in soup.select('img.wordmark'):
+                wordmark['src'] += '?v=' + wordmark_version
+            canonical=page_url(locale,page)
             canonical_tag = soup.find('link',rel='canonical')
             if canonical_tag: canonical_tag['href']=canonical
             og=soup.find('meta',attrs={'property':'og:url'})
             if og: og['content']=canonical
+            share_image=soup.find('meta',attrs={'property':'og:image'})
+            if share_image: share_image['content']=ORIGIN+share_image['content']
             for old in soup.select('link[hreflang]'): old.decompose()
             for alternate in LANGUAGES:
-                link=soup.new_tag('link',rel='alternate',hreflang=alternate,href='https://chessbestmove.app/'+('' if alternate=='en' else alternate+'/')+('' if page=='index.html' else page))
+                link=soup.new_tag('link',rel='alternate',hreflang=alternate,href=page_url(alternate,page))
                 soup.head.append(link)
-            soup.head.append(soup.new_tag('link',rel='alternate',hreflang='x-default',href='https://chessbestmove.app/'+('' if page=='index.html' else page)))
+            soup.head.append(soup.new_tag('link',rel='alternate',hreflang='x-default',href=page_url('en',page)))
             picker(soup,locale,page)
             if page == '404.html':
                 # The host serves the root 404 at arbitrary depths. Absolute local paths
@@ -239,6 +250,7 @@ def build(source, draft=False):
             outputs[destination]=str(soup).rstrip()+'\n'
             if page != '404.html': urls.append(canonical)
     outputs[ROOT/'sitemap.xml']='<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+''.join(f'  <url><loc>{url}</loc></url>\n' for url in urls)+'</urlset>\n'
+    outputs[ROOT/'robots.txt']=f'User-agent: *\nAllow: /\n\nSitemap: {ORIGIN}/sitemap.xml\n'
     for destination,content in outputs.items():
         destination.parent.mkdir(parents=True,exist_ok=True)
         destination.write_text(content)

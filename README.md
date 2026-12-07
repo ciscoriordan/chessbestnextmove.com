@@ -1,6 +1,6 @@
 # chessbestmove.app
 
-Static website for Chess Best Move, the iOS and iPadOS app by Motomatic LLC that reads a chess position from a screenshot and shows Stockfish 19's best move. GitHub Pages serves it from this repository (`ciscoriordan/chessbestmove.app`) at https://chessbestmove.app/. The previous GitHub Pages address redirects to the same pages on this domain.
+Static website for Chess Best Next Move, the iPhone, iPad, and Apple Watch app by Motomatic LLC that analyzes chess positions from screenshots with Stockfish 19. GitHub Pages hosts the site at the domain in `CNAME`.
 
 The site is plain HTML, one stylesheet and one small script. Localized HTML is generated before publishing. It has no cookies, no analytics, and it requests nothing from other servers: the one typeface it uses is served from this repository rather than from a font network, because a font fetched from someone else's server hands that server the address of every visitor, and `privacy.html` says this site loads nothing from other sites. The script, `menu.js`, collapses the header links on narrow screens and closes the language picker on Escape or an outside click; every page works without it, including the links that open the full-size screenshots.
 
@@ -47,7 +47,7 @@ The site is plain HTML, one stylesheet and one small script. Localized HTML is g
 
 The page is dark and the screenshots are the content. A gradient runs from slate through deep navy to black, and the App Store screenshots, which are light, sit on it as the main thing the home page has to show. This is the house style of dualdegree.app, the other site by the same developer; the visual language was taken from it, not its toolchain, the stylesheet remains written by hand.
 
-Home pairs the app icon with the outlined wordmark in one title row; its header contains only navigation. The icon uses the existing 384 px export and scales from 52 to 96 px without changing the artwork. Its empty alternative text avoids repeating the adjacent wordmark's accessible name, “Chess Best Move”. Other pages use a smaller wordmark in the header as the link back home. The wordmark is copied unchanged from `design/wordmark.svg` in the app repository. CSS displays the black template in white on the dark background. Keep its approved outlines and spacing; do not recreate it with live text.
+Home pairs the app icon with the outlined wordmark in one title row; its header contains only navigation. The icon uses the existing 384 px export and scales from 52 to 96 px without changing the artwork. Its empty alternative text avoids repeating the adjacent wordmark's accessible name, “Chess Best Next Move”. Other pages use a smaller wordmark in the header as the link back home. The wordmark is copied unchanged from `design/wordmark.svg` in the public app source. CSS displays the black template in white on the dark background. The page generator includes the SVG checksum in the link.
 
 Other headings are set in GFS Didot, an editorial serif published by the Greek Font Society under the SIL Open Font License. It ships in one weight, so nothing on the site asks a browser for a bold or an italic copy of it, which the browser would fake; size carries the hierarchy instead. Running text is set in the reader's own system typeface, which on an iPhone, an iPad and a Mac is SF Pro, the face the app itself uses, so the text of the page and the text inside the screenshots are the same shapes. A monospace is used in one place only, for chess notation and file names (`.mono` and `code`), and it too is the system one, SF Mono on Apple devices. No monospace is downloaded.
 
@@ -190,7 +190,9 @@ GitHub Pages publishes `main` from the repository root. `CNAME` contains `chessb
 
 The `www` CNAME points to `ciscoriordan.github.io`. GitHub Pages handles the redirects from `www` and from the old `ciscoriordan.github.io/chessbestmove.app/` URLs. Leave the Namecheap email records alone. HTTPS is managed by GitHub Pages; check the certificate and Enforce HTTPS after any domain change.
 
-Canonical URLs, the sitemap, and robots.txt use https://chessbestmove.app/. Relative page and asset links also work in a local preview. `404.html` uses absolute local links so missing URLs at any depth keep working.
+The localization builder reads the hostname from `CNAME` and generates canonical URLs, language
+alternates, social-sharing URLs, `sitemap.xml`, and `robots.txt`. Relative page and asset links
+also work in a local preview. `404.html` uses absolute local links so missing URLs at any depth keep working.
 
 Before pushing, check every internal link and fragment, image dimensions and alt text, and the narrow-screen menu. Open Home and Support at phone and desktop widths. After publishing, verify the main pages over HTTPS and that old support/privacy/terms URLs redirect successfully, since installed app versions still use them.
 

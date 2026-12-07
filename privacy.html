@@ -4,12 +4,12 @@
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1" name="viewport"/>
-<title>Privacy Policy · Chess Best Move</title>
-<meta content="Privacy policy for the Chess Best Move iOS app. Screenshots are analyzed on your device and never uploaded. From version 1.0.46, App Store installs send Motomatic LLC a random identifier, purchase records and Apple Ads attribution to measure which ads lead to purchases." name="description"/>
+<title>Privacy Policy — Chess Best Next Move</title>
+<meta content="Privacy policy for the Chess Best Next Move iOS app. Screenshots are analyzed on your device and never uploaded. From version 1.0.46, App Store installs send Motomatic LLC a random identifier, purchase records and Apple Ads attribution to measure which ads lead to purchases." name="description"/>
 <link href="https://chessbestmove.app/privacy.html" rel="canonical"/>
 <meta content="website" property="og:type"/>
-<meta content="Privacy Policy · Chess Best Move" property="og:title"/>
-<meta content="Privacy policy for the Chess Best Move iOS app. Screenshots are analyzed on your device and never uploaded. From version 1.0.46, App Store installs send Motomatic LLC a random identifier, purchase records and Apple Ads attribution to measure which ads lead to purchases." property="og:description"/>
+<meta content="Privacy Policy — Chess Best Next Move" property="og:title"/>
+<meta content="Privacy policy for the Chess Best Next Move iOS app. Screenshots are analyzed on your device and never uploaded. From version 1.0.46, App Store installs send Motomatic LLC a random identifier, purchase records and Apple Ads attribution to measure which ads lead to purchases." property="og:description"/>
 <meta content="https://chessbestmove.app/privacy.html" property="og:url"/>
 <meta content="https://chessbestmove.app/images/app-icon-1024.png" property="og:image"/>
 <meta content="dark" name="color-scheme"/>
@@ -29,7 +29,7 @@
 <header class="site-header">
 <div class="wrap">
 <a class="brand" href="./">
-<img alt="Chess Best Move" class="wordmark" height="29" src="images/wordmark.svg" width="224"/>
+<img alt="Chess Best Next Move" class="wordmark" height="22" src="images/wordmark.svg?v=35d7742406cd" width="224"/>
 </a>
 <button aria-controls="site-menu" aria-expanded="false" class="nav-toggle" type="button">
 <span aria-hidden="true" class="nav-toggle-icon"></span>
@@ -78,7 +78,7 @@
 </section>
 <section aria-labelledby="measurement-title" id="measurement">
 <h2 id="measurement-title">Purchase Measurement</h2>
-<p>From version 1.0.46, Chess Best Move measures which Apple Ads campaigns and keywords lead to purchases. Only copies installed from the App Store take part. Copies installed through TestFlight, the copy Apple uses for App Review, the simulator and copies built with Xcode send nothing, and earlier versions of the app send nothing.</p>
+<p>From version 1.0.46, Chess Best Next Move measures which Apple Ads campaigns and keywords lead to purchases. Only copies installed from the App Store take part. Copies installed through TestFlight, the copy Apple uses for App Review, the simulator and copies built with Xcode send nothing, and earlier versions of the app send nothing.</p>
 <p>App Store copies send the following to Motomatic LLC’s own server, which runs on Cloudflare Workers and keeps its records in a Cloudflare D1 database:</p>
 <ul>
 <li>A random identifier. When the app first opens, it creates a random UUID and a random secret and keeps them in a Keychain item on your device. The identifier is not derived from your device, your Apple Account or the advertising identifier, and it contains no name or email address. The server keeps the identifier and a one-way hash of the secret, which shows that later requests come from the same install. When you buy something in the app, the identifier is attached to the purchase as Apple’s app account token, so Apple’s signed records of that purchase include it.</li>
@@ -109,7 +109,7 @@
 <h2 id="photos-title">Photos and Screenshots</h2>
 <p>You can bring a position into the app in several ways. Each one gives the app a single image, which is analyzed on your device.</p>
 <h3 id="latest-screenshot">Use latest screenshot</h3>
-<p>The app asks for access to your photo library when you request your latest screenshot, either with the Allow access to your screenshots button on Home or by opening the app from a widget. Simply launching the app does not ask for access. iOS then lets you choose full access, limited access or no access. The permission prompt says: “Chess Best Move reads your most recent screenshot to find the chessboard in it. Your photos stay on your device.”</p>
+<p>The app asks for access to your photo library when you request your latest screenshot, either with the Allow access to your screenshots button on Home or by opening the app from a widget. Simply launching the app does not ask for access. iOS then lets you choose full access, limited access or no access.</p>
 <p>With full access, the app looks for recent images marked as screenshots, and hidden photos are excluded. While the Home screen is showing, and again when your photo library changes or the app becomes active, it reads that screenshot’s identifier, its creation date (to show, for example, “Taken 12 s ago”) and a thumbnail of about 144 pixels for the button. The full image is loaded when you request analysis with that button or a widget. Starting with version 1.0.15, Automatically Analyze New Screenshots is on by default in Settings. When you open or resume the app, it can also load and recognize the newest screenshot taken within two minutes. This happens only with Full Access already granted. Recognition runs on your device. Images without a readable chessboard are ignored; uncertain boards ask for confirmation. You can turn automatic analysis off in Settings. When your library changes, the app looks for the newest screenshot again and does not inspect what changed.</p>
 <p>With limited access, the app does not read your library itself. It opens Apple’s photo picker, showing screenshots, and you pick the image. With access turned off, the app offers a link to the Settings app.</p>
 <p>If you use iCloud Photos and only an optimized copy of the screenshot is on your device, iOS may download the full image, and the small thumbnail, from iCloud Photos. That download is Apple’s service, handled by the system, and the image is not sent anywhere else.</p>
@@ -126,7 +126,7 @@
 <li>Drag and drop, for example on iPad, loads only the image you drop, which is then handled like any other import.</li>
 </ul>
 <h3 id="share-sheet">Sharing an Image to the App</h3>
-<p>When you choose Chess Best Move in the share sheet, its extension places the selected image in temporary on-device storage shared with the app for the handoff. It is not uploaded.</p>
+<p>When you choose Chess Best Next Move in the share sheet, its extension places the selected image in temporary on-device storage shared with the app for the handoff. It is not uploaded.</p>
 <h3 id="analysis">How an Image Is Analyzed</h3>
 <p>Everything happens on your device. The app finds the board with its own image code, identifies the pieces with a Core ML model that is part of the app, and reads the board’s coordinate labels with Apple’s Vision text recognition, which runs on the device. The Stockfish 19 chess engine runs inside the app, and the position is passed to it as text in memory. The engine makes no network connections and writes no files.</p>
 <p>Images longer than 4096 pixels on a side are scaled down while they are decoded.</p>
@@ -186,7 +186,7 @@
 </section>
 <section aria-labelledby="shortcuts-title" id="shortcuts">
 <h2 id="shortcuts-title">App Shortcuts</h2>
-<p>The Find Best Move App Shortcut takes an image that the Shortcuts app passes to it, usually from the Take Screenshot action. It opens Chess Best Move, decodes the image in memory and analyzes it on your device like any other import. It then returns a short text result to Shortcuts, such as “Best move: knight to f3. White is ahead by 0.4 pawns.”, which Siri may speak. The app does not store the image.</p>
+<p>The Find Best Move App Shortcut takes an image that the Shortcuts app passes to it, usually from the Take Screenshot action. It opens Chess Best Next Move, decodes the image in memory and analyzes it on your device like any other import. It then returns a short text result to Shortcuts, such as “Best move: knight to f3. White is ahead by 0.4 pawns.”, which Siri may speak. The app does not store the image.</p>
 </section>
 <section aria-labelledby="connections-title" id="connections">
 <h2 id="connections-title">Apple Services and Links</h2>
@@ -236,7 +236,7 @@
 </section>
 <section aria-labelledby="contact-title" id="contact">
 <h2 id="contact-title">Contact</h2>
-<p>Questions about this policy or about how the app handles data, or a request to see or delete your purchase measurement records? Email <a href="mailto:support@motomatic.com">support@motomatic.com</a>. Chess Best Move is made by Motomatic LLC.</p>
+<p>Questions about this policy or about how the app handles data, or a request to see or delete your purchase measurement records? Email <a href="mailto:support@motomatic.com">support@motomatic.com</a>. Chess Best Next Move is made by Motomatic LLC.</p>
 </section>
 </article>
 </div>
@@ -245,7 +245,7 @@
 <div class="wrap">
 <div class="footer-meta">
 <p>© 2026 Motomatic LLC</p>
-<p>Chess Best Move is free software under the GNU General Public License version 3.</p>
+<p>Chess Best Next Move is free software under the GNU General Public License version 3.</p>
 <p><a href="mailto:support@motomatic.com">support@motomatic.com</a></p>
 </div>
 <nav aria-label="Footer">
