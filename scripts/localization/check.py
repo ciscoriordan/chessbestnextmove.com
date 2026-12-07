@@ -3,6 +3,7 @@
 import hashlib
 import json
 from pathlib import Path
+import re
 from urllib.parse import unquote, urlsplit
 import xml.etree.ElementTree as ET
 from bs4 import BeautifulSoup
@@ -70,6 +71,13 @@ for language in website.LANGUAGES:
             check(soup.select_one('#ipad-title').get_text(strip=True)=='iPad', 'iPad heading must be iPad')
             check(len(soup.select('.shots-section .shot'))==5, 'expected five current iPhone screenshots')
             check(len(soup.select('.shots-wide .shot'))==2, 'expected two current iPad screenshots')
+            watch_link=soup.select_one('.watch-shot')
+            check(watch_link is not None and watch_link.img is not None and watch_link['href']==watch_link.img['src'],
+                  'Watch screenshot must link to its native-size image')
+            dialog=soup.select_one('dialog.screenshot-preview')
+            close=dialog.select_one('form[method=dialog] button') if dialog else None
+            check(dialog is not None and bool(dialog.get('aria-label')) and close is not None
+                  and bool(close.get('aria-label')), 'screenshot preview and close control need accessible names')
             for image in soup.select('.shot img, .watch-screen'):
                 asset=urlsplit(image['src'])
                 local=(path.parent/asset.path).resolve()
@@ -113,13 +121,21 @@ for flag in (root/'images/flags').glob('*.svg'):
 badge_manifest=json.loads((root/'images/app-store-badges/manifest.json').read_text())
 screens=json.loads((root/'images/screens/manifest.json').read_text())
 watch=json.loads((root/'images/watch/manifest.json').read_text())
-if screens['sourceTag']!=watch['sourceTag'] or screens['sourceCommit']!=watch['sourceCommit']:
-    problems.append('phone/tablet and Watch screenshots use different app sources')
+def valid_capture_source(source):
+    return (re.fullmatch(r'\d+\.\d+(?:\.\d+)?', source.get('appVersion', ''))
+            and source.get('sourceTag') == 'v' + source['appVersion']
+            and re.fullmatch(r'[0-9a-f]{40}', source.get('sourceCommit', '')))
+
+for family, source in [('phone/tablet', screens), ('Watch', watch)]:
+    if not valid_capture_source(source):
+        problems.append('invalid corresponding source for ' + family + ' captures')
 for listing_locale, (language, _) in STORE_LOCALES.items():
     capture_locale = CAPTURE_FALLBACKS.get(listing_locale, listing_locale)
     if len(screens['locales'].get(language,{}))!=7:
         problems.append('missing reviewed screenshots '+language)
     for scene in screens['locales'].get(language,{}).values():
+        if 'sourceTag' in scene and not valid_capture_source(scene):
+            problems.append('invalid corresponding source for '+language+'/'+scene['sourceImage'])
         if scene.get('captureLocale')!=capture_locale:
             problems.append('incorrect capture language '+language+'/'+scene['sourceImage'])
         if scene.get('presentation')!='native-capture':

@@ -4675,5 +4675,12 @@
     "reviewedAt": "2026-12-07",
     "source": "Screenshot Preview",
     "translation": "Screenshot-Vorschau"
+  },
+  "42edba5e1b99dbaa27e5": {
+    "source": "The Home screen offers screenshot import, Take Photo, and shortcut setup.",
+    "translation": "Auf dem Startbildschirm kannst du einen Screenshot importieren, ein Foto aufnehmen oder einen Kurzbefehl einrichten.",
+    "origin": "manual",
+    "reviewedAt": "2026-12-07",
+    "reason": "Describes the updated native Home screenshot."
   }
 }

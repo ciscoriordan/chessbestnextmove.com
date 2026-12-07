@@ -181,12 +181,15 @@ def build(source, draft=False):
     urls=[]
     outputs={}
     stylesheet_version=hashlib.sha256((ROOT/'site.css').read_bytes()).hexdigest()[:12]
+    gallery_version=hashlib.sha256((ROOT/'gallery.js').read_bytes()).hexdigest()[:12]
     wordmark_version=hashlib.sha256((ROOT/'images/wordmark.svg').read_bytes()).hexdigest()[:12]
     for locale in LANGUAGES:
         for page in PAGES:
             soup=BeautifulSoup((DATA/'en'/page).read_text(),'html.parser')
             for stylesheet in soup.select('link[rel=stylesheet][href="site.css"]'):
                 stylesheet['href']='site.css?v='+stylesheet_version
+            for gallery in soup.select('script[src="gallery.js"]'):
+                gallery['src']='gallery.js?v='+gallery_version
             for image in soup.select('img[data-localized-src]'):
                 image['src'] = image['data-localized-src'].replace('{locale}', locale)
                 del image['data-localized-src']

@@ -84,12 +84,15 @@
         }
       },
       "home": {
+        "appVersion": "1.0.53",
+        "sourceTag": "v1.0.53",
+        "sourceCommit": "4f3b17d848d51813cba655c408c52167fb8133eb",
         "sourceImage": "iPhone_6.9_Home.png",
-        "sourceSHA256": "9ae702ef5334ff1ac788989278465467b1453beeb69acb3e827c7fbf14e951b3",
-        "presentation": "native-capture",
+        "sourceSHA256": "3e31b036b9b7fbd88e509186e2c8a41d91abb78d9b77c78021d11092449f598e",
         "captureLocale": "en-US",
-        "reviewedArtworkSHA256": "1ac80451fef7e64261945131092381a23b3294b8a28b6957452e622f59182d85",
-        "capturedAt": "2026-12-07T14:09:33.300625Z",
+        "capturedAt": "2026-12-07T22:13:49.036018Z",
+        "presentation": "native-capture",
+        "captureHarnessSHA256": "e687efc7beda6137c3fed97db9d84faf81fd8a8c524844ab6fbfa1298d472c37",
         "images": {
           "home-thumb": {
             "image": "en/home-thumb.webp",
@@ -97,7 +100,7 @@
               560,
               1217
             ],
-            "sha256": "e8fe7127fa145ca7478596a0462e2a62d04c8d00ba410fe056a318b7c7f74175"
+            "sha256": "e976db37249887876bf16a6f1fb44ff68053c9f166a01ead44ed22d8c2e7ed1b"
           },
           "home": {
             "image": "en/home.webp",
@@ -105,7 +108,7 @@
               690,
               1500
             ],
-            "sha256": "cc7373745508ffdb53e97ea671fdb6f063b70ef4180d4bba6f7aa7b50f818131"
+            "sha256": "c76c70d705d0d193d45e3c8a6cd6925a97a8ceec2dd1134bbd7e091178948960"
           }
         }
       },
@@ -268,12 +271,15 @@
         }
       },
       "home": {
+        "appVersion": "1.0.53",
+        "sourceTag": "v1.0.53",
+        "sourceCommit": "4f3b17d848d51813cba655c408c52167fb8133eb",
         "sourceImage": "iPhone_6.9_Home.png",
-        "sourceSHA256": "ca8884a5a23e8c30abdcbf917c161c44e129376eb6f0a35df902e20ff43d161a",
-        "presentation": "native-capture",
+        "sourceSHA256": "dfeea3b9cd157670947d049843feaa54134106f2f0ec4c0be8d8851af43c0be3",
         "captureLocale": "es-ES",
-        "reviewedArtworkSHA256": "9fbba32695cc98c003d4cbdc0e0008901d06d287d46109dd428a0c30799ee2ee",
-        "capturedAt": "2026-12-07T14:27:53.574956Z",
+        "capturedAt": "2026-12-07T22:15:33.058875Z",
+        "presentation": "native-capture",
+        "captureHarnessSHA256": "e687efc7beda6137c3fed97db9d84faf81fd8a8c524844ab6fbfa1298d472c37",
         "images": {
           "home-thumb": {
             "image": "es/home-thumb.webp",
@@ -281,7 +287,7 @@
               560,
               1217
             ],
-            "sha256": "16f967c05f75592aabe2826cd7c84fa67abfa631ce3910e2e18ce00de8a63def"
+            "sha256": "aa074925cd8c587ef3cf7caea927e080d4551990395716ed0e5daab2f751ee27"
           },
           "home": {
             "image": "es/home.webp",
@@ -289,7 +295,7 @@
               690,
               1500
             ],
-            "sha256": "d667e2818be8cd42cf49dcd4b7cd1e350b849b5fb381ae7ef2a0b09bf64cd8bb"
+            "sha256": "faf352185fde2c4c3126b2e35e93244669ab95143d867a6c15460441d5cffa88"
           }
         }
       },
@@ -452,12 +458,15 @@
         }
       },
       "home": {
+        "appVersion": "1.0.53",
+        "sourceTag": "v1.0.53",
+        "sourceCommit": "4f3b17d848d51813cba655c408c52167fb8133eb",
         "sourceImage": "iPhone_6.9_Home.png",
-        "sourceSHA256": "393bea3d6b4656601ce8e3288c6df259082d82ac53fcc6acd4160c06db69c703",
-        "presentation": "native-capture",
+        "sourceSHA256": "afc5ca566bd92614bd70c2e36ed36000d723695dd749247bb9da3c584b5689bb",
         "captureLocale": "es-MX",
-        "reviewedArtworkSHA256": "7bfe2635bf17267c88c2444713a19b85f7b9f8cf0e1b992ef94bf8f8c08700df",
-        "capturedAt": "2026-12-07T14:32:07.248626Z",
+        "capturedAt": "2026-12-07T22:16:38.794375Z",
+        "presentation": "native-capture",
+        "captureHarnessSHA256": "e687efc7beda6137c3fed97db9d84faf81fd8a8c524844ab6fbfa1298d472c37",
         "images": {
           "home-thumb": {
             "image": "es-MX/home-thumb.webp",
@@ -465,7 +474,7 @@
               560,
               1217
             ],
-            "sha256": "b2330f1a79cf5b27d26b49bbd9261483d2190ffed539d06955ab7a33e32dc48e"
+            "sha256": "aa3abbbbd32f77b62eaaed0c88fcd26c6c6c9c8fb13f4680d7323973275e4363"
           },
           "home": {
             "image": "es-MX/home.webp",
@@ -473,7 +482,7 @@
               690,
               1500
             ],
-            "sha256": "82c2e9f7969abad5aebdad0f6f0c5bc7e775e0319e8ad9a106ff9fe8dbfce1c6"
+            "sha256": "267ff30c77291cd4eb68934fa3a36de4bc324cfc12b9afabc3d5094345e01b27"
           }
         }
       },
@@ -636,12 +645,15 @@
         }
       },
       "home": {
+        "appVersion": "1.0.53",
+        "sourceTag": "v1.0.53",
+        "sourceCommit": "4f3b17d848d51813cba655c408c52167fb8133eb",
         "sourceImage": "iPhone_6.9_Home.png",
-        "sourceSHA256": "acf2495aa584d5a9c1d9e21879994f2443332e66d3c8e3cc739d9f916e76e613",
-        "presentation": "native-capture",
+        "sourceSHA256": "9249c74dc592d0ca6ed5e3bec1565be7c9153f6d20c5fe46770d6538965e7941",
         "captureLocale": "pt-BR",
-        "reviewedArtworkSHA256": "a9941e9fa1d26cd759e23eb22b1ecb27b1630288ca9bdc01b45a8f10c8986917",
-        "capturedAt": "2026-12-07T14:37:44.025409Z",
+        "capturedAt": "2026-12-07T22:17:49.325833Z",
+        "presentation": "native-capture",
+        "captureHarnessSHA256": "e687efc7beda6137c3fed97db9d84faf81fd8a8c524844ab6fbfa1298d472c37",
         "images": {
           "home-thumb": {
             "image": "pt-BR/home-thumb.webp",
@@ -649,7 +661,7 @@
               560,
               1217
             ],
-            "sha256": "734f7be1d0010ef3c8fa2d5e4b67005a5df24e20f31bfa86302db3aa0661861e"
+            "sha256": "b69f2f9ca183a744b04732e199bcf1dd1a213b3438d5f0de53fc81e45398a18f"
           },
           "home": {
             "image": "pt-BR/home.webp",
@@ -657,7 +669,7 @@
               690,
               1500
             ],
-            "sha256": "8763d6d0253495ff57390c776d365b2e0213384f01688c39d535ba4b22ee3e51"
+            "sha256": "d0a11ed4a16856851b7fee7e0b06c0c8030ceb66c32b95a3237a9d21c568bb1c"
           }
         }
       },
@@ -820,12 +832,15 @@
         }
       },
       "home": {
+        "appVersion": "1.0.53",
+        "sourceTag": "v1.0.53",
+        "sourceCommit": "4f3b17d848d51813cba655c408c52167fb8133eb",
         "sourceImage": "iPhone_6.9_Home.png",
-        "sourceSHA256": "3d1f3ea4b537143f9455b91391be358f3bbe64ed2e83a06f571d10845967e402",
-        "presentation": "native-capture",
+        "sourceSHA256": "75fe2d78e5697d319c8dfc24d984f4e83cd4e84e9a9b6cee4942799c0c729146",
         "captureLocale": "fr-FR",
-        "reviewedArtworkSHA256": "a319f5eabf28c2813fb418c35d7bed53cc979563f79cf21df07308f246e27063",
-        "capturedAt": "2026-12-07T14:42:09.581382Z",
+        "capturedAt": "2026-12-07T22:19:00.887953Z",
+        "presentation": "native-capture",
+        "captureHarnessSHA256": "e687efc7beda6137c3fed97db9d84faf81fd8a8c524844ab6fbfa1298d472c37",
         "images": {
           "home-thumb": {
             "image": "fr/home-thumb.webp",
@@ -833,7 +848,7 @@
               560,
               1217
             ],
-            "sha256": "6ffe091f87cee325c042dc0dd5d7c1d57757437d38626a8866165437621ba521"
+            "sha256": "133f09b2d5e22137c5ccf4bb74f8c586ba7084d12d2e04bb0f2cc86a24a1ea30"
           },
           "home": {
             "image": "fr/home.webp",
@@ -841,7 +856,7 @@
               690,
               1500
             ],
-            "sha256": "c32730cdf941ce989e522c7b31e8928e545ed895227b5c1efa0d738e466824ed"
+            "sha256": "930a63aa5433810b639964620ee3387584312fe006461dbd84b400d737be2bed"
           }
         }
       },
@@ -1004,12 +1019,15 @@
         }
       },
       "home": {
+        "appVersion": "1.0.53",
+        "sourceTag": "v1.0.53",
+        "sourceCommit": "4f3b17d848d51813cba655c408c52167fb8133eb",
         "sourceImage": "iPhone_6.9_Home.png",
-        "sourceSHA256": "f4d9cba7cce983452ffa54d98776c79e0ecdb9853a2167d0d81fc1dd4366877b",
-        "presentation": "native-capture",
+        "sourceSHA256": "25019fcf6e4e3f3bd7d3be5088d1d3623bda272fe0aa49046d2e8d1505ba557c",
         "captureLocale": "de-DE",
-        "reviewedArtworkSHA256": "f45a581df63bcc67d2aa4362d9bb0e9611c6a060bdafb6fde883d288558d4f6a",
-        "capturedAt": "2026-12-07T14:46:02.649518Z",
+        "capturedAt": "2026-12-07T22:20:05.008129Z",
+        "presentation": "native-capture",
+        "captureHarnessSHA256": "e687efc7beda6137c3fed97db9d84faf81fd8a8c524844ab6fbfa1298d472c37",
         "images": {
           "home-thumb": {
             "image": "de/home-thumb.webp",
@@ -1017,7 +1035,7 @@
               560,
               1217
             ],
-            "sha256": "f8ca9ddf9aeb402620852cbfe103d154b67da4cf4e9753c92c8798fa2f7f9176"
+            "sha256": "6935139a257028d1368d4d94e1f581ef7d1d2bee10e8536b7cd7af715f90526a"
           },
           "home": {
             "image": "de/home.webp",
@@ -1025,7 +1043,7 @@
               690,
               1500
             ],
-            "sha256": "b2f4badb9fe8fc38857bb46d6401575f682551f1937ab03c889b799ff021e199"
+            "sha256": "88fe7d0d38ff00194625121ca2afd357818965f55919f1d0a57c2882224be728"
           }
         }
       },
@@ -1188,12 +1206,15 @@
         }
       },
       "home": {
+        "appVersion": "1.0.53",
+        "sourceTag": "v1.0.53",
+        "sourceCommit": "4f3b17d848d51813cba655c408c52167fb8133eb",
         "sourceImage": "iPhone_6.9_Home.png",
-        "sourceSHA256": "61722c4086f0425548f3a17900e1e49f656806a09fe4cae1e84149b862064269",
-        "presentation": "native-capture",
+        "sourceSHA256": "2ff13c4fbb562f546790c0862e6e25b4a98da1a98f4d29132b0e8bc2ab810984",
         "captureLocale": "it",
-        "reviewedArtworkSHA256": "b9bf69a7d7c2c07363c55c50b23eaa8ed8c5a16eb3a8a45c85724b42f20d0a3a",
-        "capturedAt": "2026-12-07T14:49:46.407601Z",
+        "capturedAt": "2026-12-07T22:21:12.672882Z",
+        "presentation": "native-capture",
+        "captureHarnessSHA256": "e687efc7beda6137c3fed97db9d84faf81fd8a8c524844ab6fbfa1298d472c37",
         "images": {
           "home-thumb": {
             "image": "it/home-thumb.webp",
@@ -1201,7 +1222,7 @@
               560,
               1217
             ],
-            "sha256": "e77a908004f800444491d837b0cdcc7ac87e8e62dfbfd4950b96e29ee7a758ab"
+            "sha256": "4da8a8385a2f44d15e5f69babdf1ca74ac90f9d0dd9a6b3158ceba0b118b2a1f"
           },
           "home": {
             "image": "it/home.webp",
@@ -1209,7 +1230,7 @@
               690,
               1500
             ],
-            "sha256": "5e4c8d0c68e19536fe38ba2e36922b18e7164039613e0abedd8b1cc99caa9f81"
+            "sha256": "eabb16124a6366cf4a0114360b4e4324238771701506e0a53bf762f5db375a5f"
           }
         }
       },
@@ -1372,12 +1393,15 @@
         }
       },
       "home": {
+        "appVersion": "1.0.53",
+        "sourceTag": "v1.0.53",
+        "sourceCommit": "4f3b17d848d51813cba655c408c52167fb8133eb",
         "sourceImage": "iPhone_6.9_Home.png",
-        "sourceSHA256": "b84997bef98fd6ea9aa117e026f9651d897d7fbfdd4eb98c7bb85090260e771a",
-        "presentation": "native-capture",
+        "sourceSHA256": "500f1d28168c5dd9687633a35a1344bacd4fbf2d5179b3e976036a0508efb1b6",
         "captureLocale": "tr",
-        "reviewedArtworkSHA256": "26a1671d73cab1681460e68d963372abaa124c2bc683e04f7d3a221aa7b6d66a",
-        "capturedAt": "2026-12-07T14:53:23.312134Z",
+        "capturedAt": "2026-12-07T22:22:17.471571Z",
+        "presentation": "native-capture",
+        "captureHarnessSHA256": "e687efc7beda6137c3fed97db9d84faf81fd8a8c524844ab6fbfa1298d472c37",
         "images": {
           "home-thumb": {
             "image": "tr/home-thumb.webp",
@@ -1385,7 +1409,7 @@
               560,
               1217
             ],
-            "sha256": "fb3c05ac1bddd1c0a10740bb430e8e2d4399067d0f719e42f39d9ba61c2feeba"
+            "sha256": "e82a8f71f04bf22775c6b19ebc60282c2cdf156ca417d8b27242e409f611eed9"
           },
           "home": {
             "image": "tr/home.webp",
@@ -1393,7 +1417,7 @@
               690,
               1500
             ],
-            "sha256": "041652fbd00980e9517378f18e737766c73cd6b1343767216ceef6b3d1436f76"
+            "sha256": "ca297db4dc5d04dc6f68da9c9d40a1dddf4be00eb9ffc66825896c006eb1dfc9"
           }
         }
       },
@@ -1556,12 +1580,15 @@
         }
       },
       "home": {
+        "appVersion": "1.0.53",
+        "sourceTag": "v1.0.53",
+        "sourceCommit": "4f3b17d848d51813cba655c408c52167fb8133eb",
         "sourceImage": "iPhone_6.9_Home.png",
-        "sourceSHA256": "9d11d833dd67132f4fc288e36a4736ed23e836429dace88c6f7b1ee6c16db51f",
-        "presentation": "native-capture",
+        "sourceSHA256": "ff872a0d5869ab5cb77410797222ea84d90af44bcd2ad812ec366af0f3c2386b",
         "captureLocale": "hi",
-        "reviewedArtworkSHA256": "7b64bf65221e401f843ac363b84977a9277333fdddc507bcc61c963289a68cd2",
-        "capturedAt": "2026-12-07T14:56:58.246443Z",
+        "capturedAt": "2026-12-07T22:23:23.654986Z",
+        "presentation": "native-capture",
+        "captureHarnessSHA256": "e687efc7beda6137c3fed97db9d84faf81fd8a8c524844ab6fbfa1298d472c37",
         "images": {
           "home-thumb": {
             "image": "hi/home-thumb.webp",
@@ -1569,7 +1596,7 @@
               560,
               1217
             ],
-            "sha256": "ecb439990a5bb8cc21c4e647566f084f3ebf83b1e851bcefd9220e95598af082"
+            "sha256": "74f00895c2eb522ae71805bba0aabb9ac086c7aa417df703245f00deeb4fc456"
           },
           "home": {
             "image": "hi/home.webp",
@@ -1577,7 +1604,7 @@
               690,
               1500
             ],
-            "sha256": "e558b3e52c7846292859beb94cdb03eb58f23ebda4056493a6f8923ed8768c83"
+            "sha256": "42880fa01630732fc2c32f3add962ea0e6f52e8b50b3bc53daa2e68dac42b792"
           }
         }
       },
@@ -1740,12 +1767,15 @@
         }
       },
       "home": {
+        "appVersion": "1.0.53",
+        "sourceTag": "v1.0.53",
+        "sourceCommit": "4f3b17d848d51813cba655c408c52167fb8133eb",
         "sourceImage": "iPhone_6.9_Home.png",
-        "sourceSHA256": "9ae702ef5334ff1ac788989278465467b1453beeb69acb3e827c7fbf14e951b3",
-        "presentation": "native-capture",
+        "sourceSHA256": "3e31b036b9b7fbd88e509186e2c8a41d91abb78d9b77c78021d11092449f598e",
         "captureLocale": "en-US",
-        "reviewedArtworkSHA256": "1ac80451fef7e64261945131092381a23b3294b8a28b6957452e622f59182d85",
-        "capturedAt": "2026-12-07T14:09:33.300625Z",
+        "capturedAt": "2026-12-07T22:13:49.036018Z",
+        "presentation": "native-capture",
+        "captureHarnessSHA256": "e687efc7beda6137c3fed97db9d84faf81fd8a8c524844ab6fbfa1298d472c37",
         "images": {
           "home-thumb": {
             "image": "pl/home-thumb.webp",
@@ -1753,7 +1783,7 @@
               560,
               1217
             ],
-            "sha256": "e8fe7127fa145ca7478596a0462e2a62d04c8d00ba410fe056a318b7c7f74175"
+            "sha256": "e976db37249887876bf16a6f1fb44ff68053c9f166a01ead44ed22d8c2e7ed1b"
           },
           "home": {
             "image": "pl/home.webp",
@@ -1761,7 +1791,7 @@
               690,
               1500
             ],
-            "sha256": "cc7373745508ffdb53e97ea671fdb6f063b70ef4180d4bba6f7aa7b50f818131"
+            "sha256": "c76c70d705d0d193d45e3c8a6cd6925a97a8ceec2dd1134bbd7e091178948960"
           }
         }
       },

@@ -3,7 +3,6 @@
   if (typeof preview?.showModal !== "function") return;
 
   const picture = preview.querySelector("img");
-  let opener;
 
   for (const link of document.querySelectorAll("a.shot, a.watch-shot")) {
     link.setAttribute("aria-haspopup", "dialog");
@@ -12,8 +11,8 @@
       const thumbnail = link.querySelector("img");
       picture.alt = thumbnail.alt;
       picture.src = link.href;
+      link.focus({ preventScroll: true });
       preview.showModal();
-      opener = link;
       event.preventDefault();
     });
   }
@@ -23,7 +22,7 @@
     if (event.target === preview) preview.close();
   });
   preview.addEventListener("close", () => {
+    if (preview.open) return;
     picture.removeAttribute("src");
-    opener?.focus({ preventScroll: true });
   });
 })();

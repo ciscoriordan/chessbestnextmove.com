@@ -1350,8 +1350,7 @@ main {
   align-items: center;
 }
 .watch-screen { display: block; width: 100%; height: auto; }
-.watch-shot { display: block; width: fit-content; max-width: 100%; }
-.shot, .watch-shot { cursor: zoom-in; }
+.watch-shot { display: block; width: fit-content; max-width: 100%; cursor: zoom-in; }
 .shot:focus-visible, .watch-shot:focus-visible, .screenshot-close:focus-visible {
   outline: 2px solid #f8fafc;
   outline-offset: 4px;
