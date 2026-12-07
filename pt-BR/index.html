@@ -20,9 +20,10 @@
 <link href="../images/favicon-16.png" rel="icon" sizes="16x16" type="image/png"/>
 <link href="../images/apple-touch-icon-180.png" rel="apple-touch-icon"/>
 <link as="font" crossorigin="" href="../fonts/GFSDidot-Regular.woff2" rel="preload" type="font/woff2"/>
-<link href="../site.css?v=c22a8d38ae79" rel="stylesheet"/>
+<link href="../site.css?v=ea794f1fc444" rel="stylesheet"/>
 <!-- The header menu on narrow screens. The links in the header work without it; see menu.js. -->
 <script src="../menu.js"></script>
+<script defer="" src="../gallery.js"></script>
 <link href="https://chessbestnextmove.com/" hreflang="en" rel="alternate"/><link href="https://chessbestnextmove.com/es/" hreflang="es" rel="alternate"/><link href="https://chessbestnextmove.com/es-MX/" hreflang="es-MX" rel="alternate"/><link href="https://chessbestnextmove.com/pt-BR/" hreflang="pt-BR" rel="alternate"/><link href="https://chessbestnextmove.com/fr/" hreflang="fr" rel="alternate"/><link href="https://chessbestnextmove.com/de/" hreflang="de" rel="alternate"/><link href="https://chessbestnextmove.com/it/" hreflang="it" rel="alternate"/><link href="https://chessbestnextmove.com/tr/" hreflang="tr" rel="alternate"/><link href="https://chessbestnextmove.com/hi/" hreflang="hi" rel="alternate"/><link href="https://chessbestnextmove.com/pl/" hreflang="pl" rel="alternate"/><link href="https://chessbestnextmove.com/" hreflang="x-default" rel="alternate"/></head>
 <body>
 <a class="skip-link" href="#main">Ir para o conteúdo</a>
@@ -90,7 +91,9 @@
 <p>O app para o Watch está incluído. Você precisa do watchOS 26 ou posterior e de um iPhone emparelhado com o Chess Best Next Move instalado.</p>
 </div>
 <div class="watch-layout">
+<a class="watch-shot" href="../images/watch/pt-BR.webp?v=d3962d7b30e4">
 <img alt="O Apple Watch mostra o tabuleiro e um símbolo de peão ao lado da jogada recomendada." class="watch-screen" decoding="async" height="600" loading="lazy" src="../images/watch/pt-BR.webp?v=d3962d7b30e4" width="560"/>
+</a>
 <div>
 <p>Toque em Analisar última no Watch. O iPhone lê o tabuleiro e leva três segundos para buscar um lance. A partir da versão 1.0.27, capturas antigas também funcionam.</p>
 <p>O lance e o tabuleiro aparecem no Watch, que avisa com uma vibração. Adicione uma complicação ao mostrador para abrir o app. Use o acesso Pro ou as análises que você já tem.</p>
@@ -217,6 +220,12 @@
 </div>
 </section>
 </main>
+<dialog aria-label="Prévia da captura de tela" class="screenshot-preview">
+<form method="dialog">
+<button aria-label="Fechar" autofocus="" class="screenshot-close" type="submit"><span aria-hidden="true">×</span></button>
+</form>
+<img alt=""/>
+</dialog>
 <footer class="site-footer">
 <div class="wrap">
 <div class="footer-meta">

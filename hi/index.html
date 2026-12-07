@@ -20,9 +20,10 @@
 <link href="../images/favicon-16.png" rel="icon" sizes="16x16" type="image/png"/>
 <link href="../images/apple-touch-icon-180.png" rel="apple-touch-icon"/>
 <link as="font" crossorigin="" href="../fonts/GFSDidot-Regular.woff2" rel="preload" type="font/woff2"/>
-<link href="../site.css?v=c22a8d38ae79" rel="stylesheet"/>
+<link href="../site.css?v=ea794f1fc444" rel="stylesheet"/>
 <!-- The header menu on narrow screens. The links in the header work without it; see menu.js. -->
 <script src="../menu.js"></script>
+<script defer="" src="../gallery.js"></script>
 <link href="https://chessbestnextmove.com/" hreflang="en" rel="alternate"/><link href="https://chessbestnextmove.com/es/" hreflang="es" rel="alternate"/><link href="https://chessbestnextmove.com/es-MX/" hreflang="es-MX" rel="alternate"/><link href="https://chessbestnextmove.com/pt-BR/" hreflang="pt-BR" rel="alternate"/><link href="https://chessbestnextmove.com/fr/" hreflang="fr" rel="alternate"/><link href="https://chessbestnextmove.com/de/" hreflang="de" rel="alternate"/><link href="https://chessbestnextmove.com/it/" hreflang="it" rel="alternate"/><link href="https://chessbestnextmove.com/tr/" hreflang="tr" rel="alternate"/><link href="https://chessbestnextmove.com/hi/" hreflang="hi" rel="alternate"/><link href="https://chessbestnextmove.com/pl/" hreflang="pl" rel="alternate"/><link href="https://chessbestnextmove.com/" hreflang="x-default" rel="alternate"/></head>
 <body>
 <a class="skip-link" href="#main">सामग्री पर जाएं</a>
@@ -88,7 +89,9 @@
 <p>ऐप Apple Watch पर भी उपलब्ध है। इसके लिए watchOS 26 या बाद का संस्करण और Chess Best Next Move ऐप वाला पेयर किया हुआ iPhone चाहिए।</p>
 </div>
 <div class="watch-layout">
+<a class="watch-shot" href="../images/watch/hi.webp?v=20024ccce4ed">
 <img alt="Apple Watch पर शतरंज की बिसात और सुझाई गई चाल के बगल में प्यादे का निशान दिखता है।" class="watch-screen" decoding="async" height="600" loading="lazy" src="../images/watch/hi.webp?v=20024ccce4ed" width="560"/>
+</a>
 <div>
 <p>Apple Watch पर नवीनतम का विश्लेषण बटन पर टैप करें। iPhone शतरंज की स्थिति पढ़ता है और चाल खोजने के लिए तीन सेकंड तक विश्लेषण करता है। संस्करण 1.0.27 या बाद में पुराने स्क्रीनशॉट भी काम करते हैं।</p>
 <p>चाल और शतरंज की बिसात Apple Watch पर दिखेगी। नतीजा तैयार होने पर घड़ी हल्का कंपन करेगी। ऐप खोलने के लिए डायल पर उसका शॉर्टकट जोड़ सकते हैं। आपका मौजूदा Pro ऐक्सेस या बाकी विश्लेषण यहाँ भी काम करते हैं।</p>
@@ -215,6 +218,12 @@
 </div>
 </section>
 </main>
+<dialog aria-label="स्क्रीनशॉट का प्रीव्यू" class="screenshot-preview">
+<form method="dialog">
+<button aria-label="बंद करें" autofocus="" class="screenshot-close" type="submit"><span aria-hidden="true">×</span></button>
+</form>
+<img alt=""/>
+</dialog>
 <footer class="site-footer">
 <div class="wrap">
 <div class="footer-meta">

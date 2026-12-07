@@ -20,9 +20,10 @@
 <link href="../images/favicon-16.png" rel="icon" sizes="16x16" type="image/png"/>
 <link href="../images/apple-touch-icon-180.png" rel="apple-touch-icon"/>
 <link as="font" crossorigin="" href="../fonts/GFSDidot-Regular.woff2" rel="preload" type="font/woff2"/>
-<link href="../site.css?v=c22a8d38ae79" rel="stylesheet"/>
+<link href="../site.css?v=ea794f1fc444" rel="stylesheet"/>
 <!-- The header menu on narrow screens. The links in the header work without it; see menu.js. -->
 <script src="../menu.js"></script>
+<script defer="" src="../gallery.js"></script>
 <link href="https://chessbestnextmove.com/" hreflang="en" rel="alternate"/><link href="https://chessbestnextmove.com/es/" hreflang="es" rel="alternate"/><link href="https://chessbestnextmove.com/es-MX/" hreflang="es-MX" rel="alternate"/><link href="https://chessbestnextmove.com/pt-BR/" hreflang="pt-BR" rel="alternate"/><link href="https://chessbestnextmove.com/fr/" hreflang="fr" rel="alternate"/><link href="https://chessbestnextmove.com/de/" hreflang="de" rel="alternate"/><link href="https://chessbestnextmove.com/it/" hreflang="it" rel="alternate"/><link href="https://chessbestnextmove.com/tr/" hreflang="tr" rel="alternate"/><link href="https://chessbestnextmove.com/hi/" hreflang="hi" rel="alternate"/><link href="https://chessbestnextmove.com/pl/" hreflang="pl" rel="alternate"/><link href="https://chessbestnextmove.com/" hreflang="x-default" rel="alternate"/></head>
 <body>
 <a class="skip-link" href="#main">Zum Inhalt springen</a>
@@ -90,7 +91,9 @@
 <p>Die Watch-App ist dabei. Du brauchst watchOS 26 oder neuer und ein gekoppeltes iPhone, auf dem Chess Best Next Move installiert ist.</p>
 </div>
 <div class="watch-layout">
+<a class="watch-shot" href="../images/watch/de.webp?v=973c610318c4">
 <img alt="Die Apple Watch zeigt das Schachbrett und ein Bauernsymbol neben dem empfohlenen Zug." class="watch-screen" decoding="async" height="600" loading="lazy" src="../images/watch/de.webp?v=973c610318c4" width="560"/>
+</a>
 <div>
 <p>Tippe auf deiner Watch auf Letzten analysieren. Dein iPhone liest das Brett und sucht drei Sekunden lang nach einem Zug. Ab Version 1.0.27 funktionieren auch ältere Screenshots.</p>
 <p>Zug und Brett erscheinen auf deiner Watch. Ein kurzes Tippen am Handgelenk sagt dir, dass das Ergebnis da ist. Mit einer Komplikation auf dem Zifferblatt öffnest du die App. Dein Pro-Zugang oder deine vorhandenen Analysen gelten auch hier.</p>
@@ -217,6 +220,12 @@
 </div>
 </section>
 </main>
+<dialog aria-label="Screenshot-Vorschau" class="screenshot-preview">
+<form method="dialog">
+<button aria-label="Schließen" autofocus="" class="screenshot-close" type="submit"><span aria-hidden="true">×</span></button>
+</form>
+<img alt=""/>
+</dialog>
 <footer class="site-footer">
 <div class="wrap">
 <div class="footer-meta">

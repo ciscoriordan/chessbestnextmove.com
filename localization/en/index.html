@@ -22,6 +22,7 @@
 <link rel="stylesheet" href="site.css">
 <!-- The header menu on narrow screens. The links in the header work without it; see menu.js. -->
 <script src="menu.js"></script>
+<script src="gallery.js" defer></script>
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
@@ -104,7 +105,9 @@
         <p>The Watch app is included. You'll need watchOS 26 or later and a paired iPhone with Chess Best Next Move installed.</p>
       </div>
       <div class="watch-layout">
-        <img class="watch-screen" src="images/watch/en.webp" data-localized-src="images/watch/{locale}.webp" width="560" height="600" loading="lazy" decoding="async" alt="Apple Watch shows the chessboard and a pawn symbol beside the recommended move.">
+        <a class="watch-shot" href="images/watch/en.webp" data-localized-href="images/watch/{locale}.webp">
+          <img class="watch-screen" src="images/watch/en.webp" data-localized-src="images/watch/{locale}.webp" width="560" height="600" loading="lazy" decoding="async" alt="Apple Watch shows the chessboard and a pawn symbol beside the recommended move.">
+        </a>
         <div>
           <p>Tap Analyze Latest on your Watch. Your iPhone reads the board and spends three seconds finding a move. Older screenshots work too in version 1.0.27 or later.</p>
           <p>The move and board appear on your Watch, and you'll feel a tap when they're ready. Add a complication to your watch face to open the app. Use the Pro access or analyses you already have.</p>
@@ -243,6 +246,13 @@
   </section>
 
 </main>
+
+<dialog class="screenshot-preview" aria-label="Screenshot Preview">
+  <form method="dialog">
+    <button type="submit" class="screenshot-close" aria-label="Close" autofocus><span aria-hidden="true">×</span></button>
+  </form>
+  <img alt="">
+</dialog>
 
 <footer class="site-footer">
   <div class="wrap">

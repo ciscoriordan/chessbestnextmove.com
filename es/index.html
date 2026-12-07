@@ -20,9 +20,10 @@
 <link href="../images/favicon-16.png" rel="icon" sizes="16x16" type="image/png"/>
 <link href="../images/apple-touch-icon-180.png" rel="apple-touch-icon"/>
 <link as="font" crossorigin="" href="../fonts/GFSDidot-Regular.woff2" rel="preload" type="font/woff2"/>
-<link href="../site.css?v=c22a8d38ae79" rel="stylesheet"/>
+<link href="../site.css?v=ea794f1fc444" rel="stylesheet"/>
 <!-- The header menu on narrow screens. The links in the header work without it; see menu.js. -->
 <script src="../menu.js"></script>
+<script defer="" src="../gallery.js"></script>
 <link href="https://chessbestnextmove.com/" hreflang="en" rel="alternate"/><link href="https://chessbestnextmove.com/es/" hreflang="es" rel="alternate"/><link href="https://chessbestnextmove.com/es-MX/" hreflang="es-MX" rel="alternate"/><link href="https://chessbestnextmove.com/pt-BR/" hreflang="pt-BR" rel="alternate"/><link href="https://chessbestnextmove.com/fr/" hreflang="fr" rel="alternate"/><link href="https://chessbestnextmove.com/de/" hreflang="de" rel="alternate"/><link href="https://chessbestnextmove.com/it/" hreflang="it" rel="alternate"/><link href="https://chessbestnextmove.com/tr/" hreflang="tr" rel="alternate"/><link href="https://chessbestnextmove.com/hi/" hreflang="hi" rel="alternate"/><link href="https://chessbestnextmove.com/pl/" hreflang="pl" rel="alternate"/><link href="https://chessbestnextmove.com/" hreflang="x-default" rel="alternate"/></head>
 <body>
 <a class="skip-link" href="#main">Ir al contenido</a>
@@ -90,7 +91,9 @@
 <p>La app para el Watch está incluida. Necesitas watchOS 26 o posterior y un iPhone enlazado con Chess Best Next Move instalado.</p>
 </div>
 <div class="watch-layout">
+<a class="watch-shot" href="../images/watch/es.webp?v=dd76d5418802">
 <img alt="El Apple Watch muestra el tablero y un símbolo de peón junto a la jugada recomendada." class="watch-screen" decoding="async" height="600" loading="lazy" src="../images/watch/es.webp?v=dd76d5418802" width="560"/>
+</a>
 <div>
 <p>Toca Analizar última en el Watch. El iPhone lee el tablero y dedica tres segundos a buscar una jugada. A partir de la versión 1.0.27 también puedes usar capturas antiguas.</p>
 <p>La jugada y el tablero aparecen en el Watch, que te avisa con una vibración. Añade una complicación a la esfera para abrir la app. Usa el acceso Pro o los análisis que ya tengas.</p>
@@ -217,6 +220,12 @@
 </div>
 </section>
 </main>
+<dialog aria-label="Vista previa de la captura" class="screenshot-preview">
+<form method="dialog">
+<button aria-label="Cerrar" autofocus="" class="screenshot-close" type="submit"><span aria-hidden="true">×</span></button>
+</form>
+<img alt=""/>
+</dialog>
 <footer class="site-footer">
 <div class="wrap">
 <div class="footer-meta">

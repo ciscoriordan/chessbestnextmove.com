@@ -4661,5 +4661,19 @@
     "origin": "editorial",
     "reason": "Describe the visible 1.0.48 native capture.",
     "reviewedAt": "2026-12-02T22:43:49.655793+00:00"
+  },
+  "7d9eb7acb13e24625c40": {
+    "origin": "manual",
+    "reason": "Accessible screenshot viewer controls.",
+    "reviewedAt": "2026-12-07",
+    "source": "Close",
+    "translation": "Fermer"
+  },
+  "a77ea909e5f87222c158": {
+    "origin": "manual",
+    "reason": "Accessible screenshot viewer controls.",
+    "reviewedAt": "2026-12-07",
+    "source": "Screenshot Preview",
+    "translation": "Aperçu de la capture d’écran"
   }
 }

@@ -4,6 +4,7 @@ import argparse
 import hashlib
 import json
 from pathlib import Path
+import re
 import shutil
 import subprocess
 import tempfile
@@ -35,12 +36,68 @@ def public_source_commit(tag):
     return refs.get(reference + '^{}', refs[reference])
 
 
+def write_screen(staged, locale, stem, source):
+    folder = staged / locale
+    folder.mkdir(parents=True, exist_ok=True)
+    images = {}
+    with Image.open(source) as original:
+        picture = original.convert('RGB')
+        sizes = [(stem + '-thumb', (THUMB_WIDTH, round(picture.height * THUMB_WIDTH / picture.width))),
+                 (stem, (round(picture.width * FULL_LONG_EDGE / picture.height), FULL_LONG_EDGE))]
+        for name, dimensions in sizes:
+            destination = folder / (name + '.webp')
+            picture.resize(dimensions, Image.Resampling.LANCZOS).save(destination, 'WEBP', quality=90, method=6)
+            images[name] = {'image': str(destination.relative_to(staged)),
+                            'dimensions': list(dimensions), 'sha256': digest(destination)}
+    return images
+
+
+def import_home(release, source_tag):
+    """Refresh Home from verified native StoreScreens captures, keeping the other screens."""
+    pinned = release / 'src-pinned'
+    commit = (pinned / '.pinned-commit').read_text().strip()
+    version = re.search(r'^\s*MARKETING_VERSION:\s*"([\d.]+)"',
+                        (pinned / 'project.yml').read_text(), re.MULTILINE).group(1)
+    assert source_tag == 'v' + version
+    public_commit = public_source_commit(source_tag)
+    records = json.loads((OUT / 'manifest.json').read_text())
+    with tempfile.TemporaryDirectory(prefix='cbm-web-home-') as temporary:
+        staged = Path(temporary)
+        for listing_locale, (locale, _) in STORE_LOCALES.items():
+            capture_locale = CAPTURE_FALLBACKS.get(listing_locale, listing_locale)
+            suffix = '' if capture_locale == 'en-US' else '-' + capture_locale
+            folder = release / ('koubou-raw' + suffix)
+            manifest = json.loads((folder / 'manifest.json').read_text())
+            provenance = manifest['captureTool']
+            assert manifest['sourceCommit'] == commit and provenance['name'] == 'StoreScreens'
+            assert digest(folder / provenance['manifestFile']) == provenance['manifestSHA256']
+            device, = manifest['devices']
+            shot, = device['screenshots']
+            assert 'iPhone' in device['deviceType'] and device['locale'] == capture_locale and shot['name'] == 'Home'
+            source = folder / shot['filename']
+            assert digest(source) == shot['rawSHA256']
+            records['locales'][locale]['home'] = {
+                'appVersion': version, 'sourceTag': source_tag, 'sourceCommit': public_commit,
+                'sourceImage': source.name, 'sourceSHA256': shot['rawSHA256'],
+                'captureLocale': capture_locale, 'capturedAt': shot['capturedAt'],
+                'presentation': 'native-capture', 'captureHarnessSHA256': manifest['captureHarnessSHA256'],
+                'images': write_screen(staged, locale, 'home', source),
+            }
+        (staged / 'manifest.json').write_text(json.dumps(records, indent=2) + '\n')
+        shutil.copytree(staged, OUT, dirs_exist_ok=True)
+    print(f'Imported {len(STORE_LOCALES)} native Home screenshots from {source_tag}')
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('release', type=Path, help='Contains the koubou-preview and koubou-raw folders')
     parser.add_argument('--review-dir', type=Path, help='Review folder if it is not RELEASE/screenshot-review')
     parser.add_argument('--source-tag', required=True)
+    parser.add_argument('--home-only', action='store_true', help='Refresh only Home from the native phone captures.')
     args = parser.parse_args()
+    if args.home_only:
+        import_home(args.release, args.source_tag)
+        return
     review_dir = args.review_dir or args.release / 'screenshot-review'
     audit = json.loads((review_dir / 'manifest.json').read_text())
     assert args.source_tag == 'v' + audit['version']
@@ -81,23 +138,11 @@ def main():
     with tempfile.TemporaryDirectory(prefix='cbm-web-screens-') as temporary:
         staged = Path(temporary) / 'screens'
         for locale, store_locale, stem, source, shot, checksum in plans:
-            folder = staged / locale
-            folder.mkdir(parents=True, exist_ok=True)
-            images = {}
-            with Image.open(source) as original:
-                picture = original.convert('RGB')
-                sizes = [(stem + '-thumb', (THUMB_WIDTH, round(picture.height * THUMB_WIDTH / picture.width))),
-                         (stem, (round(picture.width * FULL_LONG_EDGE / picture.height), FULL_LONG_EDGE))]
-                for name, dimensions in sizes:
-                    destination = folder / (name + '.webp')
-                    picture.resize(dimensions, Image.Resampling.LANCZOS).save(destination, 'WEBP', quality=90, method=6)
-                    images[name] = {'image': str(destination.relative_to(staged)),
-                                    'dimensions': list(dimensions), 'sha256': digest(destination)}
             record['locales'].setdefault(locale, {})[stem] = {
                 'sourceImage': source.name, 'sourceSHA256': checksum, 'presentation': 'native-capture',
                 'captureLocale': store_locale,
                 'reviewedArtworkSHA256': shot['renderedSHA256'],
-                'capturedAt': shot['capturedAt'], 'images': images}
+                'capturedAt': shot['capturedAt'], 'images': write_screen(staged, locale, stem, source)}
         (staged / 'manifest.json').write_text(json.dumps(record, indent=2) + '\n')
         if OUT.exists():
             shutil.rmtree(OUT)

@@ -20,9 +20,10 @@
 <link href="../images/favicon-16.png" rel="icon" sizes="16x16" type="image/png"/>
 <link href="../images/apple-touch-icon-180.png" rel="apple-touch-icon"/>
 <link as="font" crossorigin="" href="../fonts/GFSDidot-Regular.woff2" rel="preload" type="font/woff2"/>
-<link href="../site.css?v=c22a8d38ae79" rel="stylesheet"/>
+<link href="../site.css?v=ea794f1fc444" rel="stylesheet"/>
 <!-- The header menu on narrow screens. The links in the header work without it; see menu.js. -->
 <script src="../menu.js"></script>
+<script defer="" src="../gallery.js"></script>
 <link href="https://chessbestnextmove.com/" hreflang="en" rel="alternate"/><link href="https://chessbestnextmove.com/es/" hreflang="es" rel="alternate"/><link href="https://chessbestnextmove.com/es-MX/" hreflang="es-MX" rel="alternate"/><link href="https://chessbestnextmove.com/pt-BR/" hreflang="pt-BR" rel="alternate"/><link href="https://chessbestnextmove.com/fr/" hreflang="fr" rel="alternate"/><link href="https://chessbestnextmove.com/de/" hreflang="de" rel="alternate"/><link href="https://chessbestnextmove.com/it/" hreflang="it" rel="alternate"/><link href="https://chessbestnextmove.com/tr/" hreflang="tr" rel="alternate"/><link href="https://chessbestnextmove.com/hi/" hreflang="hi" rel="alternate"/><link href="https://chessbestnextmove.com/pl/" hreflang="pl" rel="alternate"/><link href="https://chessbestnextmove.com/" hreflang="x-default" rel="alternate"/></head>
 <body>
 <a class="skip-link" href="#main">Aller au contenu</a>
@@ -90,7 +91,9 @@
 <p>L’app pour la Watch est incluse. Il vous faut watchOS 26 ou une version ultérieure et un iPhone jumelé sur lequel Chess Best Next Move est installé.</p>
 </div>
 <div class="watch-layout">
+<a class="watch-shot" href="../images/watch/fr.webp?v=7ea8a26cf7e4">
 <img alt="L’Apple Watch affiche l’échiquier et un symbole de pion à côté du coup recommandé." class="watch-screen" decoding="async" height="600" loading="lazy" src="../images/watch/fr.webp?v=7ea8a26cf7e4" width="560"/>
+</a>
 <div>
 <p>Touchez Analyser la dernière sur votre Watch. L’iPhone lit l’échiquier et cherche un coup pendant trois secondes. À partir de la version 1.0.27, les captures plus anciennes fonctionnent aussi.</p>
 <p>Le coup et l’échiquier apparaissent sur votre Watch, qui vous prévient par une vibration. Ajoutez une complication au cadran pour ouvrir l’app. Utilisez votre accès Pro ou les analyses qu’il vous reste.</p>
@@ -217,6 +220,12 @@
 </div>
 </section>
 </main>
+<dialog aria-label="Aperçu de la capture d’écran" class="screenshot-preview">
+<form method="dialog">
+<button aria-label="Fermer" autofocus="" class="screenshot-close" type="submit"><span aria-hidden="true">×</span></button>
+</form>
+<img alt=""/>
+</dialog>
 <footer class="site-footer">
 <div class="wrap">
 <div class="footer-meta">

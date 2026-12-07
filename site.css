@@ -1350,6 +1350,51 @@ main {
   align-items: center;
 }
 .watch-screen { display: block; width: 100%; height: auto; }
+.watch-shot { display: block; width: fit-content; max-width: 100%; }
+.shot, .watch-shot { cursor: zoom-in; }
+.shot:focus-visible, .watch-shot:focus-visible, .screenshot-close:focus-visible {
+  outline: 2px solid #f8fafc;
+  outline-offset: 4px;
+}
+
+.screenshot-preview {
+  padding: 0;
+  border: 0;
+  background: transparent;
+  overflow: visible;
+  max-width: calc(100vw - 2rem);
+  max-height: calc(100dvh - 5rem);
+}
+
+.screenshot-preview::backdrop { background: rgb(3 7 18 / 92%); }
+html:has(.screenshot-preview[open]) { overflow: hidden; }
+.screenshot-preview img {
+  display: block;
+  width: auto;
+  height: auto;
+  max-width: calc(100vw - 2rem);
+  max-height: calc(100vh - 5rem);
+  max-height: calc(100dvh - 5rem);
+  border-radius: .5rem;
+}
+
+.screenshot-close {
+  display: grid;
+  place-items: center;
+  position: absolute;
+  top: -.75rem;
+  right: 0;
+  transform: translateY(-50%);
+  width: 2.75rem;
+  height: 2.75rem;
+  padding: 0;
+  border: 1px solid #64748b;
+  border-radius: 50%;
+  background: #0f172a;
+  color: #f8fafc;
+  font: 1.75rem/1 system-ui;
+  cursor: pointer;
+}
 .watch-layout p + p { margin-top: 1rem; }
 @media (max-width: 560px) {
   .watch-layout { grid-template-columns: 1fr; }
