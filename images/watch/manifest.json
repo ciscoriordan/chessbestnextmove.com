@@ -1,7 +1,7 @@
 {
-  "appVersion": "1.0.51",
-  "sourceTag": "v1.0.51",
-  "sourceCommit": "29bbea1b361c6b945fc0c2fbb42c6da6d4c16069",
+  "appVersion": "1.0.53",
+  "sourceTag": "v1.0.53",
+  "sourceCommit": "4f3b17d848d51813cba655c408c52167fb8133eb",
   "capture": "StoreScreens XCUITest: genuine saved result after foreground analysis and pinned-button scroll checks",
   "dimensions": [
     560,
@@ -32,73 +32,73 @@
   "locales": {
     "en": {
       "image": "en.webp",
-      "sourceSHA256": "2c3f37f646f32e8d2d72e7b85602c0b0bdf5b5685f333bd418b96ea0fd913b11",
+      "sourceSHA256": "c144786268e1f11b7db9f7bb7cd36d87ff4d23cc94df662d8a2129ff76e80473",
       "captureLocale": "en-US",
-      "webSHA256": "27b060d8a876833b141c15777c19f082e822f887e7083ef46ac7efed6d1d7d2f",
-      "capturedAt": "2026-12-07T14:13:08.828839+00:00"
+      "webSHA256": "f259fb75885f8079503c2f4efbf8c3bd105033ff7f0cc976692fae9bc7efa479",
+      "capturedAt": "2026-12-07T22:26:15.462261+00:00"
     },
     "es": {
       "image": "es.webp",
-      "sourceSHA256": "3b3a3bd47c0aa7cbfc81c39efbe6e089346cb0f326c20da2b9f3fb1a793cb0f6",
+      "sourceSHA256": "ef7a44415a5d0d88d85e2d791deee14f45d877d346db5ed2d663593c66e53301",
       "captureLocale": "es-ES",
-      "webSHA256": "dd76d54188022215438a06d8aef3dda3ae6be8757b08c1cf3ab7076797d11a58",
-      "capturedAt": "2026-12-07T14:58:51.507931+00:00"
+      "webSHA256": "c3577d2e4e3be07d65f0f353ed459daba1ab5c0dd71cf4afa5f692dc1b205dc9",
+      "capturedAt": "2026-12-07T22:27:26.733993+00:00"
     },
     "es-MX": {
       "image": "es-MX.webp",
-      "sourceSHA256": "1dfdb072ad472f8ff920a0e56d445c0cf71dc66274c0cdc6ff881e2744a07c70",
+      "sourceSHA256": "e9f5d51989858bebe29e84ad4f2cb190d7e98a965bdd46632578708e89e46aff",
       "captureLocale": "es-MX",
-      "webSHA256": "f6c50b6364a17472765d6251ce34f7c76de44630b6cbfe0f545c445dd14db742",
-      "capturedAt": "2026-12-07T15:01:49.480681+00:00"
+      "webSHA256": "8038ed3e1f348b81ac18c6737a87e2deab60580c8e4d6bf3e5bc88058e62ebfc",
+      "capturedAt": "2026-12-07T22:28:28.845412+00:00"
     },
     "pt-BR": {
       "image": "pt-BR.webp",
-      "sourceSHA256": "e4edcafc5a8cb4d93b43daf8e16096407677f627d11e63a29c97a668b8f5e3a6",
+      "sourceSHA256": "37331c449f811fc4145ecd93d2bcd941bc1ca7686c2620ceba71e461a976e5c1",
       "captureLocale": "pt-BR",
-      "webSHA256": "d3962d7b30e4d84b26ed561b1ef26dfc15818983e861941747132e9ec112ddb0",
-      "capturedAt": "2026-12-07T15:04:46.802689+00:00"
+      "webSHA256": "48a3f9ac76d1f49fc012177a77cb5f09b6fd1f2485c4e7dac2016edbb13eea77",
+      "capturedAt": "2026-12-07T22:29:31.237947+00:00"
     },
     "fr": {
       "image": "fr.webp",
-      "sourceSHA256": "e1a3e8939b92358685cd4f6a29c3cf567a799c38546a687f1208061c944ac3d7",
+      "sourceSHA256": "1c240653073501c280f61ed60c758a4e6a399b4a6078cc3d0b79aa432e74e4e7",
       "captureLocale": "fr-FR",
-      "webSHA256": "7ea8a26cf7e4e993ed1cc4a1b581f51a0cf1e672ac02df996b514381da398e68",
-      "capturedAt": "2026-12-07T15:08:03.482777+00:00"
+      "webSHA256": "27af9fe1354a9667aeb10293b5bb2f4daa58e81f49dfb7378955b58da631009c",
+      "capturedAt": "2026-12-07T22:30:33.959373+00:00"
     },
     "de": {
       "image": "de.webp",
-      "sourceSHA256": "e3dc12da1bdf1dce3da1bd700d7dc7f1fdeba75566b5e9615d88a153b2877019",
+      "sourceSHA256": "95ed2716c379c1c48a5953b0f0739ad173df5aa63eaabd340ba69e57ab03742a",
       "captureLocale": "de-DE",
-      "webSHA256": "973c610318c4264198a96f47501b1e6f61f04e5bd7a5ed030c6ea825e374b8da",
-      "capturedAt": "2026-12-07T15:11:28.720997+00:00"
+      "webSHA256": "0a64f2d3ce32db1befbe2d9ab72b163135260fda0cb5a4e6dfe77e2b947f2476",
+      "capturedAt": "2026-12-07T22:31:35.104501+00:00"
     },
     "it": {
       "image": "it.webp",
-      "sourceSHA256": "03f340816f5cbe3eb7a29219dc7857b315745b2be51878bedf2b7f8c351a81b5",
+      "sourceSHA256": "fdbbc5d2ccaba8ed12289747593dc61823dcede5ab4f02397c18ace05240c496",
       "captureLocale": "it",
-      "webSHA256": "2d062ac529d717f8f0840aa8ab74e4a4a25cf8702ca437e2a1881eb00c114e54",
-      "capturedAt": "2026-12-07T15:15:04.617672+00:00"
+      "webSHA256": "0f19d6f337bc5126710560ee5073d4f5e715b79032d37a0285b5abe847611f65",
+      "capturedAt": "2026-12-07T22:32:37.896058+00:00"
     },
     "tr": {
       "image": "tr.webp",
-      "sourceSHA256": "6dc5936e0cedd5827c283a61f7e0d2cba6d0ef7127920559178759c31bf25914",
+      "sourceSHA256": "a820bf6e24f6109dc9232f0f28e04487cb3b7b18a2477d1bdce44e2881ce953b",
       "captureLocale": "tr",
-      "webSHA256": "6e4b8b53ff67a8a7aeb8e14b424576084625acb0bc30bdbc9bbe6ac4385a01eb",
-      "capturedAt": "2026-12-07T15:18:31.799650+00:00"
+      "webSHA256": "7e690b487eaf0faf8c3b6c67f14397c1ba875c350198973c7248c4ffb9b7e1b2",
+      "capturedAt": "2026-12-07T22:33:36.924678+00:00"
     },
     "hi": {
       "image": "hi.webp",
-      "sourceSHA256": "41df9946e379c91c01f405947c62128bd2e907881b495d645ffdd0e4171d5a94",
+      "sourceSHA256": "69c134d2f8def9d01802ac0a6fb96805e1d03925f1e8b3b0dfae72d4ae923267",
       "captureLocale": "hi",
-      "webSHA256": "20024ccce4edc9fb556dee0e9b70103cc577ffed9cca54293ee89ad9c7e45f8e",
-      "capturedAt": "2026-12-07T15:21:47.339150+00:00"
+      "webSHA256": "20d72814114ea35d444829ca80f934ad2413313abe0c154c4b69044cc4ebe390",
+      "capturedAt": "2026-12-07T22:34:38.868191+00:00"
     },
     "pl": {
       "image": "pl.webp",
-      "sourceSHA256": "2c3f37f646f32e8d2d72e7b85602c0b0bdf5b5685f333bd418b96ea0fd913b11",
+      "sourceSHA256": "c144786268e1f11b7db9f7bb7cd36d87ff4d23cc94df662d8a2129ff76e80473",
       "captureLocale": "en-US",
-      "webSHA256": "27b060d8a876833b141c15777c19f082e822f887e7083ef46ac7efed6d1d7d2f",
-      "capturedAt": "2026-12-07T14:13:08.828839+00:00"
+      "webSHA256": "f259fb75885f8079503c2f4efbf8c3bd105033ff7f0cc976692fae9bc7efa479",
+      "capturedAt": "2026-12-07T22:26:15.462261+00:00"
     }
   }
 }
