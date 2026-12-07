@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://chessbestmove.app/sitemap.xml
+Sitemap: https://chessbestnextmove.com/sitemap.xml
