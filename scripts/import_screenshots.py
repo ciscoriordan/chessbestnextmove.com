@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Import reviewed native iPhone and iPad captures in all seven languages."""
+"""Import reviewed native iPhone and iPad captures for website locales."""
 import argparse
 import hashlib
 import json
@@ -93,21 +93,29 @@ def main():
     parser.add_argument('release', type=Path, help='Contains the koubou-preview and koubou-raw folders')
     parser.add_argument('--review-dir', type=Path, help='Review folder if it is not RELEASE/screenshot-review')
     parser.add_argument('--source-tag', required=True)
+    parser.add_argument('--locales', nargs='+', choices=STORE_LOCALES, help='Replace only these App Store locales.')
     parser.add_argument('--home-only', action='store_true', help='Refresh only Home from the native phone captures.')
     args = parser.parse_args()
     if args.home_only:
+        if args.locales:
+            parser.error('--home-only refreshes every website locale')
         import_home(args.release, args.source_tag)
         return
+    locales = args.locales or STORE_LOCALES
     review_dir = args.review_dir or args.release / 'screenshot-review'
     audit = json.loads((review_dir / 'manifest.json').read_text())
     assert args.source_tag == 'v' + audit['version']
-    required_captures = {CAPTURE_FALLBACKS.get(locale, locale) for locale in STORE_LOCALES}
+    required_captures = {CAPTURE_FALLBACKS.get(locale, locale) for locale in locales}
     assert required_captures <= audit['locales'].keys(), 'Missing reviewed captures for a website language'
     plans = []
     record = {'appVersion': audit['version'], 'sourceTag': args.source_tag,
               'sourceCommit': public_source_commit(args.source_tag),
               'renderer': 'native capture', 'locales': {}}
-    for listing_locale, (locale, _) in STORE_LOCALES.items():
+    provenance = {key: record[key] for key in ('appVersion', 'sourceTag', 'sourceCommit')}
+    if args.locales:
+        record = json.loads((OUT / 'manifest.json').read_text())
+    for listing_locale in locales:
+        locale, _ = STORE_LOCALES[listing_locale]
         store_locale = CAPTURE_FALLBACKS.get(listing_locale, listing_locale)
         folder = args.release / ('koubou-preview' + ('' if store_locale == 'en-US' else '-' + store_locale))
         manifest = json.loads((folder / 'manifest.json').read_text())
@@ -139,15 +147,16 @@ def main():
         staged = Path(temporary) / 'screens'
         for locale, store_locale, stem, source, shot, checksum in plans:
             record['locales'].setdefault(locale, {})[stem] = {
+                **provenance,
                 'sourceImage': source.name, 'sourceSHA256': checksum, 'presentation': 'native-capture',
                 'captureLocale': store_locale,
                 'reviewedArtworkSHA256': shot['renderedSHA256'],
                 'capturedAt': shot['capturedAt'], 'images': write_screen(staged, locale, stem, source)}
         (staged / 'manifest.json').write_text(json.dumps(record, indent=2) + '\n')
-        if OUT.exists():
+        if OUT.exists() and not args.locales:
             shutil.rmtree(OUT)
-        shutil.copytree(staged, OUT)
-    print(f'Imported {len(plans)} reviewed screenshots in {len(STORE_LOCALES)} website locales')
+        shutil.copytree(staged, OUT, dirs_exist_ok=True)
+    print(f'Imported {len(plans)} reviewed screenshots in {len(locales)} website locales')
 
 
 if __name__ == '__main__':

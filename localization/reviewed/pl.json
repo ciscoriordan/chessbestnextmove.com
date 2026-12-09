@@ -43,9 +43,9 @@
   },
   "09690cef6e98579dfbcf": {
     "source": "Reopen the app or tap Analyze on your iPhone, iPad, or Apple Watch to see your next best move.",
-    "translation": "Otwórz aplikację ponownie lub stuknij Analyze na iPhonie, iPadzie albo Apple Watch, aby zobaczyć najlepszy następny ruch.",
-    "origin": "editorial",
-    "reviewedAt": "2026-12-02T22:56:34.063520+00:00"
+    "translation": "Otwórz aplikację ponownie lub stuknij „Analizuj” na iPhonie, iPadzie albo Apple Watch, aby zobaczyć najlepszy następny ruch.",
+    "origin": "Polish app localization, 1.0.54",
+    "reviewedAt": "2026-12-09T16:04:02.371430+00:00"
   },
   "c9ffc478cc67113aa80d": {
     "source": "Try your first three analyses free.",
@@ -66,11 +66,11 @@
     "reviewedAt": "2026-12-02T22:56:34.063520+00:00"
   },
   "b99b2a2572c24059ad75": {
-    "origin": "editorial",
+    "origin": "Polish app localization, 1.0.54",
     "reason": "Match the current native Watch button label.",
-    "reviewedAt": "2026-12-07T16:00:00Z",
+    "reviewedAt": "2026-12-09T16:04:02.371574+00:00",
     "source": "Tap Analyze Latest on your Watch. Your iPhone reads the board and spends three seconds finding a move. Older screenshots work too in version 1.0.27 or later.",
-    "translation": "Stuknij Analyze Latest na zegarku. iPhone rozpoznaje pozycję i oblicza ruch w ciągu maksymalnie trzech sekund. Od wersji 1.0.27 możesz też analizować starsze zrzuty."
+    "translation": "Stuknij „Analizuj ostatni” na zegarku. iPhone rozpozna pozycję i poszuka ruchu przez maksymalnie trzy sekundy. Możesz też analizować starsze zrzuty."
   },
   "cbcd4cb8ad789dc32a64": {
     "source": "The move and board appear on your Watch, and you'll feel a tap when they're ready. Add a complication to your watch face to open the app. Use the Pro access or analyses you already have.",
@@ -104,9 +104,9 @@
   },
   "38abacb61c065ff62850": {
     "source": "Choose a screenshot and the app reads the board. It asks you to check any pieces it isn't sure about. With unlimited access, analysis starts automatically; otherwise, tap Analyze.",
-    "translation": "Wybierz zrzut ekranu, a aplikacja odrozpoznaje pozycję. Prosi Cię o sprawdzenie wszelkich elementów, co do których nie jest pewien. Dzięki nieograniczonemu dostępowi analiza rozpoczyna się automatycznie; w przeciwnym razie dotknij Analizuj.",
-    "origin": "translation with terminology cleanup",
-    "reviewedAt": "2026-12-02T22:56:34.063520+00:00"
+    "translation": "Wybierz zrzut ekranu, a aplikacja rozpozna pozycję. Jeśli któreś pole budzi wątpliwości, aplikacja poprosi Cię o sprawdzenie. Przy dostępie bez limitu analiza ruszy automatycznie. W pozostałych przypadkach stuknij „Analizuj”.",
+    "origin": "Polish app localization, 1.0.54",
+    "reviewedAt": "2026-12-09T16:04:02.371576+00:00"
   },
   "8e6a6cca7aae1d1e781d": {
     "source": "Step",
@@ -140,9 +140,9 @@
   },
   "6c94b103854d2356ecb8": {
     "source": "Tap Use latest screenshot, choose from Photos, or share or paste an image. You can also use a shortcut.",
-    "translation": "Stuknij Use Latest Screenshot, wybierz obraz ze Zdjęć, udostępnij go lub wklej. Możesz też użyć skrótu.",
-    "origin": "editorial",
-    "reviewedAt": "2026-12-02T22:56:34.063520+00:00"
+    "translation": "Stuknij „Użyj ostatniego zrzutu ekranu”, wybierz obraz ze Zdjęć, udostępnij go lub wklej. Możesz też zrobić zdjęcie szachownicy albo użyć skrótu.",
+    "origin": "Polish app localization, 1.0.54",
+    "reviewedAt": "2026-12-09T16:05:58.885788+00:00"
   },
   "854c855df22f6942cd95": {
     "source": "See the Best Move",
@@ -560,9 +560,9 @@
   },
   "946b2e0fb9c7304b81a9": {
     "source": "On your iPhone, open Chess Best Next Move and tap <strong>Allow access to your screenshots</strong>. Allow Full Access to Photos.",
-    "translation": "Na swoim iPhonie otwórz Chess Best Next Move i dotknij <strong>Azezwól na dostęp do twoich zrzutów ekranu</strong>. Zezwól na pełny dostęp do zdjęć.",
-    "origin": "App name update, December 2026",
-    "reviewedAt": "2026-12-02T22:56:34.063520+00:00"
+    "translation": "Na iPhonie otwórz Chess Best Next Move i stuknij <strong>Zezwól na dostęp do zrzutów ekranu</strong>. Zezwól na pełny dostęp do aplikacji Zdjęcia.",
+    "origin": "Polish app localization, 1.0.54",
+    "reviewedAt": "2026-12-09T16:05:58.885933+00:00"
   },
   "e2de6c8e588e2b7cee5e": {
     "source": "Take a screenshot of the chess position you want to study. Leave Chess Best Next Move in the background on your iPhone.",
@@ -571,11 +571,11 @@
     "reviewedAt": "2026-12-02T22:56:34.063520+00:00"
   },
   "48f1a208a7429b94730e": {
-    "origin": "App name update, December 2026",
+    "origin": "Polish app localization, 1.0.54",
     "reason": "Match the current native Watch button label.",
-    "reviewedAt": "2026-12-07T16:00:00Z",
+    "reviewedAt": "2026-12-09T16:04:02.371577+00:00",
     "source": "Open Chess Best Next Move on your Watch and tap <strong>Analyze Latest</strong>.",
-    "translation": "Otwórz Chess Best Next Move na zegarku i stuknij <strong>Analyze Latest</strong>."
+    "translation": "Otwórz Chess Best Next Move na zegarku i stuknij <strong>Analizuj ostatni</strong>."
   },
   "66d34fa0a69b9d9156f4": {
     "source": "Give it a few seconds. The move and board will appear on your Watch, with a tap to let you know they're ready.",
@@ -585,15 +585,15 @@
   },
   "ed552947e46868973074": {
     "source": "In version 1.0.27 or later, older screenshots work too. Tap Try again to reconnect and check the latest screenshot.",
-    "translation": "W wersji 1.0.27 lub nowszej działają również starsze zrzuty ekranu. Kliknij Spróbuj ponownie, aby połączyć się ponownie i sprawdź najnowszy zrzut ekranu.",
-    "origin": "translation with terminology cleanup",
-    "reviewedAt": "2026-12-02T22:56:34.063520+00:00"
+    "translation": "Możesz też wybrać starszy zrzut. Stuknij „Spróbuj ponownie”, aby ponownie się połączyć i sprawdzić ostatni zrzut ekranu.",
+    "origin": "Polish app localization, 1.0.54",
+    "reviewedAt": "2026-12-09T16:05:58.885936+00:00"
   },
   "ac988bbf4094f0a9a5ea": {
     "source": "To change how moves are written, choose Words or Chess Notation in Settings &gt; Analysis &gt; Move Format on your iPhone. Your Watch uses the same setting.",
-    "translation": "Format ruchu zmienisz na iPhonie w Settings &gt; Analysis &gt; Move Format. Zegarek używa tego samego ustawienia.",
-    "origin": "editorial",
-    "reviewedAt": "2026-12-02T22:56:34.063520+00:00"
+    "translation": "Na iPhonie wejdź w Ustawienia &gt; Analiza &gt; Format ruchu i wybierz opis słowny, notację szachową lub oba warianty. Zegarek używa tego samego ustawienia.",
+    "origin": "Polish app localization, 1.0.54",
+    "reviewedAt": "2026-12-09T16:05:58.885935+00:00"
   },
   "f40019745cf312a11c6e": {
     "source": "Does the Watch Analyze Positions by Itself?",
@@ -603,9 +603,9 @@
   },
   "2b47156de8ce8e4c7359": {
     "source": "No. Your iPhone does the analysis. The Watch sends the request and shows the answer. It doesn't watch for new screenshots. A complication opens the app; you still need to tap Analyze.",
-    "translation": "Nie. Twój iPhone przeprowadza analizę. Zegarek wysyła żądanie i wyświetla odpowiedź. Nie szuka nowych zrzutów ekranu. Aplikacja otwiera się po komplikacji; nadal musisz kliknąć Analizuj.",
-    "origin": "translation with terminology cleanup",
-    "reviewedAt": "2026-12-02T22:56:34.063520+00:00"
+    "translation": "Analiza odbywa się na iPhonie. Zegarek wysyła żądanie i pokazuje wynik. Po otwarciu aplikacja na zegarku może automatycznie poprosić o analizę. Aby zrobić to ręcznie, wyłącz opcję „Analizuj po otwarciu” i stuknij „Analizuj ostatni”. Komplikacja otwiera aplikację.",
+    "origin": "Polish app localization, 1.0.54",
+    "reviewedAt": "2026-12-09T16:04:02.371578+00:00"
   },
   "0397a940401e529cba52": {
     "source": "Watch analyses use the Pro access or analyses you already have. Once a search starts, it may use an analysis even if the connection drops before the result arrives.",
@@ -663,9 +663,9 @@
   },
   "64533faadfc12449da78": {
     "source": "<strong>Use latest screenshot</strong> on the Home screen picks up the newest screenshot in your photo library.",
-    "translation": "<strong>Użyj najnowszego zrzutu ekranu</strong> na ekranie głównym powoduje pobranie najnowszego zrzutu ekranu z Twojej biblioteki zdjęć.",
-    "origin": "translation with terminology cleanup",
-    "reviewedAt": "2026-12-02T22:56:34.063520+00:00"
+    "translation": "<strong>Użyj ostatniego zrzutu ekranu</strong> na ekranie głównym otwiera ostatni zrzut z biblioteki Zdjęcia.",
+    "origin": "Polish app localization, 1.0.54",
+    "reviewedAt": "2026-12-09T16:05:58.885938+00:00"
   },
   "7d32f39bec691685b808": {
     "source": "<strong>Choose from Photos</strong> opens the system photo picker.",
@@ -771,9 +771,9 @@
   },
   "23ce4ba3a66e6f658767": {
     "source": "A real screenshot, not a photo of a screen.",
-    "translation": "Prawdziwy zrzut ekranu, a nie zdjęcie ekranu.",
-    "origin": "translation with terminology cleanup",
-    "reviewedAt": "2026-12-02T22:56:34.063520+00:00"
+    "translation": "Najlepiej działa zrzut ekranu. Jeśli robisz zdjęcie monitora, ustaw aparat na wprost i unikaj odblasków.",
+    "origin": "Polish app localization, 1.0.54",
+    "reviewedAt": "2026-12-09T16:04:02.371579+00:00"
   },
   "85a5ab45692bf873c1c2": {
     "source": "A flat, digital board, with the whole board visible.",
@@ -963,9 +963,9 @@
   },
   "63acbce4b8bad9d6203b": {
     "source": "You choose 1, 3, 5, 10 or 30 seconds. The default is 3 seconds; change it in Settings &gt; Analysis &gt; Default think time. Longer think times find deeper moves.",
-    "translation": "Wybierasz 1, 3, 5, 10 lub 30 sekund. Wartość domyślna to 3 sekundy; zmień to w Ustawienia > Analiza > Domyślny czas namysłu. Dłuższy czas namysłu pozwala znaleźć głębsze ruchy.",
-    "origin": "translation with terminology cleanup",
-    "reviewedAt": "2026-12-02T22:56:34.063520+00:00"
+    "translation": "Wybierz 0,5, 1, 3, 5, 10 lub 30 sekund. Domyślny czas to 1 sekunda. Zmienisz go w Ustawienia &gt; Analiza &gt; Domyślny czas namysłu. Więcej czasu pozwala silnikowi przeanalizować więcej wariantów.",
+    "origin": "Polish app localization, 1.0.54",
+    "reviewedAt": "2026-12-09T16:05:58.885939+00:00"
   },
   "b7f4fefd993e8316e444": {
     "source": "On a result, tap a time under Think to run the board again with that time, which also makes it your default. Think longer runs it again with the next longer time. Stop ends a search early and shows the best move found so far. Running a board again with another think time does not use another analysis.",
@@ -999,9 +999,9 @@
   },
   "3c2f6fdbf447f4952994": {
     "source": "Words are the default, such as “Knight takes f7, check.” Choose Chess Notation in Settings &gt; Analysis &gt; Move Format to show a move such as <span class=\"mono\">Nxf7+</span> instead.",
-    "translation": "Słowa są domyślne, np. „Rycerz bierze f7, czekaj”. Wybierz Notacja szachowa w Ustawienia > Analiza > Format ruchu, aby zamiast tego pokazać ruch taki jak <span class=\"mono\">Nxf7+</span>.",
-    "origin": "translation with terminology cleanup",
-    "reviewedAt": "2026-12-02T22:56:34.063520+00:00"
+    "translation": "Domyślnie ruch jest opisany słownie, np. „Skoczek bije na f7, szach”. Wybierz notację szachową w Ustawienia &gt; Analiza &gt; Format ruchu, aby wyświetlić zapis taki jak <span class=\"mono\">Nxf7+</span>.",
+    "origin": "Polish app localization, 1.0.54",
+    "reviewedAt": "2026-12-09T16:05:58.885940+00:00"
   },
   "163e44b102626149bbbf": {
     "source": "Evaluation",

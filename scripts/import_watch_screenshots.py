@@ -31,9 +31,11 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('captures', type=Path)
     parser.add_argument('--source-tag', required=True)
+    parser.add_argument('--locales', nargs='+', choices=STORE_LOCALES, help='Replace only these App Store locales.')
     args = parser.parse_args()
+    locales = args.locales or STORE_LOCALES
     manifest = json.loads((args.captures / 'manifest.json').read_text())
-    required_captures = {CAPTURE_FALLBACKS.get(locale, locale) for locale in STORE_LOCALES}
+    required_captures = {CAPTURE_FALLBACKS.get(locale, locale) for locale in locales}
     assert required_captures <= manifest['locales'].keys(), 'Missing Watch captures for a website language'
     assert manifest.get('captureMethod') == 'xctest', 'Require app-readiness UI test captures'
     assert len(manifest.get('testResultBundles', [])) >= len(required_captures)
@@ -53,7 +55,8 @@ def main():
     bounds = configuration['screen_bounds']
     assert bounds == {'x': 72, 'y': 192, 'width': 416, 'height': 496}
     images = {}
-    for listing_locale, (locale, _) in STORE_LOCALES.items():
+    for listing_locale in locales:
+        locale, _ = STORE_LOCALES[listing_locale]
         store_locale = CAPTURE_FALLBACKS.get(listing_locale, listing_locale)
         entry = manifest['locales'][store_locale]
         source = args.captures / entry['file']
@@ -72,6 +75,12 @@ def main():
                           'crop': crop, 'mask': 'scripts/' + configuration['case_mask'],
                           'maskSHA256': hashlib.sha256(mask_path.read_bytes()).hexdigest()},
               'locales': {}}
+    provenance = {key: record[key] for key in ('appVersion', 'sourceTag', 'sourceCommit')}
+    if args.locales:
+        previous = json.loads((output / 'manifest.json').read_text())
+        for key in ('dimensions', 'nativeDimensions', 'frame', 'frameSHA256', 'framing'):
+            assert record[key] == previous[key], f'Full import needed when Watch {key} changes'
+        record = previous
     with tempfile.TemporaryDirectory(prefix='cbm-web-watch-') as temporary:
         work = Path(temporary)
         config = {'project': {'name': 'Chess Best Move website Watch',
@@ -90,7 +99,8 @@ def main():
         if result.returncode:
             raise RuntimeError('Koubou failed: ' + result.stderr[-2000:])
         staged = {}
-        for listing_locale, (locale, _) in STORE_LOCALES.items():
+        for listing_locale in locales:
+            locale, _ = STORE_LOCALES[listing_locale]
             store_locale = CAPTURE_FALLBACKS.get(listing_locale, listing_locale)
             candidates = list((work / 'rendered').rglob(locale + '.png'))
             assert len(candidates) == 1
@@ -119,11 +129,11 @@ def main():
             entry = manifest['locales'][store_locale]
             record['locales'][locale] = {'image': locale + '.webp', 'sourceSHA256': entry['sha256'],
                 'captureLocale': store_locale, 'webSHA256': hashlib.sha256(staged[locale]).hexdigest(),
-                'capturedAt': entry['capturedAt']}
+                'capturedAt': entry['capturedAt'], **provenance}
         for locale, data in staged.items():
             (output / (locale + '.webp')).write_bytes(data)
     (output / 'manifest.json').write_text(json.dumps(record, indent=2) + '\n')
-    print(f'Imported Watch captures for {len(STORE_LOCALES)} website locales')
+    print(f'Imported Watch captures for {len(locales)} website locales')
 
 
 if __name__ == '__main__':

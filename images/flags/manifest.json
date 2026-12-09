@@ -1,6 +1,6 @@
 {
   "repository": "https://github.com/ciscoriordan/svg-flags",
-  "revision": "e96389ae47910f045a8f2c74b93694a296a9ecca",
+  "revision": "625ce9522aa937fe603169a222bf5fa7e006c35b",
   "license": "MIT",
   "files": {
     "en": {
@@ -42,6 +42,10 @@
     "pl": {
       "source": "circle/languages/pl.svg",
       "sha256": "1f72b0d0f9df664331ca02cdacf8fedc75f092e9c3a3c1a11957593e2157e727"
+    },
+    "nl": {
+      "source": "circle/languages/nl.svg",
+      "sha256": "49a40ec5ef9e3947a713301b70c6529feb2f17d3da5a617e577eb858ec384071"
     }
   }
 }

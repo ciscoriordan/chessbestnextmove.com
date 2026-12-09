@@ -81,6 +81,10 @@ reuse a previous stylesheet from the browser cache.
    The iPhone and iPad captures have no marketing captions. Their `alt` text describes the visible app screen. Keep these descriptions aligned when the screenshots change.
    To refresh only the iPhone Home image, run the app’s validated Home-only StoreScreens capture for every app locale and then run `python3 scripts/import_screenshots.py CAPTURE_DIRECTORY --home-only --source-tag vVERSION`. Each refreshed image records its own source tag and checksum.
 
+   For a release that adds or updates specific languages, give both screenshot importers
+   `--locales` with the App Store locale codes. For example, use `--locales pl nl-NL` to
+   refresh Polish and Dutch while preserving the other captures and their provenance.
+
    Clicking a picture opens the full-size copy. That is a plain link, not a script, so it works with JavaScript turned off.
 4. When the app icon changes, export it from Icon Composer at 1024 px, replace `images/app-icon-1024.png` with that export, and run `python3 scripts/import_assets.py <path to the app's source checkout>`. It needs fontTools with brotli and Pillow (`python3 -m pip install fonttools brotli pillow`). The export is a source file: the app icon is an Icon Composer document holding two flat SVG layers, and the glass highlight, the drop shadow, the edge lighting and the rounded mask are Icon Composer's work, not the layers', so nothing here can regenerate it. The script creates small and large app-icon exports and the Apple touch icon from it, and copies the app’s outlined wordmark plus the Noto Sans Symbols 2 and Oleo Script license texts, which `source.html` links.
 
@@ -162,18 +166,18 @@ leave the device; keep saying so.
 
 ## Current release and content
 
-Updated December 2, 2026 using the reviewed 1.0.48 (1) captures. All ten website locales have five
+All eleven website locales have five
 bare iPhone screenshots, two bare iPad screenshots, and a native Apple Watch result in a Koubou
 case without a band. The Watch result shows the chessboard and pawn symbol beside the move.
 Re-import the reviewed sets when the interface changes, then rebuild the localized pages so the
 image URLs carry the new hashes. Keep image descriptions aligned with the visible interface.
 The local checker verifies image dimensions, locale, hashes, and consistent app sources.
 
-The website covers the ten App Store locales configured for version 1.0.49. Spain Spanish
+The website covers the eleven App Store locales configured for version 1.0.54. Spain Spanish
 continues to use `/es/`. Latin American Spanish uses `/es-MX/` with the svg-flags
 `circle/languages/es-mx.svg` icon and regional app captures. Hindi uses `/hi/` and native Hindi
-captures. Polish uses `/pl/` with Polish site text and authentic English app captures, matching
-the shipped interface fallback. Keep the website mapping, language picker, badges, and screenshot
+captures. Polish uses `/pl/` and Dutch uses `/nl/`, with native 1.0.54 captures for both.
+Keep the website mapping, language picker, badges, and screenshot
 sources aligned when an App Store locale is added.
 
 The app is available on the App Store. The October offer ended for new users on October 13, 2026. Version 1.0.17 preserves earned free unlimited access and paid purchases; new users receive three free analyses before optional purchases. Existing stored grants remain valid, and verified production downloads before 2026-10-13T17:43:38Z can recover access on another device. Keep Home, Support and Terms aligned with the app’s signed-download-date rule. The three-second delay belongs only to the Control Center shortcut copy. Siri, the Action button and Back Tap use the shortcut without Wait. Widgets analyze an already-saved screenshot.

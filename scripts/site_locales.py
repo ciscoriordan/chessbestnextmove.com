@@ -11,9 +11,8 @@ STORE_LOCALES = {
     'tr': ('tr', 'Türkçe'),
     'hi': ('hi', 'हिन्दी'),
     'pl': ('pl', 'Polski'),
+    'nl-NL': ('nl', 'Nederlands'),
 }
 LANGUAGES = {path: label for path, label in STORE_LOCALES.values()}
 
-# Polish store and website text are localized. The released app still falls
-# back to English for Polish users, so show its actual English interface.
-CAPTURE_FALLBACKS = {'pl': 'en-US'}
+CAPTURE_FALLBACKS = {}

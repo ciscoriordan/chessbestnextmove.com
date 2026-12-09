@@ -145,6 +145,8 @@ for listing_locale, (language, _) in STORE_LOCALES.items():
             if not file.exists() or hashlib.sha256(file.read_bytes()).hexdigest()!=asset['sha256']:
                 problems.append('changed screenshot '+asset['image'])
     file=root/'images/watch'/watch['locales'][language]['image']
+    if 'sourceTag' in watch['locales'][language] and not valid_capture_source(watch['locales'][language]):
+        problems.append('invalid corresponding source for Watch capture '+language)
     if watch['locales'][language].get('captureLocale') != capture_locale:
         problems.append('incorrect Watch capture language '+language)
     if hashlib.sha256(file.read_bytes()).hexdigest()!=watch['locales'][language]['webSHA256']:

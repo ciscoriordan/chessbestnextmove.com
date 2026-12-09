@@ -20,6 +20,7 @@ FILES = {
     'tr': 'circle/languages/tr.svg',
     'hi': 'circle/languages/hi.svg',
     'pl': 'circle/languages/pl.svg',
+    'nl': 'circle/languages/nl.svg',
 }
 
 

@@ -23,7 +23,7 @@ DATA = ROOT / 'localization'
 ORIGIN = 'https://' + (ROOT / 'CNAME').read_text().strip()
 APP_NAME = 'Chess Best Next Move'
 TARGETS = {'es': 'ES', 'es-MX': 'ES-419', 'pt-BR': 'PT-BR', 'fr': 'FR', 'de': 'DE',
-           'it': 'IT', 'tr': 'TR', 'hi': 'HI', 'pl': 'PL'}
+           'it': 'IT', 'tr': 'TR', 'hi': 'HI', 'pl': 'PL', 'nl': 'NL'}
 PAGES = ['index.html','support.html','privacy.html','terms.html','source.html','samples.html','404.html']
 BLOCKS = {'title','h1','h2','h3','h4','p','li','dt','dd','th','td','button','figcaption'}
 CONTEXT = f'Translate the interface and website of {APP_NAME}, an iPhone and iPad app for studying chess positions from screenshots. Keep {APP_NAME}, Motomatic LLC, Stockfish, App Store, Siri, VoiceOver, TestFlight, GPLv3 and URLs unchanged. Use Apple official terminology for Photos, Shortcuts, Settings, Control Center, Action button, Back Tap and Apple Account. Translate chess terms as chess, not business. Use natural, concise language and normal capitalization for the target language. Preserve all HTML tags and attributes.'
