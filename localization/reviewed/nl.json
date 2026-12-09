@@ -3340,5 +3340,41 @@
     "translation": "Deze pagina bestaat niet op de website van Chess Best Next Move.",
     "origin": "Dutch editorial translation",
     "reviewedAt": "2026-12-09T16:04:02.312795+00:00"
+  },
+  "e7b693457813fb773f90": {
+    "source": "Effective date: December 9, 2026",
+    "translation": "Inwerkingtreding: 9 december 2026",
+    "origin": "Yearly introductory trial and build-specific source links",
+    "reviewedAt": "2026-12-09T16:49:03.410153+00:00"
+  },
+  "5781c72b5840250d337f": {
+    "source": "After the 3 free analyses, the purchase screen offers three ways to get unlimited analyses: Pro Weekly and Pro Yearly, which are auto-renewing subscriptions, and Pro Lifetime, a single payment. The app has no ads. The App Store shows prices in your local currency.",
+    "translation": "Na je 3 gratis analyses kun je kiezen uit drie opties voor onbeperkte analyses. Pro Weekly en Pro Yearly zijn automatisch verlengde abonnementen. Pro Lifetime betaal je één keer. De app bevat geen advertenties. De App Store toont prijzen in je eigen valuta.",
+    "origin": "Yearly introductory trial and build-specific source links",
+    "reviewedAt": "2026-12-09T16:49:03.410168+00:00"
+  },
+  "4a3b7641048c1e3ea549": {
+    "source": "New users can choose these options after the three free analyses. Prices are shown in the App Store and in the app, in your local currency. The app has no ads. Subscriptions renew automatically until you cancel them in your Apple Account settings.",
+    "translation": "Na de drie gratis analyses kunnen nieuwe gebruikers een Pro-optie kiezen. De App Store en de app tonen de prijs in je eigen valuta. De app bevat geen advertenties. Abonnementen worden automatisch verlengd tot je ze opzegt in de instellingen van je Apple Account.",
+    "origin": "Yearly introductory trial and build-specific source links",
+    "reviewedAt": "2026-12-09T16:49:03.410174+00:00"
+  },
+  "a1c60674e30d2b140e04": {
+    "source": "Payment is charged to your Apple Account when you confirm the purchase. If you start a free trial, billing starts when it ends unless you cancel at least 24 hours beforehand. A subscription renews automatically each week or year at its regular price unless you cancel at least 24 hours before the current period ends. A discounted App Store offer lasts only for the period it names.",
+    "translation": "Je Apple Account wordt belast zodra je de aankoop bevestigt. Als je een gratis proefperiode start, wordt de prijs aan het einde in rekening gebracht, tenzij je minstens 24 uur vóór het einde opzegt. Het abonnement wordt wekelijks of jaarlijks automatisch tegen het normale tarief verlengd, tenzij je minstens 24 uur vóór het einde van de huidige periode opzegt. Een App Store-aanbieding geldt voor de vermelde periode.",
+    "origin": "Yearly introductory trial and build-specific source links",
+    "reviewedAt": "2026-12-09T16:49:03.410186+00:00"
+  },
+  "b11bc38212db05465322": {
+    "source": "Each App Store version of Chess Best Next Move has its own tag in the repository, so you can get the exact source of the version on your device. A tag is named <code>v</code> followed by the version number shown in the app under Settings &gt; About &gt; Version, without the build number in parentheses: for example, <code>v1.0</code> for “1.0 (3)”. Tags are never removed, so the source of older versions stays available. Starting with 1.0.54 (2), subsequent builds include the build number in the tag, for example v1.0.54-build.2. Settings &gt; About &gt; Licenses links to the source of the running build.",
+    "translation": "Elke App Store-versie van Chess Best Next Move krijgt een eigen tag, zodat je precies de broncode van je versie kunt vinden. De tag begint met <code>v</code>, gevolgd door het versienummer bij Instellingen &gt; Info &gt; Versie, zonder het buildnummer tussen haakjes. Bijvoorbeeld <code>v1.0</code> voor ‘1.0 (3)’. Tags worden niet verwijderd. Zo blijft de broncode van oudere versies beschikbaar. Vanaf 1.0.54 (2) bevat de tag voor verdere builds ook het buildnummer, bijvoorbeeld v1.0.54-build.2. Instellingen &gt; Info &gt; Licenties linkt naar de bijbehorende broncode.",
+    "origin": "Yearly introductory trial and build-specific source links",
+    "reviewedAt": "2026-12-09T16:49:03.410201+00:00"
+  },
+  "c1cec9d0043f2c6d51d3": {
+    "source": "Payment is charged to your Apple Account when you confirm the purchase. If you start a free trial, billing starts when it ends unless you cancel at least 24 hours beforehand.",
+    "translation": "Je Apple Account wordt belast zodra je de aankoop bevestigt. Als je een gratis proefperiode start, wordt de prijs aan het einde in rekening gebracht, tenzij je minstens 24 uur vóór het einde opzegt.",
+    "origin": "Yearly introductory trial and build-specific source links",
+    "reviewedAt": "2026-12-09T16:49:03.410205+00:00"
   }
 }

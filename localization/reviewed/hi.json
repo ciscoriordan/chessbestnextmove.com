@@ -3351,5 +3351,41 @@
     "origin": "manual",
     "reviewedAt": "2026-12-07",
     "reason": "Describes the updated native Home screenshot."
+  },
+  "e7b693457813fb773f90": {
+    "source": "Effective date: December 9, 2026",
+    "translation": "लागू होने की तारीख: 9 दिसंबर 2026",
+    "origin": "Yearly introductory trial and build-specific source links",
+    "reviewedAt": "2026-12-09T16:49:03.405459+00:00"
+  },
+  "5781c72b5840250d337f": {
+    "source": "After the 3 free analyses, the purchase screen offers three ways to get unlimited analyses: Pro Weekly and Pro Yearly, which are auto-renewing subscriptions, and Pro Lifetime, a single payment. The app has no ads. The App Store shows prices in your local currency.",
+    "translation": "3 मुफ़्त विश्लेषणों के बाद, खरीद स्क्रीन असीमित विश्लेषण प्राप्त करने के तीन तरीके प्रदान करती है: प्रो वीकली और प्रो वार्षिक, जो स्वत: नवीनीकरण सदस्यता हैं, और प्रो लाइफटाइम, एक एकल भुगतान। ऐप में विज्ञापन नहीं हैं। App Store आपकी स्थानीय मुद्रा में कीमतें दिखाता है।",
+    "origin": "Yearly introductory trial and build-specific source links",
+    "reviewedAt": "2026-12-09T16:49:03.405468+00:00"
+  },
+  "4a3b7641048c1e3ea549": {
+    "source": "New users can choose these options after the three free analyses. Prices are shown in the App Store and in the app, in your local currency. The app has no ads. Subscriptions renew automatically until you cancel them in your Apple Account settings.",
+    "translation": "नए उपयोगकर्ता तीन मुफ़्त विश्लेषणों के बाद इन विकल्पों को चुन सकते हैं। कीमतें App Store और ऐप में आपकी स्थानीय मुद्रा में दिखाई जाती हैं। ऐप में विज्ञापन नहीं हैं। जब तक आप अपनी Apple खाता सेटिंग में सदस्यताएँ रद्द नहीं कर देते, तब तक सदस्यताएँ स्वचालित रूप से नवीनीकृत हो जाती हैं।",
+    "origin": "Yearly introductory trial and build-specific source links",
+    "reviewedAt": "2026-12-09T16:49:03.405472+00:00"
+  },
+  "a1c60674e30d2b140e04": {
+    "source": "Payment is charged to your Apple Account when you confirm the purchase. If you start a free trial, billing starts when it ends unless you cancel at least 24 hours beforehand. A subscription renews automatically each week or year at its regular price unless you cancel at least 24 hours before the current period ends. A discounted App Store offer lasts only for the period it names.",
+    "translation": "जब आप खरीदारी की पुष्टि करते हैं तो भुगतान आपके Apple खाते से लिया जाता है। अगर आप मुफ़्त ट्रायल शुरू करते हैं, तो ट्रायल खत्म होने पर शुल्क लगता है, बशर्ते आपने कम से कम 24 घंटे पहले सदस्यता रद्द न की हो। जब तक आप वर्तमान अवधि समाप्त होने से कम से कम 24 घंटे पहले रद्द नहीं करते, तब तक सदस्यता प्रत्येक सप्ताह या वर्ष में अपने नियमित मूल्य पर स्वचालित रूप से नवीनीकृत हो जाती है। एक रियायती App Store ऑफर केवल उसी अवधि के लिए रहता है जिसे वह नाम देता है।",
+    "origin": "Yearly introductory trial and build-specific source links",
+    "reviewedAt": "2026-12-09T16:49:03.405480+00:00"
+  },
+  "b11bc38212db05465322": {
+    "source": "Each App Store version of Chess Best Next Move has its own tag in the repository, so you can get the exact source of the version on your device. A tag is named <code>v</code> followed by the version number shown in the app under Settings &gt; About &gt; Version, without the build number in parentheses: for example, <code>v1.0</code> for “1.0 (3)”. Tags are never removed, so the source of older versions stays available. Starting with 1.0.54 (2), subsequent builds include the build number in the tag, for example v1.0.54-build.2. Settings &gt; About &gt; Licenses links to the source of the running build.",
+    "translation": "Chess Best Next Move के प्रत्येक App Store संस्करण का रिपॉजिटरी में अपना टैग है, जिससे आप अपने डिवाइस पर संस्करण का सटीक स्रोत प्राप्त कर सकते हैं। एक टैग को <code>v</code> नाम दिया गया है, जिसके बाद सेटिंग्स> अबाउट> वर्जन के तहत ऐप में वर्जन नंबर दिखाया गया है, कोष्ठक में बिल्ड नंबर के बिना: उदाहरण के लिए, \"1.0 (3)\" के लिए <code>v1.0</code>। टैग कभी नहीं हटाए जाते, इसलिए पुराने संस्करणों का स्रोत उपलब्ध रहता है। 1.0.54 (2) से आगे, अतिरिक्त बिल्ड के टैग में बिल्ड नंबर भी है, जैसे v1.0.54-build.2। ऐप सेटिंग्ज़ &gt; परिचय &gt; लाइसेंस में अपने स्रोत कोड का लिंक देता है।",
+    "origin": "Yearly introductory trial and build-specific source links",
+    "reviewedAt": "2026-12-09T16:49:03.405486+00:00"
+  },
+  "c1cec9d0043f2c6d51d3": {
+    "source": "Payment is charged to your Apple Account when you confirm the purchase. If you start a free trial, billing starts when it ends unless you cancel at least 24 hours beforehand.",
+    "translation": "जब आप खरीदारी की पुष्टि करते हैं तो भुगतान आपके Apple खाते से लिया जाता है। अगर आप मुफ़्त ट्रायल शुरू करते हैं, तो ट्रायल खत्म होने पर शुल्क लगता है, बशर्ते आपने कम से कम 24 घंटे पहले सदस्यता रद्द न की हो।",
+    "origin": "Yearly introductory trial and build-specific source links",
+    "reviewedAt": "2026-12-09T16:49:03.405489+00:00"
   }
 }

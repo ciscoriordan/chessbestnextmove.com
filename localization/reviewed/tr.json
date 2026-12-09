@@ -4706,5 +4706,41 @@
     "origin": "manual",
     "reviewedAt": "2026-12-07",
     "reason": "Describes the updated native Home screenshot."
+  },
+  "e7b693457813fb773f90": {
+    "source": "Effective date: December 9, 2026",
+    "translation": "Yürürlük tarihi: 9 Aralık 2026",
+    "origin": "Yearly introductory trial and build-specific source links",
+    "reviewedAt": "2026-12-09T16:49:03.418273+00:00"
+  },
+  "5781c72b5840250d337f": {
+    "source": "After the 3 free analyses, the purchase screen offers three ways to get unlimited analyses: Pro Weekly and Pro Yearly, which are auto-renewing subscriptions, and Pro Lifetime, a single payment. The app has no ads. The App Store shows prices in your local currency.",
+    "translation": "İlk 3 ücretsiz analizden sonra satın alma ekranında sınırsız analiz için üç seçenek sunulur: otomatik yenilenen Pro haftalık ve Pro yıllık abonelikleri ile tek ödemeli Pro ömür boyu. Uygulamada reklam yoktur. App Store fiyatları yerel para biriminizde gösterir.",
+    "origin": "Yearly introductory trial and build-specific source links",
+    "reviewedAt": "2026-12-09T16:49:03.418289+00:00"
+  },
+  "4a3b7641048c1e3ea549": {
+    "source": "New users can choose these options after the three free analyses. Prices are shown in the App Store and in the app, in your local currency. The app has no ads. Subscriptions renew automatically until you cancel them in your Apple Account settings.",
+    "translation": "Yeni kullanıcılar, üç ücretsiz analizden sonra bu seçenekleri seçebilirler. Fiyatlar, App Store’da ve uygulamada yerel para biriminizde gösterilir. Uygulamada reklam yoktur. Abonelikler, Apple Hesabı ayarlarınızdan iptal edene kadar otomatik olarak yenilenir.",
+    "origin": "Yearly introductory trial and build-specific source links",
+    "reviewedAt": "2026-12-09T16:49:03.418295+00:00"
+  },
+  "a1c60674e30d2b140e04": {
+    "source": "Payment is charged to your Apple Account when you confirm the purchase. If you start a free trial, billing starts when it ends unless you cancel at least 24 hours beforehand. A subscription renews automatically each week or year at its regular price unless you cancel at least 24 hours before the current period ends. A discounted App Store offer lasts only for the period it names.",
+    "translation": "Satın alma işlemini onayladığınızda ödeme Apple Hesabınızdan tahsil edilir. Ücretsiz deneme başlatırsan bitişten en az 24 saat önce iptal etmediğin sürece ücret deneme sona erdiğinde alınır. Abonelik, mevcut dönemin bitiminden en az 24 saat önce iptal etmediğiniz sürece her hafta veya her yıl normal fiyat üzerinden otomatik olarak yenilenir. App Store’daki indirimli teklifler, belirtilen süre boyunca geçerlidir.",
+    "origin": "Yearly introductory trial and build-specific source links",
+    "reviewedAt": "2026-12-09T16:49:03.418306+00:00"
+  },
+  "b11bc38212db05465322": {
+    "source": "Each App Store version of Chess Best Next Move has its own tag in the repository, so you can get the exact source of the version on your device. A tag is named <code>v</code> followed by the version number shown in the app under Settings &gt; About &gt; Version, without the build number in parentheses: for example, <code>v1.0</code> for “1.0 (3)”. Tags are never removed, so the source of older versions stays available. Starting with 1.0.54 (2), subsequent builds include the build number in the tag, for example v1.0.54-build.2. Settings &gt; About &gt; Licenses links to the source of the running build.",
+    "translation": "Chess Best Next Move’un her bir App Store sürümünün depoda kendine ait bir etiketi vardır; böylece aygıtınızdaki sürümün tam kaynağını elde edebilirsiniz. Etiket adı <code>v</code> ve ardından uygulamada Ayarlar &gt; Hakkında &gt; Sürüm altında gösterilen sürüm numarası gelir; parantez içindeki derleme numarası hariçtir: örneğin, <code>v1.0</code> &quot;1.0 (3)&quot; için. Etiketler asla silinmez, bu nedenle eski sürümlerin kaynak kodları her zaman erişilebilir durumda kalır. 1.0.54 (2) sürümünden itibaren sonraki derlemelerin etiketinde derleme numarası da bulunur. Örnek: v1.0.54-build.2. Kaynak kodu bağlantısını Ayarlar &gt; Hakkında &gt; Lisanslar bölümünde bulabilirsin.",
+    "origin": "Yearly introductory trial and build-specific source links",
+    "reviewedAt": "2026-12-09T16:49:03.418313+00:00"
+  },
+  "c1cec9d0043f2c6d51d3": {
+    "source": "Payment is charged to your Apple Account when you confirm the purchase. If you start a free trial, billing starts when it ends unless you cancel at least 24 hours beforehand.",
+    "translation": "Satın alma işlemini onayladığınızda ödeme, Apple Hesabınızdan tahsil edilir. Ücretsiz deneme başlatırsan bitişten en az 24 saat önce iptal etmediğin sürece ücret deneme sona erdiğinde alınır.",
+    "origin": "Yearly introductory trial and build-specific source links",
+    "reviewedAt": "2026-12-09T16:49:03.418318+00:00"
   }
 }

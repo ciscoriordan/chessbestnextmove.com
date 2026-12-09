@@ -4682,5 +4682,41 @@
     "origin": "manual",
     "reviewedAt": "2026-12-07",
     "reason": "Describes the updated native Home screenshot."
+  },
+  "c1cec9d0043f2c6d51d3": {
+    "source": "Payment is charged to your Apple Account when you confirm the purchase. If you start a free trial, billing starts when it ends unless you cancel at least 24 hours beforehand.",
+    "translation": "Die Zahlung wird Ihrem Apple Account bei der Kaufbestätigung belastet. Bei einem Probeabo beginnt die Abrechnung nach dem Testzeitraum, wenn du nicht mindestens 24 Stunden vor dessen Ende kündigst.",
+    "origin": "Yearly introductory trial and build-specific source links",
+    "reviewedAt": "2026-12-09T16:49:03.394942+00:00"
+  },
+  "e7b693457813fb773f90": {
+    "source": "Effective date: December 9, 2026",
+    "translation": "Inkrafttreten: 9. Dezember 2026",
+    "origin": "Yearly introductory trial and build-specific source links",
+    "reviewedAt": "2026-12-09T16:49:03.394663+00:00"
+  },
+  "4a3b7641048c1e3ea549": {
+    "source": "New users can choose these options after the three free analyses. Prices are shown in the App Store and in the app, in your local currency. The app has no ads. Subscriptions renew automatically until you cancel them in your Apple Account settings.",
+    "translation": "Nach den drei kostenlosen Analysen stehen neuen Nutzern diese Optionen zur Verfügung. Preise werden im App Store und in der App in deiner Landeswährung angezeigt. Die App ist werbefrei. Abonnements verlängern sich automatisch, bis du sie in den Einstellungen deines Apple Accounts kündigst.",
+    "origin": "Yearly introductory trial and build-specific source links",
+    "reviewedAt": "2026-12-09T16:49:03.394853+00:00"
+  },
+  "b11bc38212db05465322": {
+    "source": "Each App Store version of Chess Best Next Move has its own tag in the repository, so you can get the exact source of the version on your device. A tag is named <code>v</code> followed by the version number shown in the app under Settings &gt; About &gt; Version, without the build number in parentheses: for example, <code>v1.0</code> for “1.0 (3)”. Tags are never removed, so the source of older versions stays available. Starting with 1.0.54 (2), subsequent builds include the build number in the tag, for example v1.0.54-build.2. Settings &gt; About &gt; Licenses links to the source of the running build.",
+    "translation": "Jede App-Store-Version von Chess Best Next Move hat im Repository ein eigenes Tag. So erhältst du den genauen Quellcode der Version auf deinem Gerät. Der Name besteht aus <code>v</code> und der Versionsnummer unter „Einstellungen“ &gt; „Über die App“ &gt; „Version“, ohne die Build-Nummer in Klammern: etwa <code>v1.0</code> für „1.0 (3)“. Tags werden nie entfernt. Der Quellcode älterer Versionen bleibt verfügbar. Ab 1.0.54 (2) enthält der Tag für weitere Builds auch die Buildnummer, zum Beispiel v1.0.54-build.2. Die App verlinkt unter Einstellungen &gt; Info &gt; Lizenzen genau auf ihren Quellcode.",
+    "origin": "Yearly introductory trial and build-specific source links",
+    "reviewedAt": "2026-12-09T16:49:03.394938+00:00"
+  },
+  "5781c72b5840250d337f": {
+    "source": "After the 3 free analyses, the purchase screen offers three ways to get unlimited analyses: Pro Weekly and Pro Yearly, which are auto-renewing subscriptions, and Pro Lifetime, a single payment. The app has no ads. The App Store shows prices in your local currency.",
+    "translation": "Nach den 3 kostenlosen Analysen bietet der Kaufbildschirm drei Möglichkeiten für unbegrenzte Analysen: „Pro wöchentlich“ und „Pro jährlich“ als automatisch verlängerte Abonnements sowie „Pro dauerhaft“ als einmaligen Kauf. Die App ist werbefrei. Die Preise werden im App Store in deiner Landeswährung angezeigt.",
+    "origin": "Yearly introductory trial and build-specific source links",
+    "reviewedAt": "2026-12-09T16:49:03.394846+00:00"
+  },
+  "a1c60674e30d2b140e04": {
+    "source": "Payment is charged to your Apple Account when you confirm the purchase. If you start a free trial, billing starts when it ends unless you cancel at least 24 hours beforehand. A subscription renews automatically each week or year at its regular price unless you cancel at least 24 hours before the current period ends. A discounted App Store offer lasts only for the period it names.",
+    "translation": "Die Zahlung wird deinem Apple Account bei der Kaufbestätigung belastet. Bei einem Probeabo beginnt die Abrechnung nach dem Testzeitraum, wenn du nicht mindestens 24 Stunden vor dessen Ende kündigst. Ein Abonnement verlängert sich automatisch jede Woche oder jedes Jahr zum regulären Preis, sofern du es nicht mindestens 24 Stunden vor Ablauf des aktuellen Zeitraums kündigst. Ein vergünstigtes App-Store-Angebot gilt nur für den darin genannten Zeitraum.",
+    "origin": "Yearly introductory trial and build-specific source links",
+    "reviewedAt": "2026-12-09T16:49:03.394926+00:00"
   }
 }

@@ -3351,5 +3351,41 @@
     "origin": "manual",
     "reviewedAt": "2026-12-07",
     "reason": "Describes the updated native Home screenshot."
+  },
+  "e7b693457813fb773f90": {
+    "source": "Effective date: December 9, 2026",
+    "translation": "Data wejścia w życie: 9 grudnia 2026 r.",
+    "origin": "Yearly introductory trial and build-specific source links",
+    "reviewedAt": "2026-12-09T16:49:03.412498+00:00"
+  },
+  "5781c72b5840250d337f": {
+    "source": "After the 3 free analyses, the purchase screen offers three ways to get unlimited analyses: Pro Weekly and Pro Yearly, which are auto-renewing subscriptions, and Pro Lifetime, a single payment. The app has no ads. The App Store shows prices in your local currency.",
+    "translation": "Po 3 bezpłatnych analizach ekran zakupu oferuje trzy sposoby uzyskania nieograniczonej liczby analiz: Pro Weekly i Pro Yearly, które są subskrypcjami z automatycznym odnawianiem, oraz Pro Lifetime, pojedyncza płatność. Aplikacja nie zawiera reklam. App Store pokazuje ceny w Twojej walucie lokalnej.",
+    "origin": "Yearly introductory trial and build-specific source links",
+    "reviewedAt": "2026-12-09T16:49:03.412510+00:00"
+  },
+  "4a3b7641048c1e3ea549": {
+    "source": "New users can choose these options after the three free analyses. Prices are shown in the App Store and in the app, in your local currency. The app has no ads. Subscriptions renew automatically until you cancel them in your Apple Account settings.",
+    "translation": "Nowi użytkownicy mogą wybrać te opcje po trzech bezpłatnych analizach. Ceny wyświetlane są w App Store i aplikacji, w Twojej lokalnej walucie. Aplikacja nie zawiera reklam. Subskrypcje odnawiają się automatycznie, dopóki nie anulujesz ich w ustawieniach konta Apple.",
+    "origin": "Yearly introductory trial and build-specific source links",
+    "reviewedAt": "2026-12-09T16:49:03.412514+00:00"
+  },
+  "a1c60674e30d2b140e04": {
+    "source": "Payment is charged to your Apple Account when you confirm the purchase. If you start a free trial, billing starts when it ends unless you cancel at least 24 hours beforehand. A subscription renews automatically each week or year at its regular price unless you cancel at least 24 hours before the current period ends. A discounted App Store offer lasts only for the period it names.",
+    "translation": "Płatność zostanie pobrana z Twojego konta Apple w momencie potwierdzenia zakupu. Jeśli rozpoczniesz bezpłatny okres próbny, opłata zostanie pobrana po jego zakończeniu, chyba że anulujesz subskrypcję co najmniej 24 godziny wcześniej. Subskrypcja odnawia się automatycznie co tydzień lub rok po zwykłej cenie, chyba że anulujesz ją co najmniej 24 godziny przed końcem bieżącego okresu. Oferta ze zniżką w App Store obowiązuje tylko w podanym w niej okresie.",
+    "origin": "Yearly introductory trial and build-specific source links",
+    "reviewedAt": "2026-12-09T16:49:03.412522+00:00"
+  },
+  "b11bc38212db05465322": {
+    "source": "Each App Store version of Chess Best Next Move has its own tag in the repository, so you can get the exact source of the version on your device. A tag is named <code>v</code> followed by the version number shown in the app under Settings &gt; About &gt; Version, without the build number in parentheses: for example, <code>v1.0</code> for “1.0 (3)”. Tags are never removed, so the source of older versions stays available. Starting with 1.0.54 (2), subsequent builds include the build number in the tag, for example v1.0.54-build.2. Settings &gt; About &gt; Licenses links to the source of the running build.",
+    "translation": "Każda wersja Chess Best Next Move w App Store ma swój własny znacznik w repozytorium, dzięki czemu możesz uzyskać dokładne źródło wersji na swoim urządzeniu. Znacznik ma nazwę <code>v</code>, po której następuje numer wersji wyświetlany w aplikacji w obszarze Ustawienia > Informacje > Wersja, bez numeru kompilacji w nawiasie: na przykład <code>v1.0</code> dla „1.0 (3)”. Tagi nigdy nie są usuwane, więc źródło starszych wersji pozostaje dostępne. Od wersji 1.0.54 (2) tag kolejnej kompilacji zawiera też jej numer, np. v1.0.54-build.2. Link do konkretnej kompilacji znajduje się w Ustawienia &gt; Informacje &gt; Licencje.",
+    "origin": "Yearly introductory trial and build-specific source links",
+    "reviewedAt": "2026-12-09T16:49:03.412533+00:00"
+  },
+  "c1cec9d0043f2c6d51d3": {
+    "source": "Payment is charged to your Apple Account when you confirm the purchase. If you start a free trial, billing starts when it ends unless you cancel at least 24 hours beforehand.",
+    "translation": "Płatność zostanie pobrana z Twojego konta Apple w momencie potwierdzenia zakupu. Jeśli rozpoczniesz bezpłatny okres próbny, opłata zostanie pobrana po jego zakończeniu, chyba że anulujesz subskrypcję co najmniej 24 godziny wcześniej.",
+    "origin": "Yearly introductory trial and build-specific source links",
+    "reviewedAt": "2026-12-09T16:49:03.412536+00:00"
   }
 }

@@ -360,8 +360,8 @@
       "index.html"
     ]
   },
-  "22c68816d344bfb083fc": {
-    "source": "New users can choose these options after the three free analyses. Prices are shown in the App Store and in the app, in your local currency. There are no free trials and no ads. Subscriptions renew automatically until you cancel them in your Apple Account settings.",
+  "4a3b7641048c1e3ea549": {
+    "source": "New users can choose these options after the three free analyses. Prices are shown in the App Store and in the app, in your local currency. The app has no ads. Subscriptions renew automatically until you cancel them in your Apple Account settings.",
     "pages": [
       "index.html"
     ]
@@ -1453,8 +1453,8 @@
       "support.html"
     ]
   },
-  "0afa87516c240149bd83": {
-    "source": "After the 3 free analyses, the purchase screen offers three ways to get unlimited analyses: Pro Weekly and Pro Yearly, which are auto-renewing subscriptions, and Pro Lifetime, a single payment. There are no free trials and no ads. The App Store shows prices in your local currency.",
+  "5781c72b5840250d337f": {
+    "source": "After the 3 free analyses, the purchase screen offers three ways to get unlimited analyses: Pro Weekly and Pro Yearly, which are auto-renewing subscriptions, and Pro Lifetime, a single payment. The app has no ads. The App Store shows prices in your local currency.",
     "pages": [
       "support.html"
     ]
@@ -1477,8 +1477,8 @@
       "support.html"
     ]
   },
-  "7493f32de80bcb45e1a5": {
-    "source": "Payment is charged to your Apple Account when you confirm the purchase. A subscription renews automatically each week or year at its regular price unless you cancel at least 24 hours before the current period ends. A discounted App Store offer lasts only for the period it names.",
+  "a1c60674e30d2b140e04": {
+    "source": "Payment is charged to your Apple Account when you confirm the purchase. If you start a free trial, billing starts when it ends unless you cancel at least 24 hours beforehand. A subscription renews automatically each week or year at its regular price unless you cancel at least 24 hours before the current period ends. A discounted App Store offer lasts only for the period it names.",
     "pages": [
       "support.html"
     ]
@@ -2435,8 +2435,8 @@
       "terms.html"
     ]
   },
-  "9647ddc4efe129c0c1e8": {
-    "source": "Effective date: November 21, 2026",
+  "e7b693457813fb773f90": {
+    "source": "Effective date: December 9, 2026",
     "pages": [
       "terms.html"
     ]
@@ -2705,8 +2705,8 @@
       "terms.html"
     ]
   },
-  "cbc8ffe443c74a64c6fd": {
-    "source": "Payment is charged to your Apple Account when you confirm the purchase.",
+  "c1cec9d0043f2c6d51d3": {
+    "source": "Payment is charged to your Apple Account when you confirm the purchase. If you start a free trial, billing starts when it ends unless you cancel at least 24 hours beforehand.",
     "pages": [
       "terms.html"
     ]
@@ -3053,8 +3053,8 @@
       "source.html"
     ]
   },
-  "4244c7e40af1b68f3a33": {
-    "source": "Each App Store version of Chess Best Next Move has its own tag in the repository, so you can get the exact source of the version on your device. A tag is named <code>v</code> followed by the version number shown in the app under Settings &gt; About &gt; Version, without the build number in parentheses: for example, <code>v1.0</code> for “1.0 (3)”. Tags are never removed, so the source of older versions stays available.",
+  "b11bc38212db05465322": {
+    "source": "Each App Store version of Chess Best Next Move has its own tag in the repository, so you can get the exact source of the version on your device. A tag is named <code>v</code> followed by the version number shown in the app under Settings &gt; About &gt; Version, without the build number in parentheses: for example, <code>v1.0</code> for “1.0 (3)”. Tags are never removed, so the source of older versions stays available. Starting with 1.0.54 (2), subsequent builds include the build number in the tag, for example v1.0.54-build.2. Settings &gt; About &gt; Licenses links to the source of the running build.",
     "pages": [
       "source.html"
     ]
