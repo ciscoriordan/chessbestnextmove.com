@@ -11,7 +11,7 @@ from site_locales import LANGUAGES
 ROOT = Path(__file__).resolve().parents[1]
 BASE = 'https://tonospolytonic.com/assets/app-store-badges/'
 APPLE_TEMPLATE = 'https://tools.applemediaservices.com/api/badges/download-on-the-app-store/black/{}?size=250x83'
-APPLE_LOCALES = {'hi': 'hi-in', 'pl': 'pl-pl', 'es-MX': 'es-mx', 'nl': 'nl-nl'}
+APPLE_LOCALES = {'hi': 'hi-in', 'pl': 'pl-pl', 'es-MX': 'es-mx', 'nl': 'nl-nl', 'sv': 'sv-se'}
 
 
 def main():

@@ -22,8 +22,9 @@ from site_locales import LANGUAGES
 DATA = ROOT / 'localization'
 ORIGIN = 'https://' + (ROOT / 'CNAME').read_text().strip()
 APP_NAME = 'Chess Best Next Move'
-TARGETS = {'es': 'ES', 'es-MX': 'ES-419', 'pt-BR': 'PT-BR', 'fr': 'FR', 'de': 'DE',
-           'it': 'IT', 'tr': 'TR', 'hi': 'HI', 'pl': 'PL', 'nl': 'NL'}
+DEEPL_TARGETS = {'es': 'ES', 'es-MX': 'ES-419', 'pt-BR': 'PT-BR', 'fr': 'FR', 'de': 'DE',
+                 'it': 'IT', 'tr': 'TR', 'hi': 'HI', 'pl': 'PL', 'nl': 'NL'}
+TARGETS = (*DEEPL_TARGETS, 'sv')
 PAGES = ['index.html','support.html','privacy.html','terms.html','source.html','samples.html','404.html']
 BLOCKS = {'title','h1','h2','h3','h4','p','li','dt','dd','th','td','button','figcaption'}
 CONTEXT = f'Translate the interface and website of {APP_NAME}, an iPhone and iPad app for studying chess positions from screenshots. Keep {APP_NAME}, Motomatic LLC, Stockfish, App Store, Siri, VoiceOver, TestFlight, GPLv3 and URLs unchanged. Use Apple official terminology for Photos, Shortcuts, Settings, Control Center, Action button, Back Tap and Apple Account. Translate chess terms as chess, not business. Use natural, concise language and normal capitalization for the target language. Preserve all HTML tags and attributes.'
@@ -80,7 +81,7 @@ def translate(source, locale):
     if not token: token=(Path.home()/'.config/chessbestmove/deepl-api-key').read_text().strip()
     for offset in range(0,len(pending),35):
         batch=pending[offset:offset+35]
-        payload={'text':[v['source'] for _,v in batch],'source_lang':'EN','target_lang':TARGETS[locale],'tag_handling':'html','context':CONTEXT,'preserve_formatting':True}
+        payload={'text':[v['source'] for _,v in batch],'source_lang':'EN','target_lang':DEEPL_TARGETS[locale],'tag_handling':'html','context':CONTEXT,'preserve_formatting':True}
         for attempt in range(4):
             response=requests.post('https://api-free.deepl.com/v2/translate',headers={'Authorization':'DeepL-Auth-Key '+token},json=payload,timeout=90)
             if response.status_code not in {429,500,502,503,504}: break
@@ -265,10 +266,12 @@ if __name__=='__main__':
     parser.add_argument('--locale',choices=list(TARGETS))
     parser.add_argument('--draft',action='store_true',help='Allow unreviewed translations for local previews.')
     args=parser.parse_args()
+    if args.action == 'translate' and args.locale and args.locale not in DEEPL_TARGETS:
+        parser.error(f'{args.locale} uses reviewed translations')
     source=extract()
     DATA.mkdir(exist_ok=True)
     (DATA/'source.json').write_text(json.dumps(source,ensure_ascii=False,indent=2)+'\n')
     print(f'{len(source)} strings, {sum(len(v["source"]) for v in source.values())} source characters',flush=True)
     if args.action=='translate':
-        for locale in ([args.locale] if args.locale else TARGETS): translate(source,locale)
+        for locale in ([args.locale] if args.locale else DEEPL_TARGETS): translate(source,locale)
     if args.action=='build': build(source,draft=args.draft)

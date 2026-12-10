@@ -19,7 +19,7 @@ The site is plain HTML, one stylesheet, and small scripts. Localized HTML is gen
 ├── menu.js               # narrow-screen navigation and language-picker dismissal
 ├── _config.yml           # excludes notes, tools, and translation inputs from publishing
 ├── localization/         # English sources, immutable drafts, reviewed translations
-├── {es,pt-BR,fr,de,it,tr}/ # generated translated pages
+├── {es,es-MX,pt-BR,fr,de,it,tr,hi,pl,nl,sv}/ # generated translated pages
 ├── fonts/
 │   ├── GFSDidot-Regular.woff2    # the headings; compressed only, otherwise unchanged
 │   ├── GFSDidot-OFL.txt          # its SIL Open Font License text, linked from source.html
@@ -64,7 +64,7 @@ Page links stay within the selected language. Shared assets use relative links, 
 ## Updating
 
 The home page uses the same unmodified, localized Apple App Store badge as the Tonos website,
-at 56 px high. `python3 scripts/import_app_store_badges.py` refreshes all ten SVG files and
+at 56 px high. `python3 scripts/import_app_store_badges.py` refreshes the localized SVG files and
 their source/hash manifest. The localization builder selects each language's image through
 `data-localized-src`; the link has a translated accessible name and the image is decorative.
 Generated stylesheet links include the CSS content hash so published layout changes cannot
@@ -166,17 +166,18 @@ leave the device; keep saying so.
 
 ## Current release and content
 
-All eleven website locales have five
+All twelve website locales have five
 bare iPhone screenshots, two bare iPad screenshots, and a native Apple Watch result in a Koubou
 case without a band. The Watch result shows the chessboard and pawn symbol beside the move.
 Re-import the reviewed sets when the interface changes, then rebuild the localized pages so the
 image URLs carry the new hashes. Keep image descriptions aligned with the visible interface.
 The local checker verifies image dimensions, locale, hashes, and consistent app sources.
 
-The website covers the eleven App Store locales configured for version 1.0.54. Spain Spanish
+The website covers the twelve App Store locales configured for version 1.0.55. Spain Spanish
 continues to use `/es/`. Latin American Spanish uses `/es-MX/` with the svg-flags
 `circle/languages/es-mx.svg` icon and regional app captures. Hindi uses `/hi/` and native Hindi
 captures. Polish uses `/pl/` and Dutch uses `/nl/`, with native 1.0.54 captures for both.
+Swedish uses `/sv/`, with native 1.0.55 captures from iPhone, iPad, and Apple Watch.
 Keep the website mapping, language picker, badges, and screenshot
 sources aligned when an App Store locale is added.
 

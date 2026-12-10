@@ -112,6 +112,16 @@
       "appVersion": "1.0.54",
       "sourceTag": "v1.0.54",
       "sourceCommit": "bc1b0146c31330283e9a5c6c451521dfa97fdc17"
+    },
+    "sv": {
+      "image": "sv.webp",
+      "sourceSHA256": "d9fc36b736b2459477a5c1a282fc7e42e63e46150adb87937c85a93dbe892a9b",
+      "captureLocale": "sv",
+      "webSHA256": "09d31d597b28be8514cb709face7ee87c3e12f66426f7e0cdbd5b126308b95ba",
+      "capturedAt": "2026-12-10T17:32:08.058735+00:00",
+      "appVersion": "1.0.55",
+      "sourceTag": "v1.0.55",
+      "sourceCommit": "3c6e5ca2b0f45909bd115bd9496c722535f7fd89"
     }
   }
 }

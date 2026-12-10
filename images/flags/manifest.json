@@ -46,6 +46,10 @@
     "nl": {
       "source": "circle/languages/nl.svg",
       "sha256": "49a40ec5ef9e3947a713301b70c6529feb2f17d3da5a617e577eb858ec384071"
+    },
+    "sv": {
+      "source": "circle/languages/sv.svg",
+      "sha256": "f4bc87b0d3a0ed1e2e891384b785c06047225d34e9d4c122d0b2aaee1cd65e5b"
     }
   }
 }
