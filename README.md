@@ -11,6 +11,7 @@ The site is plain HTML, one stylesheet, and small scripts. Localized HTML is gen
 ├── index.html            # landing page: the wordmark, introduction, screenshots and details
 ├── support.html          # questions and answers, fair-play note, contact
 ├── privacy.html          # privacy policy
+├── android/privacy.html  # privacy policy for the English Android app
 ├── terms.html            # Terms of Use (End User License Agreement), GPLv3-compatible
 ├── source.html           # GPLv3 notice, source repository, Stockfish, network and font credits
 ├── samples.html          # sample screenshots to try the app on
