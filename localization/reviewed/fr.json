@@ -4718,5 +4718,11 @@
     "translation": "Le paiement est débité de votre compte Apple lorsque vous confirmez l’achat. Si vous commencez un essai gratuit, la facturation débute à la fin de l’essai, sauf si vous résiliez au moins 24 heures avant. Un abonnement se renouvelle automatiquement chaque semaine ou chaque année à son prix normal, sauf si vous le résiliez au moins 24 heures avant la fin de la période en cours. Une offre à prix réduit sur l’App Store n’est valable que pendant la période indiquée.",
     "origin": "Yearly introductory trial and build-specific source links",
     "reviewedAt": "2026-12-09T16:49:03.402955+00:00"
+  },
+  "de37b3ea80790ac52235": {
+    "source": "Get Chess Best Next Move on Google Play",
+    "translation": "Télécharger Chess Best Next Move sur Google Play",
+    "origin": "Manual translation",
+    "reviewedAt": "2026-12-13T23:12:05.572654+00:00"
   }
 }

@@ -100,6 +100,11 @@ for language in website.LANGUAGES:
             check(badge is not None and bool(badge.get('aria-label')), 'App Store badge needs an accessible link name')
             check(badge is not None and badge.img is not None and badge.img.get('alt')=='', 'App Store badge image must be decorative')
             check(badge is not None and badge.img is not None and badge.img.get('src','').endswith(f'app-store-badges/{language}.svg'), 'wrong App Store badge language')
+            play=soup.select_one('.google-play-link')
+            check(play is not None and bool(play.get('aria-label')), 'Google Play badge needs an accessible link name')
+            check(play is not None and play.get('href')=='https://play.google.com/store/apps/details?id=com.motomatic.chessbestmove', 'wrong Google Play listing')
+            check(play is not None and play.img is not None and play.img.get('alt')=='', 'Google Play badge image must be decorative')
+            check(play is not None and play.img is not None and play.img.get('src','').endswith(f'google-play-badges/{language}.png'), 'wrong Google Play badge language')
         if page=='support.html':
             setup=soup.select_one('#apple-watch ol.watch-setup')
             check(setup is not None and len(setup.find_all('li',recursive=False))>=4,

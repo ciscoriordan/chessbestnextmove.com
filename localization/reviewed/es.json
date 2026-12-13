@@ -4718,5 +4718,11 @@
     "translation": "El pago se cargará en tu cuenta de Apple cuando confirmes la compra. Si empiezas un periodo de prueba, el cobro comenzará al terminar la prueba, salvo que canceles al menos 24 horas antes. La suscripción se renueva automáticamente cada semana o cada año a su precio habitual, a menos que la canceles al menos 24 horas antes de que finalice el periodo actual. Una oferta con descuento en el App Store solo es válida durante el periodo que se indique.",
     "origin": "Yearly introductory trial and build-specific source links",
     "reviewedAt": "2026-12-09T16:49:03.397482+00:00"
+  },
+  "de37b3ea80790ac52235": {
+    "source": "Get Chess Best Next Move on Google Play",
+    "translation": "Descarga Chess Best Next Move en Google Play",
+    "origin": "Manual translation",
+    "reviewedAt": "2026-12-13T23:12:05.572654+00:00"
   }
 }

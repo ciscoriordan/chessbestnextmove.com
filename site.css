@@ -1299,16 +1299,26 @@ main {
   font-size: 0.9375rem;
 }
 
-/* Apple's localized badge artwork, matching the Tonos website. */
-.download { margin: 1.75rem 0 1rem; }
-.app-store-link {
+/* Official badges include different amounts of transparent padding. */
+.download {
+  --store-badge-height: clamp(42px, 12vw, 56px);
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  column-gap: 1rem;
+  row-gap: .5rem;
+  margin: 1.75rem 0 1rem;
+}
+.app-store-link, .google-play-link {
   display: inline-flex;
   align-items: center;
-  justify-content: center;
-  min-height: 56px;
+  min-height: 44px;
   text-decoration: none;
 }
-.app-store-link img { display: block; width: auto; height: 56px; max-width: 100%; }
+.download img { display: block; width: auto; max-width: 100%; }
+.app-store-link img { height: var(--store-badge-height); }
+.google-play-link img { height: calc(var(--store-badge-height) * 250 / 192); }
+:lang(en) .google-play-link img { height: calc(var(--store-badge-height) * 250 / 168); }
 .launch-offer { max-width: 43rem; color: var(--ink2); }
 .launch-offer strong { color: var(--ink); }
 
