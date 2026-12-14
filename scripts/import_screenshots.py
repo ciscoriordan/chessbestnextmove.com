@@ -25,6 +25,22 @@ def digest(path):
     return hashlib.sha256(path.read_bytes()).hexdigest()
 
 
+def source_tag_for_build(version, build):
+    return f'v{version}' if str(build) == '1' else f'v{version}-build.{build}'
+
+
+def validate_source_tag(tag, version, build):
+    expected = source_tag_for_build(version, build)
+    assert tag == expected, f'The capture requires the corresponding-source tag {expected}'
+
+
+def pinned_build(release, source_commit):
+    pinned = release / 'src-pinned'
+    assert (pinned / '.pinned-commit').read_text().strip() == source_commit
+    project = (pinned / 'project.yml').read_text()
+    return re.search(r'^\s*CURRENT_PROJECT_VERSION:\s*"(\d+)"', project, re.MULTILINE).group(1)
+
+
 def public_source_commit(tag):
     """Record the public corresponding-source tag, not an internal capture checkout."""
     reference = 'refs/tags/' + tag
@@ -58,7 +74,8 @@ def import_home(release, source_tag):
     commit = (pinned / '.pinned-commit').read_text().strip()
     version = re.search(r'^\s*MARKETING_VERSION:\s*"([\d.]+)"',
                         (pinned / 'project.yml').read_text(), re.MULTILINE).group(1)
-    assert source_tag == 'v' + version
+    build = pinned_build(release, commit)
+    validate_source_tag(source_tag, version, build)
     public_commit = public_source_commit(source_tag)
     records = json.loads((OUT / 'manifest.json').read_text())
     with tempfile.TemporaryDirectory(prefix='cbm-web-home-') as temporary:
@@ -77,7 +94,7 @@ def import_home(release, source_tag):
             source = folder / shot['filename']
             assert digest(source) == shot['rawSHA256']
             records['locales'][locale]['home'] = {
-                'appVersion': version, 'sourceTag': source_tag, 'sourceCommit': public_commit,
+                'appVersion': version, 'appBuild': build, 'sourceTag': source_tag, 'sourceCommit': public_commit,
                 'sourceImage': source.name, 'sourceSHA256': shot['rawSHA256'],
                 'captureLocale': capture_locale, 'capturedAt': shot['capturedAt'],
                 'presentation': 'native-capture', 'captureHarnessSHA256': manifest['captureHarnessSHA256'],
@@ -104,14 +121,15 @@ def main():
     locales = args.locales or STORE_LOCALES
     review_dir = args.review_dir or args.release / 'screenshot-review'
     audit = json.loads((review_dir / 'manifest.json').read_text())
-    assert args.source_tag == 'v' + audit['version']
+    build = pinned_build(args.release, audit['sourceCommit']) if '-build.' in args.source_tag else '1'
+    validate_source_tag(args.source_tag, audit['version'], build)
     required_captures = {CAPTURE_FALLBACKS.get(locale, locale) for locale in locales}
     assert required_captures <= audit['locales'].keys(), 'Missing reviewed captures for a website language'
     plans = []
-    record = {'appVersion': audit['version'], 'sourceTag': args.source_tag,
+    record = {'appVersion': audit['version'], 'appBuild': build, 'sourceTag': args.source_tag,
               'sourceCommit': public_source_commit(args.source_tag),
               'renderer': 'native capture', 'locales': {}}
-    provenance = {key: record[key] for key in ('appVersion', 'sourceTag', 'sourceCommit')}
+    provenance = {key: record[key] for key in ('appVersion', 'appBuild', 'sourceTag', 'sourceCommit')}
     if args.locales:
         record = json.loads((OUT / 'manifest.json').read_text())
     for listing_locale in locales:

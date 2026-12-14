@@ -13,6 +13,7 @@ STORE_LOCALES = {
     'pl': ('pl', 'Polski'),
     'nl-NL': ('nl', 'Nederlands'),
     'sv': ('sv', 'Svenska'),
+    'el': ('el', 'Ελληνικά'),
 }
 LANGUAGES = {path: label for path, label in STORE_LOCALES.values()}
 

@@ -20,7 +20,7 @@ The site is plain HTML, one stylesheet, and small scripts. Localized HTML is gen
 ├── menu.js               # narrow-screen navigation and language-picker dismissal
 ├── _config.yml           # excludes notes, tools, and translation inputs from publishing
 ├── localization/         # English sources, immutable drafts, reviewed translations
-├── {es,es-MX,pt-BR,fr,de,it,tr,hi,pl,nl,sv}/ # generated translated pages
+├── {es,es-MX,pt-BR,fr,de,it,tr,hi,pl,nl,sv,el}/ # generated translated pages
 ├── fonts/
 │   ├── GFSDidot-Regular.woff2    # the headings; compressed only, otherwise unchanged
 │   ├── GFSDidot-OFL.txt          # its SIL Open Font License text, linked from source.html
@@ -167,18 +167,21 @@ leave the device; keep saying so.
 
 ## Current release and content
 
-All twelve website locales have five
+All thirteen website locales have five
 bare iPhone screenshots, two bare iPad screenshots, and a native Apple Watch result in a Koubou
 case without a band. The Watch result shows the chessboard and pawn symbol beside the move.
 Re-import the reviewed sets when the interface changes, then rebuild the localized pages so the
 image URLs carry the new hashes. Keep image descriptions aligned with the visible interface.
 The local checker verifies image dimensions, locale, hashes, and consistent app sources.
 
-The website covers the twelve App Store locales configured for version 1.0.55. Spain Spanish
+The website covers the thirteen App Store locales configured for version 1.0.56. Spain Spanish
 continues to use `/es/`. Latin American Spanish uses `/es-MX/` with the svg-flags
 `circle/languages/es-mx.svg` icon and regional app captures. Hindi uses `/hi/` and native Hindi
 captures. Polish uses `/pl/` and Dutch uses `/nl/`, with native 1.0.54 captures for both.
 Swedish uses `/sv/`, with native 1.0.55 captures from iPhone, iPad, and Apple Watch.
+Modern Greek uses `/el/`, including Support, Privacy, Terms of Use, Source Code, and sample
+positions. Its native screenshots come from `v1.0.56-build.2`. The importers verify the exact
+build tag for captures from a subsequent build of the same app version.
 Keep the website mapping, language picker, badges, and screenshot
 sources aligned when an App Store locale is added.
 
@@ -227,7 +230,7 @@ reviews and any changed HTML tags, identifiers, or link destinations. `--draft` 
 previews only. The stored DeepL drafts are retained unchanged; later translations and corrections
 are manual. Extracting and building never make translation API requests.
 
-After building, run `python3 scripts/localization/check.py` to check all 70 pages, internal links
+After building, run `python3 scripts/localization/check.py` to check all 91 pages, internal links
 and fragments, language navigation, image alternatives, the sitemap, and flag asset hashes.
 
 Circular flags are unmodified svg-flags assets under its MIT license. Regenerate them with

@@ -9,6 +9,7 @@ import xml.etree.ElementTree as ET
 from bs4 import BeautifulSoup
 from PIL import Image
 import website
+from import_screenshots import source_tag_for_build
 from site_locales import CAPTURE_FALLBACKS, STORE_LOCALES
 
 root=website.ROOT
@@ -126,8 +127,11 @@ for flag in (root/'images/flags').glob('*.svg'):
 screens=json.loads((root/'images/screens/manifest.json').read_text())
 watch=json.loads((root/'images/watch/manifest.json').read_text())
 def valid_capture_source(source):
-    return (re.fullmatch(r'\d+\.\d+(?:\.\d+)?', source.get('appVersion', ''))
-            and source.get('sourceTag') == 'v' + source['appVersion']
+    version = source.get('appVersion', '')
+    build = str(source.get('appBuild', '1'))
+    return (re.fullmatch(r'\d+\.\d+(?:\.\d+)?', version)
+            and re.fullmatch(r'[1-9]\d*', build)
+            and source.get('sourceTag') == source_tag_for_build(version, build)
             and re.fullmatch(r'[0-9a-f]{40}', source.get('sourceCommit', '')))
 
 for family, source in [('phone/tablet', screens), ('Watch', watch)]:

@@ -21,7 +21,7 @@ import yaml
 
 from PIL import Image, ImageChops
 from koubou.frame_manager import resolve_frames_path
-from import_screenshots import public_source_commit
+from import_screenshots import public_source_commit, validate_source_tag
 from site_locales import CAPTURE_FALLBACKS, STORE_LOCALES
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -39,7 +39,8 @@ def main():
     assert required_captures <= manifest['locales'].keys(), 'Missing Watch captures for a website language'
     assert manifest.get('captureMethod') == 'xctest', 'Require app-readiness UI test captures'
     assert len(manifest.get('testResultBundles', [])) >= len(required_captures)
-    assert args.source_tag == 'v' + manifest['version']
+    build = manifest.get('build', '1')
+    validate_source_tag(args.source_tag, manifest['version'], build)
     configuration = yaml.safe_load((ROOT / 'scripts/koubou-watch.yml').read_text())
     frames = resolve_frames_path()
     assert frames is not None, 'Run kou setup-frames first'
@@ -66,7 +67,7 @@ def main():
             images[locale] = source.resolve()
     output = ROOT / 'images/watch'
     output.mkdir(parents=True, exist_ok=True)
-    record = {'appVersion': manifest['version'], 'sourceTag': args.source_tag,
+    record = {'appVersion': manifest['version'], 'appBuild': build, 'sourceTag': args.source_tag,
               'sourceCommit': public_source_commit(args.source_tag), 'capture': manifest['captureMode'],
               'dimensions': dimensions, 'nativeDimensions': [416, 496],
               'renderer': subprocess.check_output(['kou', '--version'], text=True).strip(),
@@ -75,7 +76,7 @@ def main():
                           'crop': crop, 'mask': 'scripts/' + configuration['case_mask'],
                           'maskSHA256': hashlib.sha256(mask_path.read_bytes()).hexdigest()},
               'locales': {}}
-    provenance = {key: record[key] for key in ('appVersion', 'sourceTag', 'sourceCommit')}
+    provenance = {key: record[key] for key in ('appVersion', 'appBuild', 'sourceTag', 'sourceCommit')}
     if args.locales:
         previous = json.loads((output / 'manifest.json').read_text())
         for key in ('dimensions', 'nativeDimensions', 'frame', 'frameSHA256', 'framing'):
