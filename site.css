@@ -1312,10 +1312,10 @@ main {
   overflow: hidden;
   display: flex;
   align-items: center;
-  justify-content: center;
-  gap: clamp(.5rem, 2vw, .875rem);
+  gap: clamp(.5rem, 2vw, .75rem);
   min-height: 3.625rem;
   padding: .75rem clamp(.625rem, 3vw, 1rem);
+  padding-inline-start: clamp(.75rem, 3.5vw, 1.25rem);
   border: 1px solid #ffffff24;
   border-radius: clamp(.875rem, 3.5vw, 1.5rem);
   background: linear-gradient(#27272a, #000);
@@ -1324,6 +1324,7 @@ main {
   font-size: clamp(.875rem, 2.2vw, 1.125rem);
   font-weight: 600;
   line-height: 1.2;
+  text-align: start;
   text-wrap: balance;
   overflow-wrap: anywhere;
   text-decoration: none;
