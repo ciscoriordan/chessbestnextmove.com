@@ -96,15 +96,15 @@ for language in website.LANGUAGES:
                     check(asset.query=='v='+hashlib.sha256(file.read_bytes()).hexdigest()[:12],
                           'full-size screenshot cache key is stale')
             check(len(soup.select('.opening .display img'))==2,'icon and wordmark must share title row')
-            badge=soup.select_one('.app-store-link')
-            check(badge is not None and bool(badge.get('aria-label')), 'App Store badge needs an accessible link name')
-            check(badge is not None and badge.img is not None and badge.img.get('alt')=='', 'App Store badge image must be decorative')
-            check(badge is not None and badge.img is not None and badge.img.get('src','').endswith(f'app-store-badges/{language}.svg'), 'wrong App Store badge language')
-            play=soup.select_one('.google-play-link')
-            check(play is not None and bool(play.get('aria-label')), 'Google Play badge needs an accessible link name')
-            check(play is not None and play.get('href')=='https://play.google.com/store/apps/details?id=com.motomatic.chessbestmove', 'wrong Google Play listing')
-            check(play is not None and play.img is not None and play.img.get('alt')=='', 'Google Play badge image must be decorative')
-            check(play is not None and play.img is not None and play.img.get('src','').endswith(f'google-play-badges/{language}.png'), 'wrong Google Play badge language')
+            for selector, store, url in (
+                ('.app-store-link', 'App Store', 'https://apps.apple.com/app/id6813529654'),
+                ('.google-play-link', 'Google Play',
+                 'https://play.google.com/store/apps/details?id=com.motomatic.chessbestmove'),
+            ):
+                button=soup.select_one(f'.download a.store-download{selector}')
+                check(button is not None and button.get('href')==url, f'wrong {store} listing link')
+                check(button is not None and store in button.get_text(' ',strip=True),
+                      f'{store} button needs a visible, accessible link name')
         if page=='support.html':
             setup=soup.select_one('#apple-watch ol.watch-setup')
             check(setup is not None and len(setup.find_all('li',recursive=False))>=4,
@@ -123,7 +123,6 @@ for flag in (root/'images/flags').glob('*.svg'):
     tree=ET.fromstring(flag.read_text())
     for element in tree.iter():
         if element.tag.split('}')[-1] in {'script','foreignObject','image'}:problems.append('unsafe flag '+flag.name)
-badge_manifest=json.loads((root/'images/app-store-badges/manifest.json').read_text())
 screens=json.loads((root/'images/screens/manifest.json').read_text())
 watch=json.loads((root/'images/watch/manifest.json').read_text())
 def valid_capture_source(source):
@@ -156,9 +155,5 @@ for listing_locale, (language, _) in STORE_LOCALES.items():
         problems.append('incorrect Watch capture language '+language)
     if hashlib.sha256(file.read_bytes()).hexdigest()!=watch['locales'][language]['webSHA256']:
         problems.append('changed Watch screenshot '+language)
-for language in website.LANGUAGES:
-    badge=root/f'images/app-store-badges/{language}.svg'
-    if not badge.exists() or hashlib.sha256(badge.read_bytes()).hexdigest()!=badge_manifest['files'][language]['sha256']:
-        problems.append('missing or changed App Store badge '+language)
 if problems:raise SystemExit('\n'.join(problems))
 print(f'{count} pages: language navigation, links, fragments, images, and sitemap valid; {len(STORE_LOCALES)} circular flags checked.')

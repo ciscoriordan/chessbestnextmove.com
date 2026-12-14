@@ -3791,13 +3791,6 @@
     "source": "Reopen the app or tap Analyze on your iPhone, iPad, or Apple Watch to see your next best move.",
     "translation": "Abra o app novamente ou toque em Analisar no iPhone, iPad ou Apple Watch para ver sua próxima melhor jogada."
   },
-  "f7ea7d44949360bc0f6c": {
-    "origin": "App name update, December 2026",
-    "reason": "Owner requested concise launch instructions and the localized Apple badge used on Tonos; reviewed for natural wording and device names.",
-    "reviewedAt": "2026-10-22T19:40:51.257874+00:00",
-    "source": "Get Chess Best Next Move on the App Store",
-    "translation": "Baixe Chess Best Next Move na App Store"
-  },
   "d7fd37b3038676173a7a": {
     "origin": "manual-reviewed",
     "source": "No server uploads. Screenshots, positions and photo identifiers are never sent to Motomatic LLC or another server. A paired Watch can receive the local result as described below. Some stored values enter your own device backups, as described under <a href=\"#backups\">Backups</a>.",
@@ -4695,10 +4688,16 @@
     "origin": "Yearly introductory trial and build-specific source links",
     "reviewedAt": "2026-12-09T16:49:03.414773+00:00"
   },
-  "de37b3ea80790ac52235": {
-    "source": "Get Chess Best Next Move on Google Play",
-    "translation": "Baixe Chess Best Next Move no Google Play",
+  "ccd534e0d967abf1ad3f": {
+    "source": "Download on the App Store",
+    "translation": "Baixar na App Store",
     "origin": "Manual translation",
-    "reviewedAt": "2026-12-13T23:12:05.572654+00:00"
+    "reviewedAt": "2026-12-14T07:19:32.643059+00:00"
+  },
+  "8d99d92a6c10f3922103": {
+    "source": "Get it on Google Play",
+    "translation": "Baixar no Google Play",
+    "origin": "Manual translation",
+    "reviewedAt": "2026-12-14T07:19:32.643059+00:00"
   }
 }

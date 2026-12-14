@@ -371,12 +371,6 @@
     "origin": "Local Qwen3.8-27B draft, Swedish editorial review",
     "reviewedAt": "2026-12-10T17:45:53.346711+00:00"
   },
-  "f7ea7d44949360bc0f6c": {
-    "source": "Get Chess Best Next Move on the App Store",
-    "translation": "Hämta Chess Best Next Move i App Store",
-    "origin": "Swedish editorial translation",
-    "reviewedAt": "2026-12-10T17:45:53.346711+00:00"
-  },
   "6335d59d030b4de31327": {
     "source": "What the app looks like",
     "translation": "Skärmbilder från appen",
@@ -3341,10 +3335,16 @@
     "origin": "Local Qwen3.8-27B draft, Swedish editorial review",
     "reviewedAt": "2026-12-10T17:45:53.346711+00:00"
   },
-  "de37b3ea80790ac52235": {
-    "source": "Get Chess Best Next Move on Google Play",
-    "translation": "Hämta Chess Best Next Move på Google Play",
+  "ccd534e0d967abf1ad3f": {
+    "source": "Download on the App Store",
+    "translation": "Hämta i App Store",
     "origin": "Manual translation",
-    "reviewedAt": "2026-12-13T23:12:05.572654+00:00"
+    "reviewedAt": "2026-12-14T07:19:32.643059+00:00"
+  },
+  "8d99d92a6c10f3922103": {
+    "source": "Get it on Google Play",
+    "translation": "Hämta på Google Play",
+    "origin": "Manual translation",
+    "reviewedAt": "2026-12-14T07:19:32.643059+00:00"
   }
 }
