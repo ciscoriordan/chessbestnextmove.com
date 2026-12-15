@@ -1369,7 +1369,7 @@ main {
 .launch-offer strong { color: var(--ink); }
 
 /* Native disclosure keeps language switching available without JavaScript. */
-.language-picker { position: relative; flex: none; margin-left: auto; font-size: .875rem; }
+.language-picker { position: relative; flex: none; margin-inline-start: auto; font-size: .875rem; }
 .language-picker summary {
   display: flex; align-items: center; gap: 8px; min-height: 44px;
   padding: 6px 10px; cursor: pointer; color: var(--ink2); list-style: none;
@@ -1384,7 +1384,7 @@ main {
 .language-picker img { display: block; flex: none; }
 .language-picker[open] summary { color: var(--ink); }
 .language-picker ul {
-  position: absolute; z-index: 20; right: 0; top: 100%; min-width: 12rem;
+  position: absolute; z-index: 20; inset-inline-end: 0; top: 100%; min-width: 12rem;
   list-style: none; margin: 0; padding: 8px; background: var(--canvas);
   border: 1px solid var(--rule2); max-width: calc(100vw - 2rem);
   max-height: 65vh; overflow-y: auto;

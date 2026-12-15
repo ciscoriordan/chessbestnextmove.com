@@ -133,6 +133,17 @@
       "appBuild": "2",
       "sourceTag": "v1.0.56-build.2",
       "sourceCommit": "fb3727faba69949b1fe1e9db11534c39489a8599"
+    },
+    "ar": {
+      "image": "ar.webp",
+      "sourceSHA256": "bef0200a6b03126ea32eae29dccab74e38bac267cd75f19417ad48699eaaf1e4",
+      "captureLocale": "ar-SA",
+      "webSHA256": "9fab663039a23eacd504e838f8ca3f82392a47c4c772716ea4e55f259c6cd917",
+      "capturedAt": "2026-12-15T17:35:28.047355+00:00",
+      "appVersion": "1.0.57",
+      "appBuild": "2",
+      "sourceTag": "v1.0.57-build.2",
+      "sourceCommit": "703c498ada80d202d1a6a3d5afa316bf94da0b03"
     }
   }
 }

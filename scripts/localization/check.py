@@ -29,6 +29,8 @@ for language in website.LANGUAGES:
         def check(condition,message):
             if not condition:problems.append(f'{path.relative_to(root)}: {message}')
         check(soup.html.get('lang')==language,'wrong html language')
+        if language == 'ar':
+            check(soup.html.get('dir') == 'rtl', 'Arabic must read right to left')
         check({x['hreflang']: x['href'] for x in soup.select('link[rel=alternate][hreflang]')}
               == {code: website.page_url(code, page) for code in website.LANGUAGES}
               | {'x-default': website.page_url('en', page)}, 'incorrect language alternatives')

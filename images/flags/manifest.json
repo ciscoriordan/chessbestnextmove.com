@@ -54,6 +54,10 @@
     "el": {
       "source": "circle/languages/el.svg",
       "sha256": "01a4ba9405ccfef558e2b2861e9b11ce84f6c1945c9b96b208c6e6565f49486c"
+    },
+    "ar": {
+      "source": "circle/languages/ar.svg",
+      "sha256": "facae225ce80f14efd77fbb2a177c2d50b34aab5751aa599ea3e9225efaa0518"
     }
   }
 }
