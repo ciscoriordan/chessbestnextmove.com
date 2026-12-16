@@ -170,27 +170,21 @@ leave the device; keep saying so.
 
 ## Current release and content
 
-All sixteen website locales have five
-bare iPhone screenshots, two bare iPad screenshots, and a native Apple Watch result in a Koubou
-case without a band. The Watch result shows the chessboard and pawn symbol beside the move.
-Re-import the reviewed sets when the interface changes, then rebuild the localized pages so the
-image URLs carry the new hashes. Keep image descriptions aligned with the visible interface.
-The local checker verifies image dimensions, locale, hashes, and consistent app sources.
+All sixteen website locales show captures from iOS version 1.0.58 build 2. Each
+gallery has five bare iPhone screenshots, two bare iPad screenshots, and a native Apple Watch
+result in a Koubou case without a band. The Watch result shows the chessboard and piece symbol
+beside the move. Re-import the reviewed sets when the interface changes, then rebuild the
+localized pages so the image URLs carry the new hashes. Keep image descriptions aligned with
+the visible interface. The importers verify the exact corresponding-source tag and the local
+checker verifies image dimensions, locale, hashes, and consistent app sources.
 
-The website covers the sixteen App Store locales configured for version 1.0.58. Spain Spanish
-continues to use `/es/`. Latin American Spanish uses `/es-MX/` with the svg-flags
-`circle/languages/es-mx.svg` icon and regional app captures. Hindi uses `/hi/` and native Hindi
-captures. Polish uses `/pl/` and Dutch uses `/nl/`, with native 1.0.54 captures for both.
-Swedish uses `/sv/`, with native 1.0.55 captures from iPhone, iPad, and Apple Watch.
-Modern Greek uses `/el/`, including Support, Privacy, Terms of Use, Source Code, and sample
-positions. Its native screenshots come from `v1.0.56-build.2`. The importers verify the exact
-build tag for captures from a subsequent build of the same app version.
-Arabic uses `/ar/`, with right-to-left layout and native iPhone, iPad, and Apple Watch
-captures from version 1.0.57. Its support, privacy, and legal pages follow the same routes.
-Danish uses `/da/` and Indonesian uses `/id/`, both with native 1.0.58 captures and
-localized support, privacy, terms, source, and sample pages.
-Keep the website mapping, language picker, badges, and screenshot
-sources aligned when an App Store locale is added.
+Spain Spanish uses `/es/`. Latin American Spanish uses `/es-MX/` with the svg-flags
+`circle/languages/es-mx.svg` icon and regional app captures. Hindi uses `/hi/`, Polish uses
+`/pl/`, Dutch uses `/nl/`, Swedish uses `/sv/`, and Modern Greek uses `/el/`. Arabic uses
+`/ar/` with right-to-left layout. Danish uses `/da/` and Indonesian uses `/id/`. Each
+language has localized support, privacy, terms, source, and sample pages. Keep the website
+mapping, language picker, badges, and screenshot sources aligned when an App Store locale
+is added.
 
 The app is available on the App Store. The October offer ended for new users on October 13, 2026. Version 1.0.17 preserves earned free unlimited access and paid purchases; new users receive three free analyses before optional purchases. Existing stored grants remain valid, and verified production downloads before 2026-10-13T17:43:38Z can recover access on another device. Keep Home, Support and Terms aligned with the app’s signed-download-date rule. The three-second delay belongs only to the Control Center shortcut copy. Siri, the Action button and Back Tap use the shortcut without Wait. Widgets analyze an already-saved screenshot.
 
