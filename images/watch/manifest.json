@@ -271,6 +271,39 @@
       "appBuild": "4",
       "sourceTag": "v1.0.59-build.4",
       "sourceCommit": "cdf35c19b8ebec79d4acd539b0873eb12e4d8082"
+    },
+    "uk": {
+      "image": "uk.webp",
+      "sourceSHA256": "c79e2d8659aca551c66033fb18f1efd3a4a9ea1fa77bcb1f95da923da0d95ee4",
+      "captureLocale": "uk",
+      "webSHA256": "ab59610169aa380f10492b52322293fc76e60f14833c1b12fbbf8df0154d257f",
+      "capturedAt": "2026-12-16T22:17:20.038336+00:00",
+      "appVersion": "1.0.60",
+      "appBuild": "2",
+      "sourceTag": "v1.0.60-build.2",
+      "sourceCommit": "33e03e68dc84015452b86c190d3213161673ca09"
+    },
+    "cs": {
+      "image": "cs.webp",
+      "sourceSHA256": "6ad995c370e95ffb76fc04ce6ea32cd465778ba80862eb46f2d71f17eac7f210",
+      "captureLocale": "cs",
+      "webSHA256": "794afbc184d937b7aaf206731299054d097a80c1b556b0efb059ab12153595c8",
+      "capturedAt": "2026-12-16T22:23:26.125381+00:00",
+      "appVersion": "1.0.60",
+      "appBuild": "2",
+      "sourceTag": "v1.0.60-build.2",
+      "sourceCommit": "33e03e68dc84015452b86c190d3213161673ca09"
+    },
+    "vi": {
+      "image": "vi.webp",
+      "sourceSHA256": "0a606a5d5d4577927bfb7db4ef99019c69706c27042888bffe4a65c9365457f4",
+      "captureLocale": "vi",
+      "webSHA256": "9e43d065f55dee6383dfc3d4915fdbeba48c518373f89f4cf4aa706259f824cb",
+      "capturedAt": "2026-12-16T22:29:12.839777+00:00",
+      "appVersion": "1.0.60",
+      "appBuild": "2",
+      "sourceTag": "v1.0.60-build.2",
+      "sourceCommit": "33e03e68dc84015452b86c190d3213161673ca09"
     }
   }
 }

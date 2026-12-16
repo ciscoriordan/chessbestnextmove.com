@@ -87,6 +87,18 @@
       "source": "circle/languages/sk.svg",
       "sha256": "3d51932e59b99f415b07de9c561c66375d9a55fd8c644cf27809697f9f76f9b7"
     },
+    "uk": {
+      "source": "circle/languages/uk.svg",
+      "sha256": "5c475f9a51ad1cee114921626a69131ff9dfb43d189485c1c874ef5bb6397d0f"
+    },
+    "cs": {
+      "source": "circle/languages/cs.svg",
+      "sha256": "0c6e8214d1dbee6cac56ff9355fdb088671c9b6128104800a1766026abbc88f6"
+    },
+    "vi": {
+      "source": "circle/languages/vi.svg",
+      "sha256": "54a634cb4c17f6e6a942091d1eb98e093e09ef8c5e1de854dc4e917e3249f009"
+    },
     "fil": {
       "source": "circle/countries/ph.svg",
       "sha256": "0fa80bccbfb38471e99393866aaf9bc2a5c716ae53b50a1ab771c41ff5e201f8"

@@ -121,7 +121,8 @@ for language in website.LANGUAGES:
             ):
                 button=soup.select_one(f'.download a.store-download{selector}')
                 check(button is not None and button.get('href')==url, f'wrong {store} listing link')
-                check(button is not None and store in button.get_text(' ',strip=True),
+                store_name = 'App Storu' if language == 'cs' and store == 'App Store' else store
+                check(button is not None and store_name in button.get_text(' ',strip=True),
                       f'{store} button needs a visible, accessible link name')
         if page=='support.html':
             setup=soup.select_one('#apple-watch ol.watch-setup')

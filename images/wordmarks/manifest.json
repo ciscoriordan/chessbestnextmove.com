@@ -1,5 +1,5 @@
 {
-  "appStoreRelease": "1.0.59",
+  "appStoreRelease": "1.0.60",
   "locales": {
     "en": {
       "appStoreLocale": "en-US",
@@ -168,6 +168,30 @@
       "width": 224,
       "height": 30,
       "sha256": "dd51de7151ef7a66dc6b5db491a43bf9aea9637006ad55c53e5fbad49f7f5e3c"
+    },
+    "uk": {
+      "appStoreLocale": "uk",
+      "name": "Шахи: Найкращий наступний хід",
+      "image": "images/wordmarks/uk.svg",
+      "width": 224,
+      "height": 17,
+      "sha256": "03a5c51da535671c6e2fee82ee4c7b4ebd3d79dd18a3de94b26d11cccc8366e8"
+    },
+    "cs": {
+      "appStoreLocale": "cs",
+      "name": "Šachy: Nejlepší další tah",
+      "image": "images/wordmarks/cs.svg",
+      "width": 224,
+      "height": 29,
+      "sha256": "d3d82d09e306a351eefe2b3e91e6481bfaccd7fc81956fd6bffc3be0b1a99529"
+    },
+    "vi": {
+      "appStoreLocale": "vi",
+      "name": "Cờ vua: Nước đi tốt nhất",
+      "image": "images/wordmarks/vi.svg",
+      "width": 224,
+      "height": 20,
+      "sha256": "e3e5f3203d630e0e7b6518a1709ca68302581d49b30e3d2bc4f0b1f8f66a6dc4"
     },
     "fil": {
       "appStoreLocale": null,

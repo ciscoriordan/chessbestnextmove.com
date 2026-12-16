@@ -170,9 +170,10 @@ leave the device; keep saying so.
 
 ## Current release and content
 
-The site covers all 21 App Store locales in version 1.0.59 plus Filipino. Hebrew and Filipino use native
-captures from 1.0.59 build 1. Romanian uses 1.0.59 build 2. Norwegian Bokmål, Finnish,
-and Slovak use 1.0.59 build 4. The other galleries use 1.0.58 build 2. Each gallery has five bare iPhone screenshots, two bare iPad screenshots, and a native Apple Watch
+The site covers all 24 App Store locales in version 1.0.60 plus Filipino. Ukrainian, Czech,
+and Vietnamese use native captures from 1.0.60 build 2. Hebrew and Filipino use 1.0.59
+build 1, Romanian uses 1.0.59 build 2, and Norwegian Bokmål, Finnish, and Slovak use 1.0.59
+build 4. The other galleries use 1.0.58 build 2. Each gallery has five bare iPhone screenshots, two bare iPad screenshots, and a native Apple Watch
 result in a Koubou case without a band. The Watch result shows the chessboard and piece symbol
 beside the move. Re-import the reviewed sets when the interface changes, then rebuild the
 localized pages so the image URLs carry the new hashes. Keep image descriptions aligned with
@@ -185,6 +186,7 @@ Spain Spanish uses `/es/`. Latin American Spanish uses `/es-MX/` with the svg-fl
 `/ar/` with right-to-left layout. Hebrew uses `/he/` with the same direction, Romanian uses
 `/ro/`, and Filipino uses `/fil/`. Danish uses `/da/` and Indonesian uses `/id/`. Each
 of the three new site paths, `/nb/`, `/fi/`, and `/sk/`, uses the matching App Store title.
+The Ukrainian, Czech, and Vietnamese sites use `/uk/`, `/cs/`, and `/vi/` and match their App Store titles.
 Every language has localized support, privacy, terms, source, and sample pages. Keep the website
 mapping, language picker, badges, and screenshot sources aligned when an App Store locale
 is added.
