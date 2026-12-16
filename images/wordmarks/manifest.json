@@ -145,6 +145,30 @@
       "height": 24,
       "sha256": "6a33f8c5fbb6bbbaecdaea1b946bdcd9f840c1da66a71146d5dbe3963c15900e"
     },
+    "nb": {
+      "appStoreLocale": "no",
+      "name": "Sjakk: Beste neste trekk",
+      "image": "images/wordmarks/nb.svg",
+      "width": 224,
+      "height": 25,
+      "sha256": "9b0d46915e26e23a28195e5489ba425c16e7888d9030141a0c390e856b4838a5"
+    },
+    "fi": {
+      "appStoreLocale": "fi",
+      "name": "Shakki: Paras seuraava siirto",
+      "image": "images/wordmarks/fi.svg",
+      "width": 224,
+      "height": 17,
+      "sha256": "86822c4813b1cb550c929ed990f625f067d2abf46e1db765f3e5b0f59ca574f3"
+    },
+    "sk": {
+      "appStoreLocale": "sk",
+      "name": "Šach: Najlepší ďalší ťah",
+      "image": "images/wordmarks/sk.svg",
+      "width": 224,
+      "height": 30,
+      "sha256": "dd51de7151ef7a66dc6b5db491a43bf9aea9637006ad55c53e5fbad49f7f5e3c"
+    },
     "fil": {
       "appStoreLocale": null,
       "name": "Chess Best Next Move",

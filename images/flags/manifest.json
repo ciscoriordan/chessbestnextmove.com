@@ -75,6 +75,18 @@
       "source": "circle/languages/ro.svg",
       "sha256": "66ebb1e90c7312a364eb783c2903999eb4ac6e2bbee8959c80966061a79595d2"
     },
+    "nb": {
+      "source": "circle/languages/no.svg",
+      "sha256": "c87e6854262ae272704542fe18b931c02df5409b536d83ea29e7a9b21c21f9ba"
+    },
+    "fi": {
+      "source": "circle/languages/fi.svg",
+      "sha256": "3ad59fa8e029b92a078172f2ccc6d605f1ce8856b94b89ade3d1e3d78676a8e2"
+    },
+    "sk": {
+      "source": "circle/languages/sk.svg",
+      "sha256": "3d51932e59b99f415b07de9c561c66375d9a55fd8c644cf27809697f9f76f9b7"
+    },
     "fil": {
       "source": "circle/countries/ph.svg",
       "sha256": "0fa80bccbfb38471e99393866aaf9bc2a5c716ae53b50a1ab771c41ff5e201f8"

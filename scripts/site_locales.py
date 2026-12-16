@@ -19,6 +19,9 @@ STORE_LOCALES = {
     'id': ('id', 'Bahasa Indonesia'),
     'he': ('he', 'עברית'),
     'ro': ('ro', 'Română'),
+    'no': ('nb', 'Norsk bokmål'),
+    'fi': ('fi', 'Suomi'),
+    'sk': ('sk', 'Slovenčina'),
 }
 # Filipino ships in the app and has native website captures. Apple has no Filipino listing.
 WEBSITE_ONLY_LOCALES = {'fil': ('fil', 'Filipino')}
