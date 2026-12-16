@@ -10,7 +10,7 @@ import subprocess
 import tempfile
 
 from PIL import Image
-from site_locales import CAPTURE_FALLBACKS, STORE_LOCALES
+from site_locales import CAPTURE_FALLBACKS, CAPTURE_LOCALES
 
 SITE = Path(__file__).resolve().parents[1]
 OUT = SITE / 'images/screens'
@@ -80,7 +80,7 @@ def import_home(release, source_tag):
     records = json.loads((OUT / 'manifest.json').read_text())
     with tempfile.TemporaryDirectory(prefix='cbm-web-home-') as temporary:
         staged = Path(temporary)
-        for listing_locale, (locale, _) in STORE_LOCALES.items():
+        for listing_locale, (locale, _) in CAPTURE_LOCALES.items():
             capture_locale = CAPTURE_FALLBACKS.get(listing_locale, listing_locale)
             suffix = '' if capture_locale == 'en-US' else '-' + capture_locale
             folder = release / ('koubou-raw' + suffix)
@@ -102,7 +102,7 @@ def import_home(release, source_tag):
             }
         (staged / 'manifest.json').write_text(json.dumps(records, indent=2) + '\n')
         shutil.copytree(staged, OUT, dirs_exist_ok=True)
-    print(f'Imported {len(STORE_LOCALES)} native Home screenshots from {source_tag}')
+    print(f'Imported {len(CAPTURE_LOCALES)} native Home screenshots from {source_tag}')
 
 
 def main():
@@ -110,7 +110,7 @@ def main():
     parser.add_argument('release', type=Path, help='Contains the koubou-preview and koubou-raw folders')
     parser.add_argument('--review-dir', type=Path, help='Review folder if it is not RELEASE/screenshot-review')
     parser.add_argument('--source-tag', required=True)
-    parser.add_argument('--locales', nargs='+', choices=STORE_LOCALES, help='Replace only these App Store locales.')
+    parser.add_argument('--locales', nargs='+', choices=CAPTURE_LOCALES, help='Replace only these website capture locales.')
     parser.add_argument('--home-only', action='store_true', help='Refresh only Home from the native phone captures.')
     args = parser.parse_args()
     if args.home_only:
@@ -118,7 +118,7 @@ def main():
             parser.error('--home-only refreshes every website locale')
         import_home(args.release, args.source_tag)
         return
-    locales = args.locales or STORE_LOCALES
+    locales = args.locales or CAPTURE_LOCALES
     review_dir = args.review_dir or args.release / 'screenshot-review'
     audit = json.loads((review_dir / 'manifest.json').read_text())
     build = pinned_build(args.release, audit['sourceCommit']) if '-build.' in args.source_tag else '1'
@@ -133,7 +133,7 @@ def main():
     if args.locales:
         record = json.loads((OUT / 'manifest.json').read_text())
     for listing_locale in locales:
-        locale, _ = STORE_LOCALES[listing_locale]
+        locale, _ = CAPTURE_LOCALES[listing_locale]
         store_locale = CAPTURE_FALLBACKS.get(listing_locale, listing_locale)
         folder = args.release / ('koubou-preview' + ('' if store_locale == 'en-US' else '-' + store_locale))
         manifest = json.loads((folder / 'manifest.json').read_text())

@@ -17,7 +17,13 @@ STORE_LOCALES = {
     'ar-SA': ('ar', 'العربية'),
     'da': ('da', 'Dansk'),
     'id': ('id', 'Bahasa Indonesia'),
+    'he': ('he', 'עברית'),
+    'ro': ('ro', 'Română'),
 }
-LANGUAGES = {path: label for path, label in STORE_LOCALES.values()}
+# Filipino ships in the app and has native website captures. Apple has no Filipino listing.
+WEBSITE_ONLY_LOCALES = {'fil': ('fil', 'Filipino')}
+CAPTURE_LOCALES = {**STORE_LOCALES, **WEBSITE_ONLY_LOCALES}
+LANGUAGES = {path: label for path, label in CAPTURE_LOCALES.values()}
+RTL_LANGUAGES = {'ar', 'he'}
 
 CAPTURE_FALLBACKS = {}

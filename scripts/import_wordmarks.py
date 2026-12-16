@@ -8,7 +8,7 @@ import json
 from pathlib import Path
 import xml.etree.ElementTree as ET
 
-from site_locales import STORE_LOCALES
+from site_locales import STORE_LOCALES, WEBSITE_ONLY_LOCALES
 
 SITE = Path(__file__).resolve().parents[1]
 SVG = '{http://www.w3.org/2000/svg}'
@@ -62,6 +62,8 @@ def main():
             'width': width, 'height': height, 'sha256': hashlib.sha256(data).hexdigest(),
         }
 
+    for language, _ in WEBSITE_ONLY_LOCALES.values():
+        output['locales'][language] = {**output['locales']['en'], 'appStoreLocale': None}
     directory.mkdir(parents=True, exist_ok=True)
     for path, content in staged.items():
         path.write_bytes(content)

@@ -26,6 +26,9 @@ FILES = {
     'ar': 'circle/languages/ar.svg',
     'da': 'circle/languages/da.svg',
     'id': 'circle/languages/id.svg',
+    'he': 'circle/languages/he.svg',
+    'ro': 'circle/languages/ro.svg',
+    'fil': 'circle/countries/ph.svg',
 }
 
 

@@ -49,7 +49,7 @@ The site is plain HTML, one stylesheet, and small scripts. Localized HTML is gen
 
 The page is dark and the screenshots are the content. A gradient runs from slate through deep navy to black, and the App Store screenshots, which are light, sit on it as the main thing the home page has to show. This is the house style of dualdegree.app, the other site by the same developer; the visual language was taken from it, not its toolchain, the stylesheet remains written by hand.
 
-Home pairs the app icon with the outlined wordmark in one title row. The icon uses the existing 384 px export and scales from 52 to 96 px. Other pages show a smaller wordmark in the link back home. Each locale uses the corresponding App Store title in the wordmark, its alternative text, the page title, sharing metadata, and page copy. The English outline comes from the public app source. The translated outlines come from the localized App Store header artwork. CSS displays the black outlines in white, and the page generator includes each SVG checksum in its URL.
+Home pairs the app icon with the outlined wordmark in one title row. The icon uses the existing 384 px export and scales from 52 to 96 px. Other pages show a smaller wordmark in the link back home. Each App Store locale uses its matching title in the wordmark, alternative text, page title, sharing metadata, and page copy. The Filipino site uses the English App Store wordmark and localized page copy. The English outline comes from the public app source. The translated outlines come from the localized App Store header artwork. CSS displays the black outlines in white, and the page generator includes each SVG checksum in its URL.
 
 Other headings are set in GFS Didot, an editorial serif published by the Greek Font Society under the SIL Open Font License. It ships in one weight, so nothing on the site asks a browser for a bold or an italic copy of it, which the browser would fake; size carries the hierarchy instead. Running text is set in the reader's own system typeface, which on an iPhone, an iPad and a Mac is SF Pro, the face the app itself uses, so the text of the page and the text inside the screenshots are the same shapes. A monospace is used in one place only, for chess notation and file names (`.mono` and `code`), and it too is the system one, SF Mono on Apple devices. No monospace is downloaded.
 
@@ -170,7 +170,9 @@ leave the device; keep saying so.
 
 ## Current release and content
 
-All sixteen website locales show captures from iOS version 1.0.58 build 2. Each
+The site covers all 18 App Store locales in version 1.0.59 plus Filipino. Hebrew and Filipino use native
+captures from 1.0.59 build 1, and Romanian uses 1.0.59 build 2. The other galleries use
+1.0.58 build 2. Each
 gallery has five bare iPhone screenshots, two bare iPad screenshots, and a native Apple Watch
 result in a Koubou case without a band. The Watch result shows the chessboard and piece symbol
 beside the move. Re-import the reviewed sets when the interface changes, then rebuild the
@@ -181,7 +183,8 @@ checker verifies image dimensions, locale, hashes, and consistent app sources.
 Spain Spanish uses `/es/`. Latin American Spanish uses `/es-MX/` with the svg-flags
 `circle/languages/es-mx.svg` icon and regional app captures. Hindi uses `/hi/`, Polish uses
 `/pl/`, Dutch uses `/nl/`, Swedish uses `/sv/`, and Modern Greek uses `/el/`. Arabic uses
-`/ar/` with right-to-left layout. Danish uses `/da/` and Indonesian uses `/id/`. Each
+`/ar/` with right-to-left layout. Hebrew uses `/he/` with the same direction, Romanian uses
+`/ro/`, and Filipino uses `/fil/`. Danish uses `/da/` and Indonesian uses `/id/`. Each
 language has localized support, privacy, terms, source, and sample pages. Keep the website
 mapping, language picker, badges, and screenshot sources aligned when an App Store locale
 is added.

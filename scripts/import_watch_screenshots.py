@@ -22,7 +22,7 @@ import yaml
 from PIL import Image, ImageChops
 from koubou.frame_manager import resolve_frames_path
 from import_screenshots import public_source_commit, validate_source_tag
-from site_locales import CAPTURE_FALLBACKS, STORE_LOCALES
+from site_locales import CAPTURE_FALLBACKS, CAPTURE_LOCALES
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -31,9 +31,9 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('captures', type=Path)
     parser.add_argument('--source-tag', required=True)
-    parser.add_argument('--locales', nargs='+', choices=STORE_LOCALES, help='Replace only these App Store locales.')
+    parser.add_argument('--locales', nargs='+', choices=CAPTURE_LOCALES, help='Replace only these website capture locales.')
     args = parser.parse_args()
-    locales = args.locales or STORE_LOCALES
+    locales = args.locales or CAPTURE_LOCALES
     manifest = json.loads((args.captures / 'manifest.json').read_text())
     required_captures = {CAPTURE_FALLBACKS.get(locale, locale) for locale in locales}
     assert required_captures <= manifest['locales'].keys(), 'Missing Watch captures for a website language'
@@ -57,7 +57,7 @@ def main():
     assert bounds == {'x': 72, 'y': 192, 'width': 416, 'height': 496}
     images = {}
     for listing_locale in locales:
-        locale, _ = STORE_LOCALES[listing_locale]
+        locale, _ = CAPTURE_LOCALES[listing_locale]
         store_locale = CAPTURE_FALLBACKS.get(listing_locale, listing_locale)
         entry = manifest['locales'][store_locale]
         source = args.captures / entry['file']
@@ -101,7 +101,7 @@ def main():
             raise RuntimeError('Koubou failed: ' + result.stderr[-2000:])
         staged = {}
         for listing_locale in locales:
-            locale, _ = STORE_LOCALES[listing_locale]
+            locale, _ = CAPTURE_LOCALES[listing_locale]
             store_locale = CAPTURE_FALLBACKS.get(listing_locale, listing_locale)
             candidates = list((work / 'rendered').rglob(locale + '.png'))
             assert len(candidates) == 1

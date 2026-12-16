@@ -10,13 +10,15 @@ from bs4 import BeautifulSoup
 from PIL import Image
 import website
 from import_screenshots import source_tag_for_build
-from site_locales import CAPTURE_FALLBACKS, STORE_LOCALES
+from site_locales import CAPTURE_FALLBACKS, CAPTURE_LOCALES, RTL_LANGUAGES, STORE_LOCALES
 
 root=website.ROOT
 problems=[]
 count=0
 wordmarks=json.loads((root/'images/wordmarks/manifest.json').read_text())['locales']
-if {entry['appStoreLocale']: language for language,entry in wordmarks.items()} != {
+if wordmarks.keys() != website.LANGUAGES.keys() or {
+        entry['appStoreLocale']: language for language,entry in wordmarks.items() if entry['appStoreLocale']
+} != {
         locale: language for locale,(language,_) in STORE_LOCALES.items()}:
     problems.append('wordmarks must cover every website language and its App Store locale')
 for language,mark in wordmarks.items():
@@ -35,15 +37,15 @@ for language in website.LANGUAGES:
         def check(condition,message):
             if not condition:problems.append(f'{path.relative_to(root)}: {message}')
         check(soup.html.get('lang')==language,'wrong html language')
-        if language == 'ar':
-            check(soup.html.get('dir') == 'rtl', 'Arabic must read right to left')
+        if language in RTL_LANGUAGES:
+            check(soup.html.get('dir') == 'rtl', 'language must read right to left')
         check({x['hreflang']: x['href'] for x in soup.select('link[rel=alternate][hreflang]')}
               == {code: website.page_url(code, page) for code in website.LANGUAGES}
               | {'x-default': website.page_url('en', page)}, 'incorrect language alternatives')
         check(app_name in soup.title.get_text(), 'page title must use the localized App Store name')
         for metadata in soup.select('meta[property="og:title"], meta[property="og:description"], meta[name="description"]'):
-            check(language=='en' or website.APP_NAME not in metadata['content'], 'metadata contains the English app name')
-        if language!='en':
+            check(app_name==website.APP_NAME or website.APP_NAME not in metadata['content'], 'metadata contains the English app name')
+        if app_name!=website.APP_NAME:
             check(website.APP_NAME not in soup.get_text(' ',strip=True), 'page copy contains the English app name')
         for image in soup.select('img.wordmark'):
             check(image.get('alt')==app_name, 'wordmark must have the localized accessible name')
@@ -152,7 +154,7 @@ def valid_capture_source(source):
 for family, source in [('phone/tablet', screens), ('Watch', watch)]:
     if not valid_capture_source(source):
         problems.append('invalid corresponding source for ' + family + ' captures')
-for listing_locale, (language, _) in STORE_LOCALES.items():
+for listing_locale, (language, _) in CAPTURE_LOCALES.items():
     capture_locale = CAPTURE_FALLBACKS.get(listing_locale, listing_locale)
     if len(screens['locales'].get(language,{}))!=7:
         problems.append('missing reviewed screenshots '+language)
@@ -175,4 +177,4 @@ for listing_locale, (language, _) in STORE_LOCALES.items():
     if hashlib.sha256(file.read_bytes()).hexdigest()!=watch['locales'][language]['webSHA256']:
         problems.append('changed Watch screenshot '+language)
 if problems:raise SystemExit('\n'.join(problems))
-print(f'{count} pages: language navigation, links, fragments, images, and sitemap valid; {len(STORE_LOCALES)} circular flags checked.')
+print(f'{count} pages: language navigation, links, fragments, images, and sitemap valid; {len(website.LANGUAGES)} circular flags checked.')

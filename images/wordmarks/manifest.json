@@ -1,5 +1,5 @@
 {
-  "appStoreRelease": "1.0.58",
+  "appStoreRelease": "1.0.59",
   "locales": {
     "en": {
       "appStoreLocale": "en-US",
@@ -128,6 +128,30 @@
       "width": 224,
       "height": 25,
       "sha256": "992a1b93b549862c85982ce9c9a0476667d2b54946f65cc6579089921c8b6b16"
+    },
+    "he": {
+      "appStoreLocale": "he",
+      "name": "שחמט: המהלך הבא הטוב ביותר",
+      "image": "images/wordmarks/he.svg",
+      "width": 224,
+      "height": 17,
+      "sha256": "73e1d71ccd30f562cfed21d0baef14ae3bb362d31e1a2d3c0728494356af8f41"
+    },
+    "ro": {
+      "appStoreLocale": "ro",
+      "name": "Șah: Cea mai bună mutare",
+      "image": "images/wordmarks/ro.svg",
+      "width": 224,
+      "height": 24,
+      "sha256": "6a33f8c5fbb6bbbaecdaea1b946bdcd9f840c1da66a71146d5dbe3963c15900e"
+    },
+    "fil": {
+      "appStoreLocale": null,
+      "name": "Chess Best Next Move",
+      "image": "images/wordmark.svg",
+      "width": 224,
+      "height": 22,
+      "sha256": "35d7742406cdf36ab6878cd6265556158b047cca6bc16aa6cb5228b95f2720ec"
     }
   }
 }
