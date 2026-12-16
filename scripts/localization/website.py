@@ -170,6 +170,34 @@ def checked_translation(source, raw, reviewed, locale, entry_key, draft):
     return value
 
 
+def apply_app_name(soup, locale, wordmark):
+    title = wordmark['name']
+    if title != APP_NAME:
+        for node in soup.find_all(string=lambda value: value and APP_NAME in value):
+            if isinstance(node, Comment) or node.parent.name in {'script', 'style'}:
+                continue
+            value = str(node)
+            if node.parent.name == 'title':
+                value = re.sub(re.escape(APP_NAME) + r'\s*:\s*', title + ' — ', value, count=1)
+            node.replace_with(value.replace(APP_NAME, title))
+        for tag in soup.find_all(True):
+            attributes = ('alt', 'aria-label')
+            if tag.name == 'meta' and (tag.get('name') == 'description' or tag.get('property') in {'og:title', 'og:description'}):
+                attributes += ('content',)
+            for attribute in attributes:
+                value = tag.get(attribute, '')
+                if APP_NAME in value:
+                    if tag.get('property') == 'og:title':
+                        value = re.sub(re.escape(APP_NAME) + r'\s*:\s*', title + ' — ', value, count=1)
+                    tag[attribute] = value.replace(APP_NAME, title)
+    prefix = '' if locale == 'en' else '../'
+    for image in soup.select('img.wordmark'):
+        image['src'] = prefix + wordmark['image'] + '?v=' + wordmark['sha256'][:12]
+        image['alt'] = title
+        image['width'] = str(wordmark['width'])
+        image['height'] = str(wordmark['height'])
+
+
 def build(source, draft=False):
     # Validate the complete translation set before replacing any published page.
     translations={}
@@ -183,7 +211,9 @@ def build(source, draft=False):
     outputs={}
     stylesheet_version=hashlib.sha256((ROOT/'site.css').read_bytes()).hexdigest()[:12]
     gallery_version=hashlib.sha256((ROOT/'gallery.js').read_bytes()).hexdigest()[:12]
-    wordmark_version=hashlib.sha256((ROOT/'images/wordmark.svg').read_bytes()).hexdigest()[:12]
+    wordmarks=json.loads((ROOT/'images/wordmarks/manifest.json').read_text())['locales']
+    if wordmarks.keys() != LANGUAGES.keys():
+        raise RuntimeError('The wordmark manifest must cover every website language')
     for locale in LANGUAGES:
         for page in PAGES:
             soup=BeautifulSoup((DATA/'en'/page).read_text(),'html.parser')
@@ -225,8 +255,7 @@ def build(source, draft=False):
             soup.html['lang']=locale
             if locale == 'ar':
                 soup.html['dir'] = 'rtl'
-            for wordmark in soup.select('img.wordmark'):
-                wordmark['src'] += '?v=' + wordmark_version
+            apply_app_name(soup,locale,wordmarks[locale])
             canonical=page_url(locale,page)
             canonical_tag = soup.find('link',rel='canonical')
             if canonical_tag: canonical_tag['href']=canonical

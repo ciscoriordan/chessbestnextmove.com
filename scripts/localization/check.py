@@ -15,13 +15,19 @@ from site_locales import CAPTURE_FALLBACKS, STORE_LOCALES
 root=website.ROOT
 problems=[]
 count=0
-wordmark=root/'images/wordmark.svg'
-wordmark_svg=ET.fromstring(wordmark.read_text())
-wordmark_title=wordmark_svg.find('{http://www.w3.org/2000/svg}title')
-if wordmark_title is None or wordmark_title.text != website.APP_NAME:
-    problems.append('wordmark SVG must use the current app name')
-wordmark_key='v='+hashlib.sha256(wordmark.read_bytes()).hexdigest()[:12]
+wordmarks=json.loads((root/'images/wordmarks/manifest.json').read_text())['locales']
+if {entry['appStoreLocale']: language for language,entry in wordmarks.items()} != {
+        locale: language for locale,(language,_) in STORE_LOCALES.items()}:
+    problems.append('wordmarks must cover every website language and its App Store locale')
+for language,mark in wordmarks.items():
+    wordmark=root/mark['image']
+    data=wordmark.read_bytes()
+    title=ET.fromstring(data).find('{http://www.w3.org/2000/svg}title')
+    if title is None or title.text != mark['name'] or hashlib.sha256(data).hexdigest() != mark['sha256']:
+        problems.append(f'{language}: wrong wordmark title or checksum')
 for language in website.LANGUAGES:
+    mark=wordmarks[language]
+    app_name=mark['name']
     for page in website.PAGES:
         path=root/page if language=='en' else root/language/page
         soup=BeautifulSoup(path.read_text(),'html.parser')
@@ -34,12 +40,19 @@ for language in website.LANGUAGES:
         check({x['hreflang']: x['href'] for x in soup.select('link[rel=alternate][hreflang]')}
               == {code: website.page_url(code, page) for code in website.LANGUAGES}
               | {'x-default': website.page_url('en', page)}, 'incorrect language alternatives')
-        check(website.APP_NAME in soup.title.get_text(), 'page title must use the current app name')
+        check(app_name in soup.title.get_text(), 'page title must use the localized App Store name')
+        for metadata in soup.select('meta[property="og:title"], meta[property="og:description"], meta[name="description"]'):
+            check(language=='en' or website.APP_NAME not in metadata['content'], 'metadata contains the English app name')
+        if language!='en':
+            check(website.APP_NAME not in soup.get_text(' ',strip=True), 'page copy contains the English app name')
         for image in soup.select('img.wordmark'):
-            check(image.get('alt')==website.APP_NAME, 'wordmark must have the current accessible name')
-            check(image.get('height')==wordmark_svg.get('height') and image.get('width')==wordmark_svg.get('width'),
-                  'wordmark dimensions differ from SVG')
-            check(urlsplit(image['src']).query==wordmark_key, 'wordmark cache key is stale')
+            check(image.get('alt')==app_name, 'wordmark must have the localized accessible name')
+            check(image.get('height')==str(mark['height']) and image.get('width')==str(mark['width']),
+                  'wordmark dimensions differ from the manifest')
+            source=urlsplit(image['src'])
+            actual=(root/source.path.lstrip('/') if source.path.startswith('/') else path.parent/source.path).resolve()
+            check(actual==root/mark['image'], 'wordmark uses the wrong locale')
+            check(source.query=='v='+mark['sha256'][:12], 'wordmark cache key is stale')
         if page!='404.html':
             expected_url=website.page_url(language, page)
             canonical=soup.select_one('link[rel=canonical]')

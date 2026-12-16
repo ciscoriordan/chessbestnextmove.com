@@ -1,0 +1,133 @@
+{
+  "appStoreRelease": "1.0.58",
+  "locales": {
+    "en": {
+      "appStoreLocale": "en-US",
+      "name": "Chess Best Next Move",
+      "image": "images/wordmark.svg",
+      "width": 224,
+      "height": 22,
+      "sha256": "35d7742406cdf36ab6878cd6265556158b047cca6bc16aa6cb5228b95f2720ec"
+    },
+    "es": {
+      "appStoreLocale": "es-ES",
+      "name": "Ajedrez: La mejor jugada",
+      "image": "images/wordmarks/es.svg",
+      "width": 224,
+      "height": 24,
+      "sha256": "8b016c9b187311450730d5c8fd02cae1703205614d1ba17bbd15a3e38df23ba2"
+    },
+    "es-MX": {
+      "appStoreLocale": "es-MX",
+      "name": "Ajedrez: Tu mejor jugada",
+      "image": "images/wordmarks/es-MX.svg",
+      "width": 224,
+      "height": 24,
+      "sha256": "e43a44c7f5566a694644a8982883a537bcdbd3329787012a0b773d9cb23c8dba"
+    },
+    "pt-BR": {
+      "appStoreLocale": "pt-BR",
+      "name": "Xadrez: Sua melhor jogada",
+      "image": "images/wordmarks/pt-BR.svg",
+      "width": 224,
+      "height": 22,
+      "sha256": "a00fc2f3600ead88f96886f56e860442524801def1657bdbd1ab0443a978f7e3"
+    },
+    "fr": {
+      "appStoreLocale": "fr-FR",
+      "name": "Échecs : Le meilleur coup",
+      "image": "images/wordmarks/fr.svg",
+      "width": 224,
+      "height": 29,
+      "sha256": "6835fb8cfc4f7fb638545ccdddc35668fbe948a5e7cd96a081e54534004a6383"
+    },
+    "de": {
+      "appStoreLocale": "de-DE",
+      "name": "Schach: Bester nächster Zug",
+      "image": "images/wordmarks/de.svg",
+      "width": 224,
+      "height": 22,
+      "sha256": "cf1dc7ec147ea1eb7055e68b03a80351e8e5775c13ac6c391686bb817078f322"
+    },
+    "it": {
+      "appStoreLocale": "it",
+      "name": "Scacchi: La mossa migliore",
+      "image": "images/wordmarks/it.svg",
+      "width": 224,
+      "height": 23,
+      "sha256": "f22021b026533db56f10f54a036b6b0e87a0ce8017109fa84192265e19196121"
+    },
+    "tr": {
+      "appStoreLocale": "tr",
+      "name": "Satranç: En iyi hamle",
+      "image": "images/wordmarks/tr.svg",
+      "width": 224,
+      "height": 27,
+      "sha256": "276f4ce79aa0a12a23d1eda21f68a51314ed6d9edbfa4dac3d275dfbd4c7d6e5"
+    },
+    "hi": {
+      "appStoreLocale": "hi",
+      "name": "शतरंज: सबसे अच्छी चाल",
+      "image": "images/wordmarks/hi.svg",
+      "width": 224,
+      "height": 24,
+      "sha256": "ce3ae7d6af60d5edb4acc33b8f6445c5178d84b7e27674975216b8822cbec4ad"
+    },
+    "pl": {
+      "appStoreLocale": "pl",
+      "name": "Szachy: Najlepszy ruch",
+      "image": "images/wordmarks/pl.svg",
+      "width": 224,
+      "height": 26,
+      "sha256": "4228932bb6bce0b99bd76fa4364dd4f1480b96f76739a3c26767485e8624b640"
+    },
+    "nl": {
+      "appStoreLocale": "nl-NL",
+      "name": "Schaken: Je beste zet",
+      "image": "images/wordmarks/nl.svg",
+      "width": 224,
+      "height": 23,
+      "sha256": "83150bd5d36bbf4d4e9907e02845a5a2bcb00bb4b661408897ea1494e371505b"
+    },
+    "sv": {
+      "appStoreLocale": "sv",
+      "name": "Schack: Ditt bästa drag",
+      "image": "images/wordmarks/sv.svg",
+      "width": 224,
+      "height": 25,
+      "sha256": "2f4ecbb9d4f531923376034b517bbfa77cc4111c75671b192676944fb5f5f4ab"
+    },
+    "el": {
+      "appStoreLocale": "el",
+      "name": "Σκάκι: Η καλύτερη κίνηση",
+      "image": "images/wordmarks/el.svg",
+      "width": 224,
+      "height": 22,
+      "sha256": "95f990813eeeae25d4162f345bdb088d3079aa433f7be1991a1f5770c9651d01"
+    },
+    "ar": {
+      "appStoreLocale": "ar-SA",
+      "name": "شطرنج: أفضل نقلة تالية",
+      "image": "images/wordmarks/ar.svg",
+      "width": 224,
+      "height": 31,
+      "sha256": "6f07756427e3347618c18fb6b172793da76ed5e8f0d0b6894e24c2ce538907c1"
+    },
+    "da": {
+      "appStoreLocale": "da",
+      "name": "Skak: Dit bedste træk",
+      "image": "images/wordmarks/da.svg",
+      "width": 224,
+      "height": 22,
+      "sha256": "ac3b00677dabb2ef6200807092c47a5ede8c7c0401e07cbb450ecfa3f6cfeb55"
+    },
+    "id": {
+      "appStoreLocale": "id",
+      "name": "Catur: Langkah Terbaik",
+      "image": "images/wordmarks/id.svg",
+      "width": 224,
+      "height": 25,
+      "sha256": "992a1b93b549862c85982ce9c9a0476667d2b54946f65cc6579089921c8b6b16"
+    }
+  }
+}

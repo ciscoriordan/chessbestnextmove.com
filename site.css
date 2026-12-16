@@ -288,8 +288,8 @@ strong {
   justify-content: flex-end;
 }
 
-/* The exact outlined image used by the app, shown in white on the dark site.
-   An image keeps the approved kerning independent of browser font shaping. */
+/* The outlined App Store wordmarks appear in white on the dark site.
+   The SVGs preserve the original font shaping. */
 .wordmark {
   display: block;
   width: 100%;

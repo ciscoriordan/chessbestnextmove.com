@@ -4,12 +4,12 @@
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1" name="viewport"/>
-<title>Πηγαίος κώδικας — Chess Best Next Move</title>
-<meta content="Το Chess Best Next Move είναι δωρεάν λογισμικό υπό την έκδοση 3 της Γενικής Άδειας Δημόσιας Χρήσης GNU. Πού μπορείτε να βρείτε τον πηγαίο κώδικα κάθε έκδοσης του App Store και τις πιστώσεις για το Stockfish, το νευρωνικό του δίκτυο και τις γραμματοσειρές." name="description"/>
+<title>Πηγαίος κώδικας — Σκάκι: Η καλύτερη κίνηση</title>
+<meta content="Το Σκάκι: Η καλύτερη κίνηση είναι δωρεάν λογισμικό υπό την έκδοση 3 της Γενικής Άδειας Δημόσιας Χρήσης GNU. Πού μπορείτε να βρείτε τον πηγαίο κώδικα κάθε έκδοσης του App Store και τις πιστώσεις για το Stockfish, το νευρωνικό του δίκτυο και τις γραμματοσειρές." name="description"/>
 <link href="https://chessbestnextmove.com/el/source.html" rel="canonical"/>
 <meta content="website" property="og:type"/>
-<meta content="Πηγαίος κώδικας — Chess Best Next Move" property="og:title"/>
-<meta content="Το Chess Best Next Move είναι δωρεάν λογισμικό υπό την έκδοση 3 της Γενικής Άδειας Δημόσιας Χρήσης GNU. Πού μπορείτε να βρείτε τον πηγαίο κώδικα κάθε έκδοσης του App Store και τις πιστώσεις για το Stockfish, το νευρωνικό του δίκτυο και τις γραμματοσειρές." property="og:description"/>
+<meta content="Πηγαίος κώδικας — Σκάκι: Η καλύτερη κίνηση" property="og:title"/>
+<meta content="Το Σκάκι: Η καλύτερη κίνηση είναι δωρεάν λογισμικό υπό την έκδοση 3 της Γενικής Άδειας Δημόσιας Χρήσης GNU. Πού μπορείτε να βρείτε τον πηγαίο κώδικα κάθε έκδοσης του App Store και τις πιστώσεις για το Stockfish, το νευρωνικό του δίκτυο και τις γραμματοσειρές." property="og:description"/>
 <meta content="https://chessbestnextmove.com/el/source.html" property="og:url"/>
 <meta content="https://chessbestnextmove.com/images/app-icon-1024.png" property="og:image"/>
 <meta content="dark" name="color-scheme"/>
@@ -20,7 +20,7 @@
 <link href="../images/favicon-16.png" rel="icon" sizes="16x16" type="image/png"/>
 <link href="../images/apple-touch-icon-180.png" rel="apple-touch-icon"/>
 <link as="font" crossorigin="" href="../fonts/GFSDidot-Regular.woff2" rel="preload" type="font/woff2"/>
-<link href="../site.css?v=ca2de4074491" rel="stylesheet"/>
+<link href="../site.css?v=5ee673a52b37" rel="stylesheet"/>
 <!-- The header menu on narrow screens. The links in the header work without it; see menu.js. -->
 <script src="../menu.js"></script>
 <link href="https://chessbestnextmove.com/source.html" hreflang="en" rel="alternate"/><link href="https://chessbestnextmove.com/es/source.html" hreflang="es" rel="alternate"/><link href="https://chessbestnextmove.com/es-MX/source.html" hreflang="es-MX" rel="alternate"/><link href="https://chessbestnextmove.com/pt-BR/source.html" hreflang="pt-BR" rel="alternate"/><link href="https://chessbestnextmove.com/fr/source.html" hreflang="fr" rel="alternate"/><link href="https://chessbestnextmove.com/de/source.html" hreflang="de" rel="alternate"/><link href="https://chessbestnextmove.com/it/source.html" hreflang="it" rel="alternate"/><link href="https://chessbestnextmove.com/tr/source.html" hreflang="tr" rel="alternate"/><link href="https://chessbestnextmove.com/hi/source.html" hreflang="hi" rel="alternate"/><link href="https://chessbestnextmove.com/pl/source.html" hreflang="pl" rel="alternate"/><link href="https://chessbestnextmove.com/nl/source.html" hreflang="nl" rel="alternate"/><link href="https://chessbestnextmove.com/sv/source.html" hreflang="sv" rel="alternate"/><link href="https://chessbestnextmove.com/el/source.html" hreflang="el" rel="alternate"/><link href="https://chessbestnextmove.com/ar/source.html" hreflang="ar" rel="alternate"/><link href="https://chessbestnextmove.com/da/source.html" hreflang="da" rel="alternate"/><link href="https://chessbestnextmove.com/id/source.html" hreflang="id" rel="alternate"/><link href="https://chessbestnextmove.com/source.html" hreflang="x-default" rel="alternate"/></head>
@@ -29,7 +29,7 @@
 <header class="site-header">
 <div class="wrap">
 <a class="brand" href="./">
-<img alt="Chess Best Next Move" class="wordmark" height="22" src="../images/wordmark.svg?v=35d7742406cd" width="224"/>
+<img alt="Σκάκι: Η καλύτερη κίνηση" class="wordmark" height="22" src="../images/wordmarks/el.svg?v=95f990813eee" width="224"/>
 </a>
 <button aria-controls="site-menu" aria-expanded="false" class="nav-toggle" type="button"><span aria-hidden="true" class="nav-toggle-icon"></span><span class="visually-hidden">Μενού</span></button>
 <nav aria-label="Πλοήγηση ιστότοπου" class="site-nav">
@@ -46,7 +46,7 @@
 <div class="doc-head">
 <p class="label">Ελεύθερο λογισμικό</p>
 <h1>Πηγαίος κώδικας</h1>
-<p class="intro">Το Chess Best Next Move διανέμεται υπό την έκδοση 3 της Γενικής Άδειας Δημόσιας Χρήσης GNU (GPLv3) και ο πηγαίος κώδικας κάθε έκδοσης του App Store είναι δημόσιος, όπως απαιτεί το GPLv3.</p>
+<p class="intro">Το Σκάκι: Η καλύτερη κίνηση διανέμεται υπό την έκδοση 3 της Γενικής Άδειας Δημόσιας Χρήσης GNU (GPLv3) και ο πηγαίος κώδικας κάθε έκδοσης του App Store είναι δημόσιος, όπως απαιτεί το GPLv3.</p>
 </div>
 <div class="doc-layout">
 <nav aria-labelledby="toc-title" class="toc">
@@ -63,14 +63,14 @@
 <article class="doc">
 <section aria-labelledby="license-title" id="license">
 <h2 id="license-title">Η Άδεια</h2>
-<p>Το Chess Best Next Move είναι δωρεάν λογισμικό. Μπορείτε να το εκτελέσετε, να μελετήσετε πώς λειτουργεί, να το αλλάξετε και να το μοιραστείτε, αλλαγμένο ή αμετάβλητο, σύμφωνα με τους όρους της <a href="https://www.gnu.org/licenses/gpl-3.0.html">Γενικής Άδειας Δημόσιας Χρήσης GNU έκδοση 3</a>. Διατίθεται χωρίς καμία εγγύηση, στο βαθμό που επιτρέπεται από το νόμο.</p>
+<p>Το Σκάκι: Η καλύτερη κίνηση είναι δωρεάν λογισμικό. Μπορείτε να το εκτελέσετε, να μελετήσετε πώς λειτουργεί, να το αλλάξετε και να το μοιραστείτε, αλλαγμένο ή αμετάβλητο, σύμφωνα με τους όρους της <a href="https://www.gnu.org/licenses/gpl-3.0.html">Γενικής Άδειας Δημόσιας Χρήσης GNU έκδοση 3</a>. Διατίθεται χωρίς καμία εγγύηση, στο βαθμό που επιτρέπεται από το νόμο.</p>
 <p>Η εφαρμογή περιλαμβάνει τη μηχανή σκακιού Stockfish, η οποία διαθέτει άδεια χρήσης σύμφωνα με το GPLv3 και διανέμεται στο σύνολό της με την ίδια άδεια. Οι <a href="terms.html">Όροι Χρήσης</a> εξηγούν πώς η άδεια χρήσης του App Store και το GPLv3 ταιριάζουν μεταξύ τους: τίποτα σε αυτούς δεν περιορίζει τα δικαιώματά σας βάσει του GPLv3.</p>
-<p>Ισχύει ένας επιπλέον όρος, όπως επιτρέπει η ενότητα 7(ε) της GPLv3: Η Motomatic LLC δεν εκχωρεί δικαιώματα βάσει της νομοθεσίας περί εμπορικών σημάτων για τη χρήση του ονόματος «Chess Best Next Move» ή του εικονιδίου της εφαρμογής. Δείτε την ενότητα 4 των <a href="terms.html#additional-terms">Όρων Χρήσης</a>.</p>
+<p>Ισχύει ένας επιπλέον όρος, όπως επιτρέπει η ενότητα 7(ε) της GPLv3: Η Motomatic LLC δεν εκχωρεί δικαιώματα βάσει της νομοθεσίας περί εμπορικών σημάτων για τη χρήση του ονόματος «Σκάκι: Η καλύτερη κίνηση» ή του εικονιδίου της εφαρμογής. Δείτε την ενότητα 4 των <a href="terms.html#additional-terms">Όρων Χρήσης</a>.</p>
 </section>
 <section aria-labelledby="repository-title" id="repository">
 <h2 id="repository-title">Πού να βρείτε την πηγή</h2>
 <p class="contact-line"><a href="https://github.com/ciscoriordan/chess-best-move">github.com/ciscoriordan/chess-best-move</a></p>
-<p>Κάθε έκδοση App Store του Chess Best Next Move έχει τη δική της ετικέτα στο αποθετήριο, ώστε να μπορείτε να λάβετε την ακριβή πηγή της έκδοσης στη συσκευή σας. Μια ετικέτα ονομάζεται <code>v</code> ακολουθούμενη από τον αριθμό έκδοσης που εμφανίζεται στην εφαρμογή στην περιοχή Ρυθμίσεις &gt; Πληροφορίες &gt; Έκδοση, χωρίς τον αριθμό έκδοσης σε παρένθεση: για παράδειγμα, <code>v1.0</code> για "1.0 (3)". Οι ετικέτες δεν αφαιρούνται ποτέ, επομένως η πηγή των παλαιότερων εκδόσεων παραμένει διαθέσιμη. Ξεκινώντας με το 1.0.54 (2), οι επόμενες εκδόσεις περιλαμβάνουν τον αριθμό έκδοσης στην ετικέτα, για παράδειγμα v1.0.54-build.2. Σύνδεσμοι Ρυθμίσεις &gt; Πληροφορίες &gt; Άδειες χρήσης στην πηγή της εκτελούμενης έκδοσης.</p>
+<p>Κάθε έκδοση App Store του Σκάκι: Η καλύτερη κίνηση έχει τη δική της ετικέτα στο αποθετήριο, ώστε να μπορείτε να λάβετε την ακριβή πηγή της έκδοσης στη συσκευή σας. Μια ετικέτα ονομάζεται <code>v</code> ακολουθούμενη από τον αριθμό έκδοσης που εμφανίζεται στην εφαρμογή στην περιοχή Ρυθμίσεις &gt; Πληροφορίες &gt; Έκδοση, χωρίς τον αριθμό έκδοσης σε παρένθεση: για παράδειγμα, <code>v1.0</code> για "1.0 (3)". Οι ετικέτες δεν αφαιρούνται ποτέ, επομένως η πηγή των παλαιότερων εκδόσεων παραμένει διαθέσιμη. Ξεκινώντας με το 1.0.54 (2), οι επόμενες εκδόσεις περιλαμβάνουν τον αριθμό έκδοσης στην ετικέτα, για παράδειγμα v1.0.54-build.2. Σύνδεσμοι Ρυθμίσεις &gt; Πληροφορίες &gt; Άδειες χρήσης στην πηγή της εκτελούμενης έκδοσης.</p>
 <p>Στην εφαρμογή, οι Settings &gt; About &gt; Licenses συνδέονται με τον πηγαίο κώδικα αυτής της έκδοσης και οι Settings &gt; About &gt; Chess engine συνδέονται ξανά σε αυτήν, μαζί με τη μία αλλαγή που κάνει η εφαρμογή σε Stockfish. Και οι δύο σύνδεσμοι δημιουργούνται από την έκδοση που εκτελείται η εφαρμογή, επομένως κάθε αντίγραφο της εφαρμογής οδηγεί στη δική του πηγή. Η περιγραφή του App Store συνδέεται σε αυτήν τη σελίδα.</p>
 </section>
 <section aria-labelledby="contents-title" id="contents">
@@ -82,7 +82,7 @@
 </section>
 <section aria-labelledby="stockfish-title" id="stockfish">
 <h2 id="stockfish-title">Μπακαλάος</h2>
-<p>Το Chess Best Next Move αναλύει θέσεις με το Stockfish 19 (release tag <code>sf_19</code> ), μια δωρεάν μηχανή σκακιού ανοιχτού κώδικα από τους προγραμματιστές Stockfish.</p>
+<p>Το Σκάκι: Η καλύτερη κίνηση αναλύει θέσεις με το Stockfish 19 (release tag <code>sf_19</code> ), μια δωρεάν μηχανή σκακιού ανοιχτού κώδικα από τους προγραμματιστές Stockfish.</p>
 <div class="notice">
 <p>Πνευματικά δικαιώματα (C) 2004-2026 Οι προγραμματιστές της Stockfish (δείτε τη λίστα των συγγραφέων).</p>
 <p>Το Stockfish είναι ελεύθερο λογισμικό: μπορείτε να το αναδιανείμετε ή/και να το τροποποιήσετε σύμφωνα με τους όρους της Γενικής Δημόσιας Άδειας Χρήσης GNU όπως δημοσιεύεται από το Ίδρυμα Ελεύθερου Λογισμικού, είτε στην έκδοση 3 της Άδειας χρήσης είτε (κατ' επιλογή σας) οποιαδήποτε μεταγενέστερη έκδοση.</p>
@@ -94,7 +94,7 @@
 <li><a href="https://github.com/official-stockfish/Stockfish/blob/sf_19/AUTHORS">Κατάλογος συγγραφέων Stockfish</a></li>
 </ul>
 <h3 id="modification">Τροποποίηση</h3>
-<p>Το Chess Best Next Move περιλαμβάνει μια μικρή τροποποίηση του Stockfish 19. Στις 13 Σεπτεμβρίου 2026, <code>src/shm.h</code> άλλαξε έτσι ώστε μια εφαρμογή που ενσωματώνει το Stockfish να μπορεί να απενεργοποιήσει το χώρο αποθήκευσης κοινής μνήμης πολλαπλών διεργασιών για το νευρωνικό δίκτυο. Αυτό το κατάστημα δημιουργεί αρχεία στο <code>/tmp</code>, ένα νήμα διακομιστή υποδοχής και έναν χειριστή εξόδου. Με το κατάστημα απενεργοποιημένο, το δίκτυο διατηρείται στη συνηθισμένη μνήμη εφαρμογών, η οποία είναι η υπάρχουσα εναλλακτική λύση της Stockfish. Χωρίς το διακόπτη, η πηγή συμπεριφέρεται ακριβώς όπως η απελευθέρωση. Η αλλαγή καταγράφεται στο <a href="https://github.com/ciscoriordan/chess-best-move">αποθετήριο</a>.</p>
+<p>Το Σκάκι: Η καλύτερη κίνηση περιλαμβάνει μια μικρή τροποποίηση του Stockfish 19. Στις 13 Σεπτεμβρίου 2026, <code>src/shm.h</code> άλλαξε έτσι ώστε μια εφαρμογή που ενσωματώνει το Stockfish να μπορεί να απενεργοποιήσει το χώρο αποθήκευσης κοινής μνήμης πολλαπλών διεργασιών για το νευρωνικό δίκτυο. Αυτό το κατάστημα δημιουργεί αρχεία στο <code>/tmp</code>, ένα νήμα διακομιστή υποδοχής και έναν χειριστή εξόδου. Με το κατάστημα απενεργοποιημένο, το δίκτυο διατηρείται στη συνηθισμένη μνήμη εφαρμογών, η οποία είναι η υπάρχουσα εναλλακτική λύση της Stockfish. Χωρίς το διακόπτη, η πηγή συμπεριφέρεται ακριβώς όπως η απελευθέρωση. Η αλλαγή καταγράφεται στο <a href="https://github.com/ciscoriordan/chess-best-move">αποθετήριο</a>.</p>
 </section>
 <section aria-labelledby="network-title" id="network">
 <h2 id="network-title">Το Νευρωνικό Δίκτυο</h2>
@@ -130,7 +130,7 @@
 <div class="wrap">
 <div class="footer-meta">
 <p>© 2026 Motomatic LLC</p>
-<p>Το Chess Best Next Move είναι ελεύθερο λογισμικό με άδεια GNU GPL έκδοση 3.</p>
+<p>Το Σκάκι: Η καλύτερη κίνηση είναι ελεύθερο λογισμικό με άδεια GNU GPL έκδοση 3.</p>
 <p><a href="mailto:support@motomatic.com">support@motomatic.com</a></p>
 </div>
 <nav aria-label="Υποσέλιδο">

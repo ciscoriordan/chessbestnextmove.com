@@ -28,7 +28,8 @@ The site is plain HTML, one stylesheet, and small scripts. Localized HTML is gen
 │   └── OleoScript-OFL.txt        # license for the app’s wordmark typeface
 ├── samples/              # the screenshots samples.html offers
 ├── images/
-│   ├── wordmark.svg              # exact outlined wordmark copied from the app
+│   ├── wordmark.svg              # English outlined wordmark copied from the app
+│   ├── wordmarks/                # localized App Store outlines and title manifest
 │   ├── app-icon-1024.png         # the app icon exported from Icon Composer: a source file, not built here
 │   ├── icon-96.png               # small app-icon export
 │   ├── icon-384.png              # large app-icon export
@@ -48,7 +49,7 @@ The site is plain HTML, one stylesheet, and small scripts. Localized HTML is gen
 
 The page is dark and the screenshots are the content. A gradient runs from slate through deep navy to black, and the App Store screenshots, which are light, sit on it as the main thing the home page has to show. This is the house style of dualdegree.app, the other site by the same developer; the visual language was taken from it, not its toolchain, the stylesheet remains written by hand.
 
-Home pairs the app icon with the outlined wordmark in one title row; its header contains only navigation. The icon uses the existing 384 px export and scales from 52 to 96 px without changing the artwork. Its empty alternative text avoids repeating the adjacent wordmark's accessible name, “Chess Best Next Move”. Other pages use a smaller wordmark in the header as the link back home. The wordmark is copied unchanged from `design/wordmark.svg` in the public app source. CSS displays the black template in white on the dark background. The page generator includes the SVG checksum in the link.
+Home pairs the app icon with the outlined wordmark in one title row. The icon uses the existing 384 px export and scales from 52 to 96 px. Other pages show a smaller wordmark in the link back home. Each locale uses the corresponding App Store title in the wordmark, its alternative text, the page title, sharing metadata, and page copy. The English outline comes from the public app source. The translated outlines come from the localized App Store header artwork. CSS displays the black outlines in white, and the page generator includes each SVG checksum in its URL.
 
 Other headings are set in GFS Didot, an editorial serif published by the Greek Font Society under the SIL Open Font License. It ships in one weight, so nothing on the site asks a browser for a bold or an italic copy of it, which the browser would fake; size carries the hierarchy instead. Running text is set in the reader's own system typeface, which on an iPhone, an iPad and a Mac is SF Pro, the face the app itself uses, so the text of the page and the text inside the screenshots are the same shapes. A monospace is used in one place only, for chess notation and file names (`.mono` and `code`), and it too is the system one, SF Mono on Apple devices. No monospace is downloaded.
 
@@ -88,6 +89,8 @@ reuse a previous stylesheet from the browser cache.
 
    Clicking a picture opens the full-size copy. That is a plain link, not a script, so it works with JavaScript turned off.
 4. When the app icon changes, export it from Icon Composer at 1024 px, replace `images/app-icon-1024.png` with that export, and run `python3 scripts/import_assets.py <path to the app's source checkout>`. It needs fontTools with brotli and Pillow (`python3 -m pip install fonttools brotli pillow`). The export is a source file: the app icon is an Icon Composer document holding two flat SVG layers, and the glass highlight, the drop shadow, the edge lighting and the rounded mask are Icon Composer's work, not the layers', so nothing here can regenerate it. The script creates small and large app-icon exports and the Apple touch icon from it, and copies the app’s outlined wordmark plus the Noto Sans Symbols 2 and Oleo Script license texts, which `source.html` links.
+
+5. When a localized App Store title or wordmark changes, run `python3 scripts/import_wordmarks.py APP_INFO_JSON HEADER_DIRECTORY [HEADER_DIRECTORY ...] --release VERSION`. Use the App Store Connect app-info localization response and each directory containing the corresponding locale-specific header artwork. The importer validates the titles, records the dimensions and checksums, and copies the reviewed outlines. Rebuild the website after importing.
 
    GFS Didot is the site's own face, not the app's, and is rebuilt only when a second argument names a folder holding `GFSDidot-Regular.ttf` and its `OFL.txt`; the released files are published at `ofl/gfsdidot/` in the `google/fonts` repository. The script then checks table by table and glyph by glyph that the WOFF2 file holds the same font data as the TrueType file, because "GFS Didot" is a Reserved Font Name and the font must not be subset or renamed.
 5. The favicon is a separate drawing, not a resized app icon: at 16 px a resized app icon loses its arrowhead and its board. Change the constants at the top of `scripts/draw_favicon.py` and run it. It writes `images/favicon.svg` and the PNG fallbacks beside it, and it needs only Pillow. Render the result at 16 px and look at the pixels before committing; the script's comments say which parts of the drawing exist for that size.
@@ -191,7 +194,7 @@ sources aligned when an App Store locale is added.
 
 The app is available on the App Store. The October offer ended for new users on October 13, 2026. Version 1.0.17 preserves earned free unlimited access and paid purchases; new users receive three free analyses before optional purchases. Existing stored grants remain valid, and verified production downloads before 2026-10-13T17:43:38Z can recover access on another device. Keep Home, Support and Terms aligned with the app’s signed-download-date rule. The three-second delay belongs only to the Control Center shortcut copy. Siri, the Action button and Back Tap use the shortcut without Wait. Widgets analyze an already-saved screenshot.
 
-The source repository is published at https://github.com/ciscoriordan/chess-best-move. Its immutable release tags provide the source of each distributed app version. The app’s two bundled font credits are Noto Sans Symbols 2 and Oleo Script Bold; the website uses the same Oleo-based wordmark image and GFS Didot for headings. All three license texts are in `fonts/`.
+The source repository is published at https://github.com/ciscoriordan/chess-best-move. Its immutable release tags provide the source of each distributed app version. The app’s two bundled font credits are Noto Sans Symbols 2 and Oleo Script Bold; the website uses outlined App Store wordmarks and GFS Didot for headings. All three license texts are in `fonts/`.
 
 ## Domain and hosting
 
