@@ -58,6 +58,14 @@
     "ar": {
       "source": "circle/languages/ar.svg",
       "sha256": "facae225ce80f14efd77fbb2a177c2d50b34aab5751aa599ea3e9225efaa0518"
+    },
+    "da": {
+      "source": "circle/languages/da.svg",
+      "sha256": "b5d004261426dd911995b780f6b112b5578b00127fc3fcfbae85d07d02f7aed6"
+    },
+    "id": {
+      "source": "circle/languages/id.svg",
+      "sha256": "63ca85121ff0769aa46250533e7ac346ac2204dffb01159f5303873a2ffaab0e"
     }
   }
 }

@@ -167,14 +167,14 @@ leave the device; keep saying so.
 
 ## Current release and content
 
-All fourteen website locales have five
+All sixteen website locales have five
 bare iPhone screenshots, two bare iPad screenshots, and a native Apple Watch result in a Koubou
 case without a band. The Watch result shows the chessboard and pawn symbol beside the move.
 Re-import the reviewed sets when the interface changes, then rebuild the localized pages so the
 image URLs carry the new hashes. Keep image descriptions aligned with the visible interface.
 The local checker verifies image dimensions, locale, hashes, and consistent app sources.
 
-The website covers the fourteen App Store locales configured for version 1.0.57. Spain Spanish
+The website covers the sixteen App Store locales configured for version 1.0.58. Spain Spanish
 continues to use `/es/`. Latin American Spanish uses `/es-MX/` with the svg-flags
 `circle/languages/es-mx.svg` icon and regional app captures. Hindi uses `/hi/` and native Hindi
 captures. Polish uses `/pl/` and Dutch uses `/nl/`, with native 1.0.54 captures for both.
@@ -184,6 +184,8 @@ positions. Its native screenshots come from `v1.0.56-build.2`. The importers ver
 build tag for captures from a subsequent build of the same app version.
 Arabic uses `/ar/`, with right-to-left layout and native iPhone, iPad, and Apple Watch
 captures from version 1.0.57. Its support, privacy, and legal pages follow the same routes.
+Danish uses `/da/` and Indonesian uses `/id/`, both with native 1.0.58 captures and
+localized support, privacy, terms, source, and sample pages.
 Keep the website mapping, language picker, badges, and screenshot
 sources aligned when an App Store locale is added.
 
@@ -232,7 +234,7 @@ reviews and any changed HTML tags, identifiers, or link destinations. `--draft` 
 previews only. The stored DeepL drafts are retained unchanged; later translations and corrections
 are manual. Extracting and building never make translation API requests.
 
-After building, run `python3 scripts/localization/check.py` to check all 98 pages, internal links
+After building, run `python3 scripts/localization/check.py` to check all 112 pages, internal links
 and fragments, language navigation, image alternatives, the sitemap, and flag asset hashes.
 
 Circular flags are unmodified svg-flags assets under its MIT license. Regenerate them with

@@ -915,6 +915,7 @@ main {
 
 .doc-head {
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
   gap: 14px;
   padding-block: 40px 32px;
 }
@@ -924,6 +925,7 @@ main {
   font-size: clamp(2.375rem, 1.75rem + 2.4vw, 3.75rem);
   line-height: 1.04;
   max-width: 20ch;
+  overflow-wrap: anywhere;
 }
 
 /* A page whose title stands in the article rather than in a doc-head still needs the space

@@ -23,7 +23,7 @@ DATA = ROOT / 'localization'
 ORIGIN = 'https://' + (ROOT / 'CNAME').read_text().strip()
 APP_NAME = 'Chess Best Next Move'
 DEEPL_TARGETS = {'es': 'ES', 'es-MX': 'ES-419', 'pt-BR': 'PT-BR', 'fr': 'FR', 'de': 'DE',
-                 'it': 'IT', 'tr': 'TR', 'hi': 'HI', 'pl': 'PL', 'nl': 'NL'}
+                 'it': 'IT', 'tr': 'TR', 'hi': 'HI', 'pl': 'PL', 'nl': 'NL', 'da': 'DA', 'id': 'ID'}
 TARGETS = (*DEEPL_TARGETS, 'sv', 'el', 'ar')
 PAGES = ['index.html','support.html','privacy.html','terms.html','source.html','samples.html','404.html']
 BLOCKS = {'title','h1','h2','h3','h4','p','li','dt','dd','th','td','button','figcaption'}
