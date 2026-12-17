@@ -65,13 +65,6 @@
     "origin": "App name update, December 2026",
     "reviewedAt": "2026-12-02T22:56:34.063520+00:00"
   },
-  "b99b2a2572c24059ad75": {
-    "origin": "Latin American Spanish adaptation",
-    "reason": "Match the current native Watch button label.",
-    "reviewedAt": "2026-12-07T16:00:00Z",
-    "source": "Tap Analyze Latest on your Watch. Your iPhone reads the board and spends three seconds finding a move. Older screenshots work too in version 1.0.27 or later.",
-    "translation": "Toca Analizar última en el Watch. El iPhone lee el tablero y dedica tres segundos a buscar una jugada. A partir de la versión 1.0.27 también puedes usar capturas antiguas."
-  },
   "cbcd4cb8ad789dc32a64": {
     "source": "The move and board appear on your Watch, and you'll feel a tap when they're ready. Add a complication to your watch face to open the app. Use the Pro access or analyses you already have.",
     "translation": "La jugada y el tablero aparecen en el Watch, que te avisa con una vibración. Añade una complicación a la esfera para abrir la app. Usa el acceso Pro o los análisis que ya tengas.",
@@ -189,12 +182,6 @@
   "72748e1b76de72f91fa8": {
     "source": "Think time you choose",
     "translation": "Tiempo de reflexión a elegir",
-    "origin": "Latin American Spanish adaptation",
-    "reviewedAt": "2026-12-02T22:56:34.063520+00:00"
-  },
-  "fed3cd1105c02943b286": {
-    "source": "Let the engine think for 1, 3, 5, 10 or 30 seconds. Running the same board again with a longer time, the other side to move or the board flipped does not use another analysis.",
-    "translation": "Deja que el motor calcule durante 1, 3, 5, 10 o 30 segundos. Volver a analizar la misma posición con más tiempo, otro turno o el tablero girado no consume otro análisis.",
     "origin": "Latin American Spanish adaptation",
     "reviewedAt": "2026-12-02T22:56:34.063520+00:00"
   },
@@ -595,12 +582,6 @@
     "origin": "Latin American Spanish adaptation",
     "reviewedAt": "2026-12-02T22:56:34.063520+00:00"
   },
-  "2b47156de8ce8e4c7359": {
-    "source": "No. Your iPhone does the analysis. The Watch sends the request and shows the answer. It doesn't watch for new screenshots. A complication opens the app; you still need to tap Analyze.",
-    "translation": "No. El iPhone hace el análisis. El Watch envía la petición y muestra la respuesta; no detecta nuevas capturas. Una complicación abre la app, pero aún tienes que tocar Analizar.",
-    "origin": "Latin American Spanish adaptation",
-    "reviewedAt": "2026-12-02T22:56:34.063520+00:00"
-  },
   "0397a940401e529cba52": {
     "source": "Watch analyses use the Pro access or analyses you already have. Once a search starts, it may use an analysis even if the connection drops before the result arrives.",
     "translation": "Los análisis del Watch usan el acceso Pro o los análisis que ya tengas. Una vez iniciada la búsqueda, puede gastarse un análisis aunque se pierda la conexión antes de recibir el resultado.",
@@ -952,12 +933,6 @@
   "82bd43f7bad42c28eb30": {
     "source": "How Long Does the Engine Think?",
     "translation": "¿Cuánto tiempo tarda el motor en pensar?",
-    "origin": "Latin American Spanish adaptation",
-    "reviewedAt": "2026-12-02T22:56:34.063520+00:00"
-  },
-  "63acbce4b8bad9d6203b": {
-    "source": "You choose 1, 3, 5, 10 or 30 seconds. The default is 3 seconds; change it in Settings &gt; Analysis &gt; Default think time. Longer think times find deeper moves.",
-    "translation": "Puedes elegir 1, 3, 5, 10 o 30 segundos. El valor predeterminado es de 3 segundos. Cámbialo en Configuración &gt; Análisis &gt; Tiempo de reflexión predeterminado. Más tiempo permite calcular variantes más profundas.",
     "origin": "Latin American Spanish adaptation",
     "reviewedAt": "2026-12-02T22:56:34.063520+00:00"
   },
@@ -3393,5 +3368,29 @@
     "translation": "Consíguelo en Google Play",
     "origin": "Manual translation",
     "reviewedAt": "2026-12-14T07:19:32.643059+00:00"
+  },
+  "b34c340486fe8bf1a303": {
+    "source": "Tap “Analyze Latest” on your Watch to have your iPhone analyze the most recent screenshot.",
+    "translation": "Toca «Analizar última» en el reloj para que el iPhone analice la última captura de pantalla.",
+    "origin": "Watch button and think time verified against version 1.0.61",
+    "reviewedAt": "2026-12-17T14:29:34.160639+00:00"
+  },
+  "3606d39cc2b2aacad5b6": {
+    "source": "No. Your iPhone analyzes the board. By default, opening the Watch app checks the latest screenshot. It doesn’t monitor your photos in the background.",
+    "translation": "No. El iPhone analiza el tablero. De forma predeterminada, al abrir la app en el reloj se comprueba la última captura. La app no vigila las fotos en segundo plano.",
+    "origin": "Watch button and think time verified against version 1.0.61",
+    "reviewedAt": "2026-12-17T14:29:34.160639+00:00"
+  },
+  "4cb0f8f2903cd3a5fdc5": {
+    "source": "The default is 1 second. In Settings, choose a think time of 0.5, 1, 3, 5, 10 or 30 seconds. More time lets the engine look further ahead.",
+    "translation": "El valor predeterminado es 1 segundo. En los ajustes puedes elegir 0,5, 1, 3, 5, 10 o 30 segundos. Cuanto más tiempo tenga el motor, más jugadas podrá anticipar.",
+    "origin": "Watch button and think time verified against version 1.0.61",
+    "reviewedAt": "2026-12-17T14:29:34.160639+00:00"
+  },
+  "b1cd6e11f3f98a7bdf8d": {
+    "source": "Choose 0.5, 1, 3, 5, 10 or 30 seconds of think time. Analyzing the same board for longer, switching the side to move or flipping the board doesn’t cost another analysis.",
+    "translation": "Deja que el motor calcule durante 0,5, 1, 3, 5, 10 o 30 segundos. Volver a analizar la misma posición con más tiempo, otro turno o el tablero girado no consume otro análisis.",
+    "origin": "Watch button and think time verified against version 1.0.61",
+    "reviewedAt": "2026-12-17T14:29:34.160639+00:00"
   }
 }

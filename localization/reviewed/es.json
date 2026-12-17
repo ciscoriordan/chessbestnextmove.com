@@ -1546,13 +1546,6 @@
     "source": "What the app looks like",
     "translation": "Aspecto de la aplicación"
   },
-  "63acbce4b8bad9d6203b": {
-    "origin": "deepl-reviewed",
-    "reason": "Reviewed against the English source for natural Spanish, Apple and app interface terminology, chess meaning, exact purchase-credit rules, legal meaning, and preserved HTML links.",
-    "reviewedAt": "2026-10-15T02:46:21.149414+00:00",
-    "source": "You choose 1, 3, 5, 10 or 30 seconds. The default is 3 seconds; change it in Settings &gt; Analysis &gt; Default think time. Longer think times find deeper moves.",
-    "translation": "Puedes elegir 1, 3, 5, 10 o 30 segundos. El valor predeterminado es de 3 segundos. Cámbialo en Ajustes &gt; Análisis &gt; Tiempo de reflexión predeterminado. Más tiempo permite calcular variantes más profundas."
-  },
   "64533faadfc12449da78": {
     "origin": "deepl-reviewed",
     "reason": "Reviewed against the English source for natural Spanish, Apple and app interface terminology, chess meaning, exact purchase-credit rules, legal meaning, and preserved HTML links.",
@@ -3801,13 +3794,6 @@
     "source": "With limited access, the app does not read your library itself. It opens Apple’s photo picker, showing screenshots, and you pick the image. With access turned off, the app offers a link to the Settings app.",
     "translation": "Con acceso limitado, la aplicación no lee tu biblioteca por sí misma. Abre el selector de fotos de Apple, muestra capturas de pantalla y tú eliges la imagen. Con el acceso desactivado, la aplicación ofrece un enlace a la aplicación «Ajustes»."
   },
-  "fed3cd1105c02943b286": {
-    "origin": "deepl-reviewed",
-    "reason": "Reviewed against the English source for natural Spanish, Apple and app interface terminology, chess meaning, exact purchase-credit rules, legal meaning, and preserved HTML links.",
-    "reviewedAt": "2026-10-15T02:45:08.019114+00:00",
-    "source": "Let the engine think for 1, 3, 5, 10 or 30 seconds. Running the same board again with a longer time, the other side to move or the board flipped does not use another analysis.",
-    "translation": "Deja que el motor calcule durante 1, 3, 5, 10 o 30 segundos. Volver a analizar la misma posición con más tiempo, otro turno o el tablero girado no consume otro análisis."
-  },
   "00ea8f609fcc724b423f": {
     "origin": "manual-reviewed",
     "reason": "Owner requested concise launch instructions and the localized Apple badge used on Tonos; reviewed for natural wording and device names.",
@@ -3926,13 +3912,6 @@
     "origin": "App name update, December 2026",
     "reason": "Reviewed for direct instructions, natural phrasing, current result behavior, and exact localized app control names.",
     "reviewedAt": "2026-10-23T02:30:55.285800+00:00"
-  },
-  "b99b2a2572c24059ad75": {
-    "origin": "editorial",
-    "reason": "Match the current native Watch button label.",
-    "reviewedAt": "2026-12-07T16:00:00Z",
-    "source": "Tap Analyze Latest on your Watch. Your iPhone reads the board and spends three seconds finding a move. Older screenshots work too in version 1.0.27 or later.",
-    "translation": "Toca Analizar última en el Watch. El iPhone lee el tablero y dedica tres segundos a buscar una jugada. A partir de la versión 1.0.27 también puedes usar capturas antiguas."
   },
   "cbcd4cb8ad789dc32a64": {
     "source": "The move and board appear on your Watch, and you'll feel a tap when they're ready. Add a complication to your watch face to open the app. Use the Pro access or analyses you already have.",
@@ -4056,13 +4035,6 @@
   "ac988bbf4094f0a9a5ea": {
     "source": "To change how moves are written, choose Words or Chess Notation in Settings &gt; Analysis &gt; Move Format on your iPhone. Your Watch uses the same setting.",
     "translation": "Para cambiar cómo se escriben las jugadas, elige Palabras o Notación de ajedrez en Ajustes &gt; Análisis &gt; Formato de jugada del iPhone. El Watch usa el mismo ajuste.",
-    "origin": "editorial",
-    "reason": "Reviewed for direct instructions, natural phrasing, current result behavior, and exact localized app control names.",
-    "reviewedAt": "2026-10-23T02:30:55.286044+00:00"
-  },
-  "2b47156de8ce8e4c7359": {
-    "source": "No. Your iPhone does the analysis. The Watch sends the request and shows the answer. It doesn't watch for new screenshots. A complication opens the app; you still need to tap Analyze.",
-    "translation": "No. El iPhone hace el análisis. El Watch envía la petición y muestra la respuesta; no detecta nuevas capturas. Una complicación abre la app, pero aún tienes que tocar Analizar.",
     "origin": "editorial",
     "reason": "Reviewed for direct instructions, natural phrasing, current result behavior, and exact localized app control names.",
     "reviewedAt": "2026-10-23T02:30:55.286044+00:00"
@@ -4723,5 +4695,29 @@
     "translation": "Consíguelo en Google Play",
     "origin": "Manual translation",
     "reviewedAt": "2026-12-14T07:19:32.643059+00:00"
+  },
+  "b34c340486fe8bf1a303": {
+    "source": "Tap “Analyze Latest” on your Watch to have your iPhone analyze the most recent screenshot.",
+    "translation": "Toca «Analizar última» en el reloj para que el iPhone analice la última captura de pantalla.",
+    "origin": "Watch button and think time verified against version 1.0.61",
+    "reviewedAt": "2026-12-17T14:29:34.160639+00:00"
+  },
+  "3606d39cc2b2aacad5b6": {
+    "source": "No. Your iPhone analyzes the board. By default, opening the Watch app checks the latest screenshot. It doesn’t monitor your photos in the background.",
+    "translation": "No. El iPhone analiza el tablero. De forma predeterminada, al abrir la app en el reloj se comprueba la última captura. La app no vigila las fotos en segundo plano.",
+    "origin": "Watch button and think time verified against version 1.0.61",
+    "reviewedAt": "2026-12-17T14:29:34.160639+00:00"
+  },
+  "4cb0f8f2903cd3a5fdc5": {
+    "source": "The default is 1 second. In Settings, choose a think time of 0.5, 1, 3, 5, 10 or 30 seconds. More time lets the engine look further ahead.",
+    "translation": "El valor predeterminado es 1 segundo. En los ajustes puedes elegir 0,5, 1, 3, 5, 10 o 30 segundos. Cuanto más tiempo tenga el motor, más jugadas podrá anticipar.",
+    "origin": "Watch button and think time verified against version 1.0.61",
+    "reviewedAt": "2026-12-17T14:29:34.160639+00:00"
+  },
+  "b1cd6e11f3f98a7bdf8d": {
+    "source": "Choose 0.5, 1, 3, 5, 10 or 30 seconds of think time. Analyzing the same board for longer, switching the side to move or flipping the board doesn’t cost another analysis.",
+    "translation": "Deja que el motor calcule durante 0,5, 1, 3, 5, 10 o 30 segundos. Volver a analizar la misma posición con más tiempo, otro turno o el tablero girado no consume otro análisis.",
+    "origin": "Watch button and think time verified against version 1.0.61",
+    "reviewedAt": "2026-12-17T14:29:34.160639+00:00"
   }
 }

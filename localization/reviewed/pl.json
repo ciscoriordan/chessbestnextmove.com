@@ -65,13 +65,6 @@
     "origin": "App name update, December 2026",
     "reviewedAt": "2026-12-02T22:56:34.063520+00:00"
   },
-  "b99b2a2572c24059ad75": {
-    "origin": "Polish app localization, 1.0.54",
-    "reason": "Match the current native Watch button label.",
-    "reviewedAt": "2026-12-09T16:04:02.371574+00:00",
-    "source": "Tap Analyze Latest on your Watch. Your iPhone reads the board and spends three seconds finding a move. Older screenshots work too in version 1.0.27 or later.",
-    "translation": "Stuknij „Analizuj ostatni” na zegarku. iPhone rozpozna pozycję i poszuka ruchu przez maksymalnie trzy sekundy. Możesz też analizować starsze zrzuty."
-  },
   "cbcd4cb8ad789dc32a64": {
     "source": "The move and board appear on your Watch, and you'll feel a tap when they're ready. Add a complication to your watch face to open the app. Use the Pro access or analyses you already have.",
     "translation": "Na zegarku zobaczysz szachownicę i ruch. Gdy wynik będzie gotowy, zegarek zawibruje. Możesz dodać komplikację do tarczy, aby otwierać aplikację. Zegarek korzysta z Twojego dostępu Pro lub dostępnych analiz.",
@@ -189,12 +182,6 @@
   "72748e1b76de72f91fa8": {
     "source": "Think time you choose",
     "translation": "Pomyśl o wybranym przez siebie czasie",
-    "origin": "translation with terminology cleanup",
-    "reviewedAt": "2026-12-02T22:56:34.063520+00:00"
-  },
-  "fed3cd1105c02943b286": {
-    "source": "Let the engine think for 1, 3, 5, 10 or 30 seconds. Running the same board again with a longer time, the other side to move or the board flipped does not use another analysis.",
-    "translation": "Pozwól silnikowi myśleć przez 1, 3, 5, 10 lub 30 sekund. Ponowne uruchomienie tej samej planszy w dłuższym czasie, przesunięcie drugiej strony lub odwrócenie planszy nie wymaga innej analizy.",
     "origin": "translation with terminology cleanup",
     "reviewedAt": "2026-12-02T22:56:34.063520+00:00"
   },
@@ -595,12 +582,6 @@
     "origin": "translation with terminology cleanup",
     "reviewedAt": "2026-12-02T22:56:34.063520+00:00"
   },
-  "2b47156de8ce8e4c7359": {
-    "source": "No. Your iPhone does the analysis. The Watch sends the request and shows the answer. It doesn't watch for new screenshots. A complication opens the app; you still need to tap Analyze.",
-    "translation": "Analiza odbywa się na iPhonie. Zegarek wysyła żądanie i pokazuje wynik. Po otwarciu aplikacja na zegarku może automatycznie poprosić o analizę. Aby zrobić to ręcznie, wyłącz opcję „Analizuj po otwarciu” i stuknij „Analizuj ostatni”. Komplikacja otwiera aplikację.",
-    "origin": "Polish app localization, 1.0.54",
-    "reviewedAt": "2026-12-09T16:04:02.371578+00:00"
-  },
   "0397a940401e529cba52": {
     "source": "Watch analyses use the Pro access or analyses you already have. Once a search starts, it may use an analysis even if the connection drops before the result arrives.",
     "translation": "Zegarek korzysta z Twojego dostępu Pro lub dostępnych analiz. Gdy analiza już się zacznie, może zużyć jedną z nich nawet w razie utraty połączenia przed otrzymaniem wyniku.",
@@ -954,12 +935,6 @@
     "translation": "Jak długo myśli silnik?",
     "origin": "translation with terminology cleanup",
     "reviewedAt": "2026-12-02T22:56:34.063520+00:00"
-  },
-  "63acbce4b8bad9d6203b": {
-    "source": "You choose 1, 3, 5, 10 or 30 seconds. The default is 3 seconds; change it in Settings &gt; Analysis &gt; Default think time. Longer think times find deeper moves.",
-    "translation": "Wybierz 0,5, 1, 3, 5, 10 lub 30 sekund. Domyślny czas to 1 sekunda. Zmienisz go w Ustawienia &gt; Analiza &gt; Domyślny czas namysłu. Więcej czasu pozwala silnikowi przeanalizować więcej wariantów.",
-    "origin": "Polish app localization, 1.0.54",
-    "reviewedAt": "2026-12-09T16:05:58.885939+00:00"
   },
   "b7f4fefd993e8316e444": {
     "source": "On a result, tap a time under Think to run the board again with that time, which also makes it your default. Think longer runs it again with the next longer time. Stop ends a search early and shows the best move found so far. Running a board again with another think time does not use another analysis.",
@@ -3393,5 +3368,29 @@
     "translation": "Pobierz z Google Play",
     "origin": "Manual translation",
     "reviewedAt": "2026-12-14T07:19:32.643059+00:00"
+  },
+  "b34c340486fe8bf1a303": {
+    "source": "Tap “Analyze Latest” on your Watch to have your iPhone analyze the most recent screenshot.",
+    "translation": "Stuknij „Analizuj ostatni” na zegarku, aby iPhone przeanalizował ostatni zrzut ekranu.",
+    "origin": "Watch button and think time verified against version 1.0.61",
+    "reviewedAt": "2026-12-17T14:29:34.160639+00:00"
+  },
+  "3606d39cc2b2aacad5b6": {
+    "source": "No. Your iPhone analyzes the board. By default, opening the Watch app checks the latest screenshot. It doesn’t monitor your photos in the background.",
+    "translation": "Nie. Pozycję analizuje iPhone. Domyślnie aplikacja na zegarku sprawdza ostatni zrzut ekranu po otwarciu. Nie monitoruje zdjęć w tle.",
+    "origin": "Watch button and think time verified against version 1.0.61",
+    "reviewedAt": "2026-12-17T14:29:34.160639+00:00"
+  },
+  "4cb0f8f2903cd3a5fdc5": {
+    "source": "The default is 1 second. In Settings, choose a think time of 0.5, 1, 3, 5, 10 or 30 seconds. More time lets the engine look further ahead.",
+    "translation": "Domyślny czas namysłu to 1 sekunda. W ustawieniach możesz wybrać 0,5, 1, 3, 5, 10 lub 30 sekund. Im więcej czasu ma silnik, tym więcej ruchów może przewidzieć.",
+    "origin": "Watch button and think time verified against version 1.0.61",
+    "reviewedAt": "2026-12-17T14:29:34.160639+00:00"
+  },
+  "b1cd6e11f3f98a7bdf8d": {
+    "source": "Choose 0.5, 1, 3, 5, 10 or 30 seconds of think time. Analyzing the same board for longer, switching the side to move or flipping the board doesn’t cost another analysis.",
+    "translation": "Pozwól silnikowi myśleć przez 0,5, 1, 3, 5, 10 lub 30 sekund. Ponowne uruchomienie tej samej planszy w dłuższym czasie, przesunięcie drugiej strony lub odwrócenie planszy nie wymaga innej analizy.",
+    "origin": "Watch button and think time verified against version 1.0.61",
+    "reviewedAt": "2026-12-17T14:29:34.160639+00:00"
   }
 }

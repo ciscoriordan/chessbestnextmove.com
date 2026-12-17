@@ -65,12 +65,6 @@
     "origin": "Dutch editorial translation",
     "reviewedAt": "2026-12-09T16:04:02.312795+00:00"
   },
-  "b99b2a2572c24059ad75": {
-    "source": "Tap Analyze Latest on your Watch. Your iPhone reads the board and spends three seconds finding a move. Older screenshots work too in version 1.0.27 or later.",
-    "translation": "Tik op ‘Analyseer laatste’ op je Watch. Je iPhone leest het bord en zoekt maximaal drie seconden naar een zet. Ook oudere screenshots werken.",
-    "origin": "Dutch editorial translation",
-    "reviewedAt": "2026-12-09T16:04:02.312795+00:00"
-  },
   "cbcd4cb8ad789dc32a64": {
     "source": "The move and board appear on your Watch, and you'll feel a tap when they're ready. Add a complication to your watch face to open the app. Use the Pro access or analyses you already have.",
     "translation": "De zet en het schaakbord verschijnen op je Watch zodra je een tik voelt. Voeg een complicatie toe aan de wijzerplaat om de app te openen. Je gebruikt je bestaande Pro-toegang of analysetegoed.",
@@ -188,12 +182,6 @@
   "72748e1b76de72f91fa8": {
     "source": "Think time you choose",
     "translation": "Bedenktijd naar keuze",
-    "origin": "Dutch editorial translation",
-    "reviewedAt": "2026-12-09T16:04:02.312795+00:00"
-  },
-  "fed3cd1105c02943b286": {
-    "source": "Let the engine think for 1, 3, 5, 10 or 30 seconds. Running the same board again with a longer time, the other side to move or the board flipped does not use another analysis.",
-    "translation": "Kies 0,5, 1, 3, 5, 10 of 30 seconden bedenktijd. Het kost geen extra analyse om dezelfde stelling opnieuw te bekijken met meer tijd, de andere kleur aan zet of het bord omgedraaid.",
     "origin": "Dutch editorial translation",
     "reviewedAt": "2026-12-09T16:04:02.312795+00:00"
   },
@@ -605,12 +593,6 @@
     "origin": "Dutch editorial translation",
     "reviewedAt": "2026-12-09T16:04:02.312795+00:00"
   },
-  "2b47156de8ce8e4c7359": {
-    "source": "No. Your iPhone does the analysis. The Watch sends the request and shows the answer. It doesn't watch for new screenshots. A complication opens the app; you still need to tap Analyze.",
-    "translation": "Je iPhone doet de analyse. De Watch vraagt die aan en toont het antwoord. De Watch-app kan bij het openen een analyse aanvragen. Zet ‘Analyseer bij openen’ uit als je liever zelf op ‘Analyseer laatste’ tikt. Een complicatie opent de app.",
-    "origin": "Dutch editorial translation",
-    "reviewedAt": "2026-12-09T16:04:02.312795+00:00"
-  },
   "0397a940401e529cba52": {
     "source": "Watch analyses use the Pro access or analyses you already have. Once a search starts, it may use an analysis even if the connection drops before the result arrives.",
     "translation": "Op de Watch gebruik je je bestaande Pro-toegang of analysetegoed. Zodra de engine begint, kan dat een analyse kosten, ook als de verbinding wegvalt voordat het resultaat aankomt.",
@@ -962,12 +944,6 @@
   "82bd43f7bad42c28eb30": {
     "source": "How Long Does the Engine Think?",
     "translation": "Hoe lang denkt de engine na?",
-    "origin": "Dutch editorial translation",
-    "reviewedAt": "2026-12-09T16:04:02.312795+00:00"
-  },
-  "63acbce4b8bad9d6203b": {
-    "source": "You choose 1, 3, 5, 10 or 30 seconds. The default is 3 seconds; change it in Settings &gt; Analysis &gt; Default think time. Longer think times find deeper moves.",
-    "translation": "Kies 0,5, 1, 3, 5, 10 of 30 seconden bedenktijd. Standaard gebruikt de app 1 seconde. Dit wijzig je onder Instellingen &gt; Analyse &gt; Standaard bedenktijd. Meer tijd geeft een diepere analyse.",
     "origin": "Dutch editorial translation",
     "reviewedAt": "2026-12-09T16:04:02.312795+00:00"
   },
@@ -3382,5 +3358,29 @@
     "translation": "Download op Google Play",
     "origin": "Manual translation",
     "reviewedAt": "2026-12-14T07:19:32.643059+00:00"
+  },
+  "b34c340486fe8bf1a303": {
+    "source": "Tap “Analyze Latest” on your Watch to have your iPhone analyze the most recent screenshot.",
+    "translation": "Tik op je horloge op ‘Analyseer laatste’ om je iPhone de laatste schermafbeelding te laten analyseren.",
+    "origin": "Watch button and think time verified against version 1.0.61",
+    "reviewedAt": "2026-12-17T14:29:34.160639+00:00"
+  },
+  "3606d39cc2b2aacad5b6": {
+    "source": "No. Your iPhone analyzes the board. By default, opening the Watch app checks the latest screenshot. It doesn’t monitor your photos in the background.",
+    "translation": "Nee. Je iPhone analyseert de stelling. Standaard controleert de Watch-app de laatste schermafbeelding zodra je de app opent. De app volgt je foto’s niet op de achtergrond.",
+    "origin": "Watch button and think time verified against version 1.0.61",
+    "reviewedAt": "2026-12-17T14:29:34.160639+00:00"
+  },
+  "4cb0f8f2903cd3a5fdc5": {
+    "source": "The default is 1 second. In Settings, choose a think time of 0.5, 1, 3, 5, 10 or 30 seconds. More time lets the engine look further ahead.",
+    "translation": "De standaardbedenktijd is 1 seconde. Kies in de instellingen voor 0,5, 1, 3, 5, 10 of 30 seconden. Met meer tijd kan de engine meer zetten vooruitkijken.",
+    "origin": "Watch button and think time verified against version 1.0.61",
+    "reviewedAt": "2026-12-17T14:29:34.160639+00:00"
+  },
+  "b1cd6e11f3f98a7bdf8d": {
+    "source": "Choose 0.5, 1, 3, 5, 10 or 30 seconds of think time. Analyzing the same board for longer, switching the side to move or flipping the board doesn’t cost another analysis.",
+    "translation": "Kies 0,5, 1, 3, 5, 10 of 30 seconden bedenktijd. Het kost geen extra analyse om dezelfde stelling opnieuw te bekijken met meer tijd, de andere kleur aan zet of het bord omgedraaid.",
+    "origin": "Watch button and think time verified against version 1.0.61",
+    "reviewedAt": "2026-12-17T14:29:34.160639+00:00"
   }
 }

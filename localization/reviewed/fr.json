@@ -1546,13 +1546,6 @@
     "source": "What the app looks like",
     "translation": "À quoi ressemble l’application ?"
   },
-  "63acbce4b8bad9d6203b": {
-    "origin": "deepl-reviewed",
-    "reason": "Reviewed full support text; corrected analysis-credit semantics, chess terminology and labels to match the French app.",
-    "reviewedAt": "2026-10-15T02:47:14.336065+00:00",
-    "source": "You choose 1, 3, 5, 10 or 30 seconds. The default is 3 seconds; change it in Settings &gt; Analysis &gt; Default think time. Longer think times find deeper moves.",
-    "translation": "Vous pouvez choisir entre 1, 3, 5, 10 ou 30 secondes. La valeur par défaut est de 3 secondes ; modifiez-la dans Réglages &gt; Analyse &gt; Temps de réflexion par défaut. Des temps de réflexion plus longs permettent de trouver des coups plus subtils."
-  },
   "64533faadfc12449da78": {
     "origin": "deepl-reviewed",
     "reason": "Reviewed full support text; corrected analysis-credit semantics, chess terminology and labels to match the French app.",
@@ -3801,13 +3794,6 @@
     "source": "With limited access, the app does not read your library itself. It opens Apple’s photo picker, showing screenshots, and you pick the image. With access turned off, the app offers a link to the Settings app.",
     "translation": "Avec un accès limité, l’application ne lit pas votre photothèque elle-même. Elle ouvre la sélection de photos d’Apple, affiche des captures d’écran, et vous choisissez l’image. Lorsque l’accès est désactivé, l’application propose un lien vers l’application Réglages."
   },
-  "fed3cd1105c02943b286": {
-    "origin": "deepl-reviewed",
-    "reason": "Reviewed against English for natural French, accurate chess meaning and Apple terminology; corrected where needed.",
-    "reviewedAt": "2026-10-15T02:46:22.819674+00:00",
-    "source": "Let the engine think for 1, 3, 5, 10 or 30 seconds. Running the same board again with a longer time, the other side to move or the board flipped does not use another analysis.",
-    "translation": "Laissez le moteur réfléchir pendant 1, 3, 5, 10 ou 30 secondes. Relancer la même position avec plus de temps, en changeant le trait ou en retournant l’échiquier ne consomme pas d’analyse supplémentaire."
-  },
   "00ea8f609fcc724b423f": {
     "origin": "manual-reviewed",
     "reason": "Owner requested concise launch instructions and the localized Apple badge used on Tonos; reviewed for natural wording and device names.",
@@ -3926,13 +3912,6 @@
     "origin": "App name update, December 2026",
     "reason": "Reviewed for direct instructions, natural phrasing, current result behavior, and exact localized app control names.",
     "reviewedAt": "2026-10-23T02:31:44.692487+00:00"
-  },
-  "b99b2a2572c24059ad75": {
-    "origin": "editorial",
-    "reason": "Match the current native Watch button label.",
-    "reviewedAt": "2026-12-07T16:00:00Z",
-    "source": "Tap Analyze Latest on your Watch. Your iPhone reads the board and spends three seconds finding a move. Older screenshots work too in version 1.0.27 or later.",
-    "translation": "Touchez Analyser la dernière sur votre Watch. L’iPhone lit l’échiquier et cherche un coup pendant trois secondes. À partir de la version 1.0.27, les captures plus anciennes fonctionnent aussi."
   },
   "cbcd4cb8ad789dc32a64": {
     "source": "The move and board appear on your Watch, and you'll feel a tap when they're ready. Add a complication to your watch face to open the app. Use the Pro access or analyses you already have.",
@@ -4059,13 +4038,6 @@
     "origin": "editorial",
     "reason": "Reviewed for direct instructions, natural phrasing, current result behavior, and exact localized app control names.",
     "reviewedAt": "2026-10-23T02:33:35.953755+00:00"
-  },
-  "2b47156de8ce8e4c7359": {
-    "source": "No. Your iPhone does the analysis. The Watch sends the request and shows the answer. It doesn't watch for new screenshots. A complication opens the app; you still need to tap Analyze.",
-    "translation": "Non. C’est l’iPhone qui fait l’analyse. La Watch envoie la demande et affiche la réponse ; elle ne détecte pas les nouvelles captures. Une complication ouvre l’app, mais il faut ensuite toucher Analyser.",
-    "origin": "editorial",
-    "reason": "Reviewed for direct instructions, natural phrasing, current result behavior, and exact localized app control names.",
-    "reviewedAt": "2026-10-23T02:31:44.692755+00:00"
   },
   "0397a940401e529cba52": {
     "source": "Watch analyses use the Pro access or analyses you already have. Once a search starts, it may use an analysis even if the connection drops before the result arrives.",
@@ -4723,5 +4695,29 @@
     "translation": "Disponible sur Google Play",
     "origin": "Manual translation",
     "reviewedAt": "2026-12-14T07:19:32.643059+00:00"
+  },
+  "b34c340486fe8bf1a303": {
+    "source": "Tap “Analyze Latest” on your Watch to have your iPhone analyze the most recent screenshot.",
+    "translation": "Touchez « Analyser la dernière » sur votre montre pour que l’iPhone analyse la dernière capture d’écran.",
+    "origin": "Watch button and think time verified against version 1.0.61",
+    "reviewedAt": "2026-12-17T14:29:34.160639+00:00"
+  },
+  "3606d39cc2b2aacad5b6": {
+    "source": "No. Your iPhone analyzes the board. By default, opening the Watch app checks the latest screenshot. It doesn’t monitor your photos in the background.",
+    "translation": "Non. C’est l’iPhone qui analyse la position. Par défaut, l’app vérifie la dernière capture quand vous l’ouvrez sur la montre. Elle ne surveille pas vos photos en arrière-plan.",
+    "origin": "Watch button and think time verified against version 1.0.61",
+    "reviewedAt": "2026-12-17T14:29:34.160639+00:00"
+  },
+  "4cb0f8f2903cd3a5fdc5": {
+    "source": "The default is 1 second. In Settings, choose a think time of 0.5, 1, 3, 5, 10 or 30 seconds. More time lets the engine look further ahead.",
+    "translation": "Le temps de réflexion par défaut est de 1 seconde. Dans les réglages, choisissez 0,5, 1, 3, 5, 10 ou 30 secondes. Plus le moteur a de temps, plus il peut prévoir de coups.",
+    "origin": "Watch button and think time verified against version 1.0.61",
+    "reviewedAt": "2026-12-17T14:29:34.160639+00:00"
+  },
+  "b1cd6e11f3f98a7bdf8d": {
+    "source": "Choose 0.5, 1, 3, 5, 10 or 30 seconds of think time. Analyzing the same board for longer, switching the side to move or flipping the board doesn’t cost another analysis.",
+    "translation": "Laissez le moteur réfléchir pendant 0,5, 1, 3, 5, 10 ou 30 secondes. Relancer la même position avec plus de temps, en changeant le trait ou en retournant l’échiquier ne consomme pas d’analyse supplémentaire.",
+    "origin": "Watch button and think time verified against version 1.0.61",
+    "reviewedAt": "2026-12-17T14:29:34.160639+00:00"
   }
 }

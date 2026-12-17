@@ -41,9 +41,22 @@ def pinned_build(release, source_commit):
     return re.search(r'^\s*CURRENT_PROJECT_VERSION:\s*"(\d+)"', project, re.MULTILINE).group(1)
 
 
-def public_source_commit(tag):
+def public_source_commit(tag, preview_source=None):
     """Record the public corresponding-source tag, not an internal capture checkout."""
     reference = 'refs/tags/' + tag
+    if preview_source is not None:
+        # Keep the candidate commit separate from any private capture checkout.
+        # The default path still requires the public remote, including for release imports.
+        def git(*args):
+            return subprocess.check_output(['git', '-C', str(preview_source), *args], text=True).strip()
+        commit = git('rev-parse', '--verify', reference + '^{commit}')
+        if git('rev-parse', 'HEAD') != commit or git('status', '--porcelain'):
+            raise ValueError('The local source preview must be clean and checked out at the selected tag')
+        project = git('show', commit + ':project.yml')
+        version = re.search(r'^\s*MARKETING_VERSION:\s*"([0-9.]+)"', project, re.MULTILINE).group(1)
+        build = re.search(r'^\s*CURRENT_PROJECT_VERSION:\s*"(\d+)"', project, re.MULTILINE).group(1)
+        validate_source_tag(tag, version, build)
+        return commit
     response = subprocess.check_output([
         'git', 'ls-remote', 'https://github.com/ciscoriordan/chess-best-move.git',
         reference, reference + '^{}'], text=True)
@@ -110,10 +123,13 @@ def main():
     parser.add_argument('release', type=Path, help='Contains the koubou-preview and koubou-raw folders')
     parser.add_argument('--review-dir', type=Path, help='Review folder if it is not RELEASE/screenshot-review')
     parser.add_argument('--source-tag', required=True)
+    parser.add_argument('--preview-source', type=Path, help='Preview only. Clean local checkout of the tagged public source candidate.')
     parser.add_argument('--locales', nargs='+', choices=CAPTURE_LOCALES, help='Replace only these website capture locales.')
     parser.add_argument('--home-only', action='store_true', help='Refresh only Home from the native phone captures.')
     args = parser.parse_args()
     if args.home_only:
+        if args.preview_source:
+            parser.error("Home-only updates require a published source tag")
         if args.locales:
             parser.error('--home-only refreshes every website locale')
         import_home(args.release, args.source_tag)
@@ -127,9 +143,11 @@ def main():
     assert required_captures <= audit['locales'].keys(), 'Missing reviewed captures for a website language'
     plans = []
     record = {'appVersion': audit['version'], 'appBuild': build, 'sourceTag': args.source_tag,
-              'sourceCommit': public_source_commit(args.source_tag),
+              'sourceCommit': public_source_commit(args.source_tag, args.preview_source),
               'renderer': 'native capture', 'locales': {}}
     provenance = {key: record[key] for key in ('appVersion', 'appBuild', 'sourceTag', 'sourceCommit')}
+    if args.preview_source:
+        provenance['unpublishedSource'] = True
     if args.locales:
         record = json.loads((OUT / 'manifest.json').read_text())
     for listing_locale in locales:

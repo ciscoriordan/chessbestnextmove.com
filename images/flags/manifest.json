@@ -99,6 +99,34 @@
       "source": "circle/languages/vi.svg",
       "sha256": "54a634cb4c17f6e6a942091d1eb98e093e09ef8c5e1de854dc4e917e3249f009"
     },
+    "ru": {
+      "source": "circle/languages/ru.svg",
+      "sha256": "8ea171a0a093e35ba96361de6c90e531faf9a97de4b1d2b837b8c07c3f341e05"
+    },
+    "th": {
+      "source": "circle/languages/th.svg",
+      "sha256": "8ed74107ec15d75c98cf256a174921898531b7812363f91f433794ba0e4887b8"
+    },
+    "ms": {
+      "source": "circle/languages/ms.svg",
+      "sha256": "0052d0a30d781f23a19bfa66f800668d7627fbe51f7ad9af7fea9cfe27734380"
+    },
+    "ko": {
+      "source": "circle/languages/ko.svg",
+      "sha256": "3e25e8b2e582cd4da081dd210d9e82c8132a41d1cb9803b0f49bfd9d23d6e304"
+    },
+    "zh-Hans": {
+      "source": "circle/languages/zh.svg",
+      "sha256": "f57d7b09ac5ea8c31039738d9b760da1648b122ebbcad88eae149269dc42f84d"
+    },
+    "ja": {
+      "source": "circle/languages/ja.svg",
+      "sha256": "91063efbf5b8221411fdfbe3d4c1db78a02023c1be01e553f5f13c0576819235"
+    },
+    "fr-CA": {
+      "source": "circle/languages/fr-ca.svg",
+      "sha256": "c90f4bf051510b399f43f1d5119d429280570693843b1f8c387b4175760b705b"
+    },
     "fil": {
       "source": "circle/countries/ph.svg",
       "sha256": "0fa80bccbfb38471e99393866aaf9bc2a5c716ae53b50a1ab771c41ff5e201f8"

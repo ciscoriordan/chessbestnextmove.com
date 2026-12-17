@@ -77,12 +77,6 @@
     "origin": "Editorial pass on the locale draft",
     "reviewedAt": "2026-12-16T14:10:28.287652+00:00"
   },
-  "b99b2a2572c24059ad75": {
-    "source": "Tap Analyze Latest on your Watch. Your iPhone reads the board and spends three seconds finding a move. Older screenshots work too in version 1.0.27 or later.",
-    "translation": "הקש על ניתוח אחרון בשעון שלך. האייפון שלך קורא את הלוח ומבלה שלוש שניות במציאת מהלך. צילומי מסך ישנים יותר עובדים גם בגרסה 1.0.27 ואילך.",
-    "origin": "Editorial pass on the locale draft",
-    "reviewedAt": "2026-12-16T14:10:28.287652+00:00"
-  },
   "cbcd4cb8ad789dc32a64": {
     "source": "The move and board appear on your Watch, and you'll feel a tap when they're ready. Add a complication to your watch face to open the app. Use the Pro access or analyses you already have.",
     "translation": "המהלך והלוח מופיעים בשעון שלך, ותרגיש לחיצה כשהם מוכנים. הוסף סיבוך ללוח השעון שלך כדי לפתוח את האפליקציה. השתמש בגישה של Pro או בניתוחים שכבר יש לך.",
@@ -200,12 +194,6 @@
   "72748e1b76de72f91fa8": {
     "source": "Think time you choose",
     "translation": "בחירת זמן חשיבה",
-    "origin": "Editorial pass on the locale draft",
-    "reviewedAt": "2026-12-16T14:10:28.287652+00:00"
-  },
-  "fed3cd1105c02943b286": {
-    "source": "Let the engine think for 1, 3, 5, 10 or 30 seconds. Running the same board again with a longer time, the other side to move or the board flipped does not use another analysis.",
-    "translation": "תן למנוע לחשוב במשך 1, 3, 5, 10 או 30 שניות. להפעיל שוב את אותו לוח עם זמן ארוך יותר, הצד השני להזיז או שהלוח התהפך לא משתמש בניתוח אחר.",
     "origin": "Editorial pass on the locale draft",
     "reviewedAt": "2026-12-16T14:10:28.287652+00:00"
   },
@@ -617,12 +605,6 @@
     "origin": "Editorial pass on the locale draft",
     "reviewedAt": "2026-12-16T14:10:28.287652+00:00"
   },
-  "2b47156de8ce8e4c7359": {
-    "source": "No. Your iPhone does the analysis. The Watch sends the request and shows the answer. It doesn't watch for new screenshots. A complication opens the app; you still need to tap Analyze.",
-    "translation": "לא. האייפון שלך עושה את הניתוח. השעון שולח את הבקשה ומראה את התשובה. זה לא צופה בצילומי מסך חדשים. סיבוך פותח את האפליקציה; אתה עדיין צריך להקיש על ניתוח.",
-    "origin": "Editorial pass on the locale draft",
-    "reviewedAt": "2026-12-16T14:10:28.287652+00:00"
-  },
   "0397a940401e529cba52": {
     "source": "Watch analyses use the Pro access or analyses you already have. Once a search starts, it may use an analysis even if the connection drops before the result arrives.",
     "translation": "ניתוחי צפייה משתמשים בגישה של Pro או בניתוחים שכבר יש לך. ברגע שמתחיל חיפוש, הוא עשוי להשתמש בניתוח גם אם החיבור נופל לפני הגעת התוצאה.",
@@ -974,12 +956,6 @@
   "82bd43f7bad42c28eb30": {
     "source": "How Long Does the Engine Think?",
     "translation": "כמה זמן המנוע חושב?",
-    "origin": "Editorial pass on the locale draft",
-    "reviewedAt": "2026-12-16T14:10:28.287652+00:00"
-  },
-  "63acbce4b8bad9d6203b": {
-    "source": "You choose 1, 3, 5, 10 or 30 seconds. The default is 3 seconds; change it in Settings &gt; Analysis &gt; Default think time. Longer think times find deeper moves.",
-    "translation": "אתה בוחר 1, 3, 5, 10 או 30 שניות. ברירת המחדל היא 3 שניות; שנה אותו בהגדרות &gt; ניתוח &gt; זמן חשיבה ברירת מחדל. זמני חשיבה ארוכים יותר מוצאים מהלכים עמוקים יותר.",
     "origin": "Editorial pass on the locale draft",
     "reviewedAt": "2026-12-16T14:10:28.287652+00:00"
   },
@@ -3346,5 +3322,29 @@
     "translation": "עמוד זה אינו קיים באתר Chess Best Next Move.",
     "origin": "Editorial pass on the locale draft",
     "reviewedAt": "2026-12-16T14:10:28.287652+00:00"
+  },
+  "b34c340486fe8bf1a303": {
+    "source": "Tap “Analyze Latest” on your Watch to have your iPhone analyze the most recent screenshot.",
+    "translation": "הקישו על ״ניתוח הצילום האחרון״ בשעון כדי שה‑iPhone ינתח את צילום המסך האחרון.",
+    "origin": "Watch button and think time verified against version 1.0.61",
+    "reviewedAt": "2026-12-17T14:29:34.160639+00:00"
+  },
+  "3606d39cc2b2aacad5b6": {
+    "source": "No. Your iPhone analyzes the board. By default, opening the Watch app checks the latest screenshot. It doesn’t monitor your photos in the background.",
+    "translation": "לא. ה‑iPhone מנתח את העמדה. כברירת מחדל, האפליקציה בודקת את צילום המסך האחרון כשפותחים אותה בשעון. היא אינה עוקבת אחר התמונות ברקע.",
+    "origin": "Watch button and think time verified against version 1.0.61",
+    "reviewedAt": "2026-12-17T14:29:34.160639+00:00"
+  },
+  "4cb0f8f2903cd3a5fdc5": {
+    "source": "The default is 1 second. In Settings, choose a think time of 0.5, 1, 3, 5, 10 or 30 seconds. More time lets the engine look further ahead.",
+    "translation": "ברירת המחדל היא שנייה אחת. בהגדרות אפשר לבחור זמן חשיבה של 0.5, 1, 3, 5, 10 או 30 שניות. ככל שיש יותר זמן, המנוע יכול לחשב יותר מהלכים קדימה.",
+    "origin": "Watch button and think time verified against version 1.0.61",
+    "reviewedAt": "2026-12-17T14:29:34.160639+00:00"
+  },
+  "b1cd6e11f3f98a7bdf8d": {
+    "source": "Choose 0.5, 1, 3, 5, 10 or 30 seconds of think time. Analyzing the same board for longer, switching the side to move or flipping the board doesn’t cost another analysis.",
+    "translation": "תן למנוע לחשוב במשך 0.5, 1, 3, 5, 10 או 30 שניות. להפעיל שוב את אותו לוח עם זמן ארוך יותר, הצד השני להזיז או שהלוח התהפך לא משתמש בניתוח אחר.",
+    "origin": "Watch button and think time verified against version 1.0.61",
+    "reviewedAt": "2026-12-17T14:29:34.160639+00:00"
   }
 }

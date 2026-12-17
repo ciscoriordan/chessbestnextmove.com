@@ -31,6 +31,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('captures', type=Path)
     parser.add_argument('--source-tag', required=True)
+    parser.add_argument('--preview-source', type=Path, help='Preview only. Clean local checkout of the tagged public source candidate.')
     parser.add_argument('--locales', nargs='+', choices=CAPTURE_LOCALES, help='Replace only these website capture locales.')
     args = parser.parse_args()
     locales = args.locales or CAPTURE_LOCALES
@@ -68,7 +69,7 @@ def main():
     output = ROOT / 'images/watch'
     output.mkdir(parents=True, exist_ok=True)
     record = {'appVersion': manifest['version'], 'appBuild': build, 'sourceTag': args.source_tag,
-              'sourceCommit': public_source_commit(args.source_tag), 'capture': manifest['captureMode'],
+              'sourceCommit': public_source_commit(args.source_tag, args.preview_source), 'capture': manifest['captureMode'],
               'dimensions': dimensions, 'nativeDimensions': [416, 496],
               'renderer': subprocess.check_output(['kou', '--version'], text=True).strip(),
               'frame': configuration['device'], 'frameSHA256': configuration['frame_sha256'],
@@ -77,6 +78,8 @@ def main():
                           'maskSHA256': hashlib.sha256(mask_path.read_bytes()).hexdigest()},
               'locales': {}}
     provenance = {key: record[key] for key in ('appVersion', 'appBuild', 'sourceTag', 'sourceCommit')}
+    if args.preview_source:
+        provenance['unpublishedSource'] = True
     if args.locales:
         previous = json.loads((output / 'manifest.json').read_text())
         for key in ('dimensions', 'nativeDimensions', 'frame', 'frameSHA256', 'framing'):

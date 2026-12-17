@@ -34,6 +34,13 @@ FILES = {
     'uk': 'circle/languages/uk.svg',
     'cs': 'circle/languages/cs.svg',
     'vi': 'circle/languages/vi.svg',
+    'ru': 'circle/languages/ru.svg',
+    'th': 'circle/languages/th.svg',
+    'ms': 'circle/languages/ms.svg',
+    'ko': 'circle/languages/ko.svg',
+    'zh-Hans': 'circle/languages/zh.svg',
+    'ja': 'circle/languages/ja.svg',
+    'fr-CA': 'circle/languages/fr-ca.svg',
     'fil': 'circle/countries/ph.svg',
 }
 

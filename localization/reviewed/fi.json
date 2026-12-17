@@ -77,12 +77,6 @@
     "origin": "Editorial pass on the locale draft",
     "reviewedAt": "2026-12-16T15:09:11.459599+00:00"
   },
-  "b99b2a2572c24059ad75": {
-    "source": "Tap Analyze Latest on your Watch. Your iPhone reads the board and spends three seconds finding a move. Older screenshots work too in version 1.0.27 or later.",
-    "translation": "Napauta kellossasi Analysoi uusimmat. iPhonesi lukee taulua ja käyttää kolme sekuntia liikkeen löytämiseen. Vanhemmat kuvakaappaukset toimivat myös versiossa 1.0.27 tai uudemmissa.",
-    "origin": "Editorial pass on the locale draft",
-    "reviewedAt": "2026-12-16T15:09:11.459599+00:00"
-  },
   "cbcd4cb8ad789dc32a64": {
     "source": "The move and board appear on your Watch, and you'll feel a tap when they're ready. Add a complication to your watch face to open the app. Use the Pro access or analyses you already have.",
     "translation": "Siirto ja taulu näkyvät kellossasi, ja tunnet napautuksen, kun ne ovat valmiita. Avaa sovellus lisäämällä kellotauluun ongelma. Käytä jo olemassa olevia Pro-käyttöoikeuksia tai analyyseja.",
@@ -200,12 +194,6 @@
   "72748e1b76de72f91fa8": {
     "source": "Think time you choose",
     "translation": "Valitse miettimisaika",
-    "origin": "Editorial pass on the locale draft",
-    "reviewedAt": "2026-12-16T15:09:11.459599+00:00"
-  },
-  "fed3cd1105c02943b286": {
-    "source": "Let the engine think for 1, 3, 5, 10 or 30 seconds. Running the same board again with a longer time, the other side to move or the board flipped does not use another analysis.",
-    "translation": "Anna moottorin ajatella 1, 3, 5, 10 tai 30 sekuntia. Saman laudan ajaminen uudelleen pidempään, toinen puoli siirretään tai lauta käännetään ei käytä toista analyysiä.",
     "origin": "Editorial pass on the locale draft",
     "reviewedAt": "2026-12-16T15:09:11.459599+00:00"
   },
@@ -617,12 +605,6 @@
     "origin": "Editorial pass on the locale draft",
     "reviewedAt": "2026-12-16T15:09:11.459599+00:00"
   },
-  "2b47156de8ce8e4c7359": {
-    "source": "No. Your iPhone does the analysis. The Watch sends the request and shows the answer. It doesn't watch for new screenshots. A complication opens the app; you still need to tap Analyze.",
-    "translation": "Ei. iPhone tekee analyysin. Kello lähettää pyynnön ja näyttää tuloksen. Kello ei seuraa uusien kuvakaappausten ottamista. Komplikaatio avaa sovelluksen. Napauta Analysoi uusin, jos haluat käynnistää analyysin itse.",
-    "origin": "Editorial pass on the locale draft",
-    "reviewedAt": "2026-12-16T15:09:11.459599+00:00"
-  },
   "0397a940401e529cba52": {
     "source": "Watch analyses use the Pro access or analyses you already have. Once a search starts, it may use an analysis even if the connection drops before the result arrives.",
     "translation": "Kellosta käynnistetyt analyysit käyttävät Pro-oikeuttasi tai jäljellä olevia analyyseja. Aloitettu analyysi saatetaan laskea käytetyksi, vaikka yhteys katkeaisi ennen tuloksen näyttämistä.",
@@ -974,12 +956,6 @@
   "82bd43f7bad42c28eb30": {
     "source": "How Long Does the Engine Think?",
     "translation": "Kuinka kauan moottori ajattelee?",
-    "origin": "Editorial pass on the locale draft",
-    "reviewedAt": "2026-12-16T15:09:11.459599+00:00"
-  },
-  "63acbce4b8bad9d6203b": {
-    "source": "You choose 1, 3, 5, 10 or 30 seconds. The default is 3 seconds; change it in Settings &gt; Analysis &gt; Default think time. Longer think times find deeper moves.",
-    "translation": "Voit valita 1, 3, 5, 10 tai 30 sekuntia. Oletusarvo on 3 sekuntia. Muuta sitä kohdassa Asetukset &gt; Analyysi &gt; Oletusajatusaika. Pidemmät ajatteluajat löytävät syvempiä liikkeitä.",
     "origin": "Editorial pass on the locale draft",
     "reviewedAt": "2026-12-16T15:09:11.459599+00:00"
   },
@@ -3346,5 +3322,29 @@
     "translation": "Tätä sivua ei ole Chess Best Next Move -sivustolla.",
     "origin": "Editorial pass on the locale draft",
     "reviewedAt": "2026-12-16T15:09:11.459599+00:00"
+  },
+  "b34c340486fe8bf1a303": {
+    "source": "Tap “Analyze Latest” on your Watch to have your iPhone analyze the most recent screenshot.",
+    "translation": "Napauta kellossa ”Analysoi uusin”, niin iPhone analysoi viimeisimmän näyttökuvan.",
+    "origin": "Watch button and think time verified against version 1.0.61",
+    "reviewedAt": "2026-12-17T14:29:34.160639+00:00"
+  },
+  "3606d39cc2b2aacad5b6": {
+    "source": "No. Your iPhone analyzes the board. By default, opening the Watch app checks the latest screenshot. It doesn’t monitor your photos in the background.",
+    "translation": "Ei. iPhone analysoi aseman. Oletuksena sovellus tarkistaa viimeisimmän näyttökuvan, kun avaat sen kellossa. Se ei seuraa kuviasi taustalla.",
+    "origin": "Watch button and think time verified against version 1.0.61",
+    "reviewedAt": "2026-12-17T14:29:34.160639+00:00"
+  },
+  "4cb0f8f2903cd3a5fdc5": {
+    "source": "The default is 1 second. In Settings, choose a think time of 0.5, 1, 3, 5, 10 or 30 seconds. More time lets the engine look further ahead.",
+    "translation": "Oletusaika on 1 sekunti. Voit valita asetuksista miettimisajaksi 0,5, 1, 3, 5, 10 tai 30 sekuntia. Pidemmällä ajalla moottori voi laskea useampia siirtoja eteenpäin.",
+    "origin": "Watch button and think time verified against version 1.0.61",
+    "reviewedAt": "2026-12-17T14:29:34.160639+00:00"
+  },
+  "b1cd6e11f3f98a7bdf8d": {
+    "source": "Choose 0.5, 1, 3, 5, 10 or 30 seconds of think time. Analyzing the same board for longer, switching the side to move or flipping the board doesn’t cost another analysis.",
+    "translation": "Anna moottorin ajatella 0,5, 1, 3, 5, 10 tai 30 sekuntia. Saman laudan ajaminen uudelleen pidempään, toinen puoli siirretään tai lauta käännetään ei käytä toista analyysiä.",
+    "origin": "Watch button and think time verified against version 1.0.61",
+    "reviewedAt": "2026-12-17T14:29:34.160639+00:00"
   }
 }

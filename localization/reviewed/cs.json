@@ -77,12 +77,6 @@
     "origin": "Editorial pass on the locale draft",
     "reviewedAt": "2026-12-16T22:01:42.450024+00:00"
   },
-  "b99b2a2572c24059ad75": {
-    "source": "Tap Analyze Latest on your Watch. Your iPhone reads the board and spends three seconds finding a move. Older screenshots work too in version 1.0.27 or later.",
-    "translation": "Na hodinkách klepněte na Analyzovat nejnovější. Váš iPhone čte tabuli a stráví tři sekundy hledáním tahu. Starší snímky obrazovky fungují také ve verzi 1.0.27 nebo novější.",
-    "origin": "Editorial pass on the locale draft",
-    "reviewedAt": "2026-12-16T22:01:42.450024+00:00"
-  },
   "cbcd4cb8ad789dc32a64": {
     "source": "The move and board appear on your Watch, and you'll feel a tap when they're ready. Add a complication to your watch face to open the app. Use the Pro access or analyses you already have.",
     "translation": "Pohyb a hrací plocha se objeví na vašich hodinkách, a když budou připraveny, ucítíte klepnutí. Chcete-li aplikaci otevřít, přidejte si na ciferník komplikaci. Použijte přístup Pro nebo analýzy, které již máte.",
@@ -200,12 +194,6 @@
   "72748e1b76de72f91fa8": {
     "source": "Think time you choose",
     "translation": "Volitelná doba analýzy",
-    "origin": "Editorial pass on the locale draft",
-    "reviewedAt": "2026-12-16T22:01:42.450024+00:00"
-  },
-  "fed3cd1105c02943b286": {
-    "source": "Let the engine think for 1, 3, 5, 10 or 30 seconds. Running the same board again with a longer time, the other side to move or the board flipped does not use another analysis.",
-    "translation": "Nechte motor přemýšlet 1, 3, 5, 10 nebo 30 sekund. Běžet znovu stejnou desku s delším časem, druhou stranou se pohnout nebo deska překlopit nepoužívá další analýzu.",
     "origin": "Editorial pass on the locale draft",
     "reviewedAt": "2026-12-16T22:01:42.450024+00:00"
   },
@@ -617,12 +605,6 @@
     "origin": "Editorial pass on the locale draft",
     "reviewedAt": "2026-12-16T22:01:42.450024+00:00"
   },
-  "2b47156de8ce8e4c7359": {
-    "source": "No. Your iPhone does the analysis. The Watch sends the request and shows the answer. It doesn't watch for new screenshots. A complication opens the app; you still need to tap Analyze.",
-    "translation": "Ne. Váš iPhone provede analýzu. Watch odešle požadavek a zobrazí odpověď. Nesleduje nové snímky obrazovky. Komplikace otevře aplikaci; stále musíte klepnout na Analyzovat.",
-    "origin": "Editorial pass on the locale draft",
-    "reviewedAt": "2026-12-16T22:01:42.450024+00:00"
-  },
   "0397a940401e529cba52": {
     "source": "Watch analyses use the Pro access or analyses you already have. Once a search starts, it may use an analysis even if the connection drops before the result arrives.",
     "translation": "Analýzy sledování využívají přístup Pro nebo analýzy, které již máte. Jakmile začne vyhledávání, může použít analýzu i v případě, že spojení přeruší dříve, než dojde k výsledku.",
@@ -974,12 +956,6 @@
   "82bd43f7bad42c28eb30": {
     "source": "How Long Does the Engine Think?",
     "translation": "Jak dlouho motor přemýšlí?",
-    "origin": "Editorial pass on the locale draft",
-    "reviewedAt": "2026-12-16T22:01:42.450024+00:00"
-  },
-  "63acbce4b8bad9d6203b": {
-    "source": "You choose 1, 3, 5, 10 or 30 seconds. The default is 3 seconds; change it in Settings &gt; Analysis &gt; Default think time. Longer think times find deeper moves.",
-    "translation": "Můžete si vybrat 1, 3, 5, 10 nebo 30 sekund. Výchozí hodnota je 3 sekundy; změnit v Nastavení &gt; Analýza &gt; Výchozí doba přemýšlení. Časy na delší přemýšlení najdou hlubší tahy.",
     "origin": "Editorial pass on the locale draft",
     "reviewedAt": "2026-12-16T22:01:42.450024+00:00"
   },
@@ -3346,5 +3322,29 @@
     "translation": "Tato stránka na webu Chess Best Next Move neexistuje.",
     "origin": "Editorial pass on the locale draft",
     "reviewedAt": "2026-12-16T22:01:42.450024+00:00"
+  },
+  "b34c340486fe8bf1a303": {
+    "source": "Tap “Analyze Latest” on your Watch to have your iPhone analyze the most recent screenshot.",
+    "translation": "Klepněte na hodinkách na „Rozebrat snímek“ a iPhone zanalyzuje poslední snímek obrazovky.",
+    "origin": "Watch button and think time verified against version 1.0.61",
+    "reviewedAt": "2026-12-17T14:29:34.160639+00:00"
+  },
+  "3606d39cc2b2aacad5b6": {
+    "source": "No. Your iPhone analyzes the board. By default, opening the Watch app checks the latest screenshot. It doesn’t monitor your photos in the background.",
+    "translation": "Ne. Pozici analyzuje iPhone. Aplikace ve výchozím nastavení zkontroluje poslední snímek obrazovky při otevření na hodinkách. Na pozadí fotografie nesleduje.",
+    "origin": "Watch button and think time verified against version 1.0.61",
+    "reviewedAt": "2026-12-17T14:29:34.160639+00:00"
+  },
+  "4cb0f8f2903cd3a5fdc5": {
+    "source": "The default is 1 second. In Settings, choose a think time of 0.5, 1, 3, 5, 10 or 30 seconds. More time lets the engine look further ahead.",
+    "translation": "Výchozí čas na přemýšlení je 1 sekunda. V nastavení můžete zvolit 0,5, 1, 3, 5, 10 nebo 30 sekund. Více času umožní enginu propočítat více tahů dopředu.",
+    "origin": "Watch button and think time verified against version 1.0.61",
+    "reviewedAt": "2026-12-17T14:29:34.160639+00:00"
+  },
+  "b1cd6e11f3f98a7bdf8d": {
+    "source": "Choose 0.5, 1, 3, 5, 10 or 30 seconds of think time. Analyzing the same board for longer, switching the side to move or flipping the board doesn’t cost another analysis.",
+    "translation": "Nechte motor přemýšlet 0,5, 1, 3, 5, 10 nebo 30 sekund. Běžet znovu stejnou desku s delším časem, druhou stranou se pohnout nebo deska překlopit nepoužívá další analýzu.",
+    "origin": "Watch button and think time verified against version 1.0.61",
+    "reviewedAt": "2026-12-17T14:29:34.160639+00:00"
   }
 }

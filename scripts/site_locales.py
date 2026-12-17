@@ -5,7 +5,7 @@ STORE_LOCALES = {
     'es-ES': ('es', 'Español (España)'),
     'es-MX': ('es-MX', 'Español (Latinoamérica)'),
     'pt-BR': ('pt-BR', 'Português (Brasil)'),
-    'fr-FR': ('fr', 'Français'),
+    'fr-FR': ('fr', 'Français (France)'),
     'de-DE': ('de', 'Deutsch'),
     'it': ('it', 'Italiano'),
     'tr': ('tr', 'Türkçe'),
@@ -25,6 +25,13 @@ STORE_LOCALES = {
     'uk': ('uk', 'Українська'),
     'cs': ('cs', 'Čeština'),
     'vi': ('vi', 'Tiếng Việt'),
+    'ru': ('ru', 'Русский'),
+    'th': ('th', 'ไทย'),
+    'ms': ('ms', 'Bahasa Melayu'),
+    'ko': ('ko', '한국어'),
+    'zh-Hans': ('zh-Hans', '简体中文'),
+    'ja': ('ja', '日本語'),
+    'fr-CA': ('fr-CA', 'Français (Canada)'),
 }
 # Filipino ships in the app and has native website captures. Apple has no Filipino listing.
 WEBSITE_ONLY_LOCALES = {'fil': ('fil', 'Filipino')}

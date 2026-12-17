@@ -1,5 +1,5 @@
 {
-  "appStoreRelease": "1.0.60",
+  "appStoreRelease": "1.0.61",
   "locales": {
     "en": {
       "appStoreLocale": "en-US",
@@ -192,6 +192,62 @@
       "width": 224,
       "height": 20,
       "sha256": "e3e5f3203d630e0e7b6518a1709ca68302581d49b30e3d2bc4f0b1f8f66a6dc4"
+    },
+    "ru": {
+      "appStoreLocale": "ru",
+      "name": "Шахматы: Лучший ход",
+      "image": "images/wordmarks/ru.svg",
+      "width": 224,
+      "height": 23,
+      "sha256": "da964e28f32d7eadc0ffe346803fc76d3864682ec401d177d39d4c30d29848d8"
+    },
+    "th": {
+      "appStoreLocale": "th",
+      "name": "หมากรุกสากล: ตาเดินที่ดีที่สุด",
+      "image": "images/wordmarks/th.svg",
+      "width": 224,
+      "height": 28,
+      "sha256": "2451398c40dd2f722dd3dc3b823ec378fb529e55cf5ccdaeb3688e2e0546a1bb"
+    },
+    "ms": {
+      "appStoreLocale": "ms",
+      "name": "Catur: Langkah Terbaik",
+      "image": "images/wordmarks/ms.svg",
+      "width": 224,
+      "height": 25,
+      "sha256": "992a1b93b549862c85982ce9c9a0476667d2b54946f65cc6579089921c8b6b16"
+    },
+    "ko": {
+      "appStoreLocale": "ko",
+      "name": "체스: 다음 최선의 수",
+      "image": "images/wordmarks/ko.svg",
+      "width": 224,
+      "height": 27,
+      "sha256": "eb39904673e374fad153e0bed513f928d46ae3f7f605ff0669b851420eb019b9"
+    },
+    "zh-Hans": {
+      "appStoreLocale": "zh-Hans",
+      "name": "国际象棋：最佳下一步",
+      "image": "images/wordmarks/zh-Hans.svg",
+      "width": 224,
+      "height": 23,
+      "sha256": "4a7ef165629ebff787c7211c4f52599086a89dfdf4dae7c153832fa313899683"
+    },
+    "ja": {
+      "appStoreLocale": "ja",
+      "name": "チェス：次の最善手",
+      "image": "images/wordmarks/ja.svg",
+      "width": 224,
+      "height": 26,
+      "sha256": "ce0d15c2f8dfdd19954f4aec2ffbbea8bc01f87aefee70967ebd5548ec2921f3"
+    },
+    "fr-CA": {
+      "appStoreLocale": "fr-CA",
+      "name": "Échecs : Le meilleur coup",
+      "image": "images/wordmarks/fr-CA.svg",
+      "width": 224,
+      "height": 29,
+      "sha256": "6835fb8cfc4f7fb638545ccdddc35668fbe948a5e7cd96a081e54534004a6383"
     },
     "fil": {
       "appStoreLocale": null,

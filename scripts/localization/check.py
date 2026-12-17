@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 """Validate generated localized pages and the imported flag assets without network calls."""
+import argparse
 import hashlib
 import json
 from pathlib import Path
@@ -12,6 +13,9 @@ import website
 from import_screenshots import source_tag_for_build
 from site_locales import CAPTURE_FALLBACKS, CAPTURE_LOCALES, RTL_LANGUAGES, STORE_LOCALES
 
+parser = argparse.ArgumentParser(description=__doc__)
+parser.add_argument('--preview', action='store_true', help='Allow captures from unpublished, locally tagged source candidates')
+args = parser.parse_args()
 root=website.ROOT
 problems=[]
 count=0
@@ -147,6 +151,8 @@ watch=json.loads((root/'images/watch/manifest.json').read_text())
 def valid_capture_source(source):
     version = source.get('appVersion', '')
     build = str(source.get('appBuild', '1'))
+    if source.get('unpublishedSource') and not args.preview:
+        problems.append('Import screenshots again after publishing ' + source['sourceTag'])
     return (re.fullmatch(r'\d+\.\d+(?:\.\d+)?', version)
             and re.fullmatch(r'[1-9]\d*', build)
             and source.get('sourceTag') == source_tag_for_build(version, build)

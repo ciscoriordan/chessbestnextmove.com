@@ -77,12 +77,6 @@
     "origin": "Modern Standard Arabic editorial review of a machine draft",
     "reviewedAt": "2026-12-15T17:16:15.065401+00:00"
   },
-  "b99b2a2572c24059ad75": {
-    "source": "Tap Analyze Latest on your Watch. Your iPhone reads the board and spends three seconds finding a move. Older screenshots work too in version 1.0.27 or later.",
-    "translation": "اضغط «تحليل الأخيرة» على ساعتك. يتعرّف iPhone على الرقعة ويبحث عن نقلة لمدة ثلاث ثوانٍ. يمكنك كذلك تحليل اللقطات القديمة ابتداءً من الإصدار 1.0.27.",
-    "origin": "Modern Standard Arabic editorial review of a machine draft",
-    "reviewedAt": "2026-12-15T17:16:15.065401+00:00"
-  },
   "cbcd4cb8ad789dc32a64": {
     "source": "The move and board appear on your Watch, and you'll feel a tap when they're ready. Add a complication to your watch face to open the app. Use the Pro access or analyses you already have.",
     "translation": "تظهر الرقعة والنقلة على الساعة، ويخبرك تنبيه لمسي بأن النتيجة جاهزة. يمكنك إضافة اختصار إلى واجهة الساعة لفتح التطبيق. يسري اشتراك Pro أو رصيد التحليلات الحالي.",
@@ -200,12 +194,6 @@
   "72748e1b76de72f91fa8": {
     "source": "Think time you choose",
     "translation": "حدّد زمن التفكير",
-    "origin": "Modern Standard Arabic editorial review of a machine draft",
-    "reviewedAt": "2026-12-15T17:16:15.065401+00:00"
-  },
-  "fed3cd1105c02943b286": {
-    "source": "Let the engine think for 1, 3, 5, 10 or 30 seconds. Running the same board again with a longer time, the other side to move or the board flipped does not use another analysis.",
-    "translation": "امنح المحرّك ثانية واحدة أو 3 أو 5 أو 10 أو 30 ثانية. لا تُحسب عليك إعادة تحليل الوضعية نفسها بزمن أطول، أو بعد تغيير صاحب الدور أو قلب اتجاه الرقعة.",
     "origin": "Modern Standard Arabic editorial review of a machine draft",
     "reviewedAt": "2026-12-15T17:16:15.065401+00:00"
   },
@@ -617,12 +605,6 @@
     "origin": "Modern Standard Arabic editorial review of a machine draft",
     "reviewedAt": "2026-12-15T17:16:15.065401+00:00"
   },
-  "2b47156de8ce8e4c7359": {
-    "source": "No. Your iPhone does the analysis. The Watch sends the request and shows the answer. It doesn't watch for new screenshots. A complication opens the app; you still need to tap Analyze.",
-    "translation": "يجري التحليل على iPhone. ترسل الساعة الطلب وتعرض النتيجة. لا تراقب الساعة لقطات الشاشة بشكل مستمر. يفتح اختصار واجهة الساعة التطبيق، ويمكنك طلب التحليل بالضغط على «تحليل الأخيرة».",
-    "origin": "Modern Standard Arabic editorial review of a machine draft",
-    "reviewedAt": "2026-12-15T17:16:15.065401+00:00"
-  },
   "0397a940401e529cba52": {
     "source": "Watch analyses use the Pro access or analyses you already have. Once a search starts, it may use an analysis even if the connection drops before the result arrives.",
     "translation": "تستخدم تحليلات الساعة رصيدك الحالي أو وصول Pro. بعد بدء المحرّك، قد تُحتسب العملية حتى لو انقطع الاتصال قبل وصول النتيجة.",
@@ -974,12 +956,6 @@
   "82bd43f7bad42c28eb30": {
     "source": "How Long Does the Engine Think?",
     "translation": "كم من الوقت يفكر المحرك؟",
-    "origin": "Modern Standard Arabic editorial review of a machine draft",
-    "reviewedAt": "2026-12-15T17:16:15.065401+00:00"
-  },
-  "63acbce4b8bad9d6203b": {
-    "source": "You choose 1, 3, 5, 10 or 30 seconds. The default is 3 seconds; change it in Settings &gt; Analysis &gt; Default think time. Longer think times find deeper moves.",
-    "translation": "اخترت 1، 3، 5، 10 أو 30 ثانية. الافتراضي هو 3 ثواني؛ قم بتغييره في الإعدادات &gt; التحليل &gt; زمن التفكير الافتراضي. أوقات التفكير الأطول تجد تحركات أعمق.",
     "origin": "Modern Standard Arabic editorial review of a machine draft",
     "reviewedAt": "2026-12-15T17:16:15.065401+00:00"
   },
@@ -3346,5 +3322,29 @@
     "translation": "هذه الصفحة غير موجودة على موقع Chess Best Next Move.",
     "origin": "Modern Standard Arabic editorial review of a machine draft",
     "reviewedAt": "2026-12-15T17:16:15.065401+00:00"
+  },
+  "b34c340486fe8bf1a303": {
+    "source": "Tap “Analyze Latest” on your Watch to have your iPhone analyze the most recent screenshot.",
+    "translation": "اضغط على «تحليل الأخيرة» في ساعتك ليحلل iPhone أحدث لقطة شاشة.",
+    "origin": "Watch button and think time verified against version 1.0.61",
+    "reviewedAt": "2026-12-17T14:29:34.160639+00:00"
+  },
+  "3606d39cc2b2aacad5b6": {
+    "source": "No. Your iPhone analyzes the board. By default, opening the Watch app checks the latest screenshot. It doesn’t monitor your photos in the background.",
+    "translation": "لا. يحلل iPhone وضعية الرقعة. يتحقق التطبيق تلقائيًا من أحدث لقطة شاشة عند فتحه على الساعة بالإعدادات الافتراضية، ولا يراقب صورك في الخلفية.",
+    "origin": "Watch button and think time verified against version 1.0.61",
+    "reviewedAt": "2026-12-17T14:29:34.160639+00:00"
+  },
+  "4cb0f8f2903cd3a5fdc5": {
+    "source": "The default is 1 second. In Settings, choose a think time of 0.5, 1, 3, 5, 10 or 30 seconds. More time lets the engine look further ahead.",
+    "translation": "وقت التفكير الافتراضي ثانية واحدة. يمكنك اختيار 0.5 أو 1 أو 3 أو 5 أو 10 أو 30 ثانية في الإعدادات. كلما زاد الوقت استطاع المحرك حساب نقلات أكثر.",
+    "origin": "Watch button and think time verified against version 1.0.61",
+    "reviewedAt": "2026-12-17T14:29:34.160639+00:00"
+  },
+  "b1cd6e11f3f98a7bdf8d": {
+    "source": "Choose 0.5, 1, 3, 5, 10 or 30 seconds of think time. Analyzing the same board for longer, switching the side to move or flipping the board doesn’t cost another analysis.",
+    "translation": "امنح المحرّك نصف ثانية أو ثانية واحدة أو 3 أو 5 أو 10 أو 30 ثانية. لا تُحسب عليك إعادة تحليل الوضعية نفسها بزمن أطول، أو بعد تغيير صاحب الدور أو قلب اتجاه الرقعة.",
+    "origin": "Watch button and think time verified against version 1.0.61",
+    "reviewedAt": "2026-12-17T14:29:34.160639+00:00"
   }
 }

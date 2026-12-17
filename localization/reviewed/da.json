@@ -77,12 +77,6 @@
     "origin": "Danish and Indonesian editorial review of a machine draft",
     "reviewedAt": "2026-12-16T05:19:57.955195+00:00"
   },
-  "b99b2a2572c24059ad75": {
-    "source": "Tap Analyze Latest on your Watch. Your iPhone reads the board and spends three seconds finding a move. Older screenshots work too in version 1.0.27 or later.",
-    "translation": "Tryk på »Analysér seneste« på dit Apple Watch. Din iPhone genkender brættet og bruger op til tre sekunder på at finde et træk. Du kan også analysere ældre skærmbilleder fra version 1.0.27.",
-    "origin": "Danish and Indonesian editorial review of a machine draft",
-    "reviewedAt": "2026-12-16T05:19:57.955450+00:00"
-  },
   "cbcd4cb8ad789dc32a64": {
     "source": "The move and board appear on your Watch, and you'll feel a tap when they're ready. Add a complication to your watch face to open the app. Use the Pro access or analyses you already have.",
     "translation": "Brættet og trækket vises på uret, og du mærker et kort tryk, når resultatet er klar. Tilføj en komplikation til urskiven for hurtigt at åbne appen. Brug din eksisterende Pro-adgang eller de analyser, du har tilbage.",
@@ -200,12 +194,6 @@
   "72748e1b76de72f91fa8": {
     "source": "Think time you choose",
     "translation": "Vælg din betænkningstid",
-    "origin": "Danish and Indonesian editorial review of a machine draft",
-    "reviewedAt": "2026-12-16T05:18:56.247148+00:00"
-  },
-  "fed3cd1105c02943b286": {
-    "source": "Let the engine think for 1, 3, 5, 10 or 30 seconds. Running the same board again with a longer time, the other side to move or the board flipped does not use another analysis.",
-    "translation": "Lad motoren tænke i 1, 3, 5, 10 eller 30 sekunder. At køre det samme bræt igen med længere tid, den anden side at flytte eller brættet vendt bruger ikke en anden analyse.",
     "origin": "Danish and Indonesian editorial review of a machine draft",
     "reviewedAt": "2026-12-16T05:18:56.247148+00:00"
   },
@@ -617,12 +605,6 @@
     "origin": "Danish and Indonesian editorial review of a machine draft",
     "reviewedAt": "2026-12-16T05:18:56.247148+00:00"
   },
-  "2b47156de8ce8e4c7359": {
-    "source": "No. Your iPhone does the analysis. The Watch sends the request and shows the answer. It doesn't watch for new screenshots. A complication opens the app; you still need to tap Analyze.",
-    "translation": "Nej. Din iPhone udfører analysen. Uret sender anmodningen og viser svaret. Den ser ikke efter nye skærmbilleder. En komplikation åbner appen; du skal stadig trykke på Analyser.",
-    "origin": "Danish and Indonesian editorial review of a machine draft",
-    "reviewedAt": "2026-12-16T05:18:56.247148+00:00"
-  },
   "0397a940401e529cba52": {
     "source": "Watch analyses use the Pro access or analyses you already have. Once a search starts, it may use an analysis even if the connection drops before the result arrives.",
     "translation": "Uranalyser bruger den eller de Pro-analyser, du allerede har. Når en søgning starter, kan den bruge en analyse, selvom forbindelsen falder, før resultatet kommer.",
@@ -974,12 +956,6 @@
   "82bd43f7bad42c28eb30": {
     "source": "How Long Does the Engine Think?",
     "translation": "Hvor længe tænker motoren?",
-    "origin": "Danish and Indonesian editorial review of a machine draft",
-    "reviewedAt": "2026-12-16T05:18:56.247148+00:00"
-  },
-  "63acbce4b8bad9d6203b": {
-    "source": "You choose 1, 3, 5, 10 or 30 seconds. The default is 3 seconds; change it in Settings &gt; Analysis &gt; Default think time. Longer think times find deeper moves.",
-    "translation": "Du vælger 1, 3, 5, 10 eller 30 sekunder. Standard er 3 sekunder; ændre det i Indstillinger &gt; Analyse &gt; Standard betænkningstid. Længere tænketider finder dybere træk.",
     "origin": "Danish and Indonesian editorial review of a machine draft",
     "reviewedAt": "2026-12-16T05:18:56.247148+00:00"
   },
@@ -3346,5 +3322,29 @@
     "translation": "Denne side findes ikke på Chess Best Next Move-webstedet.",
     "origin": "Danish and Indonesian editorial review of a machine draft",
     "reviewedAt": "2026-12-16T05:18:56.247148+00:00"
+  },
+  "b34c340486fe8bf1a303": {
+    "source": "Tap “Analyze Latest” on your Watch to have your iPhone analyze the most recent screenshot.",
+    "translation": "Tryk på »Analysér seneste« på uret for at få din iPhone til at analysere det seneste skærmbillede.",
+    "origin": "Watch button and think time verified against version 1.0.61",
+    "reviewedAt": "2026-12-17T14:29:34.160639+00:00"
+  },
+  "3606d39cc2b2aacad5b6": {
+    "source": "No. Your iPhone analyzes the board. By default, opening the Watch app checks the latest screenshot. It doesn’t monitor your photos in the background.",
+    "translation": "Nej. Din iPhone analyserer stillingen. Som standard tjekker appen det seneste skærmbillede, når du åbner den på uret. Den overvåger ikke dine billeder i baggrunden.",
+    "origin": "Watch button and think time verified against version 1.0.61",
+    "reviewedAt": "2026-12-17T14:29:34.160639+00:00"
+  },
+  "4cb0f8f2903cd3a5fdc5": {
+    "source": "The default is 1 second. In Settings, choose a think time of 0.5, 1, 3, 5, 10 or 30 seconds. More time lets the engine look further ahead.",
+    "translation": "Standardtiden er 1 sekund. I indstillingerne kan du vælge 0,5, 1, 3, 5, 10 eller 30 sekunder. Med mere tid kan motoren regne flere træk frem.",
+    "origin": "Watch button and think time verified against version 1.0.61",
+    "reviewedAt": "2026-12-17T14:29:34.160639+00:00"
+  },
+  "b1cd6e11f3f98a7bdf8d": {
+    "source": "Choose 0.5, 1, 3, 5, 10 or 30 seconds of think time. Analyzing the same board for longer, switching the side to move or flipping the board doesn’t cost another analysis.",
+    "translation": "Lad motoren tænke i 0,5, 1, 3, 5, 10 eller 30 sekunder. At køre det samme bræt igen med længere tid, den anden side at flytte eller brættet vendt bruger ikke en anden analyse.",
+    "origin": "Watch button and think time verified against version 1.0.61",
+    "reviewedAt": "2026-12-17T14:29:34.160639+00:00"
   }
 }

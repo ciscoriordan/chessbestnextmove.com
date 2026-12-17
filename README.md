@@ -110,6 +110,12 @@ Keep these rules when editing text:
 - Do not hard-code prices. The App Store shows them in each user's currency.
 - Every statement in `privacy.html` describes verified app behavior. When the app changes how it handles data (for example new stored values, network use or a price experiment that stores something), update the policy and its "Last updated" date. Update the effective date in `terms.html` when the terms change.
 
+To test new localizations before the matching public source tag is published, pass
+`--preview-source PATH` to the phone/tablet and Watch importers with the clean, tagged
+source candidate checked out at that path. Use `python3 scripts/localization/check.py --preview`
+for a local preview. The ordinary check rejects unpublished sources. Before deployment,
+publish the source tag and rerun the same imports without `--preview-source`.
+
 ## Apple Watch
 
 The home page, Support, Privacy Policy and Source Code pages describe the Watch companion
@@ -170,7 +176,9 @@ leave the device; keep saying so.
 
 ## Current release and content
 
-The site covers all 24 App Store locales in version 1.0.60 plus Filipino. Ukrainian, Czech,
+The site covers 31 App Store locales plus Filipino. Version 1.0.61 adds Russian, Thai,
+Malay, Korean, Simplified Chinese, Japanese, and Canadian French. Canada uses its own
+`/fr-CA/` pages and language flag, separate from France at `/fr/`. Ukrainian, Czech,
 and Vietnamese use native captures from 1.0.60 build 2. Hebrew and Filipino use 1.0.59
 build 1, Romanian uses 1.0.59 build 2, and Norwegian Bokmål, Finnish, and Slovak use 1.0.59
 build 4. The other galleries use 1.0.58 build 2. Each gallery has five bare iPhone screenshots, two bare iPad screenshots, and a native Apple Watch
