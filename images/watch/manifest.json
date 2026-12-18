@@ -314,8 +314,7 @@
       "appVersion": "1.0.61",
       "appBuild": "1",
       "sourceTag": "v1.0.61",
-      "sourceCommit": "2fee96e2bac8959d04ebfc617ecf8a4e74267ecd",
-      "unpublishedSource": true
+      "sourceCommit": "2fee96e2bac8959d04ebfc617ecf8a4e74267ecd"
     },
     "th": {
       "image": "th.webp",
@@ -326,8 +325,7 @@
       "appVersion": "1.0.61",
       "appBuild": "1",
       "sourceTag": "v1.0.61",
-      "sourceCommit": "2fee96e2bac8959d04ebfc617ecf8a4e74267ecd",
-      "unpublishedSource": true
+      "sourceCommit": "2fee96e2bac8959d04ebfc617ecf8a4e74267ecd"
     },
     "ms": {
       "image": "ms.webp",
@@ -338,8 +336,7 @@
       "appVersion": "1.0.61",
       "appBuild": "1",
       "sourceTag": "v1.0.61",
-      "sourceCommit": "2fee96e2bac8959d04ebfc617ecf8a4e74267ecd",
-      "unpublishedSource": true
+      "sourceCommit": "2fee96e2bac8959d04ebfc617ecf8a4e74267ecd"
     },
     "ko": {
       "image": "ko.webp",
@@ -350,8 +347,7 @@
       "appVersion": "1.0.61",
       "appBuild": "1",
       "sourceTag": "v1.0.61",
-      "sourceCommit": "2fee96e2bac8959d04ebfc617ecf8a4e74267ecd",
-      "unpublishedSource": true
+      "sourceCommit": "2fee96e2bac8959d04ebfc617ecf8a4e74267ecd"
     },
     "zh-Hans": {
       "image": "zh-Hans.webp",
@@ -362,8 +358,7 @@
       "appVersion": "1.0.61",
       "appBuild": "1",
       "sourceTag": "v1.0.61",
-      "sourceCommit": "2fee96e2bac8959d04ebfc617ecf8a4e74267ecd",
-      "unpublishedSource": true
+      "sourceCommit": "2fee96e2bac8959d04ebfc617ecf8a4e74267ecd"
     },
     "ja": {
       "image": "ja.webp",
@@ -374,8 +369,7 @@
       "appVersion": "1.0.61",
       "appBuild": "1",
       "sourceTag": "v1.0.61",
-      "sourceCommit": "2fee96e2bac8959d04ebfc617ecf8a4e74267ecd",
-      "unpublishedSource": true
+      "sourceCommit": "2fee96e2bac8959d04ebfc617ecf8a4e74267ecd"
     },
     "fr-CA": {
       "image": "fr-CA.webp",
@@ -386,8 +380,7 @@
       "appVersion": "1.0.61",
       "appBuild": "1",
       "sourceTag": "v1.0.61",
-      "sourceCommit": "2fee96e2bac8959d04ebfc617ecf8a4e74267ecd",
-      "unpublishedSource": true
+      "sourceCommit": "2fee96e2bac8959d04ebfc617ecf8a4e74267ecd"
     }
   }
 }
