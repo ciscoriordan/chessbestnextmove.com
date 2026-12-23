@@ -34,6 +34,15 @@ def validate_source_tag(tag, version, build):
     assert tag == expected, f'The capture requires the corresponding-source tag {expected}'
 
 
+def update_shared_source(record, entries, source):
+    """A release can arrive in batches, including a separate Filipino capture."""
+    if set(record['locales']) != {path for path, _ in CAPTURE_LOCALES.values()}:
+        return
+    if all(all(entry.get(key) == value for key, value in source.items())
+           and not entry.get('unpublishedSource') for entry in entries):
+        record.update(source)
+
+
 def pinned_build(release, source_commit):
     pinned = release / 'src-pinned'
     assert (pinned / '.pinned-commit').read_text().strip() == source_commit
@@ -188,6 +197,8 @@ def main():
                 'captureLocale': store_locale,
                 'reviewedArtworkSHA256': shot['renderedSHA256'],
                 'capturedAt': shot['capturedAt'], 'images': write_screen(staged, locale, stem, source)}
+        update_shared_source(record, (shot for gallery in record['locales'].values()
+                                      for shot in gallery.values()), provenance)
         (staged / 'manifest.json').write_text(json.dumps(record, indent=2) + '\n')
         if OUT.exists() and not args.locales:
             shutil.rmtree(OUT)

@@ -86,6 +86,10 @@ reuse a previous stylesheet from the browser cache.
    For a release that adds or updates specific languages, give both screenshot importers
    `--locales` with the App Store locale codes. For example, use `--locales pl nl-NL` to
    refresh Polish and Dutch while preserving the other captures and their provenance.
+   Use `--locales fil` for the separate Filipino capture. For a build tag, keep the
+   matching `src-pinned` export in the capture directory until the import finishes.
+   Each importer updates the shared source in its manifest once all locales match the
+   same published build. For a mixed set, check the source on each image.
 
    Clicking a picture opens the full-size copy. That is a plain link, not a script, so it works with JavaScript turned off.
 4. When the app icon changes, export it from Icon Composer at 1024 px, replace `images/app-icon-1024.png` with that export, and run `python3 scripts/import_assets.py <path to the app's source checkout>`. It needs fontTools with brotli and Pillow (`python3 -m pip install fonttools brotli pillow`). The export is a source file: the app icon is an Icon Composer document holding two flat SVG layers, and the glass highlight, the drop shadow, the edge lighting and the rounded mask are Icon Composer's work, not the layers', so nothing here can regenerate it. The script creates small and large app-icon exports and the Apple touch icon from it, and copies the app’s outlined wordmark plus the Noto Sans Symbols 2 and Oleo Script license texts, which `source.html` links.
@@ -176,14 +180,15 @@ leave the device; keep saying so.
 
 ## Current release and content
 
-The site covers 31 App Store locales plus Filipino. Version 1.0.61 adds Russian, Thai,
-Malay, Korean, Simplified Chinese, Japanese, and Canadian French. Canada uses its own
-`/fr-CA/` pages and language flag, separate from France at `/fr/`. Ukrainian, Czech,
-and Vietnamese use native captures from 1.0.60 build 2. Hebrew and Filipino use 1.0.59
-build 1, Romanian uses 1.0.59 build 2, and Norwegian Bokmål, Finnish, and Slovak use 1.0.59
-build 4. The other galleries use 1.0.58 build 2. Each gallery has five bare iPhone screenshots, two bare iPad screenshots, and a native Apple Watch
+All 32 website languages use screenshots from version 1.0.62 build 2
+(`v1.0.62-build.2`). The 31 App Store locales use their release captures. Filipino
+uses a separate native capture from the same build. Canadian French has its own
+`/fr-CA/` pages and language flag, separate from France at `/fr/`.
+
+Each gallery has five bare iPhone screenshots, two bare iPad screenshots, and a native Apple Watch
 result in a Koubou case without a band. The Watch result shows the chessboard and piece symbol
-beside the move. Re-import the reviewed sets when the interface changes, then rebuild the
+beside the move. Home shows a saved analysis. In portrait on iPad the move appears
+below the larger board. Re-import the reviewed sets when the interface changes, then rebuild the
 localized pages so the image URLs carry the new hashes. Keep image descriptions aligned with
 the visible interface. The importers verify the exact corresponding-source tag and the local
 checker verifies image dimensions, locale, hashes, and consistent app sources.

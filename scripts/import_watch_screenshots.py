@@ -21,7 +21,7 @@ import yaml
 
 from PIL import Image, ImageChops
 from koubou.frame_manager import resolve_frames_path
-from import_screenshots import public_source_commit, validate_source_tag
+from import_screenshots import public_source_commit, update_shared_source, validate_source_tag
 from site_locales import CAPTURE_FALLBACKS, CAPTURE_LOCALES
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -136,6 +136,7 @@ def main():
                 'capturedAt': entry['capturedAt'], **provenance}
         for locale, data in staged.items():
             (output / (locale + '.webp')).write_bytes(data)
+    update_shared_source(record, record['locales'].values(), provenance)
     (output / 'manifest.json').write_text(json.dumps(record, indent=2) + '\n')
     print(f'Imported Watch captures for {len(locales)} website locales')
 

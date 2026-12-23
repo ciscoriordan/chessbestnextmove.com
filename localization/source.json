@@ -474,8 +474,8 @@
       "index.html"
     ]
   },
-  "42edba5e1b99dbaa27e5": {
-    "source": "The Home screen offers screenshot import, Take Photo, and shortcut setup.",
+  "c5cc95cb255f1c2e25da": {
+    "source": "The Home screen shows a saved analysis and options to import a screenshot or take a photo.",
     "pages": [
       "index.html"
     ]
@@ -492,14 +492,14 @@
       "index.html"
     ]
   },
-  "509027754dab2a9d8fe5": {
-    "source": "The iPad analysis screen shows the chessboard and recommended move side by side.",
+  "1a85be15cb2fe10ec11c": {
+    "source": "On iPad, the suggested move appears below the board.",
     "pages": [
       "index.html"
     ]
   },
-  "5a3f3b1c64ad2d3d1b69": {
-    "source": "The iPad analysis screen shows the chessboard beside a highlighted checkmate move.",
+  "cafe7d87999bd4c15772": {
+    "source": "On iPad, the highlighted move below the board shows a knight giving checkmate.",
     "pages": [
       "index.html"
     ]

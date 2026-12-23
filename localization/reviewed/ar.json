@@ -3346,5 +3346,23 @@
     "translation": "امنح المحرّك نصف ثانية أو ثانية واحدة أو 3 أو 5 أو 10 أو 30 ثانية. لا تُحسب عليك إعادة تحليل الوضعية نفسها بزمن أطول، أو بعد تغيير صاحب الدور أو قلب اتجاه الرقعة.",
     "origin": "Watch button and think time verified against version 1.0.61",
     "reviewedAt": "2026-12-17T14:29:34.160639+00:00"
+  },
+  "c5cc95cb255f1c2e25da": {
+    "source": "The Home screen shows a saved analysis and options to import a screenshot or take a photo.",
+    "translation": "تعرض الشاشة الرئيسية تحليلًا محفوظًا وخيارات لاستيراد لقطة شاشة أو التقاط صورة.",
+    "origin": "Reviewed against the 1.0.62 Home and portrait iPad screenshots",
+    "reviewedAt": "2026-12-23T02:31:44.664076+00:00"
+  },
+  "1a85be15cb2fe10ec11c": {
+    "source": "On iPad, the suggested move appears below the board.",
+    "translation": "على iPad، تظهر النقلة المقترحة أسفل رقعة الشطرنج.",
+    "origin": "Reviewed against the 1.0.62 Home and portrait iPad screenshots",
+    "reviewedAt": "2026-12-23T02:31:44.664076+00:00"
+  },
+  "cafe7d87999bd4c15772": {
+    "source": "On iPad, the highlighted move below the board shows a knight giving checkmate.",
+    "translation": "على iPad، توضح النقلة المميّزة أسفل الرقعة كيف يحقق الحصان كش مات.",
+    "origin": "Reviewed against the 1.0.62 Home and portrait iPad screenshots",
+    "reviewedAt": "2026-12-23T02:31:44.664076+00:00"
   }
 }

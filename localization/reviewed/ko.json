@@ -3346,5 +3346,23 @@
     "translation": "0.5초, 1초, 3초, 5초, 10초, 30초 중 선택하세요. 같은 체스판에서 시간을 늘리거나 차례나 방향을 바꿔도 횟수는 줄지 않습니다.",
     "origin": "Watch button and think time verified against version 1.0.61",
     "reviewedAt": "2026-12-17T14:29:34.160639+00:00"
+  },
+  "c5cc95cb255f1c2e25da": {
+    "source": "The Home screen shows a saved analysis and options to import a screenshot or take a photo.",
+    "translation": "홈 화면에 저장된 분석과 스크린샷을 불러오거나 사진을 찍는 옵션이 표시됩니다.",
+    "origin": "Reviewed against the 1.0.62 Home and portrait iPad screenshots",
+    "reviewedAt": "2026-12-23T02:31:44.664076+00:00"
+  },
+  "1a85be15cb2fe10ec11c": {
+    "source": "On iPad, the suggested move appears below the board.",
+    "translation": "iPad에서는 체스판 아래에 추천 수가 표시됩니다.",
+    "origin": "Reviewed against the 1.0.62 Home and portrait iPad screenshots",
+    "reviewedAt": "2026-12-23T02:31:44.664076+00:00"
+  },
+  "cafe7d87999bd4c15772": {
+    "source": "On iPad, the highlighted move below the board shows a knight giving checkmate.",
+    "translation": "iPad에서 체스판 아래에 강조된 수는 나이트로 체크메이트하는 방법을 보여 줍니다.",
+    "origin": "Reviewed against the 1.0.62 Home and portrait iPad screenshots",
+    "reviewedAt": "2026-12-23T02:31:44.664076+00:00"
   }
 }

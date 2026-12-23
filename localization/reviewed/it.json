@@ -4719,5 +4719,23 @@
     "translation": "Lascia analizzare il motore per 0,5, 1, 3, 5, 10 o 30 secondi. Ripetere l’analisi della stessa posizione con più tempo, cambiando il tratto o ruotando la scacchiera non consuma un’altra analisi.",
     "origin": "Watch button and think time verified against version 1.0.61",
     "reviewedAt": "2026-12-17T14:29:34.160639+00:00"
+  },
+  "c5cc95cb255f1c2e25da": {
+    "source": "The Home screen shows a saved analysis and options to import a screenshot or take a photo.",
+    "translation": "La schermata iniziale mostra un’analisi salvata e le opzioni per importare uno screenshot o scattare una foto.",
+    "origin": "Reviewed against the 1.0.62 Home and portrait iPad screenshots",
+    "reviewedAt": "2026-12-23T02:31:44.664076+00:00"
+  },
+  "1a85be15cb2fe10ec11c": {
+    "source": "On iPad, the suggested move appears below the board.",
+    "translation": "Su iPad, la mossa suggerita appare sotto la scacchiera.",
+    "origin": "Reviewed against the 1.0.62 Home and portrait iPad screenshots",
+    "reviewedAt": "2026-12-23T02:31:44.664076+00:00"
+  },
+  "cafe7d87999bd4c15772": {
+    "source": "On iPad, the highlighted move below the board shows a knight giving checkmate.",
+    "translation": "Su iPad, la mossa evidenziata sotto la scacchiera mostra come il cavallo dà scacco matto.",
+    "origin": "Reviewed against the 1.0.62 Home and portrait iPad screenshots",
+    "reviewedAt": "2026-12-23T02:31:44.664076+00:00"
   }
 }
