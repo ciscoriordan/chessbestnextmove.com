@@ -180,10 +180,20 @@ leave the device; keep saying so.
 
 ## Current release and content
 
+The website has 41 languages and regional variants. The eight sites added for
+version 1.0.64 use the matching native iPhone, iPad and Watch captures from
+`v1.0.64`. Australian and Canadian English use `/en-AU/` and `/en-CA/`.
+European Portuguese uses `/pt-PT/` and Traditional Chinese uses `/zh-Hant/`.
+Catalan, Croatian, Hungarian and Slovenian use `/ca/`, `/hr/`, `/hu/` and
+`/sl/`. The last path corresponds to the App Store locale `sl-SI`.
+The generator adapts spelling for each English region and reads the other
+translations from `localization/reviewed/`. Each language has its own home,
+support, privacy, terms, source, samples and error pages.
+
 British English uses the native iPhone, iPad and Watch captures from version 1.0.63 at
 `/en-GB/`. The website generator applies `scripts/localization/regional_english.py` to
 the English source across all seven pages. US English remains at the root.
-The other 32 website locales use screenshots from version 1.0.62 build 2
+The remaining 32 website locales use screenshots from version 1.0.62 build 2
 (`v1.0.62-build.2`). The 31 App Store locales use their release captures. Filipino
 uses a separate native capture from the same build. Canadian French has its own
 `/fr-CA/` pages and language flag, separate from France at `/fr/`.

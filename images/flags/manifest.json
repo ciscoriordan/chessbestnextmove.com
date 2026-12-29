@@ -11,6 +11,38 @@
       "source": "circle/countries/gb.svg",
       "sha256": "3d97c9e93d559db206081ae23e74298791e0c33c49e704072c21e5c4cb60d7c2"
     },
+    "en-AU": {
+      "source": "circle/countries/au.svg",
+      "sha256": "4ca0efc000a4306e31a2473b6b027193f84d32dbdddd7131db5637b1f7479528"
+    },
+    "en-CA": {
+      "source": "circle/languages/en-ca.svg",
+      "sha256": "511efb6c5c6a419033956d93b1df6b6fab45f124d7e0deefcf905fa5895a2ebf"
+    },
+    "pt-PT": {
+      "source": "circle/countries/pt.svg",
+      "sha256": "e7a6c77adaed5bb60f4ae190705adf2ca85db05670e5c5ab7021d71198ceb45b"
+    },
+    "zh-Hant": {
+      "source": "circle/other/locales/tw.svg",
+      "sha256": "03b17773a32fc7112c3bf8e746562f75ed4d44b763b4f9e210450fd5fbd8fa45"
+    },
+    "ca": {
+      "source": "circle/states/es-ct.svg",
+      "sha256": "2dc5f3e33c2224b447c3c78e5ac45ad14080dcfc3ec8f8d6f48d69f4df792842"
+    },
+    "hr": {
+      "source": "circle/languages/hr.svg",
+      "sha256": "77d8c94bd03945f1c6b4acbc1bc3de3b9c7cafc8555d0874941f30bbb7ec509c"
+    },
+    "hu": {
+      "source": "circle/languages/hu.svg",
+      "sha256": "f93a95432770524a37dbaaada427ff7a4d3fdccbf0a460aedd1eefee3754c484"
+    },
+    "sl": {
+      "source": "circle/languages/sl.svg",
+      "sha256": "bad497b47e9f7cff4b1def5be3c97a3f0bba0fab57f1d14cd7618cc1e8094a9c"
+    },
     "es": {
       "source": "circle/languages/es.svg",
       "sha256": "f0dc04a5720a537dc4b03be4e40ea422c31d50b7550c4075d64e6d7b1849f662"

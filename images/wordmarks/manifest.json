@@ -1,5 +1,5 @@
 {
-  "appStoreRelease": "1.0.63",
+  "appStoreRelease": "1.0.64",
   "locales": {
     "en": {
       "appStoreLocale": "en-US",
@@ -17,6 +17,54 @@
       "height": 22,
       "sha256": "35d7742406cdf36ab6878cd6265556158b047cca6bc16aa6cb5228b95f2720ec"
     },
+    "en-AU": {
+      "appStoreLocale": "en-AU",
+      "name": "Chess Best Next Move",
+      "image": "images/wordmark.svg",
+      "width": 224,
+      "height": 22,
+      "sha256": "35d7742406cdf36ab6878cd6265556158b047cca6bc16aa6cb5228b95f2720ec"
+    },
+    "en-CA": {
+      "appStoreLocale": "en-CA",
+      "name": "Chess Best Next Move",
+      "image": "images/wordmark.svg",
+      "width": 224,
+      "height": 22,
+      "sha256": "35d7742406cdf36ab6878cd6265556158b047cca6bc16aa6cb5228b95f2720ec"
+    },
+    "ca": {
+      "appStoreLocale": "ca",
+      "name": "Escacs: La Millor Jugada",
+      "image": "images/wordmarks/ca.svg",
+      "width": 224,
+      "height": 24,
+      "sha256": "b70a747f4b61357ca5fcc7e4285a20bbf5a757eacc88c1c6b8dd3216b34ef3a2"
+    },
+    "hr": {
+      "appStoreLocale": "hr",
+      "name": "Šah: Najbolji potez",
+      "image": "images/wordmarks/hr.svg",
+      "width": 224,
+      "height": 38,
+      "sha256": "ed7ceed018fbba3932ed85e4c2dfef9ed858104e06bbf9164d440081d87a96b3"
+    },
+    "hu": {
+      "appStoreLocale": "hu",
+      "name": "Sakk: A legjobb lépés",
+      "image": "images/wordmarks/hu.svg",
+      "width": 224,
+      "height": 28,
+      "sha256": "b924d15fdd05a55a3ed94cc9ddd9a384d2f123baee3fbb8d9d1f528bc414afaf"
+    },
+    "sl": {
+      "appStoreLocale": "sl-SI",
+      "name": "Šah: Najboljša poteza",
+      "image": "images/wordmarks/sl.svg",
+      "width": 224,
+      "height": 33,
+      "sha256": "38f08347689b3fcadd4e7e8eec0d8d28e2a52b2fac52b581806f658f11ec7850"
+    },
     "es": {
       "appStoreLocale": "es-ES",
       "name": "Ajedrez: La mejor jugada",
@@ -32,6 +80,14 @@
       "width": 224,
       "height": 24,
       "sha256": "e43a44c7f5566a694644a8982883a537bcdbd3329787012a0b773d9cb23c8dba"
+    },
+    "pt-PT": {
+      "appStoreLocale": "pt-PT",
+      "name": "Xadrez: Melhor Jogada",
+      "image": "images/wordmarks/pt-PT.svg",
+      "width": 224,
+      "height": 25,
+      "sha256": "57577ae0db701f78a24c96f194741a5ad55b7853787cb9bca51222a492761a4f"
     },
     "pt-BR": {
       "appStoreLocale": "pt-BR",
@@ -232,6 +288,14 @@
       "width": 224,
       "height": 27,
       "sha256": "eb39904673e374fad153e0bed513f928d46ae3f7f605ff0669b851420eb019b9"
+    },
+    "zh-Hant": {
+      "appStoreLocale": "zh-Hant",
+      "name": "西洋棋：最佳下一步",
+      "image": "images/wordmarks/zh-Hant.svg",
+      "width": 224,
+      "height": 25,
+      "sha256": "f46c4e048aedd163e14df5c19aafb3a4fa72deccdf6327d3e1f66283c269b85a"
     },
     "zh-Hans": {
       "appStoreLocale": "zh-Hans",
