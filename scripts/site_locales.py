@@ -1,7 +1,8 @@
 """Website languages and their source App Store localizations."""
 
 STORE_LOCALES = {
-    'en-US': ('en', 'English'),
+    'en-US': ('en', 'English (US)'),
+    'en-GB': ('en-GB', 'English (UK)'),
     'es-ES': ('es', 'Español (España)'),
     'es-MX': ('es-MX', 'Español (Latinoamérica)'),
     'pt-BR': ('pt-BR', 'Português (Brasil)'),

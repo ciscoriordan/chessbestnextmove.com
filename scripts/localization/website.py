@@ -18,6 +18,7 @@ import requests
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / 'scripts'))
 from site_locales import LANGUAGES, RTL_LANGUAGES
+from regional_english import adapt
 
 DATA = ROOT / 'localization'
 ORIGIN = 'https://' + (ROOT / 'CNAME').read_text().strip()
@@ -25,7 +26,7 @@ APP_NAME = 'Chess Best Next Move'
 DEEPL_TARGETS = {'es': 'ES', 'es-MX': 'ES-419', 'pt-BR': 'PT-BR', 'fr': 'FR', 'de': 'DE',
                  'it': 'IT', 'tr': 'TR', 'hi': 'HI', 'pl': 'PL', 'nl': 'NL', 'da': 'DA', 'id': 'ID',
                  'ru': 'RU', 'th': 'TH', 'ms': 'MS', 'ko': 'KO', 'zh-Hans': 'ZH-HANS', 'ja': 'JA', 'fr-CA': 'FR-CA'}
-TARGETS = (*DEEPL_TARGETS, 'sv', 'el', 'ar', 'he', 'ro', 'nb', 'fi', 'sk', 'uk', 'cs', 'vi', 'fil')
+TARGETS = (*DEEPL_TARGETS, 'sv', 'el', 'ar', 'he', 'ro', 'nb', 'fi', 'sk', 'uk', 'cs', 'vi', 'fil', 'en-GB')
 PAGES = ['index.html','support.html','privacy.html','terms.html','source.html','samples.html','404.html']
 BLOCKS = {'title','h1','h2','h3','h4','p','li','dt','dd','th','td','button','figcaption'}
 CONTEXT = f'Translate the interface and website of {APP_NAME}, an iPhone and iPad app for studying chess positions from screenshots. Keep {APP_NAME}, Motomatic LLC, Stockfish, App Store, Siri, VoiceOver, TestFlight, GPLv3 and URLs unchanged. Use Apple official terminology for Photos, Shortcuts, Settings, Control Center, Action button, Back Tap and Apple Account. Translate chess terms as chess, not business. Use natural, concise language and normal capitalization for the target language. Preserve all HTML tags and attributes.'
@@ -203,6 +204,9 @@ def build(source, draft=False):
     # Validate the complete translation set before replacing any published page.
     translations={}
     for locale in TARGETS:
+        if locale.startswith('en-'):
+            translations[locale]={k:adapt(item['source'],locale) for k,item in source.items()}
+            continue
         raw_path=DATA/'deepl'/f'{locale}.json'
         raw=json.loads(raw_path.read_text()) if raw_path.exists() else {}
         review_path=DATA/'reviewed'/f'{locale}.json'

@@ -381,6 +381,17 @@
       "appBuild": "2",
       "sourceTag": "v1.0.62-build.2",
       "sourceCommit": "be761c8b2262291ea829468d63c774d183a9f91c"
+    },
+    "en-GB": {
+      "image": "en-GB.webp",
+      "sourceSHA256": "7c6f6742a632f77774e08bddaa053cad15d0536e7f1b126e02870d65d3afbe51",
+      "captureLocale": "en-GB",
+      "webSHA256": "405552bf866a6cc5dff2c54ead914a6302ad920ef01a89c2b5e5afaf3843e330",
+      "capturedAt": "2026-12-28T09:36:11.658836+00:00",
+      "appVersion": "1.0.63",
+      "appBuild": "1",
+      "sourceTag": "v1.0.63",
+      "sourceCommit": "71e1728d4bf6819308d4b561ba47bad3c13b6bdc"
     }
   },
   "appBuild": "2"

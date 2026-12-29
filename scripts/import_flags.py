@@ -11,6 +11,7 @@ import xml.etree.ElementTree as ET
 ROOT = Path(__file__).resolve().parents[1]
 FILES = {
     'en': 'circle/languages/en-us.svg',
+    'en-GB': 'circle/countries/gb.svg',
     'es': 'circle/languages/es.svg',
     'es-MX': 'circle/languages/es-mx.svg',
     'pt-BR': 'circle/countries/br.svg',

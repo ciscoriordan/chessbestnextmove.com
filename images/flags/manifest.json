@@ -7,6 +7,10 @@
       "source": "circle/languages/en-us.svg",
       "sha256": "3cd590a556478a120ab045abcfec4e6f9e6a3bd6a88e52495308e442792eeeee"
     },
+    "en-GB": {
+      "source": "circle/countries/gb.svg",
+      "sha256": "3d97c9e93d559db206081ae23e74298791e0c33c49e704072c21e5c4cb60d7c2"
+    },
     "es": {
       "source": "circle/languages/es.svg",
       "sha256": "f0dc04a5720a537dc4b03be4e40ea422c31d50b7550c4075d64e6d7b1849f662"

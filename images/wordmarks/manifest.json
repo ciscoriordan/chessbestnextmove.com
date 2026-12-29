@@ -1,8 +1,16 @@
 {
-  "appStoreRelease": "1.0.61",
+  "appStoreRelease": "1.0.63",
   "locales": {
     "en": {
       "appStoreLocale": "en-US",
+      "name": "Chess Best Next Move",
+      "image": "images/wordmark.svg",
+      "width": 224,
+      "height": 22,
+      "sha256": "35d7742406cdf36ab6878cd6265556158b047cca6bc16aa6cb5228b95f2720ec"
+    },
+    "en-GB": {
+      "appStoreLocale": "en-GB",
       "name": "Chess Best Next Move",
       "image": "images/wordmark.svg",
       "width": 224,

@@ -180,7 +180,10 @@ leave the device; keep saying so.
 
 ## Current release and content
 
-All 32 website languages use screenshots from version 1.0.62 build 2
+British English uses the native iPhone, iPad and Watch captures from version 1.0.63 at
+`/en-GB/`. The website generator applies `scripts/localization/regional_english.py` to
+the English source across all seven pages. US English remains at the root.
+The other 32 website locales use screenshots from version 1.0.62 build 2
 (`v1.0.62-build.2`). The 31 App Store locales use their release captures. Filipino
 uses a separate native capture from the same build. Canadian French has its own
 `/fr-CA/` pages and language flag, separate from France at `/fr/`.

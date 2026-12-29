@@ -6787,6 +6787,218 @@
           }
         }
       }
+    },
+    "en-GB": {
+      "result": {
+        "appVersion": "1.0.63",
+        "appBuild": "1",
+        "sourceTag": "v1.0.63",
+        "sourceCommit": "71e1728d4bf6819308d4b561ba47bad3c13b6bdc",
+        "sourceImage": "iPhone_6.9_Result.png",
+        "sourceSHA256": "23b42d1dfd174fbabf499a32a623c52f24dfc07187e2daecab0492f955d78cd2",
+        "presentation": "native-capture",
+        "captureLocale": "en-GB",
+        "reviewedArtworkSHA256": "02591d4e113eebf00dd2fe4ee1b882b36cb0f800a37b3f423c0d03f2e38f2424",
+        "capturedAt": "2026-12-28T09:29:50.500671Z",
+        "images": {
+          "result-thumb": {
+            "image": "en-GB/result-thumb.webp",
+            "dimensions": [
+              560,
+              1217
+            ],
+            "sha256": "1cb7def67b92e9f9937529ce46e1f5c879598a4b2dd6310683aa91961b69efaf"
+          },
+          "result": {
+            "image": "en-GB/result.webp",
+            "dimensions": [
+              690,
+              1500
+            ],
+            "sha256": "31e1ceb7e9a56ddae72e4c3cee8d1e61508b7fbfba0c64ff3171e49166c8aff7"
+          }
+        }
+      },
+      "mate": {
+        "appVersion": "1.0.63",
+        "appBuild": "1",
+        "sourceTag": "v1.0.63",
+        "sourceCommit": "71e1728d4bf6819308d4b561ba47bad3c13b6bdc",
+        "sourceImage": "iPhone_6.9_Mate.png",
+        "sourceSHA256": "c51d7808fa443dba03a7e9908d11ddf1163d3e6ee7c2dbf9e5b3ddd3515d9d0c",
+        "presentation": "native-capture",
+        "captureLocale": "en-GB",
+        "reviewedArtworkSHA256": "ec51c06b20a3b3bfa7e1af7c518b607fc3e8a10d12b768e7b9cf0749aea59356",
+        "capturedAt": "2026-12-28T09:29:50.499671Z",
+        "images": {
+          "mate-thumb": {
+            "image": "en-GB/mate-thumb.webp",
+            "dimensions": [
+              560,
+              1217
+            ],
+            "sha256": "749572adfb6ac7a6593a36662d432c2c30c79753f5f9090080a9739fdebbe012"
+          },
+          "mate": {
+            "image": "en-GB/mate.webp",
+            "dimensions": [
+              690,
+              1500
+            ],
+            "sha256": "7095bbb7d2ec7b030116556b385809c1873e37a7d173b3d1430d92bd1fc6c597"
+          }
+        }
+      },
+      "readout": {
+        "appVersion": "1.0.63",
+        "appBuild": "1",
+        "sourceTag": "v1.0.63",
+        "sourceCommit": "71e1728d4bf6819308d4b561ba47bad3c13b6bdc",
+        "sourceImage": "iPhone_6.9_Readout.png",
+        "sourceSHA256": "62a0fad137af908123485dac788ee917e3df397b3fe7b2db64583899b3664868",
+        "presentation": "native-capture",
+        "captureLocale": "en-GB",
+        "reviewedArtworkSHA256": "0456afa07395df6d7e463ce71841706945866daaf3a3829072ed32fe4c5a4837",
+        "capturedAt": "2026-12-28T09:29:50.498671Z",
+        "images": {
+          "readout-thumb": {
+            "image": "en-GB/readout-thumb.webp",
+            "dimensions": [
+              560,
+              1217
+            ],
+            "sha256": "c62a34614e3a7e79e7b50887290cd1978503be2e626816a7b8f58dbdbb7496f2"
+          },
+          "readout": {
+            "image": "en-GB/readout.webp",
+            "dimensions": [
+              690,
+              1500
+            ],
+            "sha256": "00765002f65dfd2b60c33ab722b35be9bfdf4469557e6d6f3031f4a0207d8234"
+          }
+        }
+      },
+      "home": {
+        "appVersion": "1.0.63",
+        "appBuild": "1",
+        "sourceTag": "v1.0.63",
+        "sourceCommit": "71e1728d4bf6819308d4b561ba47bad3c13b6bdc",
+        "sourceImage": "iPhone_6.9_Home.png",
+        "sourceSHA256": "bf37d901f48f3a79eb06c4604613aa08623a48d82bfb531c0cf8dbc7cdf1aa06",
+        "presentation": "native-capture",
+        "captureLocale": "en-GB",
+        "reviewedArtworkSHA256": "d0899092877be34c4c6288c2d2aebc28b832e8fcb80a06768a5427754907caad",
+        "capturedAt": "2026-12-28T09:29:50.497671Z",
+        "images": {
+          "home-thumb": {
+            "image": "en-GB/home-thumb.webp",
+            "dimensions": [
+              560,
+              1217
+            ],
+            "sha256": "b6712acee49d182979f6c18e12dea5664e21575515b1c0efeb1f46e5a85dcf9e"
+          },
+          "home": {
+            "image": "en-GB/home.webp",
+            "dimensions": [
+              690,
+              1500
+            ],
+            "sha256": "19c1b3286f1eba317643ecf9de50564a974251c511bbc5397cc4478c3fceed01"
+          }
+        }
+      },
+      "settings": {
+        "appVersion": "1.0.63",
+        "appBuild": "1",
+        "sourceTag": "v1.0.63",
+        "sourceCommit": "71e1728d4bf6819308d4b561ba47bad3c13b6bdc",
+        "sourceImage": "iPhone_6.9_Settings.png",
+        "sourceSHA256": "0df4a8204975e216b9b76f4f649203e4bf24f85cf30cbf7435de91b653df7f29",
+        "presentation": "native-capture",
+        "captureLocale": "en-GB",
+        "reviewedArtworkSHA256": "8005ba0ba5a4fa887181fa9f512e7d08eaf23812527bde2b55e6aa3234638de0",
+        "capturedAt": "2026-12-28T09:29:50.496671Z",
+        "images": {
+          "settings-thumb": {
+            "image": "en-GB/settings-thumb.webp",
+            "dimensions": [
+              560,
+              1217
+            ],
+            "sha256": "baaaa65ee303ca85866c4ea2b5c9a8eeda646d1f64bc4cd5477f9f9ca9e2666e"
+          },
+          "settings": {
+            "image": "en-GB/settings.webp",
+            "dimensions": [
+              690,
+              1500
+            ],
+            "sha256": "93acf80d7d51e5ce681b397ebb97db7893279837d40c09150ac63af7a28c8373"
+          }
+        }
+      },
+      "ipad-result": {
+        "appVersion": "1.0.63",
+        "appBuild": "1",
+        "sourceTag": "v1.0.63",
+        "sourceCommit": "71e1728d4bf6819308d4b561ba47bad3c13b6bdc",
+        "sourceImage": "iPad_Pro_13_Result.png",
+        "sourceSHA256": "5e44f7bb78e17a6ae8c0b46fac33ac008d9a4d2e82eef21a568bf49a72aacd19",
+        "presentation": "native-capture",
+        "captureLocale": "en-GB",
+        "reviewedArtworkSHA256": "f1a60cf366756decc98d9c4463612e3ed205180fa1e1d4e2bdfcb182be773e00",
+        "capturedAt": "2026-12-28T09:29:50.500671Z",
+        "images": {
+          "ipad-result-thumb": {
+            "image": "en-GB/ipad-result-thumb.webp",
+            "dimensions": [
+              560,
+              747
+            ],
+            "sha256": "07e293b7c0c314060263a127ef4a828aaa0fa3bd3f49299d481932b3a429704d"
+          },
+          "ipad-result": {
+            "image": "en-GB/ipad-result.webp",
+            "dimensions": [
+              1125,
+              1500
+            ],
+            "sha256": "b8d19127bb70952caffabe006a4395b16735b8cc51086aeef45297e9beb6ace3"
+          }
+        }
+      },
+      "ipad-mate": {
+        "appVersion": "1.0.63",
+        "appBuild": "1",
+        "sourceTag": "v1.0.63",
+        "sourceCommit": "71e1728d4bf6819308d4b561ba47bad3c13b6bdc",
+        "sourceImage": "iPad_Pro_13_Mate.png",
+        "sourceSHA256": "91e56cc0b6f06561dd0184621566d9765c28146c8f7284ce10db5c759336cf3d",
+        "presentation": "native-capture",
+        "captureLocale": "en-GB",
+        "reviewedArtworkSHA256": "0e29a22d3a2e142bf8d859bba3fce952d00c88bc57198b40db3742adf23cffb8",
+        "capturedAt": "2026-12-28T09:29:50.499671Z",
+        "images": {
+          "ipad-mate-thumb": {
+            "image": "en-GB/ipad-mate-thumb.webp",
+            "dimensions": [
+              560,
+              747
+            ],
+            "sha256": "00c7412bc68fd936d3efd9bd994cf48c31e003542d92ffa6bcbe2efab9908ba0"
+          },
+          "ipad-mate": {
+            "image": "en-GB/ipad-mate.webp",
+            "dimensions": [
+              1125,
+              1500
+            ],
+            "sha256": "0e4e73df313974e7c007be8263b7bab612fc8bdc4cc7125504e1e1dbce45c025"
+          }
+        }
+      }
     }
   },
   "appBuild": "2"

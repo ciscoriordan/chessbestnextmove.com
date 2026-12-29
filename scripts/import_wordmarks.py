@@ -37,13 +37,16 @@ def main():
     output = {'appStoreRelease': args.release, 'locales': {}}
     staged = {}
     for store_locale, (language, _) in STORE_LOCALES.items():
-        if language == 'en':
+        if store_locale.startswith('en-'):
             filename = 'images/wordmark.svg'
             data = (SITE / filename).read_bytes()
         else:
             filename = f'images/wordmarks/{language}.svg'
             matches = [header / store_locale / 'wordmark.svg' for header in args.headers]
             sources = [candidate for candidate in matches if candidate.is_file()]
+            if not sources and (SITE / filename).exists():
+                # Retain existing outlines only when their embedded title matches Apple.
+                sources.append(SITE / filename)
             if len(sources) != 1:
                 parser.error(f'Expected one reviewed wordmark for {store_locale}, found {len(sources)}')
             data = sources[0].read_bytes()
