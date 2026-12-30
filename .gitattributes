@@ -1,0 +1,2 @@
+# Patch context lines, including the single space for a blank line, must stay byte-identical.
+downloads/*.patch.txt -text whitespace=-blank-at-eol

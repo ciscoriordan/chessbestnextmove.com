@@ -11,6 +11,7 @@ import tempfile
 
 from PIL import Image
 from site_locales import CAPTURE_FALLBACKS, CAPTURE_LOCALES
+from source_downloads import records
 
 SITE = Path(__file__).resolve().parents[1]
 OUT = SITE / 'images/screens'
@@ -51,11 +52,10 @@ def pinned_build(release, source_commit):
 
 
 def public_source_commit(tag, preview_source=None):
-    """Record the public corresponding-source tag, not an internal capture checkout."""
+    """Resolve the published archive, or a clean tagged preview before publication."""
     reference = 'refs/tags/' + tag
     if preview_source is not None:
         # Keep the candidate commit separate from any private capture checkout.
-        # The default path still requires the public remote, including for release imports.
         def git(*args):
             return subprocess.check_output(['git', '-C', str(preview_source), *args], text=True).strip()
         commit = git('rev-parse', '--verify', reference + '^{commit}')
@@ -66,12 +66,10 @@ def public_source_commit(tag, preview_source=None):
         build = re.search(r'^\s*CURRENT_PROJECT_VERSION:\s*"(\d+)"', project, re.MULTILINE).group(1)
         validate_source_tag(tag, version, build)
         return commit
-    response = subprocess.check_output([
-        'git', 'ls-remote', 'https://github.com/ciscoriordan/chess-best-move.git',
-        reference, reference + '^{}'], text=True)
-    refs = {name: commit for commit, name in (row.split() for row in response.splitlines())}
-    assert reference in refs, 'Publish the corresponding-source tag before importing screenshots'
-    return refs.get(reference + '^{}', refs[reference])
+    manifest = records()
+    if tag not in manifest:
+        raise ValueError(f'Publish the corresponding source archive for {tag} before importing screenshots')
+    return manifest[tag]['commit']
 
 
 def write_screen(staged, locale, stem, source):

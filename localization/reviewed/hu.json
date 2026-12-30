@@ -2537,12 +2537,6 @@
     "origin": "Localized website copy with app terminology review",
     "reviewedAt": "2026-12-29T04:34:51.494370+00:00"
   },
-  "317369715cc1b313d06b": {
-    "source": "Under GPLv3 you may run the app, study how it works, change it, and share copies of it, changed or unchanged, as long as you follow GPLv3’s conditions when you share. The Corresponding Source of each App Store version, as section 1 of GPLv3 defines it, is published at <a href=\"https://github.com/ciscoriordan/chess-best-move\">https://github.com/ciscoriordan/chess-best-move</a>, with a tag for each version. See the <a href=\"source.html\">Source Code</a> page.",
-    "translation": "A GPLv3 keretében futtathatja az alkalmazást, tanulmányozhatja működését, módosíthatja, valamint megoszthatja annak másolatait, legyenek azok módosítottak vagy sem, amennyiben a megosztás során betartja a GPLv3 feltételeit. Az App Store-ban elérhető verziók Minőségi Forráskódja, ahogy a GPLv3 1. szakasza definiálja, a <a href=\"https://github.com/ciscoriordan/chess-best-move\">https://github.com/ciscoriordan/chess-best-move</a> címen érhető el, verziónkénti címkékkel. Lásd a <a href=\"source.html\">Forráskód</a> oldalt.",
-    "origin": "Localized website copy with app terminology review",
-    "reviewedAt": "2026-12-29T04:34:51.494370+00:00"
-  },
   "6ad200022454e6537f13": {
     "source": "GPLv3 and these terms fit together as follows:",
     "translation": "A GPLv3 és a jelen feltételek az alábbiak szerint kapcsolódnak egymáshoz.",
@@ -2903,12 +2897,6 @@
     "origin": "Localized website copy with app terminology review",
     "reviewedAt": "2026-12-29T04:34:51.494370+00:00"
   },
-  "75b6aca9e9cc62de5609": {
-    "source": "Chess Best Next Move is distributed under the GNU General Public License version 3 (GPLv3), and the source code of every App Store version is public, as GPLv3 requires.",
-    "translation": "A Chess Best Next Move a GNU General Public License 3. verziója (GPLv3) alatt terjeszthető, és az App Store-ban elérhető verziók forráskódja nyilvános, ahogy a GPLv3 előírja.",
-    "origin": "Localized website copy with app terminology review",
-    "reviewedAt": "2026-12-29T04:34:51.494370+00:00"
-  },
   "9fbbafac5955ac01e497": {
     "source": "<a href=\"#license\">The License</a>",
     "translation": "<a href=\"#license\">A licenc</a>",
@@ -2918,12 +2906,6 @@
   "85f21feabe9e7791c083": {
     "source": "<a href=\"#repository\">Where to Get the Source</a>",
     "translation": "<a href=\"#repository\">Hol szerezhető be a forráskód</a>",
-    "origin": "Localized website copy with app terminology review",
-    "reviewedAt": "2026-12-29T04:34:51.494370+00:00"
-  },
-  "57fafecca786b2a07fd8": {
-    "source": "<a href=\"#contents\">What the Repository Contains</a>",
-    "translation": "<a href=\"#contents\">Mit tartalmaz a tárhely</a>",
     "origin": "Localized website copy with app terminology review",
     "reviewedAt": "2026-12-29T04:34:51.494370+00:00"
   },
@@ -2975,51 +2957,9 @@
     "origin": "Localized website copy with app terminology review",
     "reviewedAt": "2026-12-29T04:34:51.494370+00:00"
   },
-  "ec71ada4e0fff7156607": {
-    "source": "<a href=\"https://github.com/ciscoriordan/chess-best-move\">github.com/ciscoriordan/chess-best-move</a>",
-    "translation": "<a href=\"https://github.com/ciscoriordan/chess-best-move\">github.com/ciscoriordan/chess-best-move</a>",
-    "origin": "Localized website copy with app terminology review",
-    "reviewedAt": "2026-12-29T04:34:51.494370+00:00"
-  },
-  "b11bc38212db05465322": {
-    "source": "Each App Store version of Chess Best Next Move has its own tag in the repository, so you can get the exact source of the version on your device. A tag is named <code>v</code> followed by the version number shown in the app under Settings &gt; About &gt; Version, without the build number in parentheses: for example, <code>v1.0</code> for “1.0 (3)”. Tags are never removed, so the source of older versions stays available. Starting with 1.0.54 (2), subsequent builds include the build number in the tag, for example v1.0.54-build.2. Settings &gt; About &gt; Licenses links to the source of the running build.",
-    "translation": "Minden App Store-ban elérhető Chess Best Next Move verzió saját címkével (tag) rendelkezik a kódtárhelyen, így pontosan megkaphatja az eszközén futó verzió forráskódját. A címke neve a <code>v</code> előtaggal kezdődik, amelyet az app Beállítások &gt; Névjegy &gt; Verzió menüpontjában megjelenő verziószám követ, a zárójelben szereplő buildszám nélkül: például <code>v1.0</code> a „1.0 (3)” esetén. A címkék sosem kerülnek törlésre, így a régebbi verziók forráskódja is továbbra is elérhető marad. A 1.0.54 (2) verziótól kezdve a későbbi buildek címkéi már tartalmazzák a buildszámot is, például v1.0.54-build.2. A Beállítások &gt; Névjegy &gt; Licencmenü a futó build forráskódjára mutat.",
-    "origin": "Localized website copy with app terminology review",
-    "reviewedAt": "2026-12-29T04:34:51.494370+00:00"
-  },
-  "45e5849c4c87a83b90d0": {
-    "source": "In the app, Settings &gt; About &gt; Licenses links to the source code of that version, and Settings &gt; About &gt; Chess engine links to it again, together with the one change the app makes to Stockfish. Both links are built from the version the app is running, so each copy of the app points at its own source. The App Store description links to this page.",
-    "translation": "Az alkalmazásban a Beállítások &gt; Névjegy &gt; Licencmenetek a megfelelő verzió forráskódjára mutat, a Beállítások &gt; Névjegy &gt; Sakkmotor pedig ismét erre, valamint az alkalmazás által a Stockfishben végrehajtott egyetlen módosításra. Mindkét hivatkozás az alkalmazás futó verziójából készül, így az alkalmazás minden példányának saját forráskódjára mutat. Az App Store leírása erre az oldalra mutat.",
-    "origin": "Localized website copy with app terminology review",
-    "reviewedAt": "2026-12-29T04:34:51.494370+00:00"
-  },
-  "148aa1c36d8dbd02535a": {
-    "source": "What the Repository Contains",
-    "translation": "Mit tartalmaz a tárhely",
-    "origin": "Localized website copy with app terminology review",
-    "reviewedAt": "2026-12-29T04:34:51.494370+00:00"
-  },
-  "710cea57cc5da31e6dbe": {
-    "source": "The repository holds the source needed to build the app: the app’s Swift code, its Swift packages for chess rules, the engine (with the Stockfish 19 source) and board recognition, the XcodeGen file (<code>project.yml</code>) that generates the Xcode project, and the build scripts. The piece recognition model is included as its Core ML model package (<code>PieceClassifier.mlpackage</code>) and the compiled model the app loads, and Stockfish’s network as the file <code>nn-1a298aa575a0.nnue</code>. The README lists the tools and the steps to build the app with Xcode on a Mac.",
-    "translation": "A tárhely tartalmazza az alkalmazás építéséhez szükséges forráskódot: az alkalmazás Swift kódját, a sakk szabályaihoz kapcsolódó Swift csomagokat, a motort (a Stockfish 19 forráskódjával) és a tábla felismerést, valamint az Xcode projektet generáló XcodeGen fájlt (<code>project.yml</code>) és a build szkripteket. A bábúfelismerő modell a Core ML modellcsomagként (<code>PieceClassifier.mlpackage</code>) és az alkalmazás által betöltött fordított modellként van beágyazva, a Stockfish hálózata pedig az <code>nn-1a298aa575a0.nnue</code> nevű fájlban található. A README fájl felsorolja a szükséges eszközöket és a lépéseket az alkalmazás Macen történő Xcode-ban való építéséhez.",
-    "origin": "Localized website copy with app terminology review",
-    "reviewedAt": "2026-12-29T04:34:51.494370+00:00"
-  },
-  "6e878e4341b8e8672308": {
-    "source": "Development material that is not needed to build the app is left out, including the program and the images used to train the recognition model. The README describes exactly what the repository contains.",
-    "translation": "A fejlesztési anyagok, amelyek nem szükségesek az alkalmazás elkészítéséhez, kimaradtak, beleértve a programot és azokat a képeket, amelyeket a felismerő modell betanítására használtak. A README pontosan leírja, hogy a tároló mit tartalmaz.",
-    "origin": "Localized website copy with app terminology review",
-    "reviewedAt": "2026-12-29T04:34:51.494370+00:00"
-  },
   "b4a33a9b3c6f30089964": {
     "source": "From version 1.0.25, the source also includes the Apple Watch companion, watch-face complications and the local communication code shared with iPhone. Recognition and Stockfish remain in the iPhone app.",
     "translation": "A 1.0.25-ös verziótól a forráskód tartalmazza az Apple Watch kiegészítő alkalmazást, a órafelület-komplikációkat, valamint az iPhone-nal megosztott helyi kommunikációs kódot is. A felismerés és a Stockfish továbbra is az iPhone-alkalmazásban marad.",
-    "origin": "Localized website copy with app terminology review",
-    "reviewedAt": "2026-12-29T04:34:51.494370+00:00"
-  },
-  "fe11d23eefee62b5eba8": {
-    "source": "The recognition model was trained on rendered board images, and some of the board and piece art used to render them is published under licenses that ask for credit. <code>NOTICE.md</code> in the repository names those sets, their authors and their licenses. None of that art is in the repository or in the app: only the trained model ships.",
-    "translation": "A felismerő modellt renderelt sakkéttáblaképeken tanították, és a rendereléshez használt tábla- és bábudizájn egy része olyan licenc alatt érhető el, amely hivatkozást kér. A tárhelyen található <code>NOTICE.md</code> fájl megnevezi ezeket a készleteket, szerzőiket és licencüket. Ezen művészi elemek egyikét sem tartalmazza a tárhely vagy az alkalmazás: kizárólag a betanított modellt szállítjuk.",
     "origin": "Localized website copy with app terminology review",
     "reviewedAt": "2026-12-29T04:34:51.494370+00:00"
   },
@@ -3074,12 +3014,6 @@
   "46889b43bcb45d68e282": {
     "source": "Modification",
     "translation": "Módosítás",
-    "origin": "Localized website copy with app terminology review",
-    "reviewedAt": "2026-12-29T04:34:51.494370+00:00"
-  },
-  "14cd3bf725677eed7970": {
-    "source": "Chess Best Next Move includes a small modification of Stockfish 19. On September 13, 2026, <code>src/shm.h</code> was changed so that an app embedding Stockfish can turn off its cross-process shared-memory store for the neural network. That store creates files in <code>/tmp</code>, a socket server thread and an exit handler. With the store turned off, the network is kept in ordinary app memory, which is Stockfish’s existing fallback. Without the switch, the source behaves exactly like the release. The change is documented in the <a href=\"https://github.com/ciscoriordan/chess-best-move\">repository</a>.",
-    "translation": "A Chess Best Next Move a Stockfish 19 egy kis módosítását tartalmazza. 2026. szeptember 13-án a <code>src/shm.h</code> fájl módosításával lehetővé vált, hogy a Stockfishet beágyazó alkalmazás kikapcsolja a neurális hálózat számára fenntartott, folyamatok közötti megosztott memóriát. Ez a tároló fájlokat hoz létre a <code>/tmp</code> könyvtárban, valamint egy szerver szálát és egy kilépési kezelőt indít. Amikor a tároló kikapcsolva van, a hálózat a szokásos alkalmazási memóriában marad, ami a Stockfish meglévő tartalék megoldása. A kapcsoló nélkül a forráskód pontosan úgy viselkedik, mint a kiadott verzió. A módosításról a <a href=\"https://github.com/ciscoriordan/chess-best-move\">tárhelyen</a> olvashat.",
     "origin": "Localized website copy with app terminology review",
     "reviewedAt": "2026-12-29T04:34:51.494370+00:00"
   },
@@ -3346,5 +3280,23 @@
     "translation": "Ez az oldal nem létezik a Chess Best Next Move weboldalon.",
     "origin": "Localized website copy with app terminology review",
     "reviewedAt": "2026-12-29T04:34:51.494370+00:00"
+  },
+  "1c0ee822f74d8ea180bd": {
+    "source": "Download the source code for your version and build.",
+    "translation": "Töltse le a verziójának és a buildszámának megfelelő forráskódot.",
+    "origin": "Website source archive migration",
+    "reviewedAt": "2026-12-30"
+  },
+  "aa8621c6d7b44e80eca0": {
+    "source": "Under GPLv3 you may run the app, study how it works, change it, and share copies of it, changed or unchanged, as long as you follow GPLv3’s conditions when you share. <a href=\"source.html#repository\">Download the source code for your version and build.</a>",
+    "translation": "A GPLv3 keretében futtathatja az alkalmazást, tanulmányozhatja működését, módosíthatja, valamint megoszthatja annak másolatait, legyenek azok módosítottak vagy sem, amennyiben a megosztás során betartja a GPLv3 feltételeit. <a href=\"source.html#repository\">Töltse le a verziójának és a buildszámának megfelelő forráskódot.</a>",
+    "origin": "Website source archive migration",
+    "reviewedAt": "2026-12-30"
+  },
+  "76f33c333535f5655bbf": {
+    "source": "Chess Best Next Move includes a small modification of Stockfish 19. On September 13, 2026, <code>src/shm.h</code> was changed so that an app embedding Stockfish can turn off its cross-process shared-memory store for the neural network. That store creates files in <code>/tmp</code>, a socket server thread and an exit handler. With the store turned off, the network is kept in ordinary app memory, which is Stockfish’s existing fallback. Without the switch, the source behaves exactly like the release.",
+    "translation": "A Chess Best Next Move a Stockfish 19 egy kis módosítását tartalmazza. 2026. szeptember 13-án a <code>src/shm.h</code> fájl módosításával lehetővé vált, hogy a Stockfishet beágyazó alkalmazás kikapcsolja a neurális hálózat számára fenntartott, folyamatok közötti megosztott memóriát. Ez a tároló fájlokat hoz létre a <code>/tmp</code> könyvtárban, valamint egy szerver szálát és egy kilépési kezelőt indít. Amikor a tároló kikapcsolva van, a hálózat a szokásos alkalmazási memóriában marad, ami a Stockfish meglévő tartalék megoldása. A kapcsoló nélkül a forráskód pontosan úgy viselkedik, mint a kiadott verzió.",
+    "origin": "Website source archive migration",
+    "reviewedAt": "2026-12-30"
   }
 }

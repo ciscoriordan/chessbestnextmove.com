@@ -321,13 +321,6 @@
     "source": "Requires",
     "translation": "Requisitos"
   },
-  "148aa1c36d8dbd02535a": {
-    "origin": "deepl-reviewed",
-    "reason": "Reviewed against the English source for natural Spanish, Apple and app interface terminology, chess meaning, exact purchase-credit rules, legal meaning, and preserved HTML links.",
-    "reviewedAt": "2026-10-15T02:48:42.239564+00:00",
-    "source": "What the Repository Contains",
-    "translation": "Qué contiene el repositorio"
-  },
   "154af6aecc9ab3d9848f": {
     "origin": "deepl-reviewed",
     "reason": "Reviewed against the English source for natural Spanish, Apple and app interface terminology, chess meaning, exact purchase-credit rules, legal meaning, and preserved HTML links.",
@@ -727,13 +720,6 @@
     "source": "VoiceOver and larger text",
     "translation": "VoiceOver y texto más grande"
   },
-  "317369715cc1b313d06b": {
-    "origin": "deepl-reviewed",
-    "reason": "Reviewed against the English source for natural Spanish, Apple and app interface terminology, chess meaning, exact purchase-credit rules, legal meaning, and preserved HTML links.",
-    "reviewedAt": "2026-10-15T02:48:13.453740+00:00",
-    "source": "Under GPLv3 you may run the app, study how it works, change it, and share copies of it, changed or unchanged, as long as you follow GPLv3’s conditions when you share. The Corresponding Source of each App Store version, as section 1 of GPLv3 defines it, is published at <a href=\"https://github.com/ciscoriordan/chess-best-move\">https://github.com/ciscoriordan/chess-best-move</a>, with a tag for each version. See the <a href=\"source.html\">Source Code</a> page.",
-    "translation": "Bajo la GPLv3, puedes ejecutar la aplicación, estudiar cómo funciona, modificarla y compartir copias de la misma, ya sean modificadas o sin modificar, siempre y cuando respetes las condiciones de la GPLv3 al compartirla. El código fuente correspondiente a cada versión del App Store, tal y como lo define la sección 1 de la GPLv3, se publica en <a href=\"https://github.com/ciscoriordan/chess-best-move\">https://github.com/ciscoriordan/chess-best-move</a>, con una etiqueta para cada versión. Consulta la página <a href=\"source.html\">de código fuente</a>."
-  },
   "32207943cd89aa9e8852": {
     "origin": "deepl-reviewed",
     "reason": "Reviewed against the English source for natural Spanish, Apple and app interface terminology, chess meaning, exact purchase-credit rules, legal meaning, and preserved HTML links.",
@@ -1000,13 +986,6 @@
     "source": "It contains no name, email address, Apple Account identifier or payment information. Motomatic LLC cannot read your iCloud Keychain.",
     "translation": "No contiene ningún nombre, dirección de correo electrónico, identificador de cuenta de Apple ni información de pago. Motomatic LLC no puede leer tu llavero de iCloud."
   },
-  "14cd3bf725677eed7970": {
-    "origin": "App name update, December 2026",
-    "reason": "Reviewed against the English source for natural Spanish, Apple and app interface terminology, chess meaning, exact purchase-credit rules, legal meaning, and preserved HTML links.",
-    "reviewedAt": "2026-10-15T02:49:10.862379+00:00",
-    "source": "Chess Best Next Move includes a small modification of Stockfish 19. On September 13, 2026, <code>src/shm.h</code> was changed so that an app embedding Stockfish can turn off its cross-process shared-memory store for the neural network. That store creates files in <code>/tmp</code>, a socket server thread and an exit handler. With the store turned off, the network is kept in ordinary app memory, which is Stockfish’s existing fallback. Without the switch, the source behaves exactly like the release. The change is documented in the <a href=\"https://github.com/ciscoriordan/chess-best-move\">repository</a>.",
-    "translation": "Chess Best Next Move incluye una pequeña modificación de Stockfish 19. El 13 de septiembre de 2026 se cambió <code>src/shm.h</code> para que una app que integre Stockfish pueda desactivar el almacenamiento de memoria compartida entre procesos de su red neuronal. Este almacenamiento crea archivos en <code>/tmp</code>, un hilo de servidor de sockets y un controlador de salida. Al desactivarlo, la red permanece en la memoria normal de la app, que es la alternativa ya existente en Stockfish. Sin activar esa opción, el código se comporta igual que la versión publicada. El cambio está documentado en el <a href=\"https://github.com/ciscoriordan/chess-best-move\">repositorio</a>."
-  },
   "43abf306f1f3b4db9ff0": {
     "origin": "deepl-reviewed",
     "reason": "Reviewed against the English source for natural Spanish, Apple and app interface terminology, chess meaning, exact purchase-credit rules, legal meaning, and preserved HTML links.",
@@ -1062,13 +1041,6 @@
     "reviewedAt": "2026-10-15T02:45:08.019127+00:00",
     "source": "Option",
     "translation": "Opción"
-  },
-  "45e5849c4c87a83b90d0": {
-    "origin": "deepl-reviewed",
-    "reason": "Reviewed against the English source for natural Spanish, Apple and app interface terminology, chess meaning, exact purchase-credit rules, legal meaning, and preserved HTML links.",
-    "reviewedAt": "2026-10-15T02:48:42.239563+00:00",
-    "source": "In the app, Settings &gt; About &gt; Licenses links to the source code of that version, and Settings &gt; About &gt; Chess engine links to it again, together with the one change the app makes to Stockfish. Both links are built from the version the app is running, so each copy of the app points at its own source. The App Store description links to this page.",
-    "translation": "En la aplicación, Ajustes &gt; Acerca de &gt; Licencias enlaza con el código fuente de esa versión, y Ajustes &gt; Acerca de &gt; Motor de ajedrez vuelve a enlazar con él, junto con el único cambio que la aplicación realiza en Stockfish. Ambos enlaces se generan a partir de la versión que está ejecutando la aplicación, por lo que cada copia de la aplicación apunta a su propio código fuente. La descripción del App Store enlaza con esta página."
   },
   "46889b43bcb45d68e282": {
     "origin": "deepl-reviewed",
@@ -1364,13 +1336,6 @@
     "source": "You and Motomatic LLC acknowledge that Motomatic LLC, not Apple, is responsible for addressing any claims by you or any third party relating to the app or your possession and use of the app, including, but not limited to: (i) product liability claims; (ii) any claim that the app fails to conform to any applicable legal or regulatory requirement; and (iii) claims arising under consumer protection, privacy or similar legislation.",
     "translation": "Tanto tú como Motomatic LLC reconocéis que Motomatic LLC, y no Apple, es responsable de atender cualquier reclamación por tu parte o de cualquier tercero relacionada con la aplicación o con tu posesión y uso de la misma, incluyendo, entre otras: (i) reclamaciones por responsabilidad por productos defectuosos; (ii) cualquier reclamación por incumplimiento de la aplicación de cualquier requisito legal o reglamentario aplicable; y (iii) reclamaciones derivadas de la legislación en materia de protección del consumidor, privacidad o similar."
   },
-  "57fafecca786b2a07fd8": {
-    "origin": "deepl-reviewed",
-    "reason": "Reviewed against the English source for natural Spanish, Apple and app interface terminology, chess meaning, exact purchase-credit rules, legal meaning, and preserved HTML links.",
-    "reviewedAt": "2026-10-15T02:48:42.239550+00:00",
-    "source": "<a href=\"#contents\">What the Repository Contains</a>",
-    "translation": "<a href=\"#contents\">Qué contiene el repositorio</a>"
-  },
   "5828f41570f2e05f2648": {
     "origin": "deepl-reviewed",
     "reason": "Reviewed against the English source for natural Spanish, Apple and app interface terminology, chess meaning, exact purchase-credit rules, legal meaning, and preserved HTML links.",
@@ -1440,13 +1405,6 @@
     "reviewedAt": "2026-10-15T02:45:08.019109+00:00",
     "source": "Recognition and analysis both run on your iPhone or iPad. There is no account to create.",
     "translation": "Tanto el reconocimiento como el análisis se ejecutan en tu iPhone o iPad. No es necesario crear ninguna cuenta."
-  },
-  "75b6aca9e9cc62de5609": {
-    "origin": "App name update, December 2026",
-    "reason": "Reviewed against the English source for natural Spanish, Apple and app interface terminology, chess meaning, exact purchase-credit rules, legal meaning, and preserved HTML links.",
-    "reviewedAt": "2026-10-15T02:48:42.239547+00:00",
-    "source": "Chess Best Next Move is distributed under the GNU General Public License version 3 (GPLv3), and the source code of every App Store version is public, as GPLv3 requires.",
-    "translation": "Chess Best Next Move se distribuye bajo la Licencia Pública General de GNU versión 3 (GPLv3), y el código fuente de todas las versiones del App Store es público, tal y como exige la GPLv3."
   },
   "5dce8d4951a95806abe3": {
     "origin": "deepl-reviewed",
@@ -1686,13 +1644,6 @@
     "source": "This license covers what Apple delivers to your Apple Account: the App Store download, re-downloads and updates, and your in-app purchases. Those stay with your Apple Account and cannot be transferred. It is not a limit on your rights under GPLv3. The software itself is licensed to you under GPLv3, so you may run, copy, change and share it, in source or object form, including on devices you do not own and by passing copies to others. Apple encrypts the App Store copy for your Apple Account, so to share the app, build it from the <a href=\"source.html\">published source code</a>. As GPLv3 section 3 provides, Motomatic LLC waives any legal power to forbid circumvention of technological measures to the extent such circumvention is effected by exercising rights under GPLv3.",
     "translation": "Esta licencia cubre lo que Apple te proporciona en tu cuenta de Apple: la descarga desdel App Store, las nuevas descargas y las actualizaciones, así como tus compras dentro de la aplicación. Estos elementos permanecen vinculados a tu cuenta de Apple y no pueden transferirse. Esto no supone una limitación de tus derechos en virtud de la GPLv3. El software en sí mismo se te concede bajo licencia GPLv3, por lo que puedes ejecutarlo, copiarlo, modificarlo y compartirlo, tanto en forma de código fuente como de código objeto, incluso en dispositivos que no sean de tu propiedad y mediante el envío de copias a terceros. Apple cifra la copia del App Store para tu cuenta de Apple, por lo que, para compartir la aplicación, debes compilarla a partir del <a href=\"source.html\">código fuente publicado</a>. Tal y como establece la sección 3 de la GPLv3, Motomatic LLC renuncia a cualquier facultad legal para prohibir la elusión de medidas tecnológicas en la medida en que dicha elusión se lleve a cabo mediante el ejercicio de los derechos previstos en la GPLv3."
   },
-  "6e878e4341b8e8672308": {
-    "origin": "deepl-reviewed",
-    "reason": "Reviewed against the English source for natural Spanish, Apple and app interface terminology, chess meaning, exact purchase-credit rules, legal meaning, and preserved HTML links.",
-    "reviewedAt": "2026-10-15T02:48:42.239566+00:00",
-    "source": "Development material that is not needed to build the app is left out, including the program and the images used to train the recognition model. The README describes exactly what the repository contains.",
-    "translation": "Se ha omitido el material de desarrollo que no es necesario para compilar la aplicación, incluyendo el programa y las imágenes utilizadas para entrenar el modelo de reconocimiento. El archivo README describe exactamente qué contiene el repositorio."
-  },
   "b0979a7763a91a092262": {
     "origin": "App name update, December 2026",
     "reason": "Reviewed against the English source for natural Spanish, Apple and app interface terminology, chess meaning, exact purchase-credit rules, legal meaning, and preserved HTML links.",
@@ -1755,13 +1706,6 @@
     "reviewedAt": "2026-10-15T02:48:13.453755+00:00",
     "source": "Pro Weekly and Pro Yearly are auto-renewing subscriptions that give unlimited analyses while they are active. You can hold one of them at a time, and switching between them takes effect at your next renewal.",
     "translation": "«Pro semanal» y «Pro anual» son suscripciones con renovación automática que ofrecen análisis ilimitados mientras están activas. Solo puedes tener una a la vez. Cambiar entre ellas surte efecto en tu próxima renovación."
-  },
-  "710cea57cc5da31e6dbe": {
-    "origin": "deepl-reviewed",
-    "reason": "Reviewed against the English source for natural Spanish, Apple and app interface terminology, chess meaning, exact purchase-credit rules, legal meaning, and preserved HTML links.",
-    "reviewedAt": "2026-10-15T02:48:42.239565+00:00",
-    "source": "The repository holds the source needed to build the app: the app’s Swift code, its Swift packages for chess rules, the engine (with the Stockfish 19 source) and board recognition, the XcodeGen file (<code>project.yml</code>) that generates the Xcode project, and the build scripts. The piece recognition model is included as its Core ML model package (<code>PieceClassifier.mlpackage</code>) and the compiled model the app loads, and Stockfish’s network as the file <code>nn-1a298aa575a0.nnue</code>. The README lists the tools and the steps to build the app with Xcode on a Mac.",
-    "translation": "El repositorio contiene lo necesario para compilar la app: su código Swift, los paquetes Swift de reglas de ajedrez, el motor con el código de Stockfish 19, el reconocimiento de tableros, el archivo de XcodeGen (<code>project.yml</code>) que genera el proyecto de Xcode y los scripts de compilación. Incluye el modelo de reconocimiento como paquete Core ML (<code>PieceClassifier.mlpackage</code>) y como modelo compilado, además de la red de Stockfish en el archivo <code>nn-1a298aa575a0.nnue</code>. El README indica las herramientas y los pasos para compilar con Xcode en un Mac."
   },
   "717d9e816fc312594666": {
     "origin": "deepl-reviewed",
@@ -3542,13 +3486,6 @@
     "source": "<a href=\"#shortcut\">The One-Step Shortcut</a>",
     "translation": "<a href=\"#shortcut\">El atajo de un solo paso</a>"
   },
-  "ec71ada4e0fff7156607": {
-    "origin": "deepl-reviewed",
-    "reason": "Reviewed against the English source for natural Spanish, Apple and app interface terminology, chess meaning, exact purchase-credit rules, legal meaning, and preserved HTML links.",
-    "reviewedAt": "2026-10-15T02:48:42.239561+00:00",
-    "source": "<a href=\"https://github.com/ciscoriordan/chess-best-move\">github.com/ciscoriordan/chess-best-move</a>",
-    "translation": "<a href=\"https://github.com/ciscoriordan/chess-best-move\">github.com/ciscoriordan/chess-best-move</a>"
-  },
   "ed7f26e825f1e8f7c06c": {
     "origin": "deepl-reviewed",
     "reason": "Reviewed against the English source for natural Spanish, Apple and app interface terminology, chess meaning, exact purchase-credit rules, legal meaning, and preserved HTML links.",
@@ -3758,13 +3695,6 @@
     "reviewedAt": "2026-10-15T02:48:13.453715+00:00",
     "source": "<a href=\"#summary\">1. Summary</a>",
     "translation": "<a href=\"#summary\">1. Resumen</a>"
-  },
-  "fe11d23eefee62b5eba8": {
-    "origin": "deepl-reviewed",
-    "reason": "Reviewed against the English source for natural Spanish, Apple and app interface terminology, chess meaning, exact purchase-credit rules, legal meaning, and preserved HTML links.",
-    "reviewedAt": "2026-10-15T02:48:42.239568+00:00",
-    "source": "The recognition model was trained on rendered board images, and some of the board and piece art used to render them is published under licenses that ask for credit. <code>NOTICE.md</code> in the repository names those sets, their authors and their licenses. None of that art is in the repository or in the app: only the trained model ships.",
-    "translation": "El modelo de reconocimiento se entrenó con tableros renderizados. Algunas imágenes de tableros y piezas usadas para generarlos tienen licencias que exigen atribución. <code>NOTICE.md</code>, en el repositorio, enumera esos conjuntos, sus autores y sus licencias. Esas imágenes no están incluidas en el repositorio ni en la app: solo se distribuye el modelo entrenado."
   },
   "fe75157515ffb6ba95ba": {
     "origin": "deepl-reviewed",
@@ -4666,12 +4596,6 @@
     "origin": "Yearly introductory trial and build-specific source links",
     "reviewedAt": "2026-12-09T16:49:03.397476+00:00"
   },
-  "b11bc38212db05465322": {
-    "source": "Each App Store version of Chess Best Next Move has its own tag in the repository, so you can get the exact source of the version on your device. A tag is named <code>v</code> followed by the version number shown in the app under Settings &gt; About &gt; Version, without the build number in parentheses: for example, <code>v1.0</code> for “1.0 (3)”. Tags are never removed, so the source of older versions stays available. Starting with 1.0.54 (2), subsequent builds include the build number in the tag, for example v1.0.54-build.2. Settings &gt; About &gt; Licenses links to the source of the running build.",
-    "translation": "Cada versión de Chess Best Next Move en el App Store tiene su propia etiqueta en el repositorio, por lo que puedes obtener el código fuente exacto de la versión que tienes en tu dispositivo. Una etiqueta se denomina <code>v</code> seguida del número de versión que aparece en la aplicación en Ajustes &gt; Acerca de &gt; Versión, sin el número de compilación entre paréntesis: por ejemplo, <code>v1.0</code> para «1.0 (3)». Las etiquetas nunca se eliminan, por lo que el código fuente de las versiones anteriores sigue estando disponible. A partir de 1.0.54 (2), las compilaciones adicionales incluyen su número en la etiqueta, por ejemplo v1.0.54-build.2. La app enlaza a su código fuente en Ajustes &gt; Información &gt; Licencias.",
-    "origin": "Yearly introductory trial and build-specific source links",
-    "reviewedAt": "2026-12-09T16:49:03.397490+00:00"
-  },
   "5781c72b5840250d337f": {
     "source": "After the 3 free analyses, the purchase screen offers three ways to get unlimited analyses: Pro Weekly and Pro Yearly, which are auto-renewing subscriptions, and Pro Lifetime, a single payment. The app has no ads. The App Store shows prices in your local currency.",
     "translation": "Tras los 3 análisis gratuitos, puedes elegir tres opciones de análisis ilimitados: «Pro semanal» y «Pro anual», con renovación automática, o «Pro de por vida», con un único pago. No hay anuncios. El App Store muestra los precios en tu moneda local.",
@@ -4737,5 +4661,23 @@
     "translation": "En el iPad, la jugada resaltada debajo del tablero indica que el caballo da jaque mate.",
     "origin": "Reviewed against the 1.0.62 Home and portrait iPad screenshots",
     "reviewedAt": "2026-12-23T02:31:44.664076+00:00"
+  },
+  "1c0ee822f74d8ea180bd": {
+    "source": "Download the source code for your version and build.",
+    "translation": "Descarga el código fuente de tu versión y compilación.",
+    "origin": "Website source archive migration",
+    "reviewedAt": "2026-12-30"
+  },
+  "aa8621c6d7b44e80eca0": {
+    "source": "Under GPLv3 you may run the app, study how it works, change it, and share copies of it, changed or unchanged, as long as you follow GPLv3’s conditions when you share. <a href=\"source.html#repository\">Download the source code for your version and build.</a>",
+    "translation": "Bajo la GPLv3, puedes ejecutar la aplicación, estudiar cómo funciona, modificarla y compartir copias de la misma, ya sean modificadas o sin modificar, siempre y cuando respetes las condiciones de la GPLv3 al compartirla. <a href=\"source.html#repository\">Descarga el código fuente de tu versión y compilación.</a>",
+    "origin": "Website source archive migration",
+    "reviewedAt": "2026-12-30"
+  },
+  "76f33c333535f5655bbf": {
+    "source": "Chess Best Next Move includes a small modification of Stockfish 19. On September 13, 2026, <code>src/shm.h</code> was changed so that an app embedding Stockfish can turn off its cross-process shared-memory store for the neural network. That store creates files in <code>/tmp</code>, a socket server thread and an exit handler. With the store turned off, the network is kept in ordinary app memory, which is Stockfish’s existing fallback. Without the switch, the source behaves exactly like the release.",
+    "translation": "Chess Best Next Move incluye una pequeña modificación de Stockfish 19. El 13 de septiembre de 2026 se cambió <code>src/shm.h</code> para que una app que integre Stockfish pueda desactivar el almacenamiento de memoria compartida entre procesos de su red neuronal. Este almacenamiento crea archivos en <code>/tmp</code>, un hilo de servidor de sockets y un controlador de salida. Al desactivarlo, la red permanece en la memoria normal de la app, que es la alternativa ya existente en Stockfish. Sin activar esa opción, el código se comporta igual que la versión publicada.",
+    "origin": "Website source archive migration",
+    "reviewedAt": "2026-12-30"
   }
 }

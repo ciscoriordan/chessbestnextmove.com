@@ -1,0 +1,695 @@
+{
+  "v1.0.65": {
+    "commit": "b9edc2c637bcb611ba04e06734a2a732a812c0b3",
+    "file": "Chess-Best-Next-Move-v1.0.65.zip",
+    "sha256": "412bf0358bc4cb1d2ba7f06200c1391429348c08cf2a9d1272dab2e9717983c5",
+    "size": 90929370,
+    "patchSHA256": "dc882b44ea69812b412338d8c771d14436ce9750901d8baaa14f1f7d38d0d519",
+    "version": "1.0.65",
+    "build": "1"
+  },
+  "v1.0.64": {
+    "commit": "f53357d29475c578f09da6ebaa7bab802a65c5f2",
+    "file": "Chess-Best-Next-Move-v1.0.64.zip",
+    "sha256": "39c4f8ba6e169ffd7672264701dd93b3b5941e85c5c8b872d8a9672c69eae0e2",
+    "size": 90032634,
+    "patchSHA256": "dc882b44ea69812b412338d8c771d14436ce9750901d8baaa14f1f7d38d0d519",
+    "version": "1.0.64",
+    "build": "1"
+  },
+  "v1.0.63": {
+    "commit": "71e1728d4bf6819308d4b561ba47bad3c13b6bdc",
+    "file": "Chess-Best-Next-Move-v1.0.63.zip",
+    "sha256": "3debaa03a1a6cdb027f03337533092d7f77bf205dd17f5145a937b661f8f5448",
+    "size": 89615015,
+    "patchSHA256": "dc882b44ea69812b412338d8c771d14436ce9750901d8baaa14f1f7d38d0d519",
+    "version": "1.0.63",
+    "build": "1"
+  },
+  "v1.0.62-build.2": {
+    "commit": "be761c8b2262291ea829468d63c774d183a9f91c",
+    "file": "Chess-Best-Next-Move-v1.0.62-build.2.zip",
+    "sha256": "871d728bcbf48f99ae56dc6b6c33295856e8c4ccaea071052d9d2e1d8d62e90d",
+    "size": 89612564,
+    "patchSHA256": "dc882b44ea69812b412338d8c771d14436ce9750901d8baaa14f1f7d38d0d519",
+    "version": "1.0.62",
+    "build": "2"
+  },
+  "v1.0.62": {
+    "commit": "8cb2d257e7a96ff8373fbce7e2f48ece47cedf7d",
+    "file": "Chess-Best-Next-Move-v1.0.62.zip",
+    "sha256": "5d4215e48a8376ec63a88a3be9a41458944c65e5cb82e1f9189a4e06871f8744",
+    "size": 89605888,
+    "patchSHA256": "dc882b44ea69812b412338d8c771d14436ce9750901d8baaa14f1f7d38d0d519",
+    "version": "1.0.62",
+    "build": "1"
+  },
+  "v1.0.61": {
+    "commit": "2fee96e2bac8959d04ebfc617ecf8a4e74267ecd",
+    "file": "Chess-Best-Next-Move-v1.0.61.zip",
+    "sha256": "86dec588375d46d76638ecaf6f808508e4005c97f294c322cb8836c959fefd8b",
+    "size": 89605356,
+    "patchSHA256": "dc882b44ea69812b412338d8c771d14436ce9750901d8baaa14f1f7d38d0d519",
+    "version": "1.0.61",
+    "build": "1"
+  },
+  "v1.0.60-build.2": {
+    "commit": "33e03e68dc84015452b86c190d3213161673ca09",
+    "file": "Chess-Best-Next-Move-v1.0.60-build.2.zip",
+    "sha256": "ba76e17a0e00489ac87bab859ca9d9de2fff2442e89f0bcd688f2b6dbda60f7e",
+    "size": 89064660,
+    "patchSHA256": "dc882b44ea69812b412338d8c771d14436ce9750901d8baaa14f1f7d38d0d519",
+    "version": "1.0.60",
+    "build": "2"
+  },
+  "v1.0.60": {
+    "commit": "98c4b69b538a4928816d337b94dd624aaf53fbc7",
+    "file": "Chess-Best-Next-Move-v1.0.60.zip",
+    "sha256": "c42bf549e42598a4b0b1de2f1a3cd50edc4ac020b7b95882b18d7d6d51078df8",
+    "size": 89058279,
+    "patchSHA256": "dc882b44ea69812b412338d8c771d14436ce9750901d8baaa14f1f7d38d0d519",
+    "version": "1.0.60",
+    "build": "1"
+  },
+  "v1.0.59-build.4": {
+    "commit": "cdf35c19b8ebec79d4acd539b0873eb12e4d8082",
+    "file": "Chess-Best-Next-Move-v1.0.59-build.4.zip",
+    "sha256": "9d7e02b755a1c7e646a27855c1ae161b6be14d181551a87acfaecaadeb376dfb",
+    "size": 88834815,
+    "patchSHA256": "dc882b44ea69812b412338d8c771d14436ce9750901d8baaa14f1f7d38d0d519",
+    "version": "1.0.59",
+    "build": "4"
+  },
+  "v1.0.59-build.3": {
+    "commit": "725a12c45564bda017c717ac46ea55801213ccad",
+    "file": "Chess-Best-Next-Move-v1.0.59-build.3.zip",
+    "sha256": "1342cd05b9820b2a9da462d39e8670f191c5ac8ae3ba40ff9c5119f953acf5e2",
+    "size": 88834619,
+    "patchSHA256": "dc882b44ea69812b412338d8c771d14436ce9750901d8baaa14f1f7d38d0d519",
+    "version": "1.0.59",
+    "build": "3"
+  },
+  "v1.0.59-build.2": {
+    "commit": "06559eb3dd2652c01c6d24253134a836bbf0e6a0",
+    "file": "Chess-Best-Next-Move-v1.0.59-build.2.zip",
+    "sha256": "9114d4536fb0bb2e44a1eb90f56c48692170c26211e81826b48344daa24b3736",
+    "size": 88634277,
+    "patchSHA256": "dc882b44ea69812b412338d8c771d14436ce9750901d8baaa14f1f7d38d0d519",
+    "version": "1.0.59",
+    "build": "2"
+  },
+  "v1.0.59": {
+    "commit": "efcf496962ae9de39b6d52c56a9051fce32e1e74",
+    "file": "Chess-Best-Next-Move-v1.0.59.zip",
+    "sha256": "d60c10acb5f216fb8aa51d678640a17f84de718dad8ad43681717cec9b7c2953",
+    "size": 88627938,
+    "patchSHA256": "dc882b44ea69812b412338d8c771d14436ce9750901d8baaa14f1f7d38d0d519",
+    "version": "1.0.59",
+    "build": "1"
+  },
+  "v1.0.58-build.2": {
+    "commit": "69270b2471142ce9e1a2b8c06d91457ad97fe183",
+    "file": "Chess-Best-Next-Move-v1.0.58-build.2.zip",
+    "sha256": "7877ba29c68f7b8c31abd1388f0b172f79e679215f6dcbc500a64d7ec70013eb",
+    "size": 88490584,
+    "patchSHA256": "dc882b44ea69812b412338d8c771d14436ce9750901d8baaa14f1f7d38d0d519",
+    "version": "1.0.58",
+    "build": "2"
+  },
+  "v1.0.58": {
+    "commit": "0cf5b380886eaf9f5077ab9465db1d0a3e5ff0a7",
+    "file": "Chess-Best-Next-Move-v1.0.58.zip",
+    "sha256": "461c8fca08c762601a96eb82e462f01d11ad3dd0f929be6402ff39d14d2e16b0",
+    "size": 88484027,
+    "patchSHA256": "dc882b44ea69812b412338d8c771d14436ce9750901d8baaa14f1f7d38d0d519",
+    "version": "1.0.58",
+    "build": "1"
+  },
+  "v1.0.57-build.2": {
+    "commit": "703c498ada80d202d1a6a3d5afa316bf94da0b03",
+    "file": "Chess-Best-Next-Move-v1.0.57-build.2.zip",
+    "sha256": "3b7264c5d357bc639dbe405f646a6133a661190bf6045e1001676cb254e9b6b7",
+    "size": 88359142,
+    "patchSHA256": "dc882b44ea69812b412338d8c771d14436ce9750901d8baaa14f1f7d38d0d519",
+    "version": "1.0.57",
+    "build": "2"
+  },
+  "v1.0.57": {
+    "commit": "97237c883a3eac6261201ae3dcfa6263dcf27af0",
+    "file": "Chess-Best-Next-Move-v1.0.57.zip",
+    "sha256": "8d9948000695d86f6383356b417f5da12ebdd8cb87a68092ff235491280e9bf4",
+    "size": 88352123,
+    "patchSHA256": "dc882b44ea69812b412338d8c771d14436ce9750901d8baaa14f1f7d38d0d519",
+    "version": "1.0.57",
+    "build": "1"
+  },
+  "v1.0.56-build.2": {
+    "commit": "fb3727faba69949b1fe1e9db11534c39489a8599",
+    "file": "Chess-Best-Next-Move-v1.0.56-build.2.zip",
+    "sha256": "ad030dd58b43cfb6cdcfb05672b0afb506eafa729ed99b9eed4d43dbaac665b3",
+    "size": 88278339,
+    "patchSHA256": "dc882b44ea69812b412338d8c771d14436ce9750901d8baaa14f1f7d38d0d519",
+    "version": "1.0.56",
+    "build": "2"
+  },
+  "v1.0.56": {
+    "commit": "9f77c2bf3ca7f9297a4e4a8fc434f8791e8ad7d3",
+    "file": "Chess-Best-Next-Move-v1.0.56.zip",
+    "sha256": "66ae845749d68fb3ff0d10c26080ac3b42b9fbb7847465d173d7c136f7907c91",
+    "size": 88182470,
+    "patchSHA256": "dc882b44ea69812b412338d8c771d14436ce9750901d8baaa14f1f7d38d0d519",
+    "version": "1.0.56",
+    "build": "1"
+  },
+  "v1.0.55": {
+    "commit": "3c6e5ca2b0f45909bd115bd9496c722535f7fd89",
+    "file": "Chess-Best-Next-Move-v1.0.55.zip",
+    "sha256": "eb92ab412982642b1cede58d11e62a02356b7b6d1b3893345c6b2e8e336468ff",
+    "size": 88182469,
+    "patchSHA256": "dc882b44ea69812b412338d8c771d14436ce9750901d8baaa14f1f7d38d0d519",
+    "version": "1.0.55",
+    "build": "1"
+  },
+  "v1.0.54-build.2": {
+    "commit": "7b9f985e566d6da8c8cc473a0b8b13ebfe9b1c18",
+    "file": "Chess-Best-Next-Move-v1.0.54-build.2.zip",
+    "sha256": "3dada6d9b76a72c4fd766cfb1e9a811d9751e1d8f00401ddddbac8cd5d4d73cb",
+    "size": 88122918,
+    "patchSHA256": "dc882b44ea69812b412338d8c771d14436ce9750901d8baaa14f1f7d38d0d519",
+    "version": "1.0.54",
+    "build": "2"
+  },
+  "v1.0.54": {
+    "commit": "bc1b0146c31330283e9a5c6c451521dfa97fdc17",
+    "file": "Chess-Best-Next-Move-v1.0.54.zip",
+    "sha256": "cf5c79fb65fa36c6dac3f2dda082fe72d8c77ec1f95f7cd67aa1900e8778cf77",
+    "size": 88105237,
+    "patchSHA256": "dc882b44ea69812b412338d8c771d14436ce9750901d8baaa14f1f7d38d0d519",
+    "version": "1.0.54",
+    "build": "1"
+  },
+  "v1.0.53": {
+    "commit": "4f3b17d848d51813cba655c408c52167fb8133eb",
+    "file": "Chess-Best-Next-Move-v1.0.53.zip",
+    "sha256": "3bf7bb8262e49f21c3eca377579dbccaa80f33f2f4fcae09aed2dc849013e721",
+    "size": 87960358,
+    "patchSHA256": "dc882b44ea69812b412338d8c771d14436ce9750901d8baaa14f1f7d38d0d519",
+    "version": "1.0.53",
+    "build": "1"
+  },
+  "v1.0.52": {
+    "commit": "9d0e93514c41171ca0c3171a2f11ee893b6b4445",
+    "file": "Chess-Best-Next-Move-v1.0.52.zip",
+    "sha256": "4609a388d42b8abc7783dd52c17aa96400779db9ed611452cd9314651d2b627f",
+    "size": 87955391,
+    "patchSHA256": "dc882b44ea69812b412338d8c771d14436ce9750901d8baaa14f1f7d38d0d519",
+    "version": "1.0.52",
+    "build": "1"
+  },
+  "v1.0.51": {
+    "commit": "29bbea1b361c6b945fc0c2fbb42c6da6d4c16069",
+    "file": "Chess-Best-Next-Move-v1.0.51.zip",
+    "sha256": "f2cde739878fabd94324af810f0f742ed5beddaecbfb8f2bc96552dcf42ab4b2",
+    "size": 87954645,
+    "patchSHA256": "dc882b44ea69812b412338d8c771d14436ce9750901d8baaa14f1f7d38d0d519",
+    "version": "1.0.51",
+    "build": "1"
+  },
+  "v1.0.50": {
+    "commit": "1f70eabf670b9d9173a187bd91bcd8a065571e56",
+    "file": "Chess-Best-Next-Move-v1.0.50.zip",
+    "sha256": "6a6c722be55d288d962ff7453ca354b8759501184210bdeafa2f9eadf49e4fe5",
+    "size": 87952234,
+    "patchSHA256": "dc882b44ea69812b412338d8c771d14436ce9750901d8baaa14f1f7d38d0d519",
+    "version": "1.0.50",
+    "build": "1"
+  },
+  "v1.0.49": {
+    "commit": "ae3647351ac352f6f64bc266ba7a74805dbffe23",
+    "file": "Chess-Best-Next-Move-v1.0.49.zip",
+    "sha256": "9f003e7c6d9faccd33630d6b21df5546bed5f504a61c853ddfe0417ad7a7e1c6",
+    "size": 87952133,
+    "patchSHA256": "dc882b44ea69812b412338d8c771d14436ce9750901d8baaa14f1f7d38d0d519",
+    "version": "1.0.49",
+    "build": "1"
+  },
+  "v1.0.48": {
+    "commit": "5203f517f72aa91baff789b0cea16afdc04972ec",
+    "file": "Chess-Best-Next-Move-v1.0.48.zip",
+    "sha256": "8deb4c8f67e1097c18cc2d31b051680d40bb574cb4b2c881087d89761b576778",
+    "size": 87952027,
+    "patchSHA256": "dc882b44ea69812b412338d8c771d14436ce9750901d8baaa14f1f7d38d0d519",
+    "version": "1.0.48",
+    "build": "1"
+  },
+  "v1.0.47": {
+    "commit": "e4572b63a00fdcff682be0354c8376941461a4e6",
+    "file": "Chess-Best-Next-Move-v1.0.47.zip",
+    "sha256": "d67b5576d080b28304b2b05fe724c7887ddad8b0dfa0f70b5ef9dccc1c8367f6",
+    "size": 87940281,
+    "patchSHA256": "dc882b44ea69812b412338d8c771d14436ce9750901d8baaa14f1f7d38d0d519",
+    "version": "1.0.47",
+    "build": "1"
+  },
+  "v1.0.46": {
+    "commit": "8d10ce3e860d7c3789598b157c6e67b87f4ae04a",
+    "file": "Chess-Best-Next-Move-v1.0.46.zip",
+    "sha256": "20b944b3af17dfd31805c3cecbfc58d1f6082bb29ff1b62ea9c37449c631a82a",
+    "size": 87940159,
+    "patchSHA256": "dc882b44ea69812b412338d8c771d14436ce9750901d8baaa14f1f7d38d0d519",
+    "version": "1.0.46",
+    "build": "1"
+  },
+  "v1.0.45": {
+    "commit": "8b5171d9881003ca670cefc598f6128a970e3cee",
+    "file": "Chess-Best-Next-Move-v1.0.45.zip",
+    "sha256": "e221e73989736784c9a6419d5fc8872283414dc511552b91ea5389d29e2e2c5f",
+    "size": 87929715,
+    "patchSHA256": "dc882b44ea69812b412338d8c771d14436ce9750901d8baaa14f1f7d38d0d519",
+    "version": "1.0.45",
+    "build": "1"
+  },
+  "v1.0.44": {
+    "commit": "c133e352d5e6c8153b5469d2f5a369cc10fd5eb1",
+    "file": "Chess-Best-Next-Move-v1.0.44.zip",
+    "sha256": "2d68babdafece81a76286e6aea6fe491ede1e385387983c6e30677c78b891782",
+    "size": 87927008,
+    "patchSHA256": "dc882b44ea69812b412338d8c771d14436ce9750901d8baaa14f1f7d38d0d519",
+    "version": "1.0.44",
+    "build": "1"
+  },
+  "v1.0.43": {
+    "commit": "3d3586ef8d46f0cc0136c2f404c721da77f4657c",
+    "file": "Chess-Best-Next-Move-v1.0.43.zip",
+    "sha256": "71a1aefc7c9a09a010f1c0dec84172c4e4b2df357b94525e4e972c3983818a3d",
+    "size": 87922604,
+    "patchSHA256": "dc882b44ea69812b412338d8c771d14436ce9750901d8baaa14f1f7d38d0d519",
+    "version": "1.0.43",
+    "build": "1"
+  },
+  "v1.0.42": {
+    "commit": "a96f21bf8e2f726dbc5a2626b686b762f865d688",
+    "file": "Chess-Best-Next-Move-v1.0.42.zip",
+    "sha256": "12e0109dad6598f478c35d30c911f4210938c948bb9d98dd9dbf70d8962e5534",
+    "size": 87675926,
+    "patchSHA256": "dc882b44ea69812b412338d8c771d14436ce9750901d8baaa14f1f7d38d0d519",
+    "version": "1.0.42",
+    "build": "1"
+  },
+  "v1.0.41": {
+    "commit": "0c6b27a24a894919bfd404011f609d23c3e1fa5f",
+    "file": "Chess-Best-Next-Move-v1.0.41.zip",
+    "sha256": "2f97b2c105ebd3fbeae8fbc4973125dfe2e6c54c7ed007b986dde9bab1a51d58",
+    "size": 87675719,
+    "patchSHA256": "dc882b44ea69812b412338d8c771d14436ce9750901d8baaa14f1f7d38d0d519",
+    "version": "1.0.41",
+    "build": "1"
+  },
+  "v1.0.40": {
+    "commit": "ee9b15c502251a9c6137f494b0e13e1f0c7bcca6",
+    "file": "Chess-Best-Next-Move-v1.0.40.zip",
+    "sha256": "97883326659fc91a17102ec62df41bda85d60ef07b3008c0d13555873ad96354",
+    "size": 87675533,
+    "patchSHA256": "dc882b44ea69812b412338d8c771d14436ce9750901d8baaa14f1f7d38d0d519",
+    "version": "1.0.40",
+    "build": "1"
+  },
+  "v1.0.39": {
+    "commit": "d12275474487fc318ae75e403fa20f448c36fdc1",
+    "file": "Chess-Best-Next-Move-v1.0.39.zip",
+    "sha256": "5fcd2fc1e72fc91986a230a715af804550c35e71864ea27107c760a74d6f23f3",
+    "size": 87665148,
+    "patchSHA256": "dc882b44ea69812b412338d8c771d14436ce9750901d8baaa14f1f7d38d0d519",
+    "version": "1.0.39",
+    "build": "1"
+  },
+  "v1.0.38": {
+    "commit": "28c05705eed453993ff263e959a550f7f1c89de2",
+    "file": "Chess-Best-Next-Move-v1.0.38.zip",
+    "sha256": "b3ef52f85b1ae68be83b1b60b0eaf1bded1808685c1d04cee55469c538a1916b",
+    "size": 87658884,
+    "patchSHA256": "dc882b44ea69812b412338d8c771d14436ce9750901d8baaa14f1f7d38d0d519",
+    "version": "1.0.38",
+    "build": "1"
+  },
+  "v1.0.37": {
+    "commit": "b33b2a22ba5bb58fe15bf15eb870188df5d9ead9",
+    "file": "Chess-Best-Next-Move-v1.0.37.zip",
+    "sha256": "4a19b94337a03cd6caab576e4188433c8ae53e0f201927bbe1f1dea29d7bf0be",
+    "size": 87658062,
+    "patchSHA256": "dc882b44ea69812b412338d8c771d14436ce9750901d8baaa14f1f7d38d0d519",
+    "version": "1.0.37",
+    "build": "1"
+  },
+  "v1.0.36": {
+    "commit": "9b14778275eb7c90b1c597f54a7797b74693beea",
+    "file": "Chess-Best-Next-Move-v1.0.36.zip",
+    "sha256": "d243511868386eb3b59f72c016c8f16dcd7527c7c34d2e5566f42929ddec89f1",
+    "size": 87659189,
+    "patchSHA256": "dc882b44ea69812b412338d8c771d14436ce9750901d8baaa14f1f7d38d0d519",
+    "version": "1.0.36",
+    "build": "1"
+  },
+  "v1.0.35": {
+    "commit": "b29c40c24f13c20174bddbee9e7e192d57ba6a8b",
+    "file": "Chess-Best-Next-Move-v1.0.35.zip",
+    "sha256": "2da9dd54ee74038714dc641eed89213da492f6938553740c35986eb77283e66c",
+    "size": 87659335,
+    "patchSHA256": "dc882b44ea69812b412338d8c771d14436ce9750901d8baaa14f1f7d38d0d519",
+    "version": "1.0.35",
+    "build": "1"
+  },
+  "v1.0.34": {
+    "commit": "e255fd3c331e39f734450ac637e6ac7172b01889",
+    "file": "Chess-Best-Next-Move-v1.0.34.zip",
+    "sha256": "986d39531996eb83b3590be92e2afbde7d55e3e00a4a527a332417c15358a03e",
+    "size": 87659331,
+    "patchSHA256": "dc882b44ea69812b412338d8c771d14436ce9750901d8baaa14f1f7d38d0d519",
+    "version": "1.0.34",
+    "build": "1"
+  },
+  "v1.0.33": {
+    "commit": "06f85a5184d8a27b026ba8cdf09c3af082c982cc",
+    "file": "Chess-Best-Next-Move-v1.0.33.zip",
+    "sha256": "64dddd4441b6fa3ce2cb59475ca2998e8fb28f6e3ade89cb8647f06f2eb69d17",
+    "size": 87656324,
+    "patchSHA256": "dc882b44ea69812b412338d8c771d14436ce9750901d8baaa14f1f7d38d0d519",
+    "version": "1.0.33",
+    "build": "1"
+  },
+  "v1.0.32": {
+    "commit": "e557a74962bf085f80915a53eaf089de25d152ef",
+    "file": "Chess-Best-Next-Move-v1.0.32.zip",
+    "sha256": "725d01bdbb95167e5011dd224847f92bde602cfd3099db6f8475a17cd1c234a7",
+    "size": 87656172,
+    "patchSHA256": "dc882b44ea69812b412338d8c771d14436ce9750901d8baaa14f1f7d38d0d519",
+    "version": "1.0.32",
+    "build": "1"
+  },
+  "v1.0.31": {
+    "commit": "c54bb1a3fcfc29dc2e8859a1a741e3510a486695",
+    "file": "Chess-Best-Next-Move-v1.0.31.zip",
+    "sha256": "adfbda5b4adbf5a30626f735d5adbf6810a33d3a637b71dc98ec5b66ba311f3d",
+    "size": 87655625,
+    "patchSHA256": "dc882b44ea69812b412338d8c771d14436ce9750901d8baaa14f1f7d38d0d519",
+    "version": "1.0.31",
+    "build": "1"
+  },
+  "v1.0.30": {
+    "commit": "7c5988e8794168d61e2f46ec587ea1cb128652f7",
+    "file": "Chess-Best-Next-Move-v1.0.30.zip",
+    "sha256": "fd3ab3fb2181f44b9b454b47a57f19dbf860f627ccce66924702342af721a849",
+    "size": 87652105,
+    "patchSHA256": "dc882b44ea69812b412338d8c771d14436ce9750901d8baaa14f1f7d38d0d519",
+    "version": "1.0.30",
+    "build": "1"
+  },
+  "v1.0.29": {
+    "commit": "28d6fd27d4478ab5a780c27bb7ea253f87bcc39d",
+    "file": "Chess-Best-Next-Move-v1.0.29.zip",
+    "sha256": "c03ea7bf5fd9ed4c337fe55de755d88cc000a98f914693c3fe85cde65ce23c76",
+    "size": 87650066,
+    "patchSHA256": "dc882b44ea69812b412338d8c771d14436ce9750901d8baaa14f1f7d38d0d519",
+    "version": "1.0.29",
+    "build": "1"
+  },
+  "v1.0.28": {
+    "commit": "33dc62ec8e4f6601af48ee12628fe782bfc06848",
+    "file": "Chess-Best-Next-Move-v1.0.28.zip",
+    "sha256": "a49ec291f6dd9df0625bd1760928d6c1f3f5fff2ebc033050768226687c9ac48",
+    "size": 87647657,
+    "patchSHA256": "dc882b44ea69812b412338d8c771d14436ce9750901d8baaa14f1f7d38d0d519",
+    "version": "1.0.28",
+    "build": "1"
+  },
+  "v1.0.27": {
+    "commit": "ab7c3f4262954918a772c96e022665e58aaec7c6",
+    "file": "Chess-Best-Next-Move-v1.0.27.zip",
+    "sha256": "8ba99882eec234f03b400a01368746697013e3347d4d5ecfeab0b06750129ce4",
+    "size": 87638763,
+    "patchSHA256": "dc882b44ea69812b412338d8c771d14436ce9750901d8baaa14f1f7d38d0d519",
+    "version": "1.0.27",
+    "build": "1"
+  },
+  "v1.0.26": {
+    "commit": "8c95dc2c2760e82ebb21bdb4a6c3de251468935d",
+    "file": "Chess-Best-Next-Move-v1.0.26.zip",
+    "sha256": "baa51d1e35822729ad556d4058f2a9f439e3c7a9ff6a3b37e42307c6e82b60f6",
+    "size": 87629470,
+    "patchSHA256": "dc882b44ea69812b412338d8c771d14436ce9750901d8baaa14f1f7d38d0d519",
+    "version": "1.0.26",
+    "build": "1"
+  },
+  "v1.0.25": {
+    "commit": "7c084914857b993f206a3038b694bdb36818e201",
+    "file": "Chess-Best-Next-Move-v1.0.25.zip",
+    "sha256": "ea7a66545ce9b56f4f82203946903af1cd542e4196b62f87acd563a4a47f99ca",
+    "size": 87570734,
+    "patchSHA256": "dc882b44ea69812b412338d8c771d14436ce9750901d8baaa14f1f7d38d0d519",
+    "version": "1.0.25",
+    "build": "1"
+  },
+  "v1.0.24": {
+    "commit": "62d2d8deae7c3d7c71317dc2ef6a08c8ed1fdcb2",
+    "file": "Chess-Best-Next-Move-v1.0.24.zip",
+    "sha256": "abb017b1d42773ffe5a2c7535402bb52af6a2d6e0808f30a8d4c9fcaab68bc3a",
+    "size": 87570923,
+    "patchSHA256": "dc882b44ea69812b412338d8c771d14436ce9750901d8baaa14f1f7d38d0d519",
+    "version": "1.0.24",
+    "build": "1"
+  },
+  "v1.0.23": {
+    "commit": "23e5bb1548c334232bb2b845cf8054f3004ddab0",
+    "file": "Chess-Best-Next-Move-v1.0.23.zip",
+    "sha256": "1f0470a40e945dd9394ebbccfc2a04067f5fc3838398b7085f9e3d3fa693076b",
+    "size": 87566848,
+    "patchSHA256": "dc882b44ea69812b412338d8c771d14436ce9750901d8baaa14f1f7d38d0d519",
+    "version": "1.0.23",
+    "build": "1"
+  },
+  "v1.0.22": {
+    "commit": "5c0b77280723299a11e9998e44fe4da2d3655f26",
+    "file": "Chess-Best-Next-Move-v1.0.22.zip",
+    "sha256": "55d5399c5f65801e731261ecf074b8d1198b9461440a12a4bba013ed0d261a5f",
+    "size": 87545952,
+    "patchSHA256": "dc882b44ea69812b412338d8c771d14436ce9750901d8baaa14f1f7d38d0d519",
+    "version": "1.0.22",
+    "build": "1"
+  },
+  "v1.0.21": {
+    "commit": "de7093b1f17e432735b107063a1a744fb6a7f767",
+    "file": "Chess-Best-Next-Move-v1.0.21.zip",
+    "sha256": "d2a44b01436cade20ef4f3f37fb63b7f928817a7817977df101bb1f498a9210b",
+    "size": 87542763,
+    "patchSHA256": "dc882b44ea69812b412338d8c771d14436ce9750901d8baaa14f1f7d38d0d519",
+    "version": "1.0.21",
+    "build": "1"
+  },
+  "v1.0.20": {
+    "commit": "505ca19ae4224306d4c6a1b5df33826f88b694f3",
+    "file": "Chess-Best-Next-Move-v1.0.20.zip",
+    "sha256": "7503f1838fac6bf50a8d48c612c1d2e599fdd17ae6ebba694a0d11b6591ddd2c",
+    "size": 87542728,
+    "patchSHA256": "dc882b44ea69812b412338d8c771d14436ce9750901d8baaa14f1f7d38d0d519",
+    "version": "1.0.20",
+    "build": "1"
+  },
+  "v1.0.19": {
+    "commit": "0d63e4bf06c746b675c931b8487d8479fef53340",
+    "file": "Chess-Best-Next-Move-v1.0.19.zip",
+    "sha256": "8db07d8d4a4bc7fe5c2ca72978d43bd13b8d41516b4d4d25fa7940965d5b36a0",
+    "size": 87542615,
+    "patchSHA256": "dc882b44ea69812b412338d8c771d14436ce9750901d8baaa14f1f7d38d0d519",
+    "version": "1.0.19",
+    "build": "1"
+  },
+  "v1.0.18": {
+    "commit": "38814d282cc4cb8b17f7e25e7d8edaf2b104ad53",
+    "file": "Chess-Best-Next-Move-v1.0.18.zip",
+    "sha256": "59f5d8902068285212bd90b0a2e6b6b2d648997cc50f5749b19ce1e689910162",
+    "size": 87541681,
+    "patchSHA256": "dc882b44ea69812b412338d8c771d14436ce9750901d8baaa14f1f7d38d0d519",
+    "version": "1.0.18",
+    "build": "1"
+  },
+  "v1.0.17": {
+    "commit": "50437114020aff2fe6acde1ed2c0e438ceee7a37",
+    "file": "Chess-Best-Next-Move-v1.0.17.zip",
+    "sha256": "51a54f1e12f7f1b665228871f791c4e1fd54d6726e2ba2cb2c53526f53705f87",
+    "size": 86990387,
+    "patchSHA256": "dc882b44ea69812b412338d8c771d14436ce9750901d8baaa14f1f7d38d0d519",
+    "version": "1.0.17",
+    "build": "1"
+  },
+  "v1.0.16": {
+    "commit": "93e308ad27ba8e6358b4bf5f6a9a0c580849b633",
+    "file": "Chess-Best-Next-Move-v1.0.16.zip",
+    "sha256": "284d0743b662415b191fe29b3a68464d0c6b5c368ef6932107b58ba3c14c6c70",
+    "size": 86990598,
+    "patchSHA256": "dc882b44ea69812b412338d8c771d14436ce9750901d8baaa14f1f7d38d0d519",
+    "version": "1.0.16",
+    "build": "1"
+  },
+  "v1.0.15": {
+    "commit": "d6c6d3d65674cfc754ff0d53645dbc5daa5f58f0",
+    "file": "Chess-Best-Next-Move-v1.0.15.zip",
+    "sha256": "8fd283d35e2fc5b36d5842734a046d3a1f23fb5008f7399d61f37a927d463045",
+    "size": 86990537,
+    "patchSHA256": "dc882b44ea69812b412338d8c771d14436ce9750901d8baaa14f1f7d38d0d519",
+    "version": "1.0.15",
+    "build": "1"
+  },
+  "v1.0.14": {
+    "commit": "93c510c44812a26bd5515637630ed27b7dbac837",
+    "file": "Chess-Best-Next-Move-v1.0.14.zip",
+    "sha256": "d09a1ab227007d860e1a5c129d35b99bff1809e3c13a04a7fa6413500cd0bcf3",
+    "size": 86985722,
+    "patchSHA256": "dc882b44ea69812b412338d8c771d14436ce9750901d8baaa14f1f7d38d0d519",
+    "version": "1.0.14",
+    "build": "1"
+  },
+  "v1.0.13": {
+    "commit": "fed07b122929d6d23828d6c3b6f7243fd29b2093",
+    "file": "Chess-Best-Next-Move-v1.0.13.zip",
+    "sha256": "046fd199b5313e888620d857a50600bc433ac5195647daa59f2dc553c73ea301",
+    "size": 86984191,
+    "patchSHA256": "dc882b44ea69812b412338d8c771d14436ce9750901d8baaa14f1f7d38d0d519",
+    "version": "1.0.13",
+    "build": "14"
+  },
+  "v1.0.12": {
+    "commit": "25070e38e1c39aa614692e2494c9f529d02a7241",
+    "file": "Chess-Best-Next-Move-v1.0.12.zip",
+    "sha256": "c13429bf53884fb1943e7191fbcaf59a726306b3b06349d45e544db60daa54ed",
+    "size": 86983766,
+    "patchSHA256": "dc882b44ea69812b412338d8c771d14436ce9750901d8baaa14f1f7d38d0d519",
+    "version": "1.0.12",
+    "build": "13"
+  },
+  "v1.0.11": {
+    "commit": "4e3b1c0b27858ed732646c6f060e4f56e589167d",
+    "file": "Chess-Best-Next-Move-v1.0.11.zip",
+    "sha256": "7dc4665905ad0a0fcb90813a4306d56da443c7ee004dde74de5bf4081b1a3d4b",
+    "size": 86981909,
+    "patchSHA256": "dc882b44ea69812b412338d8c771d14436ce9750901d8baaa14f1f7d38d0d519",
+    "version": "1.0.11",
+    "build": "12"
+  },
+  "v1.0.10": {
+    "commit": "c2bb48a507249c5ff3240248dc34bb96516b1064",
+    "file": "Chess-Best-Next-Move-v1.0.10.zip",
+    "sha256": "3327a4878914cf1e544a60e16635c2fe9258d5769da9fb2d0ea48f02e1cebad2",
+    "size": 86926533,
+    "patchSHA256": "dc882b44ea69812b412338d8c771d14436ce9750901d8baaa14f1f7d38d0d519",
+    "version": "1.0.10",
+    "build": "11"
+  },
+  "v1.0.9": {
+    "commit": "d59bed8d21230d8bb04d6cef4a8026f1a663e3d3",
+    "file": "Chess-Best-Next-Move-v1.0.9.zip",
+    "sha256": "d7e1247d0579130e89102c268aaf6b27af0686dbfb5e71ad132147cd53b64eaa",
+    "size": 86921104,
+    "patchSHA256": "dc882b44ea69812b412338d8c771d14436ce9750901d8baaa14f1f7d38d0d519",
+    "version": "1.0.9",
+    "build": "10"
+  },
+  "v1.0.8": {
+    "commit": "2aefff1c72c90cca1298c4fd6679bfdd4f4fe3f5",
+    "file": "Chess-Best-Next-Move-v1.0.8.zip",
+    "sha256": "63c962df4092ce269d3e8d5b638cbdf74fe32e84cca159863886af29142c6b5d",
+    "size": 86915133,
+    "patchSHA256": "dc882b44ea69812b412338d8c771d14436ce9750901d8baaa14f1f7d38d0d519",
+    "version": "1.0.8",
+    "build": "9"
+  },
+  "v1.0.7": {
+    "commit": "b670901d5348fb741a3b214fb1808678ed0377c2",
+    "file": "Chess-Best-Next-Move-v1.0.7.zip",
+    "sha256": "fff2bdacd57ffd65897eba961e5c3378108327789b9fabb7695560650b78babf",
+    "size": 86916014,
+    "patchSHA256": "dc882b44ea69812b412338d8c771d14436ce9750901d8baaa14f1f7d38d0d519",
+    "version": "1.0.7",
+    "build": "8"
+  },
+  "v1.0.6": {
+    "commit": "76c43628dec24109fda654ab74550393fd6468a6",
+    "file": "Chess-Best-Next-Move-v1.0.6.zip",
+    "sha256": "3b6df9a23c0812336e9f243de79db487e315f100dc57d13d6d7085670b0229c6",
+    "size": 86899732,
+    "patchSHA256": "dc882b44ea69812b412338d8c771d14436ce9750901d8baaa14f1f7d38d0d519",
+    "version": "1.0.6",
+    "build": "7"
+  },
+  "v1.0.5": {
+    "commit": "d5a5291f6f33b8e0fb7a00e9e497ac53d7339ce3",
+    "file": "Chess-Best-Next-Move-v1.0.5.zip",
+    "sha256": "200d6532f5d53b1da11e6d3dbf89182f1e66857513061684dadf6bcf5c21f89f",
+    "size": 86891375,
+    "patchSHA256": "dc882b44ea69812b412338d8c771d14436ce9750901d8baaa14f1f7d38d0d519",
+    "version": "1.0.5",
+    "build": "6"
+  },
+  "v1.0.4": {
+    "commit": "314e0e91aac9fd83e11b64617f74dee8e094b363",
+    "file": "Chess-Best-Next-Move-v1.0.4.zip",
+    "sha256": "0ac5ed2d09cd7c3d08140cb3ae6a02a37acc103e736268e3b9a448af81012200",
+    "size": 86869294,
+    "patchSHA256": "dc882b44ea69812b412338d8c771d14436ce9750901d8baaa14f1f7d38d0d519",
+    "version": "1.0.4",
+    "build": "5"
+  },
+  "v1.0.3": {
+    "commit": "c5054ff7ac8579dead3ace57c4a8cfa49d66ef45",
+    "file": "Chess-Best-Next-Move-v1.0.3.zip",
+    "sha256": "ec59bcae276730706e3ee32b100fdfa231dfbdb718f3eff00999fec5554efa53",
+    "size": 86836753,
+    "patchSHA256": "dc882b44ea69812b412338d8c771d14436ce9750901d8baaa14f1f7d38d0d519",
+    "version": "1.0.3",
+    "build": "4"
+  },
+  "v1.0.2": {
+    "commit": "a96fc483db6cc17b7203e6be797b35f53f5736ee",
+    "file": "Chess-Best-Next-Move-v1.0.2.zip",
+    "sha256": "ac014d9f38b0c7f659cc5ea63525f72a81d913ddb9e49128e50099e5b2735502",
+    "size": 87334295,
+    "patchSHA256": "dc882b44ea69812b412338d8c771d14436ce9750901d8baaa14f1f7d38d0d519",
+    "version": "1.0.2",
+    "build": "3"
+  },
+  "v1.0.1": {
+    "commit": "5cf66d146825e8b51a2d6834c43c0f1252b4d372",
+    "file": "Chess-Best-Next-Move-v1.0.1.zip",
+    "sha256": "597501051c1f6d8066fa6336058ecf9f183421a0ac947311849e6e4d13ce2e58",
+    "size": 87330528,
+    "patchSHA256": "dc882b44ea69812b412338d8c771d14436ce9750901d8baaa14f1f7d38d0d519",
+    "version": "1.0.1",
+    "build": "2"
+  },
+  "v1.0": {
+    "commit": "6859a564b89cd7629f4ddc3aa5b623f53d238384",
+    "file": "Chess-Best-Next-Move-v1.0.zip",
+    "sha256": "d9b75bf24458af194526eb154f7f117c60a9d281263e611e8a2c76e79527f87c",
+    "size": 87322262,
+    "patchSHA256": "dc882b44ea69812b412338d8c771d14436ce9750901d8baaa14f1f7d38d0d519",
+    "version": "1.0",
+    "build": "1"
+  },
+  "android-v1.0.0-build.6": {
+    "commit": "346ae11a46386b12c354fd5e77e7a2e2141eab8f",
+    "file": "Chess-Best-Next-Move-android-v1.0.0-build.6.zip",
+    "sha256": "3497757925e8affd09cd792adc096c3d01468133560f0f95a289e0e4ec3d6de5",
+    "size": 87873957,
+    "patchSHA256": "dc882b44ea69812b412338d8c771d14436ce9750901d8baaa14f1f7d38d0d519",
+    "version": "1.0.0",
+    "build": "6"
+  },
+  "android-v1.0.0-build.5": {
+    "commit": "9c33b68f99b1501bb898581134dc2518bd2d38ab",
+    "file": "Chess-Best-Next-Move-android-v1.0.0-build.5.zip",
+    "sha256": "c0a849931a6c992a66f34bdb837b9fecfb517ff63cf0a47f2059e3ed555bbad0",
+    "size": 87873899,
+    "patchSHA256": "dc882b44ea69812b412338d8c771d14436ce9750901d8baaa14f1f7d38d0d519",
+    "version": "1.0.0",
+    "build": "5"
+  }
+}

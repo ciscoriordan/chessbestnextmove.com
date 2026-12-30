@@ -2513,12 +2513,6 @@
     "origin": "Localized website copy with app terminology review",
     "reviewedAt": "2026-12-17T14:15:25.466604+00:00"
   },
-  "317369715cc1b313d06b": {
-    "source": "Under GPLv3 you may run the app, study how it works, change it, and share copies of it, changed or unchanged, as long as you follow GPLv3’s conditions when you share. The Corresponding Source of each App Store version, as section 1 of GPLv3 defines it, is published at <a href=\"https://github.com/ciscoriordan/chess-best-move\">https://github.com/ciscoriordan/chess-best-move</a>, with a tag for each version. See the <a href=\"source.html\">Source Code</a> page.",
-    "translation": "GPLv3에 따라, 이 앱을 실행하고, 작동 방식을 연구하며, 변경하거나 변경하지 않은 복사본을 수정하고 공유할 수 있습니다. 단, 공유할 때 GPLv3의 조건을 준수해야 합니다. 각 App Store 버전의 소스 코드는 GPLv3의 1장에 정의된 대로 <a href=\"https://github.com/ciscoriordan/chess-best-move\">https://github.com/ciscoriordan/chess-best-move</a>에서 게시되며, 각 버전마다 태그가 제공됩니다. <a href=\"source.html\">소스 코드</a> 페이지를 참조하십시오.",
-    "origin": "Localized website copy with app terminology review",
-    "reviewedAt": "2026-12-17T14:26:00.698339+00:00"
-  },
   "6ad200022454e6537f13": {
     "source": "GPLv3 and these terms fit together as follows:",
     "translation": "GPLv3와 이 약관들은 다음과 같이 상호 연관되어 있습니다.",
@@ -2879,12 +2873,6 @@
     "origin": "Localized website copy with app terminology review",
     "reviewedAt": "2026-12-17T14:15:25.466604+00:00"
   },
-  "75b6aca9e9cc62de5609": {
-    "source": "Chess Best Next Move is distributed under the GNU General Public License version 3 (GPLv3), and the source code of every App Store version is public, as GPLv3 requires.",
-    "translation": "Chess Best Next Move GNU 일반 공용 라이선스 버전 3 (GPLv3)에 따라 배포되며, 모든 소스 코드의 App Store 이 버전은 GPLv3의 요구 사항에 따라 공개되어 있습니다.",
-    "origin": "Localized website copy with app terminology review",
-    "reviewedAt": "2026-12-17T14:15:25.466604+00:00"
-  },
   "9fbbafac5955ac01e497": {
     "source": "<a href=\"#license\">The License</a>",
     "translation": "<a href=\"#license\">라이선스</a>",
@@ -2894,12 +2882,6 @@
   "85f21feabe9e7791c083": {
     "source": "<a href=\"#repository\">Where to Get the Source</a>",
     "translation": "출처를 얻는 곳: <a href=\"#repository\"></a>",
-    "origin": "Localized website copy with app terminology review",
-    "reviewedAt": "2026-12-17T14:15:25.466604+00:00"
-  },
-  "57fafecca786b2a07fd8": {
-    "source": "<a href=\"#contents\">What the Repository Contains</a>",
-    "translation": "<a href=\"#contents\"># 저장소의 내용 보기</a>",
     "origin": "Localized website copy with app terminology review",
     "reviewedAt": "2026-12-17T14:15:25.466604+00:00"
   },
@@ -2951,51 +2933,9 @@
     "origin": "Localized website copy with app terminology review",
     "reviewedAt": "2026-12-17T14:15:25.466604+00:00"
   },
-  "ec71ada4e0fff7156607": {
-    "source": "<a href=\"https://github.com/ciscoriordan/chess-best-move\">github.com/ciscoriordan/chess-best-move</a>",
-    "translation": "<a href=\"https://github.com/ciscoriordan/chess-best-move\">github.com/ciscoriordan/chess-best-move</a>",
-    "origin": "Localized website copy with app terminology review",
-    "reviewedAt": "2026-12-17T14:26:00.698339+00:00"
-  },
-  "b11bc38212db05465322": {
-    "source": "Each App Store version of Chess Best Next Move has its own tag in the repository, so you can get the exact source of the version on your device. A tag is named <code>v</code> followed by the version number shown in the app under Settings &gt; About &gt; Version, without the build number in parentheses: for example, <code>v1.0</code> for “1.0 (3)”. Tags are never removed, so the source of older versions stays available. Starting with 1.0.54 (2), subsequent builds include the build number in the tag, for example v1.0.54-build.2. Settings &gt; About &gt; Licenses links to the source of the running build.",
-    "translation": "각 App Store 버전 Chess Best Next Move 자체적인 태그를 저장소에 가지고 있어, 사용자의 기기에서 해당 버전의 정확한 원본을 얻을 수 있습니다. 태그는… <code>v</code> 설정 &gt; 정보 &gt; 버전에서 앱 내 버전 번호를 확인합니다. (예: ) <code>v1.0</code> \"1.0 (3) 버전의 경우, 태그는 제거되지 않으므로 이전 버전의 원본 정보가 유지됩니다. 1.0.54 (2) 버전부터, 빌드 번호가 태그에 포함되어 제공됩니다 (예: v1.0.54-build.2). 설정 &gt; 정보 &gt; 라이선스에서 현재 실행 중인 빌드의 원본을 확인할 수 있습니다.\"",
-    "origin": "Localized website copy with app terminology review",
-    "reviewedAt": "2026-12-17T14:15:25.466604+00:00"
-  },
-  "45e5849c4c87a83b90d0": {
-    "source": "In the app, Settings &gt; About &gt; Licenses links to the source code of that version, and Settings &gt; About &gt; Chess engine links to it again, together with the one change the app makes to Stockfish. Both links are built from the version the app is running, so each copy of the app points at its own source. The App Store description links to this page.",
-    "translation": "앱 내에서 설정 &gt; 정보 &gt; 라이선스 링크는 해당 버전의 소스 코드로 연결되며, 설정 &gt; 정보 &gt; 체스 엔진 링크 또한 이 페이지로 연결됩니다. 이 링크들은 앱이 실행 중인 버전을 기준으로 생성되므로, 각 앱의 복사본은 자신의 소스 코드를 가리킵니다. App Store 설명 또한 이 페이지로 연결됩니다.",
-    "origin": "Localized website copy with app terminology review",
-    "reviewedAt": "2026-12-17T14:26:00.698339+00:00"
-  },
-  "148aa1c36d8dbd02535a": {
-    "source": "What the Repository Contains",
-    "translation": "리포지토리에 포함된 내용",
-    "origin": "Localized website copy with app terminology review",
-    "reviewedAt": "2026-12-17T14:15:25.466604+00:00"
-  },
-  "710cea57cc5da31e6dbe": {
-    "source": "The repository holds the source needed to build the app: the app’s Swift code, its Swift packages for chess rules, the engine (with the Stockfish 19 source) and board recognition, the XcodeGen file (<code>project.yml</code>) that generates the Xcode project, and the build scripts. The piece recognition model is included as its Core ML model package (<code>PieceClassifier.mlpackage</code>) and the compiled model the app loads, and Stockfish’s network as the file <code>nn-1a298aa575a0.nnue</code>. The README lists the tools and the steps to build the app with Xcode on a Mac.",
-    "translation": "저장소에는 앱을 개발하는 데 필요한 소스가 포함되어 있습니다: 앱의 Swift 코드, 체스 규칙에 대한 Swift 패키지, 그리고 엔진 (… 포함). Stockfish 19 그리고 보드 인식 및 XcodeGen 파일<code>project.yml</code>) Xcode 프로젝트를 생성하고, 빌드 스크립스를 생성하는 기능입니다. 이 모델의 핵심 ML 모델 패키지가 포함되어 있습니다.<code>PieceClassifier.mlpackage</code>앱에서 로드되는 모델과 컴파일된 모델 모두를 의미합니다. Stockfish그의 네트워크와 함께 파일 <code>nn-1a298aa575a0.nnue</code>README 파일에는 Xcode를 사용하여 Mac에서 앱을 만드는 데 필요한 도구와 단계를 설명하고 있습니다.",
-    "origin": "Localized website copy with app terminology review",
-    "reviewedAt": "2026-12-17T14:15:25.466604+00:00"
-  },
-  "6e878e4341b8e8672308": {
-    "source": "Development material that is not needed to build the app is left out, including the program and the images used to train the recognition model. The README describes exactly what the repository contains.",
-    "translation": "앱을 개발하는 데 필요하지 않은 개발 자료는 포함되지 않으며, 인식 모델 훈련에 사용된 프로그램과 이미지가 이에 포함됩니다. README 파일은 이 저장소에 포함된 내용에 대해 자세히 설명합니다.",
-    "origin": "Localized website copy with app terminology review",
-    "reviewedAt": "2026-12-17T14:15:25.466604+00:00"
-  },
   "b4a33a9b3c6f30089964": {
     "source": "From version 1.0.25, the source also includes the Apple Watch companion, watch-face complications and the local communication code shared with iPhone. Recognition and Stockfish remain in the iPhone app.",
     "translation": "1.0.25 버전부터, 소스에는 Apple Watch 동반 앱, 시계 화면 복잡 기능, 그리고 iPhone과 공유되는 로컬 통신 코드도 포함됩니다. 인식 및 Stockfish는 iPhone 앱에 계속 탑재됩니다.",
-    "origin": "Localized website copy with app terminology review",
-    "reviewedAt": "2026-12-17T14:15:25.466604+00:00"
-  },
-  "fe11d23eefee62b5eba8": {
-    "source": "The recognition model was trained on rendered board images, and some of the board and piece art used to render them is published under licenses that ask for credit. <code>NOTICE.md</code> in the repository names those sets, their authors and their licenses. None of that art is in the repository or in the app: only the trained model ships.",
-    "translation": "이 모델은 렌더링된 체스 판 이미지를 기반으로 학습되었으며, 이를 렌더링하는 데 사용된 체스 판 및 기물 디자인 중 일부는 출처 명시를 요구하는 라이선스에 따라 공개되어 있습니다. <code>NOTICE.md</code> 파일에는 해당 디자인의 정보, 제작자, 그리고 라이선스 정보가 포함되어 있습니다. 하지만, 해당 디자인은 저장소 내에 없으며, 앱에도 포함되어 있지 않습니다. 단, 학습된 모델만 제공됩니다.",
     "origin": "Localized website copy with app terminology review",
     "reviewedAt": "2026-12-17T14:15:25.466604+00:00"
   },
@@ -3052,12 +2992,6 @@
     "translation": "수정",
     "origin": "Localized website copy with app terminology review",
     "reviewedAt": "2026-12-17T14:15:25.466604+00:00"
-  },
-  "14cd3bf725677eed7970": {
-    "source": "Chess Best Next Move includes a small modification of Stockfish 19. On September 13, 2026, <code>src/shm.h</code> was changed so that an app embedding Stockfish can turn off its cross-process shared-memory store for the neural network. That store creates files in <code>/tmp</code>, a socket server thread and an exit handler. With the store turned off, the network is kept in ordinary app memory, which is Stockfish’s existing fallback. Without the switch, the source behaves exactly like the release. The change is documented in the <a href=\"https://github.com/ciscoriordan/chess-best-move\">repository</a>.",
-    "translation": "Chess Best Next Move — 이 앱에는 Stockfish 19(릴리스 태그 sf_19)의 수정된 버전이 포함되어 있습니다. 2026년 9월 13일, <code>src/shm.h</code> 파일이 변경되어 Stockfish를 임베드한 앱이 신경망을 위한 프로세스 간 공유 메모리 저장소를 비활성화할 수 있게 되었습니다. 이 저장소는 <code>/tmp</code>에 파일을 생성하고, 소켓 서버 스레드 및 종료 핸들러를 생성하는데, 이는 앱에 속하지 않는 요소들입니다. 저장소를 비활성화하면 네트워크는 일반 앱 메모리에 보관되며, 이는 Stockfish의 기존 대체 방식입니다. 이 스위치를 사용하지 않으면 소스 코드는 릴리스 버전과 정확히 동일하게 동작합니다. 변경 내용은 <a href=\"https://github.com/ciscoriordan/chess-best-move\">저장소</a>에서 확인할 수 있습니다.",
-    "origin": "Localized website copy with app terminology review",
-    "reviewedAt": "2026-12-17T14:26:00.698339+00:00"
   },
   "23d282a1dfe25bf29d21": {
     "source": "The Neural Network",
@@ -3364,5 +3298,23 @@
     "translation": "iPad에서 체스판 아래에 강조된 수는 나이트로 체크메이트하는 방법을 보여 줍니다.",
     "origin": "Reviewed against the 1.0.62 Home and portrait iPad screenshots",
     "reviewedAt": "2026-12-23T02:31:44.664076+00:00"
+  },
+  "1c0ee822f74d8ea180bd": {
+    "source": "Download the source code for your version and build.",
+    "translation": "사용 중인 버전과 빌드에 맞는 소스 코드를 다운로드하세요.",
+    "origin": "Website source archive migration",
+    "reviewedAt": "2026-12-30"
+  },
+  "aa8621c6d7b44e80eca0": {
+    "source": "Under GPLv3 you may run the app, study how it works, change it, and share copies of it, changed or unchanged, as long as you follow GPLv3’s conditions when you share. <a href=\"source.html#repository\">Download the source code for your version and build.</a>",
+    "translation": "GPLv3에 따라, 이 앱을 실행하고, 작동 방식을 연구하며, 변경하거나 변경하지 않은 복사본을 수정하고 공유할 수 있습니다. 단, 공유할 때 GPLv3의 조건을 준수해야 합니다. <a href=\"source.html#repository\">사용 중인 버전과 빌드에 맞는 소스 코드를 다운로드하세요.</a>",
+    "origin": "Website source archive migration",
+    "reviewedAt": "2026-12-30"
+  },
+  "76f33c333535f5655bbf": {
+    "source": "Chess Best Next Move includes a small modification of Stockfish 19. On September 13, 2026, <code>src/shm.h</code> was changed so that an app embedding Stockfish can turn off its cross-process shared-memory store for the neural network. That store creates files in <code>/tmp</code>, a socket server thread and an exit handler. With the store turned off, the network is kept in ordinary app memory, which is Stockfish’s existing fallback. Without the switch, the source behaves exactly like the release.",
+    "translation": "Chess Best Next Move — 이 앱에는 Stockfish 19(릴리스 태그 sf_19)의 수정된 버전이 포함되어 있습니다. 2026년 9월 13일, <code>src/shm.h</code> 파일이 변경되어 Stockfish를 임베드한 앱이 신경망을 위한 프로세스 간 공유 메모리 저장소를 비활성화할 수 있게 되었습니다. 이 저장소는 <code>/tmp</code>에 파일을 생성하고, 소켓 서버 스레드 및 종료 핸들러를 생성하는데, 이는 앱에 속하지 않는 요소들입니다. 저장소를 비활성화하면 네트워크는 일반 앱 메모리에 보관되며, 이는 Stockfish의 기존 대체 방식입니다. 이 스위치를 사용하지 않으면 소스 코드는 릴리스 버전과 정확히 동일하게 동작합니다.",
+    "origin": "Website source archive migration",
+    "reviewedAt": "2026-12-30"
   }
 }

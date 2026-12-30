@@ -10,6 +10,7 @@ import xml.etree.ElementTree as ET
 from bs4 import BeautifulSoup
 from PIL import Image
 import website
+import source_downloads
 from import_screenshots import source_tag_for_build
 from site_locales import CAPTURE_FALLBACKS, CAPTURE_LOCALES, RTL_LANGUAGES, STORE_LOCALES
 
@@ -19,6 +20,12 @@ args = parser.parse_args()
 root=website.ROOT
 problems=[]
 count=0
+archives = source_downloads.records()
+if not archives:
+    problems.append('Missing source archives')
+sums = (root / 'downloads/SHA256SUMS.txt').read_text()
+if sums != ''.join(f"{row['sha256']}  {row['file']}\n" for row in archives.values()):
+    problems.append('Source archive checksums differ from manifest')
 wordmarks=json.loads((root/'images/wordmarks/manifest.json').read_text())['locales']
 if wordmarks.keys() != website.LANGUAGES.keys() or {
         entry['appStoreLocale']: language for language,entry in wordmarks.items() if entry['appStoreLocale']
@@ -88,6 +95,15 @@ for language in website.LANGUAGES:
                 if local.exists() and parts.fragment and local.suffix=='.html':
                     target=BeautifulSoup(local.read_text(),'html.parser')
                     check(target.find(id=unquote(parts.fragment)) is not None,'missing fragment '+value)
+        if page == 'source.html':
+            downloads = soup.select('.archive-grid a')
+            check(len(downloads) == len(archives), 'wrong number of archive links')
+            check({a['id']:a['href'] for a in downloads} ==
+                  {t:source_downloads.BASE + r['file'] for t, r in archives.items()}, 'wrong source archive links')
+            check(soup.find('a', href='/downloads/SHA256SUMS.txt') is not None, 'missing checksums')
+            check(soup.find('a', href='/downloads/' + source_downloads.PATCH + '.txt') is not None, 'missing patch')
+        if page == 'terms.html':
+            check(soup.find('a', href='source.html#repository') is not None, 'missing source download link')
         if page=='index.html':
             check(soup.select_one('#watch-title').get_text(strip=True)=='Apple Watch', 'Watch heading must be Apple Watch')
             check(soup.select_one('#ipad-title').get_text(strip=True)=='iPad', 'iPad heading must be iPad')

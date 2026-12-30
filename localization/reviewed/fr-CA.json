@@ -2513,12 +2513,6 @@
     "origin": "Localized website copy with app terminology review",
     "reviewedAt": "2026-12-17T14:15:25.466604+00:00"
   },
-  "317369715cc1b313d06b": {
-    "source": "Under GPLv3 you may run the app, study how it works, change it, and share copies of it, changed or unchanged, as long as you follow GPLv3’s conditions when you share. The Corresponding Source of each App Store version, as section 1 of GPLv3 defines it, is published at <a href=\"https://github.com/ciscoriordan/chess-best-move\">https://github.com/ciscoriordan/chess-best-move</a>, with a tag for each version. See the <a href=\"source.html\">Source Code</a> page.",
-    "translation": "En vertu de la GPLv3, vous pouvez exécuter l’app, étudier son fonctionnement, la modifier et en partager des copies, modifiées ou non, à condition de respecter la GPLv3 lors du partage. Le code source correspondant à chaque version de l’App Store, tel que défini à la section 1 de la GPLv3, est publié sur <a href=\"https://github.com/ciscoriordan/chess-best-move\">https://github.com/ciscoriordan/chess-best-move</a>, avec un tag pour chaque version. Consultez la page <a href=\"source.html\">Code source</a>.",
-    "origin": "Localized website copy with app terminology review",
-    "reviewedAt": "2026-12-17T14:15:25.466604+00:00"
-  },
   "6ad200022454e6537f13": {
     "source": "GPLv3 and these terms fit together as follows:",
     "translation": "Voici comment la GPLv3 et les présentes conditions s’appliquent ensemble :",
@@ -2879,12 +2873,6 @@
     "origin": "Localized website copy with app terminology review",
     "reviewedAt": "2026-12-17T14:15:25.466604+00:00"
   },
-  "75b6aca9e9cc62de5609": {
-    "source": "Chess Best Next Move is distributed under the GNU General Public License version 3 (GPLv3), and the source code of every App Store version is public, as GPLv3 requires.",
-    "translation": "Chess Best Next Move est distribué sous licence GNU General Public License version 3 (GPLv3), et le code source de chaque version de l’App Store est public, comme l’exige la GPLv3.",
-    "origin": "Localized website copy with app terminology review",
-    "reviewedAt": "2026-12-17T14:15:25.466604+00:00"
-  },
   "9fbbafac5955ac01e497": {
     "source": "<a href=\"#license\">The License</a>",
     "translation": "<a href=\"#license\">La licence</a>",
@@ -2894,12 +2882,6 @@
   "85f21feabe9e7791c083": {
     "source": "<a href=\"#repository\">Where to Get the Source</a>",
     "translation": "<a href=\"#repository\">Où trouver le code source</a>",
-    "origin": "Localized website copy with app terminology review",
-    "reviewedAt": "2026-12-17T14:15:25.466604+00:00"
-  },
-  "57fafecca786b2a07fd8": {
-    "source": "<a href=\"#contents\">What the Repository Contains</a>",
-    "translation": "<a href=\"#contents\">Contenu du dépôt</a>",
     "origin": "Localized website copy with app terminology review",
     "reviewedAt": "2026-12-17T14:15:25.466604+00:00"
   },
@@ -2951,51 +2933,9 @@
     "origin": "Localized website copy with app terminology review",
     "reviewedAt": "2026-12-17T14:15:25.466604+00:00"
   },
-  "ec71ada4e0fff7156607": {
-    "source": "<a href=\"https://github.com/ciscoriordan/chess-best-move\">github.com/ciscoriordan/chess-best-move</a>",
-    "translation": "<a href=\"https://github.com/ciscoriordan/chess-best-move\">github.com/ciscoriordan/chess-best-move</a>",
-    "origin": "Localized website copy with app terminology review",
-    "reviewedAt": "2026-12-17T14:15:25.466604+00:00"
-  },
-  "b11bc38212db05465322": {
-    "source": "Each App Store version of Chess Best Next Move has its own tag in the repository, so you can get the exact source of the version on your device. A tag is named <code>v</code> followed by the version number shown in the app under Settings &gt; About &gt; Version, without the build number in parentheses: for example, <code>v1.0</code> for “1.0 (3)”. Tags are never removed, so the source of older versions stays available. Starting with 1.0.54 (2), subsequent builds include the build number in the tag, for example v1.0.54-build.2. Settings &gt; About &gt; Licenses links to the source of the running build.",
-    "translation": "Chaque version de Chess Best Next Move disponible sur l’App Store possède son propre tag dans le dépôt, pour vous permettre d’obtenir le code source exact de la version installée sur votre appareil. Le nom du tag se compose de <code>v</code> suivi du numéro de version affiché dans l’app sous Réglages &gt; À propos &gt; Version, sans le numéro de build entre parenthèses : par exemple, <code>v1.0</code> pour « 1.0 (3) ». Les tags ne sont jamais supprimés ; le code source des anciennes versions reste donc disponible. À partir de la version 1.0.54 (2), l’étiquette des compilations suivantes inclut leur numéro, par exemple v1.0.54-build.2. Le lien vers le code source exact figure dans Réglages &gt; À propos &gt; Licences.",
-    "origin": "Localized website copy with app terminology review",
-    "reviewedAt": "2026-12-17T14:15:25.466604+00:00"
-  },
-  "45e5849c4c87a83b90d0": {
-    "source": "In the app, Settings &gt; About &gt; Licenses links to the source code of that version, and Settings &gt; About &gt; Chess engine links to it again, together with the one change the app makes to Stockfish. Both links are built from the version the app is running, so each copy of the app points at its own source. The App Store description links to this page.",
-    "translation": "Dans l’application, le menu Réglages &gt; À propos &gt; Licences renvoie vers le code source de cette version, et le menu Réglages &gt; À propos &gt; Moteur d’échecs y renvoie également, en mentionnant la seule modification apportée par l’application à Stockfish. Ces deux liens sont générés à partir de la version exécutée par l’application ; ainsi, chaque copie de l’application pointe vers son propre code source. La description sur l’App Store renvoie vers cette page.",
-    "origin": "Localized website copy with app terminology review",
-    "reviewedAt": "2026-12-17T14:15:25.466604+00:00"
-  },
-  "148aa1c36d8dbd02535a": {
-    "source": "What the Repository Contains",
-    "translation": "Contenu du dépôt",
-    "origin": "Localized website copy with app terminology review",
-    "reviewedAt": "2026-12-17T14:15:25.466604+00:00"
-  },
-  "710cea57cc5da31e6dbe": {
-    "source": "The repository holds the source needed to build the app: the app’s Swift code, its Swift packages for chess rules, the engine (with the Stockfish 19 source) and board recognition, the XcodeGen file (<code>project.yml</code>) that generates the Xcode project, and the build scripts. The piece recognition model is included as its Core ML model package (<code>PieceClassifier.mlpackage</code>) and the compiled model the app loads, and Stockfish’s network as the file <code>nn-1a298aa575a0.nnue</code>. The README lists the tools and the steps to build the app with Xcode on a Mac.",
-    "translation": "Le dépôt contient le code source nécessaire à la compilation de l’application : le code Swift de l’application, ses paquets Swift pour les règles des échecs, le moteur (avec le code source de Stockfish 19) et la reconnaissance de l’échiquier, le fichier XcodeGen (<code>project.yml</code>) qui génère le projet Xcode, ainsi que les scripts de compilation. Le modèle de reconnaissance des pièces est inclus sous la forme d’un paquet de modèle Core ML (<code>PieceClassifier.mlpackage</code>) ainsi que le modèle compilé chargé par l’application, et le réseau Stockfish sous la forme du fichier <code>nn-1a298aa575a0.nnue</code>. Le fichier README répertorie les outils et les étapes nécessaires à la compilation de l’application avec Xcode sur un Mac.",
-    "origin": "Localized website copy with app terminology review",
-    "reviewedAt": "2026-12-17T14:15:25.466604+00:00"
-  },
-  "6e878e4341b8e8672308": {
-    "source": "Development material that is not needed to build the app is left out, including the program and the images used to train the recognition model. The README describes exactly what the repository contains.",
-    "translation": "Les éléments de développement qui ne sont pas nécessaires à la compilation de l’application ont été omis, notamment le programme et les images utilisées pour entraîner le modèle de reconnaissance. Le fichier README décrit précisément le contenu du dépôt.",
-    "origin": "Localized website copy with app terminology review",
-    "reviewedAt": "2026-12-17T14:15:25.466604+00:00"
-  },
   "b4a33a9b3c6f30089964": {
     "source": "From version 1.0.25, the source also includes the Apple Watch companion, watch-face complications and the local communication code shared with iPhone. Recognition and Stockfish remain in the iPhone app.",
     "translation": "À partir de la version 1.0.25, le code comprend aussi l’app pour Apple Watch, les complications et le code de communication locale partagé avec l’iPhone. La reconnaissance et Stockfish restent dans l’app sur l’iPhone.",
-    "origin": "Localized website copy with app terminology review",
-    "reviewedAt": "2026-12-17T14:15:25.466604+00:00"
-  },
-  "fe11d23eefee62b5eba8": {
-    "source": "The recognition model was trained on rendered board images, and some of the board and piece art used to render them is published under licenses that ask for credit. <code>NOTICE.md</code> in the repository names those sets, their authors and their licenses. None of that art is in the repository or in the app: only the trained model ships.",
-    "translation": "Le modèle de reconnaissance a été entraîné sur des images d’échiquiers générées par ordinateur. Certains éléments graphiques utilisés pour les échiquiers et les pièces sont publiés sous des licences qui exigent une attribution. Le fichier <code>NOTICE.md</code> du dépôt indique ces ensembles graphiques, leurs auteurs et leurs licences. Aucun de ces éléments graphiques ne se trouve dans le dépôt ni dans l’app : seul le modèle entraîné est fourni.",
     "origin": "Localized website copy with app terminology review",
     "reviewedAt": "2026-12-17T14:15:25.466604+00:00"
   },
@@ -3052,12 +2992,6 @@
     "translation": "Modification",
     "origin": "Localized website copy with app terminology review",
     "reviewedAt": "2026-12-17T14:15:25.466604+00:00"
-  },
-  "14cd3bf725677eed7970": {
-    "source": "Chess Best Next Move includes a small modification of Stockfish 19. On September 13, 2026, <code>src/shm.h</code> was changed so that an app embedding Stockfish can turn off its cross-process shared-memory store for the neural network. That store creates files in <code>/tmp</code>, a socket server thread and an exit handler. With the store turned off, the network is kept in ordinary app memory, which is Stockfish’s existing fallback. Without the switch, the source behaves exactly like the release. The change is documented in the <a href=\"https://github.com/ciscoriordan/chess-best-move\">repository</a>.",
-    "translation": "Chess Best Next Move — Cette application contient une version modifiée de Stockfish 19 (balise de version sf_19). Le 13 septembre 2026, le fichier <code>src/shm.h</code> a été modifié afin qu’une application intégrant Stockfish puisse désactiver son espace de mémoire partagée inter-processus destiné au réseau neuronal. Ce stockage crée des fichiers dans <code>/tmp</code>, un fil de serveur de socket et un gestionnaire de sortie, qui n’ont pas leur place dans une application. Lorsque le stockage est désactivé, le réseau est conservé dans la mémoire normale de l’application, ce qui correspond à la solution de rechange existante de Stockfish. Sans cette option, le code source se comporte exactement comme la version officielle. Cette modification est documentée dans le <a href=\"https://github.com/ciscoriordan/chess-best-move\">dépôt</a>.",
-    "origin": "Localized website copy with app terminology review",
-    "reviewedAt": "2026-12-17T14:26:00.698339+00:00"
   },
   "23d282a1dfe25bf29d21": {
     "source": "The Neural Network",
@@ -3364,5 +3298,23 @@
     "translation": "Sur l’iPad, le coup en surbrillance sous l’échiquier indique que le cavalier fait échec et mat.",
     "origin": "Reviewed against the 1.0.62 Home and portrait iPad screenshots",
     "reviewedAt": "2026-12-23T02:31:44.664076+00:00"
+  },
+  "1c0ee822f74d8ea180bd": {
+    "source": "Download the source code for your version and build.",
+    "translation": "Téléchargez le code source correspondant à votre version et à votre numéro de compilation.",
+    "origin": "Website source archive migration",
+    "reviewedAt": "2026-12-30"
+  },
+  "aa8621c6d7b44e80eca0": {
+    "source": "Under GPLv3 you may run the app, study how it works, change it, and share copies of it, changed or unchanged, as long as you follow GPLv3’s conditions when you share. <a href=\"source.html#repository\">Download the source code for your version and build.</a>",
+    "translation": "En vertu de la GPLv3, vous pouvez exécuter l’app, étudier son fonctionnement, la modifier et en partager des copies, modifiées ou non, à condition de respecter la GPLv3 lors du partage. <a href=\"source.html#repository\">Téléchargez le code source correspondant à votre version et à votre numéro de compilation.</a>",
+    "origin": "Website source archive migration",
+    "reviewedAt": "2026-12-30"
+  },
+  "76f33c333535f5655bbf": {
+    "source": "Chess Best Next Move includes a small modification of Stockfish 19. On September 13, 2026, <code>src/shm.h</code> was changed so that an app embedding Stockfish can turn off its cross-process shared-memory store for the neural network. That store creates files in <code>/tmp</code>, a socket server thread and an exit handler. With the store turned off, the network is kept in ordinary app memory, which is Stockfish’s existing fallback. Without the switch, the source behaves exactly like the release.",
+    "translation": "Chess Best Next Move — Cette application contient une version modifiée de Stockfish 19 (balise de version sf_19). Le 13 septembre 2026, le fichier <code>src/shm.h</code> a été modifié afin qu’une application intégrant Stockfish puisse désactiver son espace de mémoire partagée inter-processus destiné au réseau neuronal. Ce stockage crée des fichiers dans <code>/tmp</code>, un fil de serveur de socket et un gestionnaire de sortie, qui n’ont pas leur place dans une application. Lorsque le stockage est désactivé, le réseau est conservé dans la mémoire normale de l’application, ce qui correspond à la solution de rechange existante de Stockfish. Sans cette option, le code source se comporte exactement comme la version officielle.",
+    "origin": "Website source archive migration",
+    "reviewedAt": "2026-12-30"
   }
 }

@@ -17,6 +17,7 @@ import requests
 
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / 'scripts'))
+import source_downloads
 from site_locales import LANGUAGES, RTL_LANGUAGES
 from regional_english import adapt
 
@@ -257,6 +258,8 @@ def build(source, draft=False):
                         if not value or urlsplit(value).scheme or value.startswith(('#','/')): continue
                         if value in {'./','index.html'} or value.split('#')[0] in PAGES: continue
                         tag[attribute]='../'+value
+            if page == 'source.html':
+                source_downloads.render(soup)
             soup.html['lang']=locale
             if locale in RTL_LANGUAGES:
                 soup.html['dir'] = 'rtl'

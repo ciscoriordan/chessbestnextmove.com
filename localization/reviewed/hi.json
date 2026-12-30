@@ -2490,12 +2490,6 @@
     "origin": "App name update, December 2026",
     "reviewedAt": "2026-12-02T22:56:34.063520+00:00"
   },
-  "317369715cc1b313d06b": {
-    "source": "Under GPLv3 you may run the app, study how it works, change it, and share copies of it, changed or unchanged, as long as you follow GPLv3’s conditions when you share. The Corresponding Source of each App Store version, as section 1 of GPLv3 defines it, is published at <a href=\"https://github.com/ciscoriordan/chess-best-move\">https://github.com/ciscoriordan/chess-best-move</a>, with a tag for each version. See the <a href=\"source.html\">Source Code</a> page.",
-    "translation": "GPLv3 के तहत आप ऐप चला सकते हैं, अध्ययन कर सकते हैं कि यह कैसे काम करता है, इसे बदल सकते हैं, और इसकी प्रतियां, परिवर्तित या अपरिवर्तित साझा कर सकते हैं, जब तक कि आप साझा करते समय GPLv3 की शर्तों का पालन करते हैं। प्रत्येक App Store संस्करण का संबंधित स्रोत, जैसा कि GPLv3 के अनुभाग 1 में परिभाषित किया गया है, <a href=\"https://github.com/ciscoriordan/chess-best-move\">https://github.com/ciscoriordan/chess-best-move</a> पर प्रत्येक संस्करण के लिए एक टैग के साथ प्रकाशित किया गया है। <a href=\"source.html\">Source Code</a> पृष्ठ देखें।",
-    "origin": "translation with terminology cleanup",
-    "reviewedAt": "2026-12-02T22:56:34.063520+00:00"
-  },
   "6ad200022454e6537f13": {
     "source": "GPLv3 and these terms fit together as follows:",
     "translation": "GPLv3 और ये शर्तें इस प्रकार एक साथ फिट होती हैं:",
@@ -2856,12 +2850,6 @@
     "origin": "translation with terminology cleanup",
     "reviewedAt": "2026-12-02T22:56:34.063520+00:00"
   },
-  "75b6aca9e9cc62de5609": {
-    "source": "Chess Best Next Move is distributed under the GNU General Public License version 3 (GPLv3), and the source code of every App Store version is public, as GPLv3 requires.",
-    "translation": "Chess Best Next Move को GNU जनरल पब्लिक लाइसेंस संस्करण 3 (GPLv3) के तहत वितरित किया जाता है, और प्रत्येक App Store संस्करण का स्रोत कोड सार्वजनिक है, जैसा कि GPLv3 की आवश्यकता है।",
-    "origin": "App name update, December 2026",
-    "reviewedAt": "2026-12-02T22:56:34.063520+00:00"
-  },
   "9fbbafac5955ac01e497": {
     "source": "<a href=\"#license\">The License</a>",
     "translation": "<a href=\"#license\">लाइसेंस</a>",
@@ -2871,12 +2859,6 @@
   "85f21feabe9e7791c083": {
     "source": "<a href=\"#repository\">Where to Get the Source</a>",
     "translation": "<a href=\"#repository\">स्रोत कहां से प्राप्त करें</a>",
-    "origin": "translation with terminology cleanup",
-    "reviewedAt": "2026-12-02T22:56:34.063520+00:00"
-  },
-  "57fafecca786b2a07fd8": {
-    "source": "<a href=\"#contents\">What the Repository Contains</a>",
-    "translation": "<a href=\"#contents\">रिपॉजिटरी में क्या शामिल है</a>",
     "origin": "translation with terminology cleanup",
     "reviewedAt": "2026-12-02T22:56:34.063520+00:00"
   },
@@ -2928,51 +2910,15 @@
     "origin": "translation with terminology cleanup",
     "reviewedAt": "2026-12-02T22:56:34.063520+00:00"
   },
-  "ec71ada4e0fff7156607": {
-    "source": "<a href=\"https://github.com/ciscoriordan/chess-best-move\">github.com/ciscoriordan/chess-best-move</a>",
-    "translation": "<a href=\"https://github.com/ciscoriordan/chess-best-move\">github.com/ciscoriordan/chess-best-move</a>",
-    "origin": "translation with terminology cleanup",
-    "reviewedAt": "2026-12-02T22:56:34.063520+00:00"
-  },
   "4244c7e40af1b68f3a33": {
     "source": "Each App Store version of Chess Best Next Move has its own tag in the repository, so you can get the exact source of the version on your device. A tag is named <code>v</code> followed by the version number shown in the app under Settings &gt; About &gt; Version, without the build number in parentheses: for example, <code>v1.0</code> for “1.0 (3)”. Tags are never removed, so the source of older versions stays available.",
     "translation": "Chess Best Next Move के प्रत्येक App Store संस्करण का रिपॉजिटरी में अपना टैग है, जिससे आप अपने डिवाइस पर संस्करण का सटीक स्रोत प्राप्त कर सकते हैं। एक टैग को <code>v</code> नाम दिया गया है, जिसके बाद सेटिंग्स> अबाउट> वर्जन के तहत ऐप में वर्जन नंबर दिखाया गया है, कोष्ठक में बिल्ड नंबर के बिना: उदाहरण के लिए, \"1.0 (3)\" के लिए <code>v1.0</code>। टैग कभी नहीं हटाए जाते, इसलिए पुराने संस्करणों का स्रोत उपलब्ध रहता है।",
     "origin": "App name update, December 2026",
     "reviewedAt": "2026-12-02T22:56:34.063520+00:00"
   },
-  "45e5849c4c87a83b90d0": {
-    "source": "In the app, Settings &gt; About &gt; Licenses links to the source code of that version, and Settings &gt; About &gt; Chess engine links to it again, together with the one change the app makes to Stockfish. Both links are built from the version the app is running, so each copy of the app points at its own source. The App Store description links to this page.",
-    "translation": "ऐप में, सेटिंग्स > अबाउट > लाइसेंस उस संस्करण के स्रोत कोड से लिंक करता है, और सेटिंग्स > अबाउट > शतरंज इंजन इसे फिर से लिंक करता है, साथ में ऐप Stockfish में एक बदलाव करता है। दोनों लिंक उस संस्करण से बनाए गए हैं जिस पर ऐप चल रहा है, इसलिए ऐप की प्रत्येक प्रति अपने स्वयं के स्रोत पर इंगित करती है। App Store विवरण इस पृष्ठ से लिंक करता है।",
-    "origin": "translation with terminology cleanup",
-    "reviewedAt": "2026-12-02T22:56:34.063520+00:00"
-  },
-  "148aa1c36d8dbd02535a": {
-    "source": "What the Repository Contains",
-    "translation": "रिपॉजिटरी में क्या शामिल है",
-    "origin": "translation with terminology cleanup",
-    "reviewedAt": "2026-12-02T22:56:34.063520+00:00"
-  },
-  "710cea57cc5da31e6dbe": {
-    "source": "The repository holds the source needed to build the app: the app’s Swift code, its Swift packages for chess rules, the engine (with the Stockfish 19 source) and board recognition, the XcodeGen file (<code>project.yml</code>) that generates the Xcode project, and the build scripts. The piece recognition model is included as its Core ML model package (<code>PieceClassifier.mlpackage</code>) and the compiled model the app loads, and Stockfish’s network as the file <code>nn-1a298aa575a0.nnue</code>. The README lists the tools and the steps to build the app with Xcode on a Mac.",
-    "translation": "रिपॉजिटरी में ऐप बनाने के लिए आवश्यक स्रोत होता है: ऐप का स्विफ्ट कोड, शतरंज नियमों के लिए इसका स्विफ्ट पैकेज, इंजन (Stockfish 19 स्रोत के साथ) और बोर्ड पहचान, XcodeGen फ़ाइल (<code>project.yml</code>) जो Xcode प्रोजेक्ट और बिल्ड स्क्रिप्ट उत्पन्न करता है। टुकड़ा पहचान मॉडल को इसके कोर एमएल मॉडल पैकेज (<code>PieceClassifier.mlpackage</code>) के रूप में शामिल किया गया है और संकलित मॉडल को ऐप लोड किया गया है, और Stockfish के नेटवर्क को फ़ाइल <code>nn-1a298aa575a0.nnue</code> के रूप में शामिल किया गया है। README मैक पर Xcode के साथ ऐप बनाने के लिए टूल और चरणों को सूचीबद्ध करता है।",
-    "origin": "translation with terminology cleanup",
-    "reviewedAt": "2026-12-02T22:56:34.063520+00:00"
-  },
-  "6e878e4341b8e8672308": {
-    "source": "Development material that is not needed to build the app is left out, including the program and the images used to train the recognition model. The README describes exactly what the repository contains.",
-    "translation": "ऐप बनाने के लिए आवश्यक विकास सामग्री को छोड़ दिया जाता है, जिसमें प्रोग्राम और पहचान मॉडल को प्रशिक्षित करने के लिए उपयोग की जाने वाली छवियां शामिल हैं। README सटीक रूप से वर्णन करता है कि भंडार में क्या शामिल है।",
-    "origin": "translation with terminology cleanup",
-    "reviewedAt": "2026-12-02T22:56:34.063520+00:00"
-  },
   "b4a33a9b3c6f30089964": {
     "source": "From version 1.0.25, the source also includes the Apple Watch companion, watch-face complications and the local communication code shared with iPhone. Recognition and Stockfish remain in the iPhone app.",
     "translation": "संस्करण 1.0.25 से, स्रोत में Apple Watch साथी, वॉच-फेस जटिलताएं और आईफोन के साथ साझा किया गया स्थानीय संचार कोड भी शामिल है। आईफोन ऐप में रिकग्निशन और Stockfish बने हुए हैं।",
-    "origin": "translation with terminology cleanup",
-    "reviewedAt": "2026-12-02T22:56:34.063520+00:00"
-  },
-  "fe11d23eefee62b5eba8": {
-    "source": "The recognition model was trained on rendered board images, and some of the board and piece art used to render them is published under licenses that ask for credit. <code>NOTICE.md</code> in the repository names those sets, their authors and their licenses. None of that art is in the repository or in the app: only the trained model ships.",
-    "translation": "मान्यता मॉडल को प्रदान की गई बोर्ड छवियों पर प्रशिक्षित किया गया था, और उन्हें प्रस्तुत करने के लिए उपयोग किए जाने वाले कुछ बोर्ड और टुकड़ा कला को लाइसेंस के तहत प्रकाशित किया जाता है जो क्रेडिट मांगते हैं। <code>NOTICE.md</code> रिपॉजिटरी में उन सेटों, उनके लेखकों और उनके लाइसेंसों के नाम बताता है। उस कला में से कोई भी रिपॉजिटरी या ऐप में नहीं है: केवल प्रशिक्षित मॉडल जहाज।",
     "origin": "translation with terminology cleanup",
     "reviewedAt": "2026-12-02T22:56:34.063520+00:00"
   },
@@ -3028,12 +2974,6 @@
     "source": "Modification",
     "translation": "संशोधन",
     "origin": "translation with terminology cleanup",
-    "reviewedAt": "2026-12-02T22:56:34.063520+00:00"
-  },
-  "14cd3bf725677eed7970": {
-    "source": "Chess Best Next Move includes a small modification of Stockfish 19. On September 13, 2026, <code>src/shm.h</code> was changed so that an app embedding Stockfish can turn off its cross-process shared-memory store for the neural network. That store creates files in <code>/tmp</code>, a socket server thread and an exit handler. With the store turned off, the network is kept in ordinary app memory, which is Stockfish’s existing fallback. Without the switch, the source behaves exactly like the release. The change is documented in the <a href=\"https://github.com/ciscoriordan/chess-best-move\">repository</a>.",
-    "translation": "Chess Best Next Move में Stockfish 19 का एक छोटा संशोधन शामिल है। 13 सितंबर, 2026 को, <code>src/shm.h</code> को बदल दिया गया ताकि Stockfish को एम्बेड करने वाला ऐप न्यूरल नेटवर्क के लिए अपने क्रॉस-प्रोसेस शेयर्ड-मेमोरी स्टोर को बंद कर सके। वह स्टोर <code>/tmp</code>, एक सॉकेट सर्वर थ्रेड और एक एग्जिट हैंडलर में फ़ाइलें बनाता है। स्टोर बंद होने के साथ, नेटवर्क को साधारण ऐप मेमोरी में रखा जाता है, जो Stockfish का मौजूदा फ़ॉलबैक है। स्विच के बिना, स्रोत बिल्कुल रिलीज़ की तरह व्यवहार करता है। परिवर्तन <a href=\"https://github.com/ciscoriordan/chess-best-move\">repository</a> में प्रलेखित है।",
-    "origin": "App name update, December 2026",
     "reviewedAt": "2026-12-02T22:56:34.063520+00:00"
   },
   "23d282a1dfe25bf29d21": {
@@ -3345,12 +3285,6 @@
     "origin": "Yearly introductory trial and build-specific source links",
     "reviewedAt": "2026-12-09T16:49:03.405480+00:00"
   },
-  "b11bc38212db05465322": {
-    "source": "Each App Store version of Chess Best Next Move has its own tag in the repository, so you can get the exact source of the version on your device. A tag is named <code>v</code> followed by the version number shown in the app under Settings &gt; About &gt; Version, without the build number in parentheses: for example, <code>v1.0</code> for “1.0 (3)”. Tags are never removed, so the source of older versions stays available. Starting with 1.0.54 (2), subsequent builds include the build number in the tag, for example v1.0.54-build.2. Settings &gt; About &gt; Licenses links to the source of the running build.",
-    "translation": "Chess Best Next Move के प्रत्येक App Store संस्करण का रिपॉजिटरी में अपना टैग है, जिससे आप अपने डिवाइस पर संस्करण का सटीक स्रोत प्राप्त कर सकते हैं। एक टैग को <code>v</code> नाम दिया गया है, जिसके बाद सेटिंग्स> अबाउट> वर्जन के तहत ऐप में वर्जन नंबर दिखाया गया है, कोष्ठक में बिल्ड नंबर के बिना: उदाहरण के लिए, \"1.0 (3)\" के लिए <code>v1.0</code>। टैग कभी नहीं हटाए जाते, इसलिए पुराने संस्करणों का स्रोत उपलब्ध रहता है। 1.0.54 (2) से आगे, अतिरिक्त बिल्ड के टैग में बिल्ड नंबर भी है, जैसे v1.0.54-build.2। ऐप सेटिंग्ज़ &gt; परिचय &gt; लाइसेंस में अपने स्रोत कोड का लिंक देता है।",
-    "origin": "Yearly introductory trial and build-specific source links",
-    "reviewedAt": "2026-12-09T16:49:03.405486+00:00"
-  },
   "c1cec9d0043f2c6d51d3": {
     "source": "Payment is charged to your Apple Account when you confirm the purchase. If you start a free trial, billing starts when it ends unless you cancel at least 24 hours beforehand.",
     "translation": "जब आप खरीदारी की पुष्टि करते हैं तो भुगतान आपके Apple खाते से लिया जाता है। अगर आप मुफ़्त ट्रायल शुरू करते हैं, तो ट्रायल खत्म होने पर शुल्क लगता है, बशर्ते आपने कम से कम 24 घंटे पहले सदस्यता रद्द न की हो।",
@@ -3410,5 +3344,23 @@
     "translation": "iPad पर बिसात के नीचे हाइलाइट की गई चाल दिखाती है कि घोड़े से मात कैसे दी जाती है।",
     "origin": "Reviewed against the 1.0.62 Home and portrait iPad screenshots",
     "reviewedAt": "2026-12-23T02:31:44.664076+00:00"
+  },
+  "1c0ee822f74d8ea180bd": {
+    "source": "Download the source code for your version and build.",
+    "translation": "अपने वर्शन और बिल्ड का सोर्स कोड डाउनलोड करें।",
+    "origin": "Website source archive migration",
+    "reviewedAt": "2026-12-30"
+  },
+  "aa8621c6d7b44e80eca0": {
+    "source": "Under GPLv3 you may run the app, study how it works, change it, and share copies of it, changed or unchanged, as long as you follow GPLv3’s conditions when you share. <a href=\"source.html#repository\">Download the source code for your version and build.</a>",
+    "translation": "GPLv3 के तहत आप ऐप चला सकते हैं, अध्ययन कर सकते हैं कि यह कैसे काम करता है, इसे बदल सकते हैं, और इसकी प्रतियां, परिवर्तित या अपरिवर्तित साझा कर सकते हैं, जब तक कि आप साझा करते समय GPLv3 की शर्तों का पालन करते हैं। <a href=\"source.html#repository\">अपने वर्शन और बिल्ड का सोर्स कोड डाउनलोड करें।</a>",
+    "origin": "Website source archive migration",
+    "reviewedAt": "2026-12-30"
+  },
+  "76f33c333535f5655bbf": {
+    "source": "Chess Best Next Move includes a small modification of Stockfish 19. On September 13, 2026, <code>src/shm.h</code> was changed so that an app embedding Stockfish can turn off its cross-process shared-memory store for the neural network. That store creates files in <code>/tmp</code>, a socket server thread and an exit handler. With the store turned off, the network is kept in ordinary app memory, which is Stockfish’s existing fallback. Without the switch, the source behaves exactly like the release.",
+    "translation": "Chess Best Next Move में Stockfish 19 का एक छोटा संशोधन शामिल है। 13 सितंबर, 2026 को, <code>src/shm.h</code> को बदल दिया गया ताकि Stockfish को एम्बेड करने वाला ऐप न्यूरल नेटवर्क के लिए अपने क्रॉस-प्रोसेस शेयर्ड-मेमोरी स्टोर को बंद कर सके। वह स्टोर <code>/tmp</code>, एक सॉकेट सर्वर थ्रेड और एक एग्जिट हैंडलर में फ़ाइलें बनाता है। स्टोर बंद होने के साथ, नेटवर्क को साधारण ऐप मेमोरी में रखा जाता है, जो Stockfish का मौजूदा फ़ॉलबैक है। स्विच के बिना, स्रोत बिल्कुल रिलीज़ की तरह व्यवहार करता है।",
+    "origin": "Website source archive migration",
+    "reviewedAt": "2026-12-30"
   }
 }

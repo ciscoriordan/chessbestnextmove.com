@@ -2513,12 +2513,6 @@
     "origin": "Editorial pass on the locale draft",
     "reviewedAt": "2026-12-16T14:10:28.287652+00:00"
   },
-  "317369715cc1b313d06b": {
-    "source": "Under GPLv3 you may run the app, study how it works, change it, and share copies of it, changed or unchanged, as long as you follow GPLv3’s conditions when you share. The Corresponding Source of each App Store version, as section 1 of GPLv3 defines it, is published at <a href=\"https://github.com/ciscoriordan/chess-best-move\">https://github.com/ciscoriordan/chess-best-move</a>, with a tag for each version. See the <a href=\"source.html\">Source Code</a> page.",
-    "translation": "תחת GPLv3 אתה יכול להפעיל את האפליקציה, ללמוד כיצד היא פועלת, לשנות אותה ולשתף עותקים שלה, השתנו או ללא שינוי, כל עוד אתה פועל לפי התנאים של GPLv3 בעת השיתוף. המקור המקביל של כל גרסת App Store, כפי שמגדיר אותו סעיף 1 של GPLv3, פורסם בכתובת <a href=\"https://github.com/ciscoriordan/chess-best-move\">https://github.com/ciscoriordan/chess-best-move</a> , עם תג לכל גרסה. עיין בדף <a href=\"source.html\">קוד המקור</a> .",
-    "origin": "Editorial pass on the locale draft",
-    "reviewedAt": "2026-12-16T14:10:28.287652+00:00"
-  },
   "6ad200022454e6537f13": {
     "source": "GPLv3 and these terms fit together as follows:",
     "translation": "GPLv3 והמונחים האלה מתאימים זה לזה כדלקמן:",
@@ -2879,12 +2873,6 @@
     "origin": "Editorial pass on the locale draft",
     "reviewedAt": "2026-12-16T14:10:28.287652+00:00"
   },
-  "75b6aca9e9cc62de5609": {
-    "source": "Chess Best Next Move is distributed under the GNU General Public License version 3 (GPLv3), and the source code of every App Store version is public, as GPLv3 requires.",
-    "translation": "Chess Best Next Move מופץ תחת GNU General Public License גרסה 3 (GPLv3), וקוד המקור של כל גרסת App Store הוא ציבורי, כפי ש-GPLv3 דורש.",
-    "origin": "Editorial pass on the locale draft",
-    "reviewedAt": "2026-12-16T14:10:28.287652+00:00"
-  },
   "9fbbafac5955ac01e497": {
     "source": "<a href=\"#license\">The License</a>",
     "translation": "<a href=\"#license\">הרישיון</a>",
@@ -2894,12 +2882,6 @@
   "85f21feabe9e7791c083": {
     "source": "<a href=\"#repository\">Where to Get the Source</a>",
     "translation": "<a href=\"#repository\">היכן להשיג את המקור</a>",
-    "origin": "Editorial pass on the locale draft",
-    "reviewedAt": "2026-12-16T14:10:28.287652+00:00"
-  },
-  "57fafecca786b2a07fd8": {
-    "source": "<a href=\"#contents\">What the Repository Contains</a>",
-    "translation": "<a href=\"#contents\">מה המאגר מכיל</a>",
     "origin": "Editorial pass on the locale draft",
     "reviewedAt": "2026-12-16T14:10:28.287652+00:00"
   },
@@ -2951,51 +2933,9 @@
     "origin": "Editorial pass on the locale draft",
     "reviewedAt": "2026-12-16T14:10:28.287652+00:00"
   },
-  "ec71ada4e0fff7156607": {
-    "source": "<a href=\"https://github.com/ciscoriordan/chess-best-move\">github.com/ciscoriordan/chess-best-move</a>",
-    "translation": "<a href=\"https://github.com/ciscoriordan/chess-best-move\">github.com/ciscoriordan/chess-best-move</a>",
-    "origin": "Editorial pass on the locale draft",
-    "reviewedAt": "2026-12-16T14:10:28.287652+00:00"
-  },
-  "b11bc38212db05465322": {
-    "source": "Each App Store version of Chess Best Next Move has its own tag in the repository, so you can get the exact source of the version on your device. A tag is named <code>v</code> followed by the version number shown in the app under Settings &gt; About &gt; Version, without the build number in parentheses: for example, <code>v1.0</code> for “1.0 (3)”. Tags are never removed, so the source of older versions stays available. Starting with 1.0.54 (2), subsequent builds include the build number in the tag, for example v1.0.54-build.2. Settings &gt; About &gt; Licenses links to the source of the running build.",
-    "translation": "לכל גרסת App Store של Chess Best Next Move יש תג משלה במאגר, כך שתוכל לקבל את המקור המדויק של הגרסה במכשיר שלך. תג נקרא <code>v</code> ואחריו מספר הגרסה המוצג באפליקציה תחת הגדרות &gt; אודות &gt; גרסה, ללא מספר ה-build בסוגריים: לדוגמה, <code>v1.0</code> עבור \"1.0 (3)\". התגים לעולם אינם מוסרים, כך שהמקור של גרסאות ישנות יותר נשאר זמין. החל מ-1.0.54 (2), ה-builds עוקבים כוללים את מספר ה-build בתג, למשל v1.0.54-build.2. הגדרות &gt; אודות &gt; רישיונות קישורים למקור ה-build הפועל.",
-    "origin": "Editorial pass on the locale draft",
-    "reviewedAt": "2026-12-16T14:10:28.287652+00:00"
-  },
-  "45e5849c4c87a83b90d0": {
-    "source": "In the app, Settings &gt; About &gt; Licenses links to the source code of that version, and Settings &gt; About &gt; Chess engine links to it again, together with the one change the app makes to Stockfish. Both links are built from the version the app is running, so each copy of the app points at its own source. The App Store description links to this page.",
-    "translation": "באפליקציה, הגדרות &gt; אודות &gt; רישיונות מקשרים לקוד המקור של אותה גרסה, והגדרות &gt; אודות &gt; מנוע שחמט מקשרים אליה שוב, יחד עם השינוי שהאפליקציה מבצעת ב-Stockfish. שני הקישורים בנויים מהגרסה שהאפליקציה מפעילה, כך שכל עותק של האפליקציה מצביע על המקור שלו. התיאור של App Store מקשר לדף זה.",
-    "origin": "Editorial pass on the locale draft",
-    "reviewedAt": "2026-12-16T14:10:28.287652+00:00"
-  },
-  "148aa1c36d8dbd02535a": {
-    "source": "What the Repository Contains",
-    "translation": "מה המאגר מכיל",
-    "origin": "Editorial pass on the locale draft",
-    "reviewedAt": "2026-12-16T14:10:28.287652+00:00"
-  },
-  "710cea57cc5da31e6dbe": {
-    "source": "The repository holds the source needed to build the app: the app’s Swift code, its Swift packages for chess rules, the engine (with the Stockfish 19 source) and board recognition, the XcodeGen file (<code>project.yml</code>) that generates the Xcode project, and the build scripts. The piece recognition model is included as its Core ML model package (<code>PieceClassifier.mlpackage</code>) and the compiled model the app loads, and Stockfish’s network as the file <code>nn-1a298aa575a0.nnue</code>. The README lists the tools and the steps to build the app with Xcode on a Mac.",
-    "translation": "המאגר מכיל את המקור הדרוש לבניית האפליקציה: קוד Swift של האפליקציה, חבילות Swift שלה לחוקי שחמט, המנוע (עם המקור Stockfish 19) וזיהוי לוח, קובץ XcodeGen ( <code>project.yml</code> ) שיוצר את פרויקט Xcode ותסריטי הבנייה. מודל זיהוי החתיכות כלול כחבילת מודל ה-Core ML שלו ( <code>PieceClassifier.mlpackage</code> ) והדגם הקומפילציה שהאפליקציה נטענת, והרשת של Stockfish כקובץ <code>nn-1a298aa575a0.nnue</code> . ה-README מפרט את הכלים והשלבים לבניית האפליקציה עם Xcode ב-Mac.",
-    "origin": "Editorial pass on the locale draft",
-    "reviewedAt": "2026-12-16T14:10:28.287652+00:00"
-  },
-  "6e878e4341b8e8672308": {
-    "source": "Development material that is not needed to build the app is left out, including the program and the images used to train the recognition model. The README describes exactly what the repository contains.",
-    "translation": "חומר פיתוח שאינו נחוץ לבניית האפליקציה נותר בחוץ, כולל התוכנית והתמונות המשמשות לאימון מודל הזיהוי. ה-README מתאר בדיוק מה מכיל המאגר.",
-    "origin": "Editorial pass on the locale draft",
-    "reviewedAt": "2026-12-16T14:10:28.287652+00:00"
-  },
   "b4a33a9b3c6f30089964": {
     "source": "From version 1.0.25, the source also includes the Apple Watch companion, watch-face complications and the local communication code shared with iPhone. Recognition and Stockfish remain in the iPhone app.",
     "translation": "מגרסה 1.0.25, המקור כולל גם את המלווה של Apple Watch, סיבוכים של פני השעון וקוד התקשורת המקומי המשותף עם האייפון. זיהוי ו-Stockfish נשארים באפליקציית האייפון.",
-    "origin": "Editorial pass on the locale draft",
-    "reviewedAt": "2026-12-16T14:10:28.287652+00:00"
-  },
-  "fe11d23eefee62b5eba8": {
-    "source": "The recognition model was trained on rendered board images, and some of the board and piece art used to render them is published under licenses that ask for credit. <code>NOTICE.md</code> in the repository names those sets, their authors and their licenses. None of that art is in the repository or in the app: only the trained model ships.",
-    "translation": "מודל ההכרה הוכשר על תמונות לוח מעובדות, וחלק מהלוח והיצירה המשמשים לעיבודם מתפרסמים תחת רישיונות המבקשים קרדיט. <code>NOTICE.md</code> במאגר נותנת שמות לקבוצות אלה, מחבריהן ורישיונותיהן. שום דבר מהאמנות הזו לא נמצא במאגר או באפליקציה: רק דגמי הספינות המאומנים.",
     "origin": "Editorial pass on the locale draft",
     "reviewedAt": "2026-12-16T14:10:28.287652+00:00"
   },
@@ -3050,12 +2990,6 @@
   "46889b43bcb45d68e282": {
     "source": "Modification",
     "translation": "שינוי",
-    "origin": "Editorial pass on the locale draft",
-    "reviewedAt": "2026-12-16T14:10:28.287652+00:00"
-  },
-  "14cd3bf725677eed7970": {
-    "source": "Chess Best Next Move includes a small modification of Stockfish 19. On September 13, 2026, <code>src/shm.h</code> was changed so that an app embedding Stockfish can turn off its cross-process shared-memory store for the neural network. That store creates files in <code>/tmp</code>, a socket server thread and an exit handler. With the store turned off, the network is kept in ordinary app memory, which is Stockfish’s existing fallback. Without the switch, the source behaves exactly like the release. The change is documented in the <a href=\"https://github.com/ciscoriordan/chess-best-move\">repository</a>.",
-    "translation": "Chess Best Next Move כולל שינוי קטן של Stockfish 19. ב-13 בספטמבר, 2026, <code>src/shm.h</code> שונה כך שאפליקציה המטביעה את Stockfish יכולה לכבות את חנות הזיכרון המשותף שלה בין תהליכים לרשת העצבית. חנות זו יוצרת קבצים ב- <code>/tmp</code> , שרשור שרת socket ומטפל ביציאה. כשהחנות כבויה, הרשת נשמרת בזיכרון האפליקציה הרגיל, שהוא ה-fallback הקיים של Stockfish. ללא המתג, המקור מתנהג בדיוק כמו המהדורה. השינוי מתועד <a href=\"https://github.com/ciscoriordan/chess-best-move\">במאגר</a> .",
     "origin": "Editorial pass on the locale draft",
     "reviewedAt": "2026-12-16T14:10:28.287652+00:00"
   },
@@ -3364,5 +3298,23 @@
     "translation": "ב־iPad המהלך המודגש מתחת ללוח מראה איך לתת מט עם פרש.",
     "origin": "Reviewed against the 1.0.62 Home and portrait iPad screenshots",
     "reviewedAt": "2026-12-23T02:31:44.664076+00:00"
+  },
+  "1c0ee822f74d8ea180bd": {
+    "source": "Download the source code for your version and build.",
+    "translation": "הורידו את קוד המקור שמתאים לגרסה ולמספר ה-Build שלכם.",
+    "origin": "Website source archive migration",
+    "reviewedAt": "2026-12-30"
+  },
+  "aa8621c6d7b44e80eca0": {
+    "source": "Under GPLv3 you may run the app, study how it works, change it, and share copies of it, changed or unchanged, as long as you follow GPLv3’s conditions when you share. <a href=\"source.html#repository\">Download the source code for your version and build.</a>",
+    "translation": "תחת GPLv3 אתה יכול להפעיל את האפליקציה, ללמוד כיצד היא פועלת, לשנות אותה ולשתף עותקים שלה, השתנו או ללא שינוי, כל עוד אתה פועל לפי התנאים של GPLv3 בעת השיתוף. <a href=\"source.html#repository\">הורידו את קוד המקור שמתאים לגרסה ולמספר ה-Build שלכם.</a>",
+    "origin": "Website source archive migration",
+    "reviewedAt": "2026-12-30"
+  },
+  "76f33c333535f5655bbf": {
+    "source": "Chess Best Next Move includes a small modification of Stockfish 19. On September 13, 2026, <code>src/shm.h</code> was changed so that an app embedding Stockfish can turn off its cross-process shared-memory store for the neural network. That store creates files in <code>/tmp</code>, a socket server thread and an exit handler. With the store turned off, the network is kept in ordinary app memory, which is Stockfish’s existing fallback. Without the switch, the source behaves exactly like the release.",
+    "translation": "Chess Best Next Move כולל שינוי קטן של Stockfish 19. ב-13 בספטמבר, 2026, <code>src/shm.h</code> שונה כך שאפליקציה המטביעה את Stockfish יכולה לכבות את חנות הזיכרון המשותף שלה בין תהליכים לרשת העצבית. חנות זו יוצרת קבצים ב- <code>/tmp</code> , שרשור שרת socket ומטפל ביציאה. כשהחנות כבויה, הרשת נשמרת בזיכרון האפליקציה הרגיל, שהוא ה-fallback הקיים של Stockfish. ללא המתג, המקור מתנהג בדיוק כמו המהדורה.",
+    "origin": "Website source archive migration",
+    "reviewedAt": "2026-12-30"
   }
 }

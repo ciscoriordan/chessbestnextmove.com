@@ -13,7 +13,7 @@ The site is plain HTML, one stylesheet, and small scripts. Localized HTML is gen
 ├── privacy.html          # privacy policy
 ├── android/privacy.html  # privacy policy for the English Android app
 ├── terms.html            # Terms of Use (End User License Agreement), GPLv3-compatible
-├── source.html           # GPLv3 notice, source repository, Stockfish, network and font credits
+├── source.html           # GPLv3 notice, source downloads, Stockfish, network and font credits
 ├── samples.html          # sample screenshots to try the app on
 ├── 404.html              # served by GitHub Pages for any missing address
 ├── site.css              # the only stylesheet (fonts, color tokens, layout)
@@ -114,11 +114,11 @@ Keep these rules when editing text:
 - Do not hard-code prices. The App Store shows them in each user's currency.
 - Every statement in `privacy.html` describes verified app behavior. When the app changes how it handles data (for example new stored values, network use or a price experiment that stores something), update the policy and its "Last updated" date. Update the effective date in `terms.html` when the terms change.
 
-To test new localizations before the matching public source tag is published, pass
+To test new localizations before the matching source archive is published, pass
 `--preview-source PATH` to the phone/tablet and Watch importers with the clean, tagged
 source candidate checked out at that path. Use `python3 scripts/localization/check.py --preview`
 for a local preview. The ordinary check rejects unpublished sources. Before deployment,
-publish the source tag and rerun the same imports without `--preview-source`.
+publish the source archive and rerun the same imports without `--preview-source`.
 
 ## Apple Watch
 
@@ -219,7 +219,30 @@ is added.
 
 The app is available on the App Store. The October offer ended for new users on October 13, 2026. Version 1.0.17 preserves earned free unlimited access and paid purchases; new users receive three free analyses before optional purchases. Existing stored grants remain valid, and verified production downloads before 2026-10-13T17:43:38Z can recover access on another device. Keep Home, Support and Terms aligned with the app’s signed-download-date rule. The three-second delay belongs only to the Control Center shortcut copy. Siri, the Action button and Back Tap use the shortcut without Wait. Widgets analyze an already-saved screenshot.
 
-The source repository is published at https://github.com/ciscoriordan/chess-best-move. Its immutable release tags provide the source of each distributed app version. The app’s two bundled font credits are Noto Sans Symbols 2 and Oleo Script Bold; the website uses outlined App Store wordmarks and GFS Didot for headings. All three license texts are in `fonts/`.
+## Source downloads
+
+The source page links directly to immutable iOS and Android ZIP files stored as assets of
+this website’s `source-downloads` release. GitHub’s automatic site archives contain only
+the website. Keep application ZIPs outside the Pages checkout.
+
+After uploading the release ZIPs, run these commands. The input directory contains the
+ZIPs and their matching `archives.json`. The importer checks each file, its embedded
+version, build and Stockfish patch before extending the manifest and SHA-256 list.
+
+```sh
+python3 scripts/source_downloads.py import ARCHIVE_DIRECTORY
+python3 scripts/source_downloads.py verify
+python3 scripts/localization/website.py build
+python3 scripts/localization/check.py
+```
+
+The build uses the local manifest to produce ordinary download links for every locale.
+Keep the existing anchors and files accessible. A replacement build gets a new archive.
+The screenshot importers resolve release identifiers from the same manifest.
+For older archives, local builds that do not go to the App Store can use the
+`CHESS_BEST_MOVE_SOURCE_TAG_CHECK=0` build setting if a legacy link check fails.
+
+The app’s two bundled font credits are Noto Sans Symbols 2 and Oleo Script Bold; the website uses outlined App Store wordmarks and GFS Didot for headings. All three license texts are in `fonts/`.
 
 ## Domain and hosting
 
