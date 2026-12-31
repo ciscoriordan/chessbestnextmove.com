@@ -1,3 +1,4 @@
+6df840a529f210feb7896b4aa92b642988a29b82a1027e9cd8abd204c5d69b5c  Chess-Best-Next-Move-v1.0.66.zip
 412bf0358bc4cb1d2ba7f06200c1391429348c08cf2a9d1272dab2e9717983c5  Chess-Best-Next-Move-v1.0.65.zip
 39c4f8ba6e169ffd7672264701dd93b3b5941e85c5c8b872d8a9672c69eae0e2  Chess-Best-Next-Move-v1.0.64.zip
 3debaa03a1a6cdb027f03337533092d7f77bf205dd17f5145a937b661f8f5448  Chess-Best-Next-Move-v1.0.63.zip

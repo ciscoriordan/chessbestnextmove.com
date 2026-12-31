@@ -1,4 +1,13 @@
 {
+  "v1.0.66": {
+    "commit": "ddc1c3d97d00bc66c11c62994d4d543e60d7fc9e",
+    "file": "Chess-Best-Next-Move-v1.0.66.zip",
+    "sha256": "6df840a529f210feb7896b4aa92b642988a29b82a1027e9cd8abd204c5d69b5c",
+    "size": 90371351,
+    "patchSHA256": "dc882b44ea69812b412338d8c771d14436ce9750901d8baaa14f1f7d38d0d519",
+    "version": "1.0.66",
+    "build": "1"
+  },
   "v1.0.65": {
     "commit": "b9edc2c637bcb611ba04e06734a2a732a812c0b3",
     "file": "Chess-Best-Next-Move-v1.0.65.zip",
