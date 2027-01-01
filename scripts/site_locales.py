@@ -42,8 +42,8 @@ STORE_LOCALES = {
     'ja': ('ja', '日本語'),
     'fr-CA': ('fr-CA', 'Français (Canada)'),
 }
-# Filipino ships in the app and has native website captures. Apple has no Filipino listing.
-WEBSITE_ONLY_LOCALES = {'fil': ('fil', 'Filipino')}
+# These languages have native app captures but no separate App Store listing.
+WEBSITE_ONLY_LOCALES = {'fil': ('fil', 'Filipino'), 'kk': ('kk', 'Қазақша')}
 CAPTURE_LOCALES = {**STORE_LOCALES, **WEBSITE_ONLY_LOCALES}
 LANGUAGES = {path: label for path, label in CAPTURE_LOCALES.values()}
 RTL_LANGUAGES = {'ar', 'he'}

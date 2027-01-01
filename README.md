@@ -49,7 +49,7 @@ The site is plain HTML, one stylesheet, and small scripts. Localized HTML is gen
 
 The page is dark and the screenshots are the content. A gradient runs from slate through deep navy to black, and the App Store screenshots, which are light, sit on it as the main thing the home page has to show. This is the house style of dualdegree.app, the other site by the same developer; the visual language was taken from it, not its toolchain, the stylesheet remains written by hand.
 
-Home pairs the app icon with the outlined wordmark in one title row. The icon uses the existing 384 px export and scales from 52 to 96 px. Other pages show a smaller wordmark in the link back home. Each App Store locale uses its matching title in the wordmark, alternative text, page title, sharing metadata, and page copy. The Filipino site uses the English App Store wordmark and localized page copy. The English outline comes from the public app source. The translated outlines come from the localized App Store header artwork. CSS displays the black outlines in white, and the page generator includes each SVG checksum in its URL.
+Home pairs the app icon with the outlined wordmark in one title row. The icon uses the existing 384 px export and scales from 52 to 96 px. Other pages show a smaller wordmark in the link back home. Each App Store locale uses its matching title in the wordmark, alternative text, page title, sharing metadata, and page copy. The Filipino and Kazakh sites use the English App Store wordmark and localized page copy. The English outline comes from the public app source. The translated outlines come from the localized App Store header artwork. CSS displays the black outlines in white, and the page generator includes each SVG checksum in its URL.
 
 Other headings are set in GFS Didot, an editorial serif published by the Greek Font Society under the SIL Open Font License. It ships in one weight, so nothing on the site asks a browser for a bold or an italic copy of it, which the browser would fake; size carries the hierarchy instead. Running text is set in the reader's own system typeface, which on an iPhone, an iPad and a Mac is SF Pro, the face the app itself uses, so the text of the page and the text inside the screenshots are the same shapes. A monospace is used in one place only, for chess notation and file names (`.mono` and `code`), and it too is the system one, SF Mono on Apple devices. No monospace is downloaded.
 
@@ -180,7 +180,20 @@ leave the device; keep saying so.
 
 ## Current release and content
 
-The website has 41 languages and regional variants. The eight sites added for
+The website has 42 languages and regional variants. The App Store has separate
+listings for 40 of them. Kazakh uses `/kk/` and Filipino uses `/fil/`. Both have
+their own app translations and captures. The Kazakh home page identifies the
+upcoming translation as a preview and links to a silent overview and narrated
+iPhone and iPad videos. Run `python3 scripts/import_preview.py BATCH kk` with the
+verified native recordings, Watch results, source revision and three validated
+movies. The importer verifies their hashes, builds web copies, and records their
+capture revision separately from the public release tags. This path is for
+languages without a separate App Store listing. It does not replace the normal
+release import or change its source archive requirements. Regenerate the pages
+with `python3 scripts/localization/website.py build` and validate with
+`python3 scripts/localization/check.py`.
+
+The eight sites added for
 version 1.0.64 use the matching native iPhone, iPad and Watch captures from
 `v1.0.64`. Australian and Canadian English use `/en-AU/` and `/en-CA/`.
 European Portuguese uses `/pt-PT/` and Traditional Chinese uses `/zh-Hant/`.
@@ -282,10 +295,11 @@ same U.S.-first English flag as Tonos; Brazilian Portuguese uses Brazil.
 Run `python3 -m pip install -r scripts/localization/requirements.txt` before using the generator.
 Every translated entry must have a reviewed source record. The builder rejects stale or missing
 reviews and any changed HTML tags, identifiers, or link destinations. `--draft` is for local
-previews only. The stored DeepL drafts are retained unchanged; later translations and corrections
-are manual. Extracting and building never make translation API requests.
+previews only. The stored DeepL drafts are retained unchanged. Kazakh uses a mix of editorial
+translations and Google Translate drafts, with the origin recorded for each entry.
+Extracting and building never make translation API requests.
 
-After building, run `python3 scripts/localization/check.py` to check all 112 pages, internal links
+After building, run `python3 scripts/localization/check.py` to check all 294 pages, internal links
 and fragments, language navigation, image alternatives, the sitemap, and flag asset hashes.
 
 Circular flags are unmodified svg-flags assets under its MIT license. Regenerate them with

@@ -179,6 +179,27 @@ for family, source in [('phone/tablet', screens), ('Watch', watch)]:
         problems.append('invalid corresponding source for ' + family + ' captures')
 for listing_locale, (language, _) in CAPTURE_LOCALES.items():
     capture_locale = CAPTURE_FALLBACKS.get(listing_locale, listing_locale)
+    movies = root / 'videos' / language / 'manifest.json'
+    if movies.is_file():
+        batch = json.loads(movies.read_text())
+        home = BeautifulSoup((root / language / 'index.html').read_text(), 'html.parser')
+        links = {a['href'] for a in home.select('.opening a[href]')}
+        revision = batch.get('previewRevision')
+        if revision:
+            entries = [*screens['locales'][language].values(), watch['locales'][language]]
+            if not re.fullmatch('[a-f0-9]{40}', revision) or not all(
+                r.get('previewRevision') == revision and re.fullmatch('[a-f0-9]{64}', r.get('captureManifestSHA256', ''))
+                and 'sourceTag' not in r for r in entries
+            ):
+                problems.append('mismatched native preview sources ' + language)
+        for kind in ('phone', 'pad', 'search'):
+            video = batch['videos'][kind]
+            path = movies.parent / video['file']
+            sha = video['sha256']
+            if not path.is_file() or hashlib.sha256(path.read_bytes()).hexdigest() != sha:
+                problems.append('incorrect preview video ' + str(path))
+            if f'../videos/{language}/{path.name}?v={sha[:12]}' not in links:
+                problems.append('missing preview video link ' + str(path))
     if len(screens['locales'].get(language,{}))!=7:
         problems.append('missing reviewed screenshots '+language)
     for scene in screens['locales'].get(language,{}).values():

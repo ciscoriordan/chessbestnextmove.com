@@ -27,7 +27,7 @@ APP_NAME = 'Chess Best Next Move'
 DEEPL_TARGETS = {'es': 'ES', 'es-MX': 'ES-419', 'pt-BR': 'PT-BR', 'fr': 'FR', 'de': 'DE',
                  'it': 'IT', 'tr': 'TR', 'hi': 'HI', 'pl': 'PL', 'nl': 'NL', 'da': 'DA', 'id': 'ID',
                  'ru': 'RU', 'th': 'TH', 'ms': 'MS', 'ko': 'KO', 'zh-Hans': 'ZH-HANS', 'ja': 'JA', 'fr-CA': 'FR-CA'}
-TARGETS = (*DEEPL_TARGETS, 'sv', 'el', 'ar', 'he', 'ro', 'nb', 'fi', 'sk', 'uk', 'cs', 'vi', 'fil', 'en-GB', 'en-AU', 'en-CA', 'pt-PT', 'zh-Hant', 'ca', 'hr', 'hu', 'sl')
+TARGETS = (*DEEPL_TARGETS, 'sv', 'el', 'ar', 'he', 'ro', 'nb', 'fi', 'sk', 'uk', 'cs', 'vi', 'fil', 'en-GB', 'en-AU', 'en-CA', 'pt-PT', 'zh-Hant', 'ca', 'hr', 'hu', 'sl', 'kk')
 PAGES = ['index.html','support.html','privacy.html','terms.html','source.html','samples.html','404.html']
 BLOCKS = {'title','h1','h2','h3','h4','p','li','dt','dd','th','td','button','figcaption'}
 CONTEXT = f'Translate the interface and website of {APP_NAME}, an iPhone and iPad app for studying chess positions from screenshots. Keep {APP_NAME}, Motomatic LLC, Stockfish, App Store, Siri, VoiceOver, TestFlight, GPLv3 and URLs unchanged. Use Apple official terminology for Photos, Shortcuts, Settings, Control Center, Action button, Back Tap and Apple Account. Translate chess terms as chess, not business. Use natural, concise language and normal capitalization for the target language. Preserve all HTML tags and attributes.'
@@ -201,6 +201,29 @@ def apply_app_name(soup, locale, wordmark):
         image['height'] = str(wordmark['height'])
 
 
+def add_preview_links(soup, locale):
+    """Expose verified movies where the storefront has no language slot."""
+    folder = ROOT / 'videos' / locale
+    titles = {'kk': ('Қазақша iOS нұсқасы әзірленіп жатыр.',
+                     {'search': 'Қысқаша шолу', 'phone': 'iPhone бейнесі', 'pad': 'iPad бейнесі'})}
+    if locale not in titles:
+        return
+    films = json.loads((folder / 'manifest.json').read_text())
+    notice, names = titles[locale]
+    intro = soup.new_tag('p', attrs={'class': 'launch-offer'})
+    if films.get('previewRevision'):
+        intro.append(notice)
+        intro.append(soup.new_tag('br'))
+    for idx, (kind, text) in enumerate(names.items()):
+        film = films['videos'][kind]
+        if idx:
+            intro.append(', ')
+        link = soup.new_tag('a', href=f"../videos/{locale}/{film['file']}?v={film['sha256'][:12]}")
+        link.string = text
+        intro.append(link)
+    soup.select_one('.opening .launch-offer').insert_after(intro)
+
+
 def build(source, draft=False):
     # Validate the complete translation set before replacing any published page.
     translations={}
@@ -258,6 +281,8 @@ def build(source, draft=False):
                         if not value or urlsplit(value).scheme or value.startswith(('#','/')): continue
                         if value in {'./','index.html'} or value.split('#')[0] in PAGES: continue
                         tag[attribute]='../'+value
+            if page == 'index.html':
+                add_preview_links(soup, locale)
             if page == 'source.html':
                 source_downloads.render(soup)
             soup.html['lang']=locale

@@ -22,7 +22,7 @@ import yaml
 from PIL import Image, ImageChops
 from koubou.frame_manager import resolve_frames_path
 from import_screenshots import public_source_commit, update_shared_source, validate_source_tag
-from site_locales import CAPTURE_FALLBACKS, CAPTURE_LOCALES
+from site_locales import CAPTURE_FALLBACKS, CAPTURE_LOCALES, WEBSITE_ONLY_LOCALES
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -30,7 +30,9 @@ ROOT = Path(__file__).resolve().parents[1]
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('captures', type=Path)
-    parser.add_argument('--source-tag', required=True)
+    source = parser.add_mutually_exclusive_group(required=True)
+    source.add_argument('--source-tag')
+    source.add_argument('--app-preview', type=Path, help='Native app-only preview metadata from the same batch')
     parser.add_argument('--preview-source', type=Path, help='Preview only. Clean local checkout of the tagged public source candidate.')
     parser.add_argument('--locales', nargs='+', choices=CAPTURE_LOCALES, help='Replace only these website capture locales.')
     args = parser.parse_args()
@@ -41,7 +43,17 @@ def main():
     assert manifest.get('captureMethod') == 'xctest', 'Require app-readiness UI test captures'
     assert len(manifest.get('testResultBundles', [])) >= len(required_captures)
     build = manifest.get('build', '1')
-    validate_source_tag(args.source_tag, manifest['version'], build)
+    if args.app_preview:
+        assert args.locales and not args.preview_source
+        assert set(locales) <= WEBSITE_ONLY_LOCALES.keys()
+        revision = args.app_preview.read_text().strip()
+        assert revision == manifest['sourceCommit'] and manifest.get('resultCapture')
+        provenance = {'previewRevision': revision, 'captureManifestSHA256':
+                      hashlib.sha256((args.captures / 'manifest.json').read_bytes()).hexdigest()}
+    else:
+        validate_source_tag(args.source_tag, manifest['version'], build)
+        provenance = {'appVersion': manifest['version'], 'appBuild': build, 'sourceTag': args.source_tag,
+                      'sourceCommit': public_source_commit(args.source_tag, args.preview_source)}
     configuration = yaml.safe_load((ROOT / 'scripts/koubou-watch.yml').read_text())
     frames = resolve_frames_path()
     assert frames is not None, 'Run kou setup-frames first'
@@ -68,8 +80,7 @@ def main():
             images[locale] = source.resolve()
     output = ROOT / 'images/watch'
     output.mkdir(parents=True, exist_ok=True)
-    record = {'appVersion': manifest['version'], 'appBuild': build, 'sourceTag': args.source_tag,
-              'sourceCommit': public_source_commit(args.source_tag, args.preview_source), 'capture': manifest['captureMode'],
+    record = {**provenance, 'capture': manifest['captureMode'],
               'dimensions': dimensions, 'nativeDimensions': [416, 496],
               'renderer': subprocess.check_output(['kou', '--version'], text=True).strip(),
               'frame': configuration['device'], 'frameSHA256': configuration['frame_sha256'],
@@ -77,7 +88,6 @@ def main():
                           'crop': crop, 'mask': 'scripts/' + configuration['case_mask'],
                           'maskSHA256': hashlib.sha256(mask_path.read_bytes()).hexdigest()},
               'locales': {}}
-    provenance = {key: record[key] for key in ('appVersion', 'appBuild', 'sourceTag', 'sourceCommit')}
     if args.preview_source:
         provenance['unpublishedSource'] = True
     if args.locales:
@@ -136,7 +146,8 @@ def main():
                 'capturedAt': entry['capturedAt'], **provenance}
         for locale, data in staged.items():
             (output / (locale + '.webp')).write_bytes(data)
-    update_shared_source(record, record['locales'].values(), provenance)
+    if not args.app_preview:
+        update_shared_source(record, record['locales'].values(), provenance)
     (output / 'manifest.json').write_text(json.dumps(record, indent=2) + '\n')
     print(f'Imported Watch captures for {len(locales)} website locales')
 

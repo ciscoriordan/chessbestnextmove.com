@@ -1,0 +1,23 @@
+{
+  "previewRevision": "eaf75bb8aa4b405b9c4dd07c057f760b25fb0fa8",
+  "videos": {
+    "search": {
+      "file": "search.mp4",
+      "sha256": "4b724ed2b0c7960f47ac36acac5fc178274c2b661418e723920919f953915404",
+      "masterSHA256": "c8690dc38759f9379abb9d8a2146da844b625556fffa1985c2acf45edd58205e",
+      "verificationSHA256": "ba031f5255757984d7603adc0aee27f386a70d1e95eb80bfce5f75b2c6d11555"
+    },
+    "phone": {
+      "file": "phone.mp4",
+      "sha256": "b84ee506df0df718e55d9add7132a5aeed476b74b22cf3fa168ed8791509ef6f",
+      "masterSHA256": "1c54e60299df9516a461d0c55caa75871956123f6fd2a4bf79a7848a2dd444ff",
+      "verificationSHA256": "53420a8e6ceb1bb8a2c3bc4355e3d20a3662db1a1f0fd51201429e2e5ef8f774"
+    },
+    "pad": {
+      "file": "pad.mp4",
+      "sha256": "28cab834b99ee3ebeee31f437ca490a4e1344dac3704abb77cd8e60524bae09d",
+      "masterSHA256": "e4409a808f6fd4bba661c9832985333e8eab634ce338f53379ace44b0c1d3b24",
+      "verificationSHA256": "a2fb89888d60e12db4f888e4d00eb39fb6b85292714ce2eece57ee6857272e35"
+    }
+  }
+}

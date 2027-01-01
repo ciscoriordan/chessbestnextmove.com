@@ -480,6 +480,15 @@
       "appBuild": "1",
       "sourceTag": "v1.0.64",
       "sourceCommit": "f53357d29475c578f09da6ebaa7bab802a65c5f2"
+    },
+    "kk": {
+      "image": "kk.webp",
+      "sourceSHA256": "ea124a0da96d33fee3d100cc3377ed7309007d00de37207517e649b3f1962fa5",
+      "captureLocale": "kk",
+      "webSHA256": "138bb7a8fb466ac49561d1abcb0a501799eca6edba3c45bcc151493bd5a6d468",
+      "capturedAt": "2027-01-01T04:44:52.310695+00:00",
+      "previewRevision": "eaf75bb8aa4b405b9c4dd07c057f760b25fb0fa8",
+      "captureManifestSHA256": "a04f5ddd29b62e86131a98b1f849df67e3eee6664c6bf01ca891a19f9cdd55a5"
     }
   },
   "appBuild": "2"

@@ -51,6 +51,7 @@ FILES = {
     'ja': 'circle/languages/ja.svg',
     'fr-CA': 'circle/languages/fr-ca.svg',
     'fil': 'circle/countries/ph.svg',
+    'kk': 'circle/countries/kz.svg',
 }
 
 

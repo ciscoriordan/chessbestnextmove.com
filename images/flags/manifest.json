@@ -166,6 +166,10 @@
     "fil": {
       "source": "circle/countries/ph.svg",
       "sha256": "0fa80bccbfb38471e99393866aaf9bc2a5c716ae53b50a1ab771c41ff5e201f8"
+    },
+    "kk": {
+      "source": "circle/countries/kz.svg",
+      "sha256": "6a099cb8858885f6929b127bd15fec880e5e7cf1ad54130e7acff17328a82f45"
     }
   }
 }

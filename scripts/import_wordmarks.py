@@ -21,6 +21,12 @@ def dimensions(svg):
     return 224, round(224 * height / width)
 
 
+def include_app_languages(output):
+    # App-only languages use the original wordmark and have no storefront ID.
+    for language, _ in WEBSITE_ONLY_LOCALES.values():
+        output['locales'][language] = {**output['locales']['en'], 'appStoreLocale': None}
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('app_info', type=Path, help='App Store Connect app-info localizations JSON')
@@ -65,8 +71,7 @@ def main():
             'width': width, 'height': height, 'sha256': hashlib.sha256(data).hexdigest(),
         }
 
-    for language, _ in WEBSITE_ONLY_LOCALES.values():
-        output['locales'][language] = {**output['locales']['en'], 'appStoreLocale': None}
+    include_app_languages(output)
     directory.mkdir(parents=True, exist_ok=True)
     for path, content in staged.items():
         path.write_bytes(content)

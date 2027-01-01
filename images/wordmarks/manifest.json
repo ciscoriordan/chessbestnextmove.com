@@ -328,6 +328,14 @@
       "width": 224,
       "height": 22,
       "sha256": "35d7742406cdf36ab6878cd6265556158b047cca6bc16aa6cb5228b95f2720ec"
+    },
+    "kk": {
+      "appStoreLocale": null,
+      "name": "Chess Best Next Move",
+      "image": "images/wordmark.svg",
+      "width": 224,
+      "height": 22,
+      "sha256": "35d7742406cdf36ab6878cd6265556158b047cca6bc16aa6cb5228b95f2720ec"
     }
   }
 }
