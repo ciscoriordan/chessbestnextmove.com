@@ -1,4 +1,4 @@
-"""Import app-only preview media without assigning it to an unrelated release tag."""
+"""Import native captures from a verified release batch and optional app-only videos."""
 import argparse
 import json
 import os
@@ -9,7 +9,7 @@ import sys
 import tempfile
 
 from import_screenshots import SITE, digest, write_screen
-from site_locales import WEBSITE_ONLY_LOCALES
+from site_locales import CAPTURE_LOCALES, WEBSITE_ONLY_LOCALES
 
 SCENES = {
     'phone': {'result': 'Solution', 'mate': 'Mate', 'readout': 'MoveStyle',
@@ -29,9 +29,10 @@ def write(path, record):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('batch', type=Path)
-    parser.add_argument('language', choices=WEBSITE_ONLY_LOCALES)
+    parser.add_argument('language', choices=CAPTURE_LOCALES)
     args = parser.parse_args()
-    language, _ = WEBSITE_ONLY_LOCALES[args.language]
+    language, _ = CAPTURE_LOCALES[args.language]
+    include_movies = args.language in WEBSITE_ONLY_LOCALES
     batch = args.batch.resolve()
     revision = batch / 'source-commit.txt'
     commit = revision.read_text().strip()
@@ -59,7 +60,7 @@ def main():
                     sourceImage=image.name, sourceSHA256=digest(image),
                     captureHarnessSHA256=recording['testSHA256'], captureManifestSHA256=digest(receipt),
                     capturedAt=read(receipt)['generatedAt'], images=write_screen(stage, language, scene, image))
-        for kind in ('search', 'phone', 'pad'):
+        for kind in (('search', 'phone', 'pad') if include_movies else ()):
             report = native / (kind + '-check.json')
             verified = read(report)
             assert verified['locale'] == args.language
@@ -75,14 +76,19 @@ def main():
                             '-c:a', 'copy', '-movflags', '+faststart', str(web)], check=True)
             videos[kind] = dict(file=name, sha256=digest(web), masterSHA256=digest(movie),
                                 verificationSHA256=digest(report))
+        captures_root = batch / 'watch-captures'
+        isolated = captures_root / 'runs' / args.language
+        if (isolated / 'manifest.json').is_file():
+            captures_root = isolated
         subprocess.run([sys.executable, str(SITE / 'scripts/import_watch_screenshots.py'),
-                        str(batch / 'watch-captures'), '--app-preview', str(revision),
+                        str(captures_root), '--app-preview', str(revision),
                         '--locales', args.language], check=True)
-        target = SITE / 'videos' / language
-        target.mkdir(parents=True, exist_ok=True)
-        for item in videos.values():
-            os.replace(stage / item['file'], target / item['file'])
-        write(target / 'manifest.json', dict(previewRevision=commit, videos=videos))
+        if include_movies:
+            target = SITE / 'videos' / language
+            target.mkdir(parents=True, exist_ok=True)
+            for item in videos.values():
+                os.replace(stage / item['file'], target / item['file'])
+            write(target / 'manifest.json', dict(previewRevision=commit, videos=videos))
         (screens / language).mkdir(exist_ok=True)
         for image in (stage / language).iterdir():
             os.replace(image, screens / language / image.name)

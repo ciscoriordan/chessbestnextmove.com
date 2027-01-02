@@ -17,6 +17,16 @@ STORE_LOCALES = {
     'de-DE': ('de', 'Deutsch'),
     'it': ('it', 'Italiano'),
     'tr': ('tr', 'Türkçe'),
+    'bn-BD': ('bn', 'বাংলা'),
+    'gu-IN': ('gu', 'ગુજરાતી'),
+    'kn-IN': ('kn', 'ಕನ್ನಡ'),
+    'ml-IN': ('ml', 'മലയാളം'),
+    'mr-IN': ('mr', 'मराठी'),
+    'or-IN': ('or', 'ଓଡ଼ିଆ'),
+    'pa-IN': ('pa', 'ਪੰਜਾਬੀ'),
+    'ta-IN': ('ta', 'தமிழ்'),
+    'te-IN': ('te', 'తెలుగు'),
+    'ur-PK': ('ur', 'اردو'),
     'hi': ('hi', 'हिन्दी'),
     'pl': ('pl', 'Polski'),
     'nl-NL': ('nl', 'Nederlands'),
@@ -46,6 +56,6 @@ STORE_LOCALES = {
 WEBSITE_ONLY_LOCALES = {'fil': ('fil', 'Filipino'), 'kk': ('kk', 'Қазақша')}
 CAPTURE_LOCALES = {**STORE_LOCALES, **WEBSITE_ONLY_LOCALES}
 LANGUAGES = {path: label for path, label in CAPTURE_LOCALES.values()}
-RTL_LANGUAGES = {'ar', 'he'}
+RTL_LANGUAGES = {'ar', 'he', 'ur'}
 
 CAPTURE_FALLBACKS = {}

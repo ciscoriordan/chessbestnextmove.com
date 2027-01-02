@@ -71,6 +71,46 @@
       "source": "circle/languages/tr.svg",
       "sha256": "82dd81446823b4630573cec04d329d3f8c608dd21e3efa73672599dad3256ea2"
     },
+    "bn": {
+      "source": "circle/countries/bd.svg",
+      "sha256": "3651027e4fcd4118db49d6b7b6fd1cd0743248b536bd318352a9f9667439a91c"
+    },
+    "gu": {
+      "source": "circle/countries/in.svg",
+      "sha256": "16a9a1016610029412b9c3326a187ac6ea8dff67bafd623369b060bc0a0b20d1"
+    },
+    "kn": {
+      "source": "circle/countries/in.svg",
+      "sha256": "16a9a1016610029412b9c3326a187ac6ea8dff67bafd623369b060bc0a0b20d1"
+    },
+    "ml": {
+      "source": "circle/countries/in.svg",
+      "sha256": "16a9a1016610029412b9c3326a187ac6ea8dff67bafd623369b060bc0a0b20d1"
+    },
+    "mr": {
+      "source": "circle/countries/in.svg",
+      "sha256": "16a9a1016610029412b9c3326a187ac6ea8dff67bafd623369b060bc0a0b20d1"
+    },
+    "or": {
+      "source": "circle/countries/in.svg",
+      "sha256": "16a9a1016610029412b9c3326a187ac6ea8dff67bafd623369b060bc0a0b20d1"
+    },
+    "pa": {
+      "source": "circle/countries/in.svg",
+      "sha256": "16a9a1016610029412b9c3326a187ac6ea8dff67bafd623369b060bc0a0b20d1"
+    },
+    "ta": {
+      "source": "circle/countries/in.svg",
+      "sha256": "16a9a1016610029412b9c3326a187ac6ea8dff67bafd623369b060bc0a0b20d1"
+    },
+    "te": {
+      "source": "circle/countries/in.svg",
+      "sha256": "16a9a1016610029412b9c3326a187ac6ea8dff67bafd623369b060bc0a0b20d1"
+    },
+    "ur": {
+      "source": "circle/countries/pk.svg",
+      "sha256": "ff162ffa9654fa07f31b122e1b7f438b0926846f0d1f1e8e19fcfc05607fd6f5"
+    },
     "hi": {
       "source": "circle/languages/hi.svg",
       "sha256": "16a9a1016610029412b9c3326a187ac6ea8dff67bafd623369b060bc0a0b20d1"

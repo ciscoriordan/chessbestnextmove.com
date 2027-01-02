@@ -179,6 +179,10 @@ for family, source in [('phone/tablet', screens), ('Watch', watch)]:
         problems.append('invalid corresponding source for ' + family + ' captures')
 for listing_locale, (language, _) in CAPTURE_LOCALES.items():
     capture_locale = CAPTURE_FALLBACKS.get(listing_locale, listing_locale)
+    entries = [*screens['locales'].get(language, {}).values(), watch['locales'].get(language, {})]
+    revisions = {entry.get('previewRevision') for entry in entries}
+    if revisions != {None} and (len(revisions) != 1 or not re.fullmatch('[a-f0-9]{40}', next(iter(revisions)) or '')):
+        problems.append('mismatched native gallery revisions ' + language)
     movies = root / 'videos' / language / 'manifest.json'
     if movies.is_file():
         batch = json.loads(movies.read_text())

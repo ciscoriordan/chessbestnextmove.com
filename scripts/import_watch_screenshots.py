@@ -22,7 +22,7 @@ import yaml
 from PIL import Image, ImageChops
 from koubou.frame_manager import resolve_frames_path
 from import_screenshots import public_source_commit, update_shared_source, validate_source_tag
-from site_locales import CAPTURE_FALLBACKS, CAPTURE_LOCALES, WEBSITE_ONLY_LOCALES
+from site_locales import CAPTURE_FALLBACKS, CAPTURE_LOCALES
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -32,7 +32,7 @@ def main():
     parser.add_argument('captures', type=Path)
     source = parser.add_mutually_exclusive_group(required=True)
     source.add_argument('--source-tag')
-    source.add_argument('--app-preview', type=Path, help='Native app-only preview metadata from the same batch')
+    source.add_argument('--app-preview', type=Path, help='Pinned native capture revision from the same batch')
     parser.add_argument('--preview-source', type=Path, help='Preview only. Clean local checkout of the tagged public source candidate.')
     parser.add_argument('--locales', nargs='+', choices=CAPTURE_LOCALES, help='Replace only these website capture locales.')
     args = parser.parse_args()
@@ -45,7 +45,7 @@ def main():
     build = manifest.get('build', '1')
     if args.app_preview:
         assert args.locales and not args.preview_source
-        assert set(locales) <= WEBSITE_ONLY_LOCALES.keys()
+        assert set(locales) <= CAPTURE_LOCALES.keys()
         revision = args.app_preview.read_text().strip()
         assert revision == manifest['sourceCommit'] and manifest.get('resultCapture')
         provenance = {'previewRevision': revision, 'captureManifestSHA256':

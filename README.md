@@ -180,16 +180,21 @@ leave the device; keep saying so.
 
 ## Current release and content
 
-The website has 42 languages and regional variants. The App Store has separate
-listings for 40 of them. Kazakh uses `/kk/` and Filipino uses `/fil/`. Both have
+The website has 52 languages and regional variants. The App Store has separate
+listings for 50 of them. Version 1.0.68 adds Bengali, Gujarati, Kannada,
+Malayalam, Marathi, Odia, Punjabi, Tamil, Telugu and Urdu. The corresponding
+site paths are `/bn/`, `/gu/`, `/kn/`, `/ml/`, `/mr/`, `/or/`, `/pa/`, `/ta/`,
+`/te/` and `/ur/`. Kazakh uses `/kk/` and Filipino uses `/fil/`. Both have
 their own app translations and captures. The Kazakh home page identifies the
 upcoming translation as a preview and links to a silent overview and narrated
 iPhone and iPad videos. Run `python3 scripts/import_preview.py BATCH kk` with the
 verified native recordings, Watch results, source revision and three validated
 movies. The importer verifies their hashes, builds web copies, and records their
-capture revision separately from the public release tags. This path is for
-languages without a separate App Store listing. It does not replace the normal
-release import or change its source archive requirements. Regenerate the pages
+capture revision separately from the public release tags. For the ten new App Store locales, run
+`python3 scripts/import_preview.py BATCH LOCALE` once per locale with the
+App Store code, such as `bn-BD`. This imports seven native screenshots and
+one Watch image. Only app-only previews need local movie files. Keep the
+release source archive checks in the regular publishing workflow. Regenerate the pages
 with `python3 scripts/localization/website.py build` and validate with
 `python3 scripts/localization/check.py`.
 

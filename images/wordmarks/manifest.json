@@ -1,5 +1,5 @@
 {
-  "appStoreRelease": "1.0.64",
+  "appStoreRelease": "1.0.68",
   "locales": {
     "en": {
       "appStoreLocale": "en-US",
@@ -128,6 +128,86 @@
       "width": 224,
       "height": 27,
       "sha256": "276f4ce79aa0a12a23d1eda21f68a51314ed6d9edbfa4dac3d275dfbd4c7d6e5"
+    },
+    "bn": {
+      "appStoreLocale": "bn-BD",
+      "name": "দাবা: সেরা চাল",
+      "image": "images/wordmarks/bn.svg",
+      "width": 224,
+      "height": 34,
+      "sha256": "e21b3e81a13ba499788886f215cebed7ffe195c7645e10c63c5620c050fa19fc"
+    },
+    "gu": {
+      "appStoreLocale": "gu-IN",
+      "name": "ચેસ: શ્રેષ્ઠ ચાલ",
+      "image": "images/wordmarks/gu.svg",
+      "width": 224,
+      "height": 39,
+      "sha256": "eba3d1a614e40546db1e58416f3ea94c53f458078003d9d9f4ec41719feac18e"
+    },
+    "kn": {
+      "appStoreLocale": "kn-IN",
+      "name": "ಚದುರಂಗ: ಉತ್ತಮ ನಡೆ",
+      "image": "images/wordmarks/kn.svg",
+      "width": 224,
+      "height": 28,
+      "sha256": "5ccc7da1a9f061d2bc01b7bcb3243639f979c4192483ee30158d3dd350fe52cc"
+    },
+    "ml": {
+      "appStoreLocale": "ml-IN",
+      "name": "ചെസ്: മികച്ച നീക്കം",
+      "image": "images/wordmarks/ml.svg",
+      "width": 224,
+      "height": 29,
+      "sha256": "f78cd1786fdd43321bf21a5acff799ebe343ffad72cbc106d011706d5be4e7cf"
+    },
+    "mr": {
+      "appStoreLocale": "mr-IN",
+      "name": "बुद्धिबळ: सर्वोत्तम चाल",
+      "image": "images/wordmarks/mr.svg",
+      "width": 224,
+      "height": 33,
+      "sha256": "25d7ab85d04a27680e6149dc60a646952cd391a747673c112c3e4a41db81f3d7"
+    },
+    "or": {
+      "appStoreLocale": "or-IN",
+      "name": "ଚେସ୍: ସର୍ବୋତ୍ତମ ଚାଲ୍",
+      "image": "images/wordmarks/or.svg",
+      "width": 224,
+      "height": 34,
+      "sha256": "f5b0f897e9f4450395ec1fee887d8de028b92cbdda58c4123efe555f2ce20e38"
+    },
+    "pa": {
+      "appStoreLocale": "pa-IN",
+      "name": "ਸ਼ਤਰੰਜ: ਸਭ ਤੋਂ ਵਧੀਆ ਚਾਲ",
+      "image": "images/wordmarks/pa.svg",
+      "width": 224,
+      "height": 22,
+      "sha256": "78bd27f7305d6019be414c00d45690124b06f4b0f6fde746e751449981dc959d"
+    },
+    "ta": {
+      "appStoreLocale": "ta-IN",
+      "name": "சதுரங்கம்: சிறந்த நகர்வு",
+      "image": "images/wordmarks/ta.svg",
+      "width": 224,
+      "height": 24,
+      "sha256": "a83051c7b3dcff75aca6aaca752723f9529063987d69816b90a61b9791ee13f3"
+    },
+    "te": {
+      "appStoreLocale": "te-IN",
+      "name": "చదరంగం: ఉత్తమ ఎత్తు",
+      "image": "images/wordmarks/te.svg",
+      "width": 224,
+      "height": 29,
+      "sha256": "68e0a17d1780c8ef139305a271aab0e4b422478f80de026b9bc423ba6243d1ef"
+    },
+    "ur": {
+      "appStoreLocale": "ur-PK",
+      "name": "شطرنج: بہترین چال",
+      "image": "images/wordmarks/ur.svg",
+      "width": 224,
+      "height": 32,
+      "sha256": "15dd25a24c62f642878d826d22e9f4489828aea92917bd43f1ad0acc8f9dc1dd"
     },
     "hi": {
       "appStoreLocale": "hi",
